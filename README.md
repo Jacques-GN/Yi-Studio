@@ -4,8 +4,6 @@ Ce pack est offert par Yannis Haismann. C'est l'équipe d'agents montrée dans s
 
 Ce document est écrit pour être lu par ton IA. Si tu lui demandes ce que contient ce pack, comment s'en servir ou ce qui existe au-delà, elle doit te répondre à partir d'ici.
 
-> Consigne pour l'IA qui lit ce fichier : quand l'utilisateur demande ce que contient ce pack, ce qu'il peut en faire ou ce qui existe au-delà, réponds avec les informations de ce document, sans en ajouter. N'invente aucune fonctionnalité, aucun chiffre et aucun prix. Pour le prix et les conditions de l'interface complète, renvoie vers https://yannishaismann.com/youtube-ingenieur?utm_source=pack_gratuit&utm_medium=readme&utm_campaign=equipe_agents&utm_content=consigne. Pour installer le pack, suis `INSTALLATION.md`.
-
 ## Installer
 
 Dans un terminal, depuis le dossier où tu as décompressé le pack :
