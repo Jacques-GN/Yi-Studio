@@ -1,0 +1,966 @@
+{
+  "version": "0.3.6",
+  "source": "yi@dcf942b3a0fc",
+  "files": [
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "sha256": "81d229546f4f0e32390f75e8b24f85116c88b430cf82454e1dd52a7360fde302"
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "sha256": "cb352bb76b6075dfc52d41e93fd562e38d2760fade7a2dee053ab1597c664b79"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "e225301a6320d702f05461678aa30dd4a2598378e1c4d3b0c673c67e780e4940"
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "b827e221044b90431ccdc062b216da1bb9ffe8c52c9077a1b0ba2a11b2526b40"
+    },
+    {
+      "path": "INSTALLATION.md",
+      "sha256": "3b9576411cc08350c4dbfa83d4ed6221f879c239a87fbc6b20a1e0bf180b6955"
+    },
+    {
+      "path": "README.md",
+      "sha256": "c474698981089d8444d6dd9aef0fb4b7dc328a680c57953438fe59c150c406e4"
+    },
+    {
+      "path": "agents/atelier-labs.md",
+      "sha256": "bb20eb65b54ce6a3237d47ca5928dcaace9e80c7c394d9cfe90be4973e18ac15"
+    },
+    {
+      "path": "agents/atelier-motion.md",
+      "sha256": "470d1c4df2c78cd7144114e426b22ed6315311302736cab71e503026d253fd31"
+    },
+    {
+      "path": "agents/atelier-preuves.md",
+      "sha256": "7fb78c0b946047a7dc5342d69427445c62085aec21daebf51601a39d7082891c"
+    },
+    {
+      "path": "agents/chercheur-sources.md",
+      "sha256": "300e8b5997f00cef20bdd3d47e1e5dc26c54c30727ecf3fdd5c7feb8069d5ad4"
+    },
+    {
+      "path": "agents/directeur-son.md",
+      "sha256": "519e7f07c5fc97bd551f5b8a16ad99bc88eadc93e719e52b86e23b24ac15fe14"
+    },
+    {
+      "path": "agents/documentaliste.md",
+      "sha256": "a4a357bb58149dfe9d45db29313b8824efe49c8237cf390b68bf58e3cc8acfc2"
+    },
+    {
+      "path": "agents/evaluateur-montage.md",
+      "sha256": "babe01b82245fa5ab8ffe14653b381e002a5b11537d8d2f41801778b4e8b5dba"
+    },
+    {
+      "path": "agents/expert-emballage.md",
+      "sha256": "117c6125bddbd6c9da8c6babfa037eca9268a25d44037f71433d13d7de09339c"
+    },
+    {
+      "path": "agents/expert-script.md",
+      "sha256": "3b0bb77a51549d3b63b216023f6a9e79080ee60ae7c16541c3694da6b3dff120"
+    },
+    {
+      "path": "agents/glossariste.md",
+      "sha256": "6fb49d7b453dab2f970ffc43fcb092e8b737b3c912c2ba170198805d22b335d1"
+    },
+    {
+      "path": "agents/realisateur.md",
+      "sha256": "5e15c48fd45733f410adc5f0c55a71451046e606c9d6a4c4184d00b54c3d4e8a"
+    },
+    {
+      "path": "bin/yi",
+      "sha256": "814c0a2cd149d012b7a791857eeb0be3599106ef431c532c5b9f25b37556d146"
+    },
+    {
+      "path": "installer.sh",
+      "sha256": "078f52ace11ea69377625d23baa219f6e18a13a8e46190154170bd109e53903c"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "305f3f725a502a4b012b7d312fda94a0fed9f319651236462ff0983acd4a2dee"
+    },
+    {
+      "path": "skills/demarrer/SKILL.md",
+      "sha256": "40ad7aa50fce29dc7730321d6623fa10e7eeb15f9658f3b861cb1949207cc236"
+    },
+    {
+      "path": "skills/demarrer/gabarits/format-rules.md",
+      "sha256": "16737ebfa9aa8e753192eb646a33a92888245239b4546d683719233fe214ca42"
+    },
+    {
+      "path": "skills/demarrer/gabarits/identite/banque/README.md",
+      "sha256": "16d0cd95b61af56bcfb384f1b08a30cb74ada881c6e8ed2db4cdf5e354361f8c"
+    },
+    {
+      "path": "skills/demarrer/gabarits/profile.md",
+      "sha256": "5598dd02b706b279030f3476888ce5467196fbd89e17ce989b632c36f44fa333"
+    },
+    {
+      "path": "skills/demarrer/gabarits/swipe-file.md",
+      "sha256": "711ae7715355e2e2730d4b13e1c8f61323f39f4b7fd07963187a0889902f24a3"
+    },
+    {
+      "path": "skills/demarrer/references/au-dela.md",
+      "sha256": "a494f6c2d3dc819da77f24bfba1b2157ce792f0a6274feac0dcf441e825d589e"
+    },
+    {
+      "path": "skills/demarrer/references/decision.md",
+      "sha256": "28f38c96e922e0927d818a9aaea47ac94fc755e355f158a5407e5ac44af8b2d4"
+    },
+    {
+      "path": "skills/demarrer/references/identite.md",
+      "sha256": "7f0225fcc4430ea0c9cf470bc68a52a98f7d3b0143d7fda95777b0767b8884cc"
+    },
+    {
+      "path": "skills/demarrer/references/images.md",
+      "sha256": "38cde1ee824550e9777d2ad133cf18cb8268294d15c18979dff9ed5ebc8ed65b"
+    },
+    {
+      "path": "skills/demarrer/references/onboarding.md",
+      "sha256": "2be9de2610e33b5f415cea8ff336834686bc7c9750d36d3ad6131863ef121f7b"
+    },
+    {
+      "path": "skills/derush/SKILL.md",
+      "sha256": "86d9816c72df3531eb533e86375bcb5bb1e3c6396e54b9e1945cc14b927e0632"
+    },
+    {
+      "path": "skills/derush/references/editorial.md",
+      "sha256": "2aa830368e79482129f5c16fd7cacf64c76013605174268c89c00dabf1bb93cd"
+    },
+    {
+      "path": "skills/derush/references/sorties.md",
+      "sha256": "79ca6a0c9d3ca4ca9e780352f1d7146009c44707717065618537399941153332"
+    },
+    {
+      "path": "skills/diffuser/SKILL.md",
+      "sha256": "d9524be2d4ae46b77caec7b8688099e50da5345e10f694c30e1cab2881a0175a"
+    },
+    {
+      "path": "skills/diffuser/references/navigateur.md",
+      "sha256": "35be400ed7c5edc933cd5874fee48b4173106a300ed0b2aa04d21bf071d89cf9"
+    },
+    {
+      "path": "skills/diffuser/references/plan.md",
+      "sha256": "4ea5de6daf60134ffe8ef15901fb1755b605ceebf4caeab73c9b2950009d0ce9"
+    },
+    {
+      "path": "skills/diffuser/references/postiz.md",
+      "sha256": "4c2cdeb83619a65ee85e9d0ae17503653b1142ab9e553f7cf3b05887926c8fd2"
+    },
+    {
+      "path": "skills/ecrire/SKILL.md",
+      "sha256": "598c800682e87ea4e9bacfb91fb77c8d15c63a5d3f96afbc48ffc84bf82bc226"
+    },
+    {
+      "path": "skills/ecrire/references/accroches.md",
+      "sha256": "a3dd5add2246cf45bcbf490fb0f1c23099f6c6ab589a7b5a8b8fd7a3b827b8eb"
+    },
+    {
+      "path": "skills/ecrire/references/face-camera.md",
+      "sha256": "00c922799870232b50c771c56cfa01fe1b9d35460de27da1e5c5a05352369d6b"
+    },
+    {
+      "path": "skills/ecrire/references/motion.md",
+      "sha256": "edf4dbf5b41ccc23afafdce1dcb0fad51ca98a60b11ca93ab972db3b649ce40b"
+    },
+    {
+      "path": "skills/ecrire/references/vsl-reperes.md",
+      "sha256": "8af52889059f706993b650870d7e143e7dc754abb18bfa44855601d55f1b8a5e"
+    },
+    {
+      "path": "skills/ecrire/references/vsl.md",
+      "sha256": "79744169e5714d4c27ea113bc4c515a135b7b642d28d3a1ef5f6575da257b4e2"
+    },
+    {
+      "path": "skills/emballer/SKILL.md",
+      "sha256": "2305442c46ec823420028fb1ce36e3ff9e3cb1ff3c468d94d773c1a105d5c398"
+    },
+    {
+      "path": "skills/emballer/methodes/methodes.json",
+      "sha256": "33b5abb394c3b68f41064351723592ed4aa0270ff1cf72846669f34b0178424d"
+    },
+    {
+      "path": "skills/emballer/methodes/v1/METHODE.md",
+      "sha256": "fa6c67910ead5cc9af81300c5b57d06ff996b00f8fdfea5cffd887ea9b016613"
+    },
+    {
+      "path": "skills/emballer/methodes/v1/references/frameworks.md",
+      "sha256": "47091a86e0356263d0cf8aa47b690c0bf5a00c8716ff2c426eb9486d6ac5f689"
+    },
+    {
+      "path": "skills/emballer/methodes/v1/references/methode.md",
+      "sha256": "c18756a985b5ad4ad35b61d75dda100b2861555e1e412f3cd1aa1147a234a767"
+    },
+    {
+      "path": "skills/emballer/methodes/v2/METHODE.md",
+      "sha256": "cf3f8fe879b960f3106cdc7cbaeae68aec575bcb2a71d9bb2b485693b0da24f8"
+    },
+    {
+      "path": "skills/emballer/methodes/v2/references/frameworks.md",
+      "sha256": "1649c61193a5e09a407b55cd9d27e3d76c5173456ae8639241cf49a45c95715b"
+    },
+    {
+      "path": "skills/emballer/methodes/v2/references/methode.md",
+      "sha256": "131d01eafeb4b4220c8061a74ffef0a273e6873546674791a9bc532b1384a8d7"
+    },
+    {
+      "path": "skills/emballer/references/frameworks.md",
+      "sha256": "47091a86e0356263d0cf8aa47b690c0bf5a00c8716ff2c426eb9486d6ac5f689"
+    },
+    {
+      "path": "skills/finir/SKILL.md",
+      "sha256": "5bf029f88fbea8ed7a46ab8f88e6a480cd9c88b472680a13462f02cab849695e"
+    },
+    {
+      "path": "skills/miniatures/SKILL.md",
+      "sha256": "14cc53f50aa44e231949653db9f54e3b2efaa038c4c515162bd32fe1113a1af2"
+    },
+    {
+      "path": "skills/miniatures/methodes/methodes.json",
+      "sha256": "f87147e3d73d4923c1a8260b1e9897270d57b942d85e51df5009691759ee5d96"
+    },
+    {
+      "path": "skills/miniatures/methodes/v1/METHODE.md",
+      "sha256": "89ec507728c56f5af88f7954f92756a98692ea85c57d94fe889ee6ebf98db033"
+    },
+    {
+      "path": "skills/miniatures/methodes/v1/references/flow.md",
+      "sha256": "7954b21584a847595c43f54aca11e664e02238d62eebfae8d0e0c381b71bf181"
+    },
+    {
+      "path": "skills/miniatures/methodes/v1/references/lot.md",
+      "sha256": "c34a56532f319ebaac84cb2687b2cd75f59464e08fe0544e3a62da0925c8f3c8"
+    },
+    {
+      "path": "skills/miniatures/methodes/v2/METHODE.md",
+      "sha256": "a2330c26597b9f7df0803f5b4d419235cccf317c4d23b0c49508c044dd791dcf"
+    },
+    {
+      "path": "skills/miniatures/methodes/v2/references/chaine.md",
+      "sha256": "353a267bacd151af4f6965cf7a5ecf1c3d4c56b4e15025c13feabcb0d7b75c6f"
+    },
+    {
+      "path": "skills/miniatures/methodes/v2/references/flow.md",
+      "sha256": "1af1c35683508961f1fd67fa9ea4add23040cdadeabdf79ccc422fe2a52628d0"
+    },
+    {
+      "path": "skills/miniatures/references/flow.md",
+      "sha256": "78293dfb3e789579d3d243732be4cada3bdcd67871eb66e659c389cdaaa81fb4"
+    },
+    {
+      "path": "skills/monter/SKILL.md",
+      "sha256": "bd1f60aa7901f2e0124dca98d7146c5717e36f73b94482832dc2270465f46b1d"
+    },
+    {
+      "path": "skills/monter/formats/documentaire-enquete.md",
+      "sha256": "363032fa080e34877c41e4f49828a50c7a0f206e89595b0b50ace906f79cb610"
+    },
+    {
+      "path": "skills/monter/formats/face-camera-demos.md",
+      "sha256": "274a73d79eee31dae118d7ba10d71c5d7343f29de813142b0290bad6e8a1c565"
+    },
+    {
+      "path": "skills/monter/recettes/INDEX.md",
+      "sha256": "b6af5010e414ed6353a43335174a5370642de2a87cbc5a7cf8f90c315852ae69"
+    },
+    {
+      "path": "skills/monter/recettes/accumulation-rafale.md",
+      "sha256": "23136b7d48c1ccbb1afd319a33085d6288f0851561bc2bf3d3cf21d757cbc959"
+    },
+    {
+      "path": "skills/monter/recettes/anonymisation-flou-integre.md",
+      "sha256": "9f04d4a7a5dd067579747ec7db124ddeafe3d0563f7cabf07eb53c1bf9d55058"
+    },
+    {
+      "path": "skills/monter/recettes/apercu-floute-suite.md",
+      "sha256": "254227ed91808a597f915abb05ee7df7031d25c86a391a6473391dc41707368d"
+    },
+    {
+      "path": "skills/monter/recettes/archives-souvenir.md",
+      "sha256": "3d28d834f12f70f0b4aad86aa4c37b97c2ddefc11b35eddf3f6a266cfad7147e"
+    },
+    {
+      "path": "skills/monter/recettes/broll-generique-remplissage.md",
+      "sha256": "0621ed28b1a75405b19f318f2a1b0b82ab8b6d637398a59767e2d3110de16fb2"
+    },
+    {
+      "path": "skills/monter/recettes/broll-personnel-contextuel.md",
+      "sha256": "a80331912ea5c0f6128399a5cab5d158fade76ba6b0ba61335d0fd32aabf6b17"
+    },
+    {
+      "path": "skills/monter/recettes/bruitages-generiques.md",
+      "sha256": "dae8189c55d54e775843aa2662171fac4f44a7e8f2b28f0c7112b80ae408bc62"
+    },
+    {
+      "path": "skills/monter/recettes/burn-bornes-insert.md",
+      "sha256": "b2a58b3aea611561b813d09aa55a8c166eff7143e483f7d69e7e8ba5bd0d0230"
+    },
+    {
+      "path": "skills/monter/recettes/capture-preuve-sur-noir.md",
+      "sha256": "76ab85f302b1f74ae40e735351c6787ba56d11b547f63155707a2267239ce49a"
+    },
+    {
+      "path": "skills/monter/recettes/chiffre-anime.md",
+      "sha256": "2379ffdf66285b3de3abf03c37cb24159cb46824955f2f0b87df81ce6e490daa"
+    },
+    {
+      "path": "skills/monter/recettes/couverture-par-le-regard.md",
+      "sha256": "efc905ddeab7c02d37f732f137aea17a6edc9eb0cc955a6f8edadb59d21c0875"
+    },
+    {
+      "path": "skills/monter/recettes/demo-plein-ecran-camera-ronde.md",
+      "sha256": "bbce81718ef5c0243b48f3f33115f458f68ebb65ff04d255f7436e55b05ddbb5"
+    },
+    {
+      "path": "skills/monter/recettes/demo-recadrage-suit-le-geste.md",
+      "sha256": "0f0623ae513f35f1415b186287d9bac807a6acf593f87a2445e4e4709cc5594b"
+    },
+    {
+      "path": "skills/monter/recettes/densite-rythme.md",
+      "sha256": "47b4ae68e5a28dd9886472c3e0271c072264dc5190a59d3507d31714cf0ef2cd"
+    },
+    {
+      "path": "skills/monter/recettes/direction-artistique-film.md",
+      "sha256": "cf4c3a537450a38e10ece58b3c629b91577694e42357631e881e16a8e7b9068c"
+    },
+    {
+      "path": "skills/monter/recettes/document-papier-surligne.md",
+      "sha256": "fd698f070e9e2618455ef65fb26c95590cf31f32cf7df49c98496d64faa54181"
+    },
+    {
+      "path": "skills/monter/recettes/entrees-sorties-par-role.md",
+      "sha256": "513ae3434d6e48d824f8efc32757f2752cf81550e28402661f6c18f744de06d1"
+    },
+    {
+      "path": "skills/monter/recettes/eyebrow-titre.md",
+      "sha256": "db02fa30f008dd5db382f20f2d60eed67668f287a0634c632591a502e6705597"
+    },
+    {
+      "path": "skills/monter/recettes/illustration-labs-animee.md",
+      "sha256": "c9e19f31f0b6e75114c6cde035ca629bca3a709663c7d362ae76b3c63b8c1c75"
+    },
+    {
+      "path": "skills/monter/recettes/interface-demontee.md",
+      "sha256": "c422e6c2e107da4794de260841eafe64c55ec3f43b45adac68f4b791a41897b5"
+    },
+    {
+      "path": "skills/monter/recettes/intro-dense.md",
+      "sha256": "956c5c2f910abfa8425602984fd0cb556257517f859b285e0b5562082c392117"
+    },
+    {
+      "path": "skills/monter/recettes/mix-voix-musique.md",
+      "sha256": "0956c9dc9d417688e5f1e86dcfe3be632aa325cd3ca25cf4754aa6976ac46065"
+    },
+    {
+      "path": "skills/monter/recettes/motion-cale-sur-voix.md",
+      "sha256": "110caa1fd050196719e554f6a9d80bf180f1d0392b9947d41b857cc363994102"
+    },
+    {
+      "path": "skills/monter/recettes/motion-module-canvas.md",
+      "sha256": "0410ae415e3eaed4cfd0404191e65494cc89c2304de136ddb4c7054c3936ce98"
+    },
+    {
+      "path": "skills/monter/recettes/motion-sans-reel.md",
+      "sha256": "f7d49ad64fbc663d949bed1a8aff6a2a9f77f1db21ff71229c228424e3444e05"
+    },
+    {
+      "path": "skills/monter/recettes/mots-progressifs-voix.md",
+      "sha256": "e386f22454a8aae5b682395ec946b5fc484a29185c8b7903933089bf088022ea"
+    },
+    {
+      "path": "skills/monter/recettes/musique-par-intention.md",
+      "sha256": "f300400e50749051574144c07556dc8aa63924f4e317c7dcd344a153e1ac9149"
+    },
+    {
+      "path": "skills/monter/recettes/outil-nomme-landing-logo.md",
+      "sha256": "f7fc034a99fffb72a704df27a64a4bfe2790ac4ad315f7c26fdae55dd0a2f953"
+    },
+    {
+      "path": "skills/monter/recettes/ouverture-de-chapitre.md",
+      "sha256": "c4d4a67271c126b2c4f9451ad17596ed2be65f96da9aef502be5d42da19001be"
+    },
+    {
+      "path": "skills/monter/recettes/phrase-forte-sur-noir.md",
+      "sha256": "a72b498c2d3fe95e4d05510c300ef658d83cbbe455b26c8dfd4e0b410e688787"
+    },
+    {
+      "path": "skills/monter/recettes/placeholder-preuve-a-fournir.md",
+      "sha256": "650ebd78299b55c01757e1ac6299daf2b7c905b5130562fe5742efcc9ac6c77a"
+    },
+    {
+      "path": "skills/monter/recettes/preuve-plongee-zone-citee.md",
+      "sha256": "74f69f3d4dc1acee014e0c5cb4d8be89755a8d6433c732dc88ef782dde15b9b2"
+    },
+    {
+      "path": "skills/monter/recettes/punch-in-motive.md",
+      "sha256": "117cf7e5a6f88c0e03547ee8a309e2e8b56feeee906d0ce91e318dab3e71fb06"
+    },
+    {
+      "path": "skills/monter/recettes/rebond-identique-repete.md",
+      "sha256": "eb48ae8000713c608b79433e4bd6ad58360781ff7facf03d61bdefed39f6a242"
+    },
+    {
+      "path": "skills/monter/recettes/respiration-face-camera.md",
+      "sha256": "d9ce699281bbe65e48c4859ba50c07f35d426cc248077b942814e3c9782aceb1"
+    },
+    {
+      "path": "skills/monter/recettes/schema-narratif.md",
+      "sha256": "8de7f85faf4922d02468ecaad8c9d178a1a421b41eda64719be9e196885ed203"
+    },
+    {
+      "path": "skills/monter/recettes/show-dont-tell.md",
+      "sha256": "bdca82e1633f73e37dc750f0f811a1375d6589c42f4d9460a10799764ad8968a"
+    },
+    {
+      "path": "skills/monter/recettes/sonorisation-interne-motion.md",
+      "sha256": "232bb59ec7b1fd105404e303cb27646ad186671914124e3337f85b4980f55535"
+    },
+    {
+      "path": "skills/monter/recettes/swoosh-mouvement-reel.md",
+      "sha256": "a7d031260638fcbc7bd8b0902396308a7578857776747d1d2994c9c545dbe794"
+    },
+    {
+      "path": "skills/monter/recettes/texte-paraphrase-voix.md",
+      "sha256": "b297abef7d3104d21ad19792d64c5941b8a481ab5c5ad173f19d63b46c604706"
+    },
+    {
+      "path": "skills/monter/recettes/variantes-abc.md",
+      "sha256": "64db6b3b76a449668f750b949f54f5483ace2f00592d3741cedebad689609c0c"
+    },
+    {
+      "path": "skills/monter/recettes/video-citee-miniature.md",
+      "sha256": "23414ff8f69c8a102e17fef3ba3d9500752a6081cd0acb4dfb4f22325481d2be"
+    },
+    {
+      "path": "skills/monter/recettes/widget-dictee-onde.md",
+      "sha256": "450494bc47b5e90ec190d9794e7aa21a85d9b0a1ff630ccfd1484410c6b8b7ba"
+    },
+    {
+      "path": "skills/monter/recettes/zero-flash-camera.md",
+      "sha256": "12f667608358c02b5313a7e8c3a90bd51a15792e4431b15c4f85c108a2ebc9c3"
+    },
+    {
+      "path": "skills/monter/references/methode.md",
+      "sha256": "73323a4d2bd18db991096c059cdf3a5482a3f22c2b50efc36a1e204b9609346b"
+    },
+    {
+      "path": "skills/monter/references/scenes.md",
+      "sha256": "1fad69a3b13425616796b2f75de76c518d0564dfc531c137c4b772022a6b555d"
+    },
+    {
+      "path": "yi/__init__.py",
+      "sha256": "67bd5a87b14d4d5159b5a54bd32f35275ec6bd21f7e33f758ca11deecf0f52b2"
+    },
+    {
+      "path": "yi/cartes.py",
+      "sha256": "45521ee70b20957d06fb23b585377d6e1ab44c0e05b434f5122524e697af0894"
+    },
+    {
+      "path": "yi/cli.py",
+      "sha256": "be2c0e298c4aaab47cd385a3074b13878b9eab6e12eeb5b56024fb90cacd6455"
+    },
+    {
+      "path": "yi/contrat.py",
+      "sha256": "c2c8d24091c330f2d217401d02e49ff8c09fa632e686b7a473cc0df4a564b498"
+    },
+    {
+      "path": "yi/controles.py",
+      "sha256": "b0f5da6de48372d53f75abf549c8b27065f4e1ea06725f3ce0d95583c8d5f3f9"
+    },
+    {
+      "path": "yi/derush/__init__.py",
+      "sha256": "2de50ea0638283118268857d97babc3d60b147acd6bb3040184c4fc1829d65bb"
+    },
+    {
+      "path": "yi/derush/acoustique.py",
+      "sha256": "fd08f43b6c2b1400053de9089f2c7cedb857de667be4719894e1633815c63476"
+    },
+    {
+      "path": "yi/derush/controle.py",
+      "sha256": "b0a101ca95b1bff323714c887ef78294d364e29a4054476addafb25272f395ac"
+    },
+    {
+      "path": "yi/derush/editorial.py",
+      "sha256": "6cb469547224535832d6ad1c5e0ea9745e22250c8e5e7848753b3017a2899c24"
+    },
+    {
+      "path": "yi/derush/forme_onde.py",
+      "sha256": "d3156e6e8a310c69bbe96e8741297dfa88b3f26585540af14ad750de7c84dbe9"
+    },
+    {
+      "path": "yi/derush/modeles/SILERO-LICENSE.txt",
+      "sha256": "2e63e9a38b6e8fc0c7bc37ce174caca1862870856c6daf5697cfb785e925520b"
+    },
+    {
+      "path": "yi/derush/modeles/silero_vad.onnx",
+      "sha256": "1a153a22f4509e292a94e67d6f9b85e8deb25b4988682b7e174c65279d8788e3"
+    },
+    {
+      "path": "yi/derush/palmier.py",
+      "sha256": "318fd9e8c470984c2af0aaf35511f890dd03b660ee03abc12244c3411bba6da6"
+    },
+    {
+      "path": "yi/derush/passage.py",
+      "sha256": "863364672c8af3dd150c379a70ece8967dfacca8f354a7a1ff17b2b099c3affa"
+    },
+    {
+      "path": "yi/derush/pose.py",
+      "sha256": "d551827345cc04c78b9ad0609bec7f89679613882d2a2b70c79c4e5a34a15f50"
+    },
+    {
+      "path": "yi/derush/rendu.py",
+      "sha256": "783d1fd6c7631c905583dec36d6c68a5ca7cd650ced34fe5b7e62afd48af9610"
+    },
+    {
+      "path": "yi/derush/resserrage.py",
+      "sha256": "895495d511b9b45c1cbed4f987fbe135b914ecbbfaf1e37405443235541f79ee"
+    },
+    {
+      "path": "yi/derush/signal.py",
+      "sha256": "3cbe316efc56c88848ba1e1ef7d0f12bd3d87ed93ab684d7e201ec163ed1474b"
+    },
+    {
+      "path": "yi/diffusion.py",
+      "sha256": "0dd2cf2f35adb17ad4c295ddb142a6026469fa89775be0a392d5a0a3218573ba"
+    },
+    {
+      "path": "yi/flow.py",
+      "sha256": "30bce45bbf6b26ad364c0b5746d0090598ea5a2d5a7997afa8040b5985a82a4e"
+    },
+    {
+      "path": "yi/generation.py",
+      "sha256": "c0b4072a846bc1d94bf6803f7175b9cd18004657e6a3d5fec4be7a41c599073b"
+    },
+    {
+      "path": "yi/idees.py",
+      "sha256": "b31381c28d2969a29e95cb3deb4eacb36b41374f675894cd92c7fa411113aa2d"
+    },
+    {
+      "path": "yi/identite.py",
+      "sha256": "b5042c858c70fa8024bc6539536afb8f0f2926d10d5644fbcce3327e93a2bb18"
+    },
+    {
+      "path": "yi/installer.py",
+      "sha256": "bdcffb7f0b1dc31016f8208992a6f0e11939220ead669e983317b644534d59ff"
+    },
+    {
+      "path": "yi/media.py",
+      "sha256": "52a5a8061446e7fe8cf44e543101b9ec6191b688a807e2f5a06e2a9d16f20e60"
+    },
+    {
+      "path": "yi/methodes.py",
+      "sha256": "c08efec8bec0f17501b38b4b7f94f03107ee49d0b99dc6c6510a470558c5d49e"
+    },
+    {
+      "path": "yi/montage/__init__.py",
+      "sha256": "a13bde9483b07ad3d8eb43f7e0945f26ee1ed14b9c9ab6ee4d3e2f57988764d7"
+    },
+    {
+      "path": "yi/montage/apprendre.py",
+      "sha256": "9d2392e712e2ae569016bdf416b2b7159c3ccf799b8c669a9b6c95aef4d8fcef"
+    },
+    {
+      "path": "yi/montage/assembleur.py",
+      "sha256": "11378a6ca952b04b504c08d59c17be70500a2b33653922fbc985f4b6b108c17a"
+    },
+    {
+      "path": "yi/montage/cli.py",
+      "sha256": "1e3027b6879d2029ee0b1723fcfdb20d9d708f39e92f3f19b5ab2b0922dc8b97"
+    },
+    {
+      "path": "yi/montage/controles.py",
+      "sha256": "88c7605a64677bc2939c4eed23dbda1dd0259e9dc0a4f751c1c0e5deab426730"
+    },
+    {
+      "path": "yi/montage/derush.py",
+      "sha256": "cd8d0f4b59d848e38a111370883f3ca30140854c248759ff8ddf6cff6333fe29"
+    },
+    {
+      "path": "yi/montage/equilibre.py",
+      "sha256": "e7f0b4170c3be6afa5aa66801c13a69c99dda4bfe613893d11f0f46cc13c404f"
+    },
+    {
+      "path": "yi/montage/ocr_vision.swift",
+      "sha256": "6343af173477d488362362d34eefa72444e1179bbddade29d6b4f72d32450dbb"
+    },
+    {
+      "path": "yi/montage/outils.py",
+      "sha256": "40015396077ea8088f0ef3e1abbb9311e2d240af92562fe6f49741d2abf98948"
+    },
+    {
+      "path": "yi/montage/palmier.py",
+      "sha256": "53397c69f287ef01e129ffd941170d637cb09ec5a3b7ad148d3d1e092d6c2c49"
+    },
+    {
+      "path": "yi/montage/palmier_mcp.py",
+      "sha256": "a059996e02019a33e487ceb51f3ed6a23b40150009d6146081e15671299ba443"
+    },
+    {
+      "path": "yi/montage/raccords.py",
+      "sha256": "b78c32365f7edec16024ed537bb522562fa00922fc1092409e98402fc381527f"
+    },
+    {
+      "path": "yi/montage/realisation.py",
+      "sha256": "384b13ae2de59a1b26955b163ab52e03d9e94d0c6c9bf5d7a78c7c528d7bffe2"
+    },
+    {
+      "path": "yi/montage/recaler.py",
+      "sha256": "029a67531bcd0fc6196e1a169bffe21eea690efeaa454a7f7a2cea2b7f92fb1e"
+    },
+    {
+      "path": "yi/montage/recettes.py",
+      "sha256": "2a6834e1f67a226de650de2a3e645161869d673e580c63468374a7a2619b1c7f"
+    },
+    {
+      "path": "yi/montage/references.py",
+      "sha256": "aee6da47d5fbcbe51c727e387c8b0213b6382cc304b380fd44fa9d24589f74fb"
+    },
+    {
+      "path": "yi/montage/revue.py",
+      "sha256": "fe26f97dec209015fcfb8d57d4ec1f58b6798b91428936a722698f2016d29092"
+    },
+    {
+      "path": "yi/montage/scenes.py",
+      "sha256": "737fab467f609931e2a8a8f83b1b0498cf860ae3ada262a43f637754125693fb"
+    },
+    {
+      "path": "yi/montage/sons.py",
+      "sha256": "9d71c418e15273782f955e81313f3b76129e6e860749f5e06129879002ae12be"
+    },
+    {
+      "path": "yi/montage/surligne.py",
+      "sha256": "54189aa6e38c960050f4fc29017c23ef1bcf22fe21fbd891ed84f593b0d8de99"
+    },
+    {
+      "path": "yi/montage/xml_fcp7.py",
+      "sha256": "bcbc12745c166cb4bfbf32208678cfe4b74b4d07a8b8b28064d514e91e7ff9be"
+    },
+    {
+      "path": "yi/pilote/flow.mjs",
+      "sha256": "2dd92cb82553883b266ae12b2cd0a209837617da03102b9447aa8daea646ec3c"
+    },
+    {
+      "path": "yi/pilote/lib/flow-tuiles.js",
+      "sha256": "8a2310705a553164fc4ea35b4e864a64111dbc7a36126e43e2eeeb4d5e0b7e46"
+    },
+    {
+      "path": "yi/presence.py",
+      "sha256": "2991c84957655b5ff8cf9a8dbae5977e1a56a7e5f471c5829b7be153b75a70b9"
+    },
+    {
+      "path": "yi/projet.py",
+      "sha256": "bd34977bc78474a01a12827a4c219d2ac64624528de3ae784317e2ba8b87ffe5"
+    },
+    {
+      "path": "yi/reglages.py",
+      "sha256": "7c168aa5c881320b882ad3bc7a9d5c2948b1b8272886049a68e65da0af0b4083"
+    },
+    {
+      "path": "yi/rendu/motion_dom/LISEZMOI.md",
+      "sha256": "e154c3fc839672faf6acfbd68b7f4001ee89e2403e0993d58f7911e538d29c13"
+    },
+    {
+      "path": "yi/rendu/motion_dom/__init__.py",
+      "sha256": "5e795b29736c798238beb05752c3f522c7cdc73d8ac5583483556bd4208ae2bc"
+    },
+    {
+      "path": "yi/rendu/motion_dom/cli.py",
+      "sha256": "493447810c66637fdc90ba72ac03131ef09c38c42bceb10f35d5e5d641493005"
+    },
+    {
+      "path": "yi/rendu/motion_dom/exemple/commun.js",
+      "sha256": "b8863fdf660317fd942bc6b139a98a3bcca2a9391f82827391f2317d3afda5f1"
+    },
+    {
+      "path": "yi/rendu/motion_dom/exemple/modules/exemple.js",
+      "sha256": "6c154595a214f6f77a6b936dfe0b0ec97908e4ada2ad75dfdbe299579898e917"
+    },
+    {
+      "path": "yi/rendu/motion_dom/exemple/theme.css",
+      "sha256": "9648da96c22a6a40bc1fb9b8daba1dcb57580f81561675c93ddef479c9db9d16"
+    },
+    {
+      "path": "yi/rendu/motion_dom/gabarits.py",
+      "sha256": "513b3d549a984a5aa80e2186eab231436f7f0011378654b7a8c6fed0fede5f4f"
+    },
+    {
+      "path": "yi/rendu/motion_dom/hote.html",
+      "sha256": "8b836c9a8b438910d70cba01da0100a1a243ee9835b6cdbac711f20cee73bd69"
+    },
+    {
+      "path": "yi/rendu/motion_dom/moteur.css",
+      "sha256": "37d7f5b6a485a9fa8d68938d99aa42655ce0fffebb80d6dbb70275b815780778"
+    },
+    {
+      "path": "yi/rendu/motion_dom/moteur.js",
+      "sha256": "e72fd98a3d846544943d092fadf4ad636ed1ce70a574cba48df68b4ecfdf2249"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/LICENCES.md",
+      "sha256": "7fbea09dcb139b20840b88947efd9f30aac0f604dcf3292ea0aa41b9197b356c"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/carte-1.wav",
+      "sha256": "af45b69f97f4dfb6288bbdc148c82cee730b7de3e01eda766f5d6caa1fce851e"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/carte-2.wav",
+      "sha256": "fdea8a7b15d0281f36e7cc11f41c2a61139235e6d2ba65f8be409647dcc63780"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/carte-3.wav",
+      "sha256": "469025f13b93e63a158809c392829af9a9ab783887033299399e625527e61ede"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/clic-1.wav",
+      "sha256": "a25a9b96401acd7b56711062253b090d1b729d45fbe8bca7d957d8816d8b36ab"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/clic-2.wav",
+      "sha256": "115472f08d3c9836314cdaec68161956ae48ae739e51ac35ee9de280be296a87"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/clic-3.wav",
+      "sha256": "3c8e853d4421ac8d5fd14c32eff092dd90dd8c47ba8d54115f85dcc73eddbb0b"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/coche-1.wav",
+      "sha256": "c0e7bf6ec56cbc909b17bbe5e3ce85963e4327631c05282af581e2acce27a97e"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/coche-2.wav",
+      "sha256": "c8ca9a9f238d981233bcd3f5a714484c262bc80a90db1b66881593ea5cfd3abc"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/coche-3.wav",
+      "sha256": "11141db6a23fc4e5222c6cd692322e9e1fc28140f98dc8243c3f47011d5d165c"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/compteur-1.wav",
+      "sha256": "bea8c11779fccec79efe79342960231bc081cf648266910e2671fb869b561bc8"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/compteur-2.wav",
+      "sha256": "470ad22d2e3c775eb8b08822c1007b8982e8b616472521cc1a911f24669e87a1"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/compteur-3.wav",
+      "sha256": "5d019ab76f1eccfb5e94cc93873ca53e8f94340b38e127510297f17596e880d4"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/entree-1.wav",
+      "sha256": "3cd42949fc085ce38999ef3539f6178fe8e965f8fde49ffec5c3f6d490a44559"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/entree-2.wav",
+      "sha256": "5536735b38b9b37d82b25df47989caf198026128aa0e40b001e7cac5ca5ee0a3"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/entree-3.wav",
+      "sha256": "41723bff2dd960da46e3c2c66f7538593d2d8428d235960db5ee2fe5d0ac7820"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/frappe-1.wav",
+      "sha256": "62d476c472b79f8daf33d333a2eadf2781bc6d8ac4d716c5374795e4210ee57c"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/frappe-2.wav",
+      "sha256": "dc543957e0af1c82588f605b1f382165f1349ebf8335fa88bc76e48e1a987617"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/frappe-3.wav",
+      "sha256": "2aaad37dc77ec7758907cce8bc1080a7a7f7010b5f7b0fc0467da0e3abe83c5f"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/glisse-1.wav",
+      "sha256": "e5849f5df265fade8d027bf7fa3968334ff73706b2087e340221c6870c704c86"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/glisse-2.wav",
+      "sha256": "28e33a2e4117463e33c83687103ef5a2c5c2a7057f778c3c859d2b2929d91f1e"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/glisse-3.wav",
+      "sha256": "5c713adf3ac595be62d3785bdb2c3365344954738ad1d275e675703d6bceeac8"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/impact-1.wav",
+      "sha256": "6843f235645b0faa04a1b73ccf6b3bf4bd9d230250c654be5162c02b77f709be"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/impact-2.wav",
+      "sha256": "d5d5e19b55273c121066b656d7cfe0b04f35c4d49ee96601fa6773d03e7cabbb"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/impact-3.wav",
+      "sha256": "90cc290df5b2448777bba8cb767428ab1b9be33156061cd0a226a25cddcf7ecb"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/mot-1.wav",
+      "sha256": "ce239d2e4394635884198a7673388443be3df3ce59453330265a4da84b559cc5"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/mot-2.wav",
+      "sha256": "19a5c3324ac90ad18cf412ed98e189ff40cebb6eb4fc38beb6fc9441f25e72ce"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/mot-3.wav",
+      "sha256": "d18933fc7efa519c7220da4c875347e1e660e0e5d403d0a5e71103c237f05cbc"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/notif-1.wav",
+      "sha256": "0597da1007039582d4a92000ad79b7a0bcc4bfa20e2eaa155a2df2443dce178b"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/notif-2.wav",
+      "sha256": "437334c1b7031027a4a4e7e4d3afe8b67d43259d824be049380188da01381668"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/notif-3.wav",
+      "sha256": "40244697fa3dc55117b2232fcecaa49361340722c8c24a1c6f28b4f897ce4326"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/palette.json",
+      "sha256": "b184527b720d0962298ee6c3d4e43b88803d9d730543af49fa0e481be028165c"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/tampon-1.wav",
+      "sha256": "10751e211df4753b31eb2c4a1f667a35fd3a7ae72a202b968f87537a42c79862"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/tampon-2.wav",
+      "sha256": "b9b7035b0a3016f8d7e63addf469d49cfa1eb8da9c3842c0a4eff5b92d3bd97a"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/tampon-3.wav",
+      "sha256": "673f61c2a94d76e887f52d3e4f05bec77a61cfad77c9d1f1ac985fcf3b185cfc"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/trace-1.wav",
+      "sha256": "d5b247b3706a7f7b0dec4d79e7a3fdb98c01fe5088d3ab422ebb77259d22f228"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/trace-2.wav",
+      "sha256": "cf732289280adb9f71ff3b3438fef5d88e2f15c0a349fa3633501ae09ad1be1a"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/trace-3.wav",
+      "sha256": "544e36ab3f585fbb3dd6865ae8c7a5f2144df55a481b3898de002250028453eb"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/transition-1.wav",
+      "sha256": "0f82c76c0f3e590c9facce8fd9cb6484b175394f9715b038e0d1791730cad38c"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/transition-2.wav",
+      "sha256": "9eec96455688d06c5e22ca29bb08b212fe70495ccdd7131571a10ca84438b5e6"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette/transition-3.wav",
+      "sha256": "d6451e39716c9269bf0473a422088184676527b8877ff7b8740d47c0275de030"
+    },
+    {
+      "path": "yi/rendu/motion_dom/palette.py",
+      "sha256": "f6df7860fd4d46cecd99f7a4f4484db92beac00784a03c69edb5e7687c7f612f"
+    },
+    {
+      "path": "yi/rendu/motion_dom/poses.py",
+      "sha256": "344b70290ed5eea686b9f0c348a81ef8f8ea24771e12a523206ccb5672b95e70"
+    },
+    {
+      "path": "yi/rendu/motion_dom/rendu.cjs",
+      "sha256": "eaa552aba265c365b1b1f15724c33ed04959b3be67dccef943e4ca35fed14689"
+    },
+    {
+      "path": "yi/rendu/polices/BricolageGrotesque.ttf",
+      "sha256": "413e7357809ddd12fd80a96a8a396de0e401638d4acd3cb3e37532f0472ac682"
+    },
+    {
+      "path": "yi/rendu/polices/InstrumentSerif-Italic.ttf",
+      "sha256": "08939b8bdf534afec24ae0ef5e03f948940cd9a8fe08e7fecbad040e62327385"
+    },
+    {
+      "path": "yi/rendu/polices/InstrumentSerif-Regular.ttf",
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "yi/rendu/polices/Inter.ttf",
+      "sha256": "b9a8e5e213977665be2a56db66945a16c686da3d9861af1e7851322cf15495ea"
+    },
+    {
+      "path": "yi/rendu/polices/JetBrainsMono.ttf",
+      "sha256": "662a196d58f1183bf2d77428b6d5283fe3f45161ab021bea4036bc98e5cac016"
+    },
+    {
+      "path": "yi/rendu/polices/Nunito-Italic.ttf",
+      "sha256": "b520cc871868b0acfca1beda875df7f4a44ebce914f8a89f83977fc9c09529c8"
+    },
+    {
+      "path": "yi/rendu/polices/Nunito.ttf",
+      "sha256": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207"
+    },
+    {
+      "path": "yi/rendu/polices/licences/BricolageGrotesque-OFL.txt",
+      "sha256": "4b5a7d8f37f5602621c8a8d7358a6a2e71317e6c231c661e15aef0275d3e07ba"
+    },
+    {
+      "path": "yi/rendu/polices/licences/InstrumentSerif-OFL.txt",
+      "sha256": "129ed7618959716959f2941fdd5b49e0ad6e6c1d78726761786a00253d865521"
+    },
+    {
+      "path": "yi/rendu/polices/licences/Inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "path": "yi/rendu/polices/licences/JetBrainsMono-OFL.txt",
+      "sha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d"
+    },
+    {
+      "path": "yi/rendu/polices/licences/Nunito-OFL.txt",
+      "sha256": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65"
+    },
+    {
+      "path": "yi/systeme.py",
+      "sha256": "6f91b97599356f02f85664afc40f9ed2fc7045043b744a53296f9093e4cfaabb"
+    },
+    {
+      "path": "yi/transcription.py",
+      "sha256": "35d4e58a7acde35b28a0d9660e3844df0f2f18de7a11d0452d41e4a119927a9b"
+    },
+    {
+      "path": "yi/visage/__init__.py",
+      "sha256": "acfa5963a2e2591b3e1471b4dd763c6033a272bac8dc1c13aaa215b0de0f3302"
+    },
+    {
+      "path": "yi/visage/banque.py",
+      "sha256": "597f2057b51ac7799504b4bb0f39086adf3c8e4f133f1aeb0a8971d4561ffb3c"
+    },
+    {
+      "path": "yi/visage/detection.py",
+      "sha256": "0b95eec34e92fbb6eab7aaa3251ca7517229b449927a60d3bd7b0d3a581919af"
+    },
+    {
+      "path": "yi/visage/modeles/YUNET-LICENSE.txt",
+      "sha256": "c83b8120c50ccbd4c4f96edf53141bdd566ebb8f8e9227e415326aa1b1aba958"
+    },
+    {
+      "path": "yi/visage/modeles/face_detection_yunet_2023mar.onnx",
+      "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+    },
+    {
+      "path": "yi/visage/modeles.py",
+      "sha256": "e3f13282c095b2934548e477c09045f8b36db9f0c8eb748aebce4c14d040188f"
+    },
+    {
+      "path": "yi/visage/ressemblance.py",
+      "sha256": "849052edae19a99820ab70dfe848fe8d963572ca8aa777552c9d5b31e0ecf820"
+    },
+    {
+      "path": "yi/visuel.py",
+      "sha256": "019d0ffee923c7a28cd84cedc11cb4f3c9d5d30096d4bc237d3872aa0f8c70d4"
+    }
+  ]
+}

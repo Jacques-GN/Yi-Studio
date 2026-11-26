@@ -1,0 +1,37 @@
+/* Moteur de motion DOM : classes de base. L'identité de la chaîne (couleurs, polices, matières) vient de theme.css à la racine
+   du projet de motion, qui redéfinit les variables ci-dessous et déclare ses @font-face. Rien ici n'appartient à un créateur. */
+:root{--fond:#111;--encre:#1b1b1b;--clair:#f2efe8;--accent:#e07a5f;--papier:#f2efe8;--blanc:#fffdf8;
+  --police-titre:system-ui,-apple-system,sans-serif;--police-accent:Georgia,serif;--police-texte:ui-serif,Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
+body.opaque{background:#000}
+#stage{position:absolute;inset:0;overflow:hidden;font-family:var(--police-titre);color:var(--encre)}
+.abs{position:absolute}.full{position:absolute;inset:0}
+img.full{width:100%;height:100%;display:block}
+.center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+/* fonds */
+.bg-papier{position:absolute;inset:-60px;background-color:var(--papier);
+  background-image:linear-gradient(rgba(0,0,0,.075) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(0,0,0,.075) 1.5px,transparent 1.5px);background-size:54px 54px}
+.vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 72% 68% at 50% 48%,rgba(0,0,0,0) 55%,rgba(0,0,0,.28) 82%,rgba(0,0,0,.55) 100%)}
+.bg-nuit{position:absolute;inset:0;background:radial-gradient(ellipse 110% 62% at 50% 122%,var(--accent) 0%,rgba(0,0,0,0) 58%),linear-gradient(#0c0c0c,var(--fond))}
+.bg-ardoise{position:absolute;inset:-60px;background-color:#1b1a18;
+  background-image:linear-gradient(rgba(255,255,255,.06) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(255,255,255,.06) 1.5px,transparent 1.5px);background-size:54px 54px}
+.vignette-noire{position:absolute;inset:0;background:radial-gradient(ellipse 75% 70% at 50% 50%,rgba(0,0,0,0) 50%,rgba(0,0,0,.7) 100%)}
+.bg-noir{position:absolute;inset:0;background:#0c0b0a}
+/* cartes, étiquettes, matières */
+.carte{position:absolute;background:var(--blanc);border:2.5px solid var(--encre);border-radius:5px;box-shadow:0 22px 46px rgba(0,0,0,.28),0 4px 0 rgba(0,0,0,.18)}
+.carte-photo{position:absolute;border-radius:14px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08)}
+.carte-photo img,.carte img{display:block;width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;font:700 24px/1 var(--police-titre);letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:#fff;
+  border:2.5px solid var(--encre);padding:9px 14px 7px;white-space:nowrap;box-shadow:0 4px 0 rgba(0,0,0,.22)}
+.tag.noir{background:var(--encre);color:var(--clair)}.tag.accent{background:var(--accent);color:#fff}
+.scotch{position:absolute;background:rgba(232,220,192,.82);box-shadow:0 1px 2px rgba(0,0,0,.12);
+  clip-path:polygon(2% 8%,10% 0,22% 6%,35% 1%,50% 7%,64% 0,78% 6%,90% 0,100% 9%,98% 92%,88% 100%,74% 94%,60% 100%,46% 93%,32% 100%,18% 94%,6% 100%,0 90%)}
+.trame{position:absolute;inset:0;background-image:radial-gradient(rgba(0,0,0,.22) 1.4px,transparent 1.6px);background-size:9px 9px;mix-blend-mode:multiply}
+/* typographie */
+.chiffre{font:700 300px/0.9 var(--police-titre);color:#fff;-webkit-text-stroke:9px var(--encre);paint-order:stroke fill;letter-spacing:-.02em;text-shadow:0 12px 0 rgba(0,0,0,.22)}
+.coop{font:700 66px/1.05 var(--police-titre);color:var(--clair);letter-spacing:-.01em;white-space:nowrap;text-shadow:0 3px 22px rgba(0,0,0,.55),0 1px 3px rgba(0,0,0,.6)}
+.acc{font-family:var(--police-accent);font-style:italic;font-weight:600;color:var(--accent);letter-spacing:0}
+.mot{display:inline-block}
+.eyebrow{font:700 22px/1 var(--police-titre);letter-spacing:.32em;text-transform:uppercase;color:var(--accent)}
+svg{position:absolute;overflow:visible}

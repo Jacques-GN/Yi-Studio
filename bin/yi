@@ -1,0 +1,99 @@
+#!/usr/bin/env python3
+"""Point d'entrée de la commande yi.
+
+Si `yi installer` a préparé le Python du kit (numpy, onnxruntime), la commande se relance avec lui, sans rien demander.
+YI_PYTHON impose un autre interpréteur ; YI_PYTHON=systeme garde celui qui a lancé la commande.
+
+Le noyau demande Python 3.11 ou plus. Lancée par un Python plus ancien (celui de macOS est en 3.9), la commande cherche
+un Python assez récent sur la machine et se relance avec lui ; sans en trouver, elle dit quoi faire au lieu de planter.
+Ce fichier ne doit donc rien importer du noyau avant ce choix, et rester lisible par Python 3.6.
+
+Sous Windows, la commande se relance en mode UTF-8 (les fichiers du kit sont en UTF-8, Windows lit par défaut dans sa
+page de code), et attend le Python relancé au lieu de lui céder la place.
+"""
+import os
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parent.parent
+MINIMUM = (3, 11)
+WINDOWS = os.name == "nt"
+RUNTIME_PAR_DEFAUT = Path("~/.local/share/yi-runtime/python").expanduser() / (
+    "Scripts/python.exe" if WINDOWS else "bin/python")
+
+
+def _version(python):
+    try:
+        sortie = subprocess.run([str(python), "-c", "import sys; print(*sys.version_info[:2])"],
+                                stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, timeout=10).stdout
+        return tuple(int(x) for x in sortie.split())
+    except Exception:
+        return ()
+
+
+def _python_recent():
+    """Un Python 3.11 ou plus installé sur la machine, le Python du kit d'abord."""
+    candidats = [RUNTIME_PAR_DEFAUT]
+    for nom in ("python3.13", "python3.12", "python3.11", "python3.14", "python3", "python"):
+        trouve = shutil.which(nom)
+        if trouve:
+            candidats.append(Path(trouve))
+    candidats += [Path("/opt/homebrew/bin/python3"), Path("/usr/local/bin/python3"),
+                  Path("~/.local/bin/python3.12").expanduser()]
+    for python in candidats:
+        if python.is_file() and _version(python) >= MINIMUM:
+            return python
+    return None
+
+
+def _relancer(python):
+    os.environ["YI_RELANCE"] = "1"
+    os.environ["PYTHONUTF8"] = "1"
+    argv = [str(python), str(Path(__file__).resolve()), *sys.argv[1:]]
+    if WINDOWS:   # execv détache le nouveau Python de la console sous Windows : on l'attend
+        sys.exit(subprocess.call(argv))
+    os.execv(str(python), argv)
+
+
+if sys.version_info[:2] < MINIMUM:
+    recent = None if os.environ.get("YI_RELANCE") == "1" else _python_recent()
+    if recent is None:
+        sys.stderr.write(
+            "yi demande Python 3.11 ou plus, et celui-ci est en {}.{} (le Python fourni avec macOS est trop ancien).\n"
+            "Installe Python 3.11 ou plus (python.org, ou `brew install python` sur Mac), puis relance : {}\n"
+            .format(*sys.version_info[:2], "bash <dossier equipe-agents-youtube>/installer.sh"))
+        sys.exit(2)
+    _relancer(recent)
+
+sys.path.insert(0, str(RACINE))
+
+
+def _python_du_kit():
+    demande = os.environ.get("YI_PYTHON")
+    if demande == "systeme":
+        return None
+    if demande:
+        return Path(demande).expanduser()
+    try:
+        from yi.installer import python_runtime
+        return python_runtime()
+    except Exception:  # des réglages illisibles ne doivent pas empêcher yi de dire pourquoi
+        return None
+
+
+cible = _python_du_kit()
+if cible is not None and cible.is_file() and Path(sys.executable).resolve() != cible.resolve() \
+        and os.environ.get("YI_RELANCE") != "1":
+    _relancer(cible)
+if WINDOWS and not sys.flags.utf8_mode and os.environ.get("YI_RELANCE") != "1":
+    _relancer(sys.executable)
+
+if WINDOWS:   # une fenêtre ouverte avant l'installation ne voit pas ffmpeg ni whisper-cli : on relit le PATH du compte
+    from yi.systeme import completer_path
+    completer_path()
+
+from yi.cli import main  # noqa: E402
+
+sys.exit(main())

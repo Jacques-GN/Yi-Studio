@@ -1,0 +1,15 @@
+{
+  "defaut": "v2",
+  "methodes": {
+    "v1": {
+      "resume": "Dix couples titre et miniature : cinq idées originales et cinq reprises de miniatures réelles, puis les images avec /yi:miniatures v1.",
+      "change": "Première méthode versionnée.",
+      "empreinte": "3c5bbcec8f1d3f9de63c3d36c30bca19a856250aa7381985d141995d62edbae8"
+    },
+    "v2": {
+      "resume": "Dix couples titre et miniature, tous partis d'une miniature réelle qui a marché (grosses chaînes, beaucoup de vues, au moins trois sans visage), chacun avec son propre titre et la liste des changements de sa reprise, puis les images avec /yi:miniatures v2.",
+      "change": "Dix sources réelles au lieu de cinq, plus d'originaux inventés, et pour chaque couple le plan de sa chaîne (texte, logos, personne, un changement à la fois). Les sources viennent d'abord du swipe-file du créateur, puis de grosses chaînes avec beaucoup de vues absolues (idéalement plus de cent mille) et nettement au-dessus de leur médiane, sur des sujets voisins, dont au moins trois sans visage. Les sources en 3D, à expression extrême ou dont la personne ressemble déjà au créateur sont refusées. Les images suivent /yi:miniatures v2, et ce que le lot a appris retourne dans le swipe-file.",
+      "empreinte": "d5e779327c31fcc9b756a9fd4bc5b1f179e8d976b17ffefcd672dbefb8ef909e"
+    }
+  }
+}

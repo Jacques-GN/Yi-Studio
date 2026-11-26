@@ -1,0 +1,4 @@
+# Ce que le noyau de yi demande en plus de la bibliothèque standard (installé par `yi installer`).
+numpy>=1.26
+onnxruntime>=1.18
+Pillow>=10

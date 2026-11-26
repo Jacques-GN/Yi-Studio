@@ -1,0 +1,267 @@
+{
+ "version": 1,
+ "choisie_le": "2026-11-08",
+ "note": "Palette livrée avec le kit, choisie à l'oreille sur de vrais montages. Provenance : LICENCES.md.",
+ "roles": {
+  "carte": {
+   "gain_db": -10,
+   "prises": [
+    {
+     "fichier": "carte-1.wav",
+     "licence": "CC0",
+     "origine": "Kenney, Casino Audio : card-place-1"
+    },
+    {
+     "fichier": "carte-2.wav",
+     "licence": "CC0",
+     "origine": "Kenney, Casino Audio : card-place-2"
+    },
+    {
+     "fichier": "carte-3.wav",
+     "licence": "CC0",
+     "origine": "Kenney, Casino Audio : card-place-4"
+    }
+   ]
+  },
+  "clic": {
+   "gain_db": -9,
+   "prises": [
+    {
+     "fichier": "clic-1.wav",
+     "licence": "CC0",
+     "origine": "Kenney, UI Audio : mouseclick1"
+    },
+    {
+     "fichier": "clic-2.wav",
+     "licence": "CC0",
+     "origine": "Kenney, UI Audio : mouseclick1"
+    },
+    {
+     "fichier": "clic-3.wav",
+     "licence": "CC0",
+     "origine": "Kenney, UI Audio : mouseclick1"
+    }
+   ]
+  },
+  "coche": {
+   "gain_db": -12,
+   "prises": [
+    {
+     "fichier": "coche-1.wav",
+     "licence": "CC0",
+     "origine": "uisfx, thème zen : check"
+    },
+    {
+     "fichier": "coche-2.wav",
+     "licence": "CC0",
+     "origine": "uisfx, thème zen : check"
+    },
+    {
+     "fichier": "coche-3.wav",
+     "licence": "CC0",
+     "origine": "uisfx, thème zen : check"
+    }
+   ]
+  },
+  "compteur": {
+   "gain_db": -8,
+   "prises": [
+    {
+     "fichier": "compteur-1.wav",
+     "licence": "son généré",
+     "origine": "son généré : compteur numérique qui défile"
+    },
+    {
+     "fichier": "compteur-2.wav",
+     "licence": "son généré",
+     "origine": "son généré : compteur numérique qui défile"
+    },
+    {
+     "fichier": "compteur-3.wav",
+     "licence": "son généré",
+     "origine": "son généré : compteur numérique qui défile"
+    }
+   ]
+  },
+  "entree": {
+   "gain_db": -12,
+   "prises": [
+    {
+     "fichier": "entree-1.wav",
+     "licence": "CC0",
+     "origine": "Kenney, Interface Sounds : click_005"
+    },
+    {
+     "fichier": "entree-2.wav",
+     "licence": "CC0",
+     "origine": "Kenney, Interface Sounds : click_005"
+    },
+    {
+     "fichier": "entree-3.wav",
+     "licence": "CC0",
+     "origine": "Kenney, Interface Sounds : click_005"
+    }
+   ]
+  },
+  "frappe": {
+   "gain_db": -12,
+   "prises": [
+    {
+     "fichier": "frappe-1.wav",
+     "licence": "Mixkit",
+     "origine": "Mixkit 1377, « Typing on an electric typewriter »"
+    },
+    {
+     "fichier": "frappe-2.wav",
+     "licence": "Mixkit",
+     "origine": "Mixkit 1377, « Typing on an electric typewriter »"
+    },
+    {
+     "fichier": "frappe-3.wav",
+     "licence": "Mixkit",
+     "origine": "Mixkit 1377, « Typing on an electric typewriter »"
+    }
+   ]
+  },
+  "glisse": {
+   "gain_db": -8,
+   "prises": [
+    {
+     "fichier": "glisse-1.wav",
+     "licence": "Mixkit",
+     "origine": "Mixkit 1530, « Paper slide »"
+    },
+    {
+     "fichier": "glisse-2.wav",
+     "licence": "Mixkit",
+     "origine": "Mixkit 1530, « Paper slide »"
+    },
+    {
+     "fichier": "glisse-3.wav",
+     "licence": "Mixkit",
+     "origine": "Mixkit 1530, « Paper slide »"
+    }
+   ]
+  },
+  "impact": {
+   "gain_db": -10,
+   "prises": [
+    {
+     "fichier": "impact-1.wav",
+     "licence": "CC0",
+     "origine": "Kenney, Casino Audio : card-place-3"
+    },
+    {
+     "fichier": "impact-2.wav",
+     "licence": "CC0",
+     "origine": "Kenney, Casino Audio : card-place-3"
+    },
+    {
+     "fichier": "impact-3.wav",
+     "licence": "CC0",
+     "origine": "Kenney, Casino Audio : card-place-3"
+    }
+   ]
+  },
+  "mot": {
+   "gain_db": -6,
+   "prises": [
+    {
+     "fichier": "mot-1.wav",
+     "licence": "CC0",
+     "origine": "Freesound 211246, « PageRustle » (Tomoyo Ichijouji)"
+    },
+    {
+     "fichier": "mot-2.wav",
+     "licence": "CC0",
+     "origine": "Freesound 211246, « PageRustle » (Tomoyo Ichijouji)"
+    },
+    {
+     "fichier": "mot-3.wav",
+     "licence": "CC0",
+     "origine": "Freesound 211246, « PageRustle » (Tomoyo Ichijouji)"
+    }
+   ]
+  },
+  "notif": {
+   "gain_db": -12,
+   "prises": [
+    {
+     "fichier": "notif-1.wav",
+     "licence": "son généré",
+     "origine": "son généré : notification de validation"
+    },
+    {
+     "fichier": "notif-2.wav",
+     "licence": "son généré",
+     "origine": "son généré : notification de validation"
+    },
+    {
+     "fichier": "notif-3.wav",
+     "licence": "son généré",
+     "origine": "son généré : notification de validation"
+    }
+   ]
+  },
+  "tampon": {
+   "gain_db": -8,
+   "prises": [
+    {
+     "fichier": "tampon-1.wav",
+     "licence": "Mixkit",
+     "origine": "Mixkit 2995, « Stapling paper »"
+    },
+    {
+     "fichier": "tampon-2.wav",
+     "licence": "Mixkit",
+     "origine": "Mixkit 2995, « Stapling paper »"
+    },
+    {
+     "fichier": "tampon-3.wav",
+     "licence": "Mixkit",
+     "origine": "Mixkit 2995, « Stapling paper »"
+    }
+   ]
+  },
+  "trace": {
+   "gain_db": -8,
+   "prises": [
+    {
+     "fichier": "trace-1.wav",
+     "licence": "Mixkit",
+     "origine": "Mixkit 2998, « Pen marker line »"
+    },
+    {
+     "fichier": "trace-2.wav",
+     "licence": "Mixkit",
+     "origine": "Mixkit 2998, « Pen marker line »"
+    },
+    {
+     "fichier": "trace-3.wav",
+     "licence": "Mixkit",
+     "origine": "Mixkit 2998, « Pen marker line »"
+    }
+   ]
+  },
+  "transition": {
+   "gain_db": -14,
+   "prises": [
+    {
+     "fichier": "transition-1.wav",
+     "licence": "son généré",
+     "origine": "son généré : souffle court"
+    },
+    {
+     "fichier": "transition-2.wav",
+     "licence": "son généré",
+     "origine": "son généré : souffle court"
+    },
+    {
+     "fichier": "transition-3.wav",
+     "licence": "son généré",
+     "origine": "son généré : souffle court"
+    }
+   ]
+  }
+ }
+}

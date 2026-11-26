@@ -1,0 +1,4 @@
+/* Thème du projet de motion. Couleurs et polices viennent de l'identité visuelle de la chaîne (yi identite visuel), que
+   le moteur sert en variables --id-* avec ses @font-face : ce fichier ne fait que les relier aux noms du moteur. */
+:root{--fond:#121212;--encre:var(--id-encre);--clair:#f4f1ea;--accent:var(--id-accent);--papier:var(--id-papier);--blanc:var(--id-blanc);
+  --police-titre:var(--id-police-titre);--police-accent:var(--id-police-titre);--police-texte:var(--id-police-texte)}

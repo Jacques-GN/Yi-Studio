@@ -1,0 +1,12 @@
+{
+  "name": "yi",
+  "displayName": "YouTube Ingénieur",
+  "version": "0.3.6",
+  "description": "L'équipe d'agents YouTube offerte : emballage, miniatures, script et relecteur, dérush, montage, description et publication, en conversation avec ton assistant.",
+  "author": {
+    "name": "Yannis Haismann",
+    "url": "https://yannishaismann.com"
+  },
+  "skills": "./skills",
+  "homepage": "https://yannishaismann.com/skill-montage-youtube"
+}

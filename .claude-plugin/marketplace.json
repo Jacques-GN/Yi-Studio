@@ -1,0 +1,30 @@
+{
+  "name": "equipe-agents-youtube",
+  "owner": {
+    "name": "Yannis Haismann",
+    "url": "https://yannishaismann.com"
+  },
+  "metadata": {
+    "description": "L'équipe d'agents YouTube offerte, tirée de YouTube Ingénieur.",
+    "version": "0.3.6"
+  },
+  "plugins": [
+    {
+      "name": "yi",
+      "source": "./",
+      "description": "L'équipe d'agents YouTube offerte : emballage, miniatures, script et relecteur, dérush, montage, description et publication, en conversation avec ton assistant.",
+      "version": "0.3.6",
+      "author": {
+        "name": "Yannis Haismann"
+      },
+      "category": "productivity",
+      "keywords": [
+        "youtube",
+        "montage",
+        "derush",
+        "miniature",
+        "script"
+      ]
+    }
+  ]
+}

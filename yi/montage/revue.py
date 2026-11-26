@@ -1,0 +1,86 @@
+"""La revue d'une version du montage par le créateur, et le passage à la version suivante.
+
+`poser` pose la carte de revue (aperçu à regarder, retours au timecode dans la régie, deux champs « Cette vidéo » et
+« Le style ») et une carte de choix par passage qui a plusieurs propositions rendues ; elle refuse si la porte du passage
+n'est pas ouverte. `suivante` ouvre le passage suivant, y recopie le plan et y applique les choix déjà répondus, et
+rassemble les retours dans `retours.json` : ceux de « Cette vidéo » dans `retours`, ceux de « Le style » dans `style`,
+que `apprendre.py` transforme en règles validées par le créateur.
+"""
+import json
+
+from ..cartes import lire_reponse, poser as poser_carte
+from ..contrat import ContratInvalide
+from ..controles import dossier_passage
+from ..projet import ecrire_json
+from . import scenes as S
+
+
+# Les deux champs de la page de revue (décision 54) : un retour vaut pour cette vidéo, ou pour toutes les suivantes.
+PORTEES = [{"cle": "video", "libelle": "Cette vidéo"}, {"cle": "style", "libelle": "Le style"}]
+
+
+class PorteNonOuverte(ContratInvalide):
+    pass
+
+
+def _version(relatif):
+    return int(relatif.rsplit("/v", 1)[1])
+
+
+def poser(projet):
+    relatif = dossier_passage(projet, "monter")
+    dossier = projet.chemin(relatif)
+    porte = dossier / "porte.json"
+    if not porte.is_file() or not json.loads(porte.read_text(encoding="utf-8"))["ok"]:
+        raise PorteNonOuverte(f"la porte de {relatif} n'est pas ouverte : lance `yi monter controler` et corrige d'abord")
+    n = _version(relatif)
+    options = [("valider", "Valider"), ("retoucher", "Retoucher")]
+    if (dossier / "apercu.mp4").is_file():
+        revue = {"video": f"{relatif}/apercu.mp4", "portees": PORTEES, "valider": "valider", "envoyer": "retoucher"}
+        if (dossier / "planche.jpg").is_file():
+            revue["affiche"] = f"{relatif}/planche.jpg"
+        carte = poser_carte(projet, f"monter-v{n}-revue", "monter", f"On garde le montage v{n} ?", options, True,
+                            type_="revue", revue=revue)
+    else:   # montage sans aperçu rendu : la carte de choix v1 suffit
+        montre = [f"{relatif}/planche.jpg"] if (dossier / "planche.jpg").is_file() else []
+        carte = poser_carte(projet, f"monter-v{n}-revue", "monter", f"On garde le montage v{n} ?", options, True, montre)
+    cartes = [carte["id"]]
+    doc = S.lire(dossier / "scenes.json")
+    for s in doc["scenes"]:
+        for p in s.get("passages", []):
+            lettres = sorted(p.get("propositions", {}))
+            fichiers = [f"{relatif}/variantes/{p['id']}-{x}.mp4" for x in lettres]
+            if len(lettres) < 2 or not all(projet.chemin(f).is_file() for f in fichiers):
+                continue
+            carte = poser_carte(projet, f"monter-v{n}-{p['id']}", "monter",
+                                f"Quelle proposition pour « {p['intention']} » ?",
+                                [(x, f"Proposition {x.upper()}") for x in lettres], True, fichiers)
+            cartes.append(carte["id"])
+    return cartes
+
+
+def suivante(projet):
+    """Ouvre etapes/monter/v<N+1>/ avec le plan de v<N>, les choix A/B/C répondus et les retours. Renvoie un résumé."""
+    precedent = dossier_passage(projet, "monter")
+    n = _version(precedent)
+    doc = json.loads(projet.chemin(f"{precedent}/scenes.json").read_text(encoding="utf-8"))
+    choix, retours, style = {}, [], []
+    for s in doc["scenes"]:
+        for p in s.get("passages", []):
+            reponse = lire_reponse(projet, f"monter-v{n}-{p['id']}") if p.get("propositions") else None
+            if reponse is not None:
+                p["choisie"] = reponse["valeur"]
+                choix[p["id"]] = reponse["valeur"]
+                if reponse.get("texte"):
+                    retours.append({"passage": p["id"], "texte": reponse["texte"]})
+    revue = lire_reponse(projet, f"monter-v{n}-revue")
+    if revue is not None:
+        retours.insert(0, {"revue": revue["valeur"], "texte": revue.get("texte", "")})
+        for retour in revue.get("retours", []):
+            (style if retour.get("portee") == "style" else retours).append(retour)
+    _, relatif = projet.nouvelle_version("monter")
+    ecrire_json(projet.chemin(f"{relatif}/scenes.json"), S.valider_structure(doc))
+    ecrire_json(projet.chemin(f"{relatif}/retours.json"), {"depuis": precedent, "choix": choix, "retours": retours,
+                                                             "style": style})
+    projet.journal("etape", etape="monter", statut="en_cours", depuis=precedent, choix=choix)
+    return {"passage": relatif, "depuis": precedent, "choix": choix, "retours": len(retours), "style": len(style)}

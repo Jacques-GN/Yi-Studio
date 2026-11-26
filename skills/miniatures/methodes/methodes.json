@@ -1,0 +1,16 @@
+{
+  "defaut": "v2",
+  "suit": "emballer",
+  "methodes": {
+    "v1": {
+      "resume": "Dix images faites d'un trait : cinq originales inventées pour la vidéo et cinq reprises de miniatures réelles, chacune en une génération à partir d'un long prompt qui décrit la source, avec une photo d'identité du créateur.",
+      "change": "Première méthode versionnée.",
+      "empreinte": "d21c875d4d3cdc29bb24863442d70f3c9d64efa100c5cf903fd03a2194390621"
+    },
+    "v2": {
+      "resume": "Dix reprises de miniatures réelles qui ont marché (grosses chaînes, au moins trois sans visage), chacune reproduite au pixel près avec les prompts éprouvés, un seul changement par génération dans l'ordre texte, logos, personne, puis au plus une passe qualité et le 2K ; le visage du créateur vient de sa banque (deux paires de captures, au moins vingt-quatre images notées par yi ressemblance), et yi flow pilote Flow.",
+      "change": "Plus d'originales inventées : les dix partent d'une source réelle. Prompts courts « au pixel près » au lieu d'un long prompt descriptif, un changement à la fois et en chaîne : le texte et les logos d'abord avec la personne d'origine, puis la personne, puis au plus une passe qualité gardée si le score ne baisse pas, puis le 2K (relancé une fois, sinon la 1K). Le visage vient de la banque de visages du créateur, rangée dans son dossier avec son README : deux paires de captures de la même séance, au moins vingt-quatre images notées par yi ressemblance et choisies à l'œil contre ses miniatures gagnantes, jamais une capture « à éviter ». Les pièges de prompt sont écrits (guillemets droits, « icône d'application », « Attention, … » ajouté, « sans lunettes »). La méthode lit le swipe-file, les sources éprouvées et les miniatures gagnantes du créateur, et yi flow importe, lance, renomme et télécharge dans Flow.",
+      "empreinte": "844da75fa689e584b4dfafdda237817de26d3143a29faec6de14fbb619f8616b"
+    }
+  }
+}
