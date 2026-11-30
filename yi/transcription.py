@@ -10,9 +10,9 @@ l'installateur), `elevenlabs` (Scribe v2, clé ELEVENLABS_API_KEY, plus précis 
 replicate), sinon whisper.cpp. Sans clé, la transcription est donc locale. Les clés restent dans l'environnement, jamais
 dans un fichier. Une transcription déjà faite sur le même son, avec les mêmes réglages, n'est jamais refaite.
 
-whisper.cpp et son modèle sont ceux du moteur des Shorts (`skills/shorts/engine/whisper.mjs`) : `whisper-cli` (variable
-WHISPER_CLI, sinon le PATH, sinon Homebrew) et `~/.cache/whisper-cpp/ggml-large-v3-turbo-q5_0.bin` (variable WHISPER_MODEL),
-téléchargé une seule fois et partagé.
+whisper.cpp et son modèle sont ceux du moteur des Shorts (`references/kit-short-viral/skills/shorts/engine/whisper.mjs`) :
+`whisper-cli` (variable WHISPER_CLI, sinon le PATH, le runtime de référence, puis Homebrew) et
+`~/.cache/whisper-cpp/ggml-large-v3-turbo-q5_0.bin` (variable WHISPER_MODEL), téléchargé une seule fois et partagé.
 """
 import hashlib
 import json
@@ -24,11 +24,12 @@ import time
 import urllib.error
 import urllib.request
 import uuid
+import wave
 from pathlib import Path
 
 from .projet import ecrire_json
 from .reglages import charger
-from .systeme import WINDOWS, conseil_whisper, priorite_basse
+from .systeme import WINDOWS, conseil_whisper, options_priorite_basse, priorite_basse
 
 ELEVENLABS_STT = "https://api.elevenlabs.io/v1/speech-to-text"
 REPLICATE = "https://api.replicate.com/v1"
@@ -37,6 +38,7 @@ DELAI_S = 900
 CLES = {"elevenlabs": "ELEVENLABS_API_KEY", "replicate": "REPLICATE_API_TOKEN"}
 SERVICES = ("elevenlabs", "replicate", "whisper")
 MODELE_WHISPER = "large-v3-turbo-q5_0"
+PACK = Path(__file__).resolve().parent.parent
 URL_MODELES = "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/"
 # whisper oublie les reprises et les faux départs : une invite écrite avec des hésitations lui fait transcrire ce qui
 # a vraiment été dit (la même que celle du moteur des Shorts)
@@ -59,14 +61,24 @@ class ErreurTranscription(RuntimeError):
 
 
 def whisper_cli():
-    """Le `whisper-cli` de whisper.cpp, ou None : WHISPER_CLI, le PATH, puis Homebrew et ~/.local/bin (où l'installateur
-    le pose sous Linux), souvent absents du PATH d'un assistant."""
-    if os.environ.get("WHISPER_CLI"):
-        return os.environ["WHISPER_CLI"]
+    """Le `whisper-cli` de whisper.cpp, ou None : WHISPER_CLI, le PATH, le runtime de référence,
+    puis Homebrew et ~/.local/bin (souvent absents du PATH d'un assistant)."""
+    configure = os.environ.get("WHISPER_CLI")
+    if configure:
+        candidat = Path(configure).expanduser()
+        if candidat.is_file():
+            return str(candidat)
+        trouve = shutil.which(configure)
+        if trouve:
+            return trouve
     for nom in ("whisper-cli", "whisper-cpp"):
         trouve = shutil.which(nom)
         if trouve:
             return trouve
+    runtime = PACK / "references" / "kit-short-viral" / "skills" / "shorts" / ".runtime" / "whisper"
+    for candidat in (runtime / "Release" / "whisper-cli.exe", runtime / "whisper-cli"):
+        if candidat.is_file() and os.access(candidat, os.X_OK):
+            return str(candidat)
     for dossier in ("/opt/homebrew/bin", "/usr/local/bin", Path.home() / ".local" / "bin"):
         candidat = Path(dossier) / "whisper-cli"
         if candidat.is_file() and os.access(candidat, os.X_OK):
@@ -80,20 +92,17 @@ def environnement_whisper():
 
 
 def essai_whisper():
-    """whisper-cli se lance-t-il vraiment avec le modèle (une seconde de silence) ? None si rien n'est à essayer."""
+    """whisper-cli se lance-t-il vraiment avec le modèle ? None si rien n'est à essayer.
+    Sur Windows avec le gros modèle (large-v3-turbo ~573 Mo), le premier chargement CPU prend 3-5 min.
+    On teste juste que le CLI répond à --help (instantané) ; l'inférence réelle se testera au premier dérush."""
     cli, modele = whisper_cli(), modele_whisper()
     if cli is None or not modele.is_file() or shutil.which("ffmpeg") is None:
         return None
-    with tempfile.TemporaryDirectory(prefix="yi-whisper-essai-") as dossier:
-        wav = Path(dossier) / "silence.wav"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=16000:cl=mono", "-t", "1",
-                        "-c:a", "pcm_s16le", str(wav)], capture_output=True)
-        for gpu in ([], ["-ng"]):
-            r = subprocess.run([cli, "-m", str(modele), "-f", str(wav), "-np", "-nt", *gpu], capture_output=True,
-                               env=environnement_whisper(), timeout=300)
-            if r.returncode == 0:
-                return True
-    return False
+    # Test rapide : --help ne charge pas le modèle
+    r = subprocess.run([cli, "--help"], stdin=subprocess.DEVNULL, capture_output=True, text=True,
+                       encoding="utf-8", errors="replace", env=environnement_whisper(), timeout=30,
+                       **options_priorite_basse())
+    return r.returncode == 0
 
 
 def modele_whisper():
@@ -291,16 +300,19 @@ def _whisper(audio, langue, cles):
             argv += ["--prompt", invite]   # les termes du créateur (noms propres, jargon) aident aussi whisper
         dtw = preset_dtw(modele)
         env = environnement_whisper()
-        r = subprocess.run(argv + (["-dtw", dtw, "-nfa"] if dtw else []), capture_output=True, text=True, env=env)
+        options = dict(stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8",
+                       errors="replace", env=env, **options_priorite_basse())
+        r = subprocess.run(argv + (["-dtw", dtw, "-nfa"] if dtw else []), **options)
         if r.returncode != 0:   # le GPU refusé (Metal de certains M1) : le même passage sur le processeur
-            r = subprocess.run(argv + ["-ng"] + (["-dtw", dtw, "-nfa"] if dtw else []), capture_output=True, text=True,
-                               env=env)
+            r = subprocess.run(argv + ["-ng"] + (["-dtw", dtw, "-nfa"] if dtw else []), **options)
         if dtw and r.returncode != 0:   # un whisper.cpp ancien, sans -dtw ni -nfa : les temps de `offsets` seuls
-            r = subprocess.run(argv, capture_output=True, text=True, env=env)
+            r = subprocess.run(argv, **options)
         if r.returncode != 0 or not base.with_suffix(".json").is_file():
             raise ErreurTranscription(f"whisper.cpp a échoué ({r.returncode}) : {(r.stderr or '').strip()[-300:]}")
         brut = json.loads(base.with_suffix(".json").read_text(encoding="utf-8", errors="replace"))
-        duree = max(0, wav.stat().st_size - 44) / 32000   # PCM 16 bits mono à 16 kHz
+        # Le WAV de ffmpeg peut contenir des chunks LIST/bext : sa taille moins 44 n'est pas sa durée.
+        with wave.open(str(wav), "rb") as piste:
+            duree = piste.getnframes() / piste.getframerate()
     words = mots_whisper(brut)
     if not any(w["type"] == "word" for w in words):
         raise ErreurTranscription("whisper.cpp n'a lu aucun mot : le son est-il muet, ou dans une autre langue ?")

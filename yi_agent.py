@@ -23,6 +23,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from itertools import islice
 from pathlib import Path
 
 DOSSIER = Path(__file__).resolve().parent   # dossier de ce programme
@@ -31,6 +32,8 @@ WINDOWS = os.name == "nt"
 MAX_SORTIE = 5000        # caractères renvoyés au modèle par outil (les offres gratuites ont peu de contexte)
 MAX_ETAPES = 40          # allers-retours outils par tour
 MEMOIRE_MAX = 3000       # caractères de mémoire injectés dans les consignes (garde le contexte court)
+# `run` reste limité aux exécutables du pack. Les moteurs Node passent par leurs outils dédiés,
+# pour ne pas permettre à un binaire « short » ou « page » du PATH de contourner le pont.
 COMMANDES_OK = {"yi", "ffmpeg", "ffprobe"}
 
 # nom : (adresse, variable de la clé, modèle gratuit par défaut, modèle payant par défaut)
@@ -48,31 +51,37 @@ PRESETS = {
 OUTILS = [
     {"name": "read_file", "description": "Lit un fichier texte (extrait possible par numéros de ligne).",
      "parameters": {"type": "object", "properties": {"path": {"type": "string"}, "debut": {"type": "integer"},
-                                                      "fin": {"type": "integer"}}, "required": ["path"]}},
+                                                       "fin": {"type": "integer"}}, "required": ["path"]}},
     {"name": "list_dir", "description": "Liste un dossier.",
      "parameters": {"type": "object", "properties": {"path": {"type": "string"}}, "required": ["path"]}},
     {"name": "grep", "description": "Cherche une expression régulière dans les fichiers texte d'un dossier.",
      "parameters": {"type": "object", "properties": {"pattern": {"type": "string"}, "path": {"type": "string"}},
-                    "required": ["pattern", "path"]}},
+                     "required": ["pattern", "path"]}},
     {"name": "write_file", "description": "Écrit un fichier, uniquement dans le dossier de travail.",
      "parameters": {"type": "object", "properties": {"path": {"type": "string"}, "content": {"type": "string"}},
-                    "required": ["path", "content"]}},
+                     "required": ["path", "content"]}},
     {"name": "run", "description": "Lance une commande autorisée : yi, ffmpeg ou ffprobe. Donne la liste des arguments, "
-                                    "le premier élément étant le nom de la commande, par exemple [\"yi\", \"etat\", \"dossier\"].",
+                                     "le premier élément étant le nom de la commande, par exemple [\"yi\", \"etat\", \"dossier\"].",
      "parameters": {"type": "object", "properties": {"argv": {"type": "array", "items": {"type": "string"}}},
-                    "required": ["argv"]}},
+                     "required": ["argv"]}},
     {"name": "ask_user", "description": "Pose UNE question au créateur et attend sa réponse. À utiliser pour chaque décision.",
      "parameters": {"type": "object", "properties": {"question": {"type": "string"}}, "required": ["question"]}},
     {"name": "memoire_lire", "description": "Lit la mémoire de la chaîne : profil mémorisé et préférences déjà dites par le créateur.",
      "parameters": {"type": "object", "properties": {}}},
     {"name": "memoire_ajouter", "description": "Note UNE préférence, correction ou décision DURABLE que le créateur vient d'exprimer "
-                                               "(une phrase). Jamais une supposition, jamais une clé ou une information sensible.",
+                                                "(une phrase). Jamais une supposition, jamais une clé ou une information sensible.",
      "parameters": {"type": "object", "properties": {"texte": {"type": "string"},
-                                                      "portee": {"type": "string", "description": "chaine, skill:<nom> ou video:<id>"}},
-                    "required": ["texte"]}},
+                                                       "portee": {"type": "string", "description": "chaine, skill:<nom> ou video:<id>"}},
+                     "required": ["texte"]}},
     {"name": "agent", "description": "Délègue une tâche à un agent du kit (dossier agents/), qui rend un rapport.",
      "parameters": {"type": "object", "properties": {"name": {"type": "string"}, "task": {"type": "string"}},
-                    "required": ["name", "task"]}},
+                     "required": ["name", "task"]}},
+    {"name": "short", "description": "Lance le moteur Shorts (short.mjs) sur un projet : init, words, prepare, voix, regles, rough, render, audio, final, all, capture, stills, scenes, zones, externes. Le premier argument est la sous-commande, le second le dossier projet (relatif au dossier de travail), le reste sont les options.",
+     "parameters": {"type": "object", "properties": {"argv": {"type": "array", "items": {"type": "string"}}},
+                     "required": ["argv"]}},
+    {"name": "page", "description": "Lance vision-web.mjs (détection visage MediaPipe dans Chrome) : faces <camDir> <out.json> | matte <camDir> <outDir> <jobFile> | fetch. Premier argument = commande.",
+     "parameters": {"type": "object", "properties": {"argv": {"type": "array", "items": {"type": "string"}}},
+                     "required": ["argv"]}},
 ]
 LECTURE_SEULE = {"read_file", "list_dir", "grep", "memoire_lire"}
 
@@ -81,8 +90,10 @@ Règles de l'environnement :
 - Réponds en français.
 - Dossier du kit (${{CLAUDE_PLUGIN_ROOT}}) : {racine}
 - Dossier de travail du créateur : {travail} (les chemins relatifs partent de là ; tu n'y écris que là).
-- Tes outils : read_file, list_dir, grep, write_file, run (yi, ffmpeg, ffprobe), ask_user, agent, memoire_lire, memoire_ajouter.
+- Tes outils : read_file, list_dir, grep, write_file, run (yi, ffmpeg, ffprobe), short, page, ask_user, agent, memoire_lire, memoire_ajouter.
 - La commande `yi` s'appelle avec run, par exemple run(["yi", "etat", "<dossier>"]).
+- `short` : moteur Shorts (short.mjs) — init, words, prepare, voix, regles, rough, render, audio, final, all, capture, stills, scenes, zones, externes.
+- `page` : vision-web.mjs (MediaPipe dans Chrome) — faces, matte, fetch.
 - Chaque décision se pose au créateur avec ask_user, UNE question à la fois, puis tu attends sa réponse.
 - Tu n'as ni navigateur ni recherche web : si le skill en demande, dis-le au créateur et propose l'alternative manuelle.
 - N'invente jamais le résultat d'une commande : lance-la et lis sa sortie.
@@ -133,6 +144,24 @@ def tronquer(texte):
     if len(texte) <= MAX_SORTIE:
         return texte
     return texte[:MAX_SORTIE // 2] + f"\n[... {len(texte) - MAX_SORTIE} caractères coupés ...]\n" + texte[-MAX_SORTIE // 2:]
+
+
+def arguments_outil(a):
+    """Les arguments d'un outil de commande, toujours sous forme de liste de chaînes."""
+    argv = a.get("argv") or []
+    if isinstance(argv, str):
+        argv = shlex.split(argv, posix=not WINDOWS)
+    return [str(x).strip('"') for x in argv]
+
+
+def lancer_processus(argv, cwd, env=None, timeout=1800):
+    """Lance un outil sans console interactive et ramène une sortie bornée au modèle.
+
+    `stdin=DEVNULL` évite qu'un ffmpeg ou un script Node lise la conversation de l'agent ;
+    UTF-8 et `errors=replace` évitent les plantages de décodage sous Windows."""
+    r = subprocess.run(argv, cwd=cwd, env=env, stdin=subprocess.DEVNULL, capture_output=True,
+                       text=True, encoding="utf-8", errors="replace", timeout=timeout)
+    return tronquer(f"code {r.returncode}\n{r.stdout}{('STDERR:\n' + r.stderr) if r.stderr.strip() else ''}")
 
 
 # ---------------------------------------------------------------- mémoire persistante (dossier memoire/ de la chaîne)
@@ -217,9 +246,13 @@ def executer(ctx, nom, a, autorises, profondeur):
         return f"outil indisponible : {nom}"
     try:
         if nom == "read_file":
-            lignes = ctx.chemin(a["path"]).read_text(encoding="utf-8", errors="replace").splitlines()
-            d, f = a.get("debut") or 1, a.get("fin") or len(lignes)
-            return tronquer("\n".join(f"{i}\t{l}" for i, l in enumerate(lignes[d - 1:f], d)))
+            # Ne pas charger un transcript ou un journal entier pour n'en montrer que vingt lignes.
+            d = max(1, int(a.get("debut") or 1))
+            f = a.get("fin")
+            f = max(d - 1, int(f)) if f is not None else None
+            with ctx.chemin(a["path"]).open(encoding="utf-8", errors="replace") as lignes:
+                extrait = islice(enumerate(lignes, 1), d - 1, f)
+                return tronquer("\n".join(f"{i}\t{l.rstrip(chr(13) + chr(10))}" for i, l in extrait))
         if nom == "list_dir":
             p = ctx.chemin(a["path"])
             return "\n".join(sorted(e.name + ("/" if e.is_dir() else "") for e in p.iterdir())) or "(vide)"
@@ -227,11 +260,12 @@ def executer(ctx, nom, a, autorises, profondeur):
             rx, base, sortie = re.compile(a["pattern"]), ctx.chemin(a["path"]), []
             for f in ([base] if base.is_file() else base.rglob("*")):
                 if f.is_file() and f.suffix.lower() in {".md", ".txt", ".json", ".toml", ".py", ".js"}:
-                    for i, l in enumerate(f.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
-                        if rx.search(l):
-                            sortie.append(f"{f}:{i}:{l}")
-                            if len(sortie) >= 200:
-                                return tronquer("\n".join(sortie))
+                    with f.open(encoding="utf-8", errors="replace") as lignes:
+                        for i, l in enumerate(lignes, 1):
+                            if rx.search(l):
+                                sortie.append(f"{f}:{i}:{l.rstrip()}")
+                                if len(sortie) >= 200:
+                                    return tronquer("\n".join(sortie))
             return tronquer("\n".join(sortie)) or "aucun résultat"
         if nom == "write_file":
             p = ctx.chemin(a["path"], ecriture=True)
@@ -239,17 +273,35 @@ def executer(ctx, nom, a, autorises, profondeur):
             p.write_text(a["content"], encoding="utf-8")
             return f"écrit : {p}"
         if nom == "run":
-            argv = a["argv"]
-            if isinstance(argv, str):
-                argv = [s.strip('"') for s in shlex.split(argv, posix=not WINDOWS)]
+            argv = arguments_outil(a)
             if not argv or Path(argv[0]).stem not in COMMANDES_OK:
                 return f"commande refusée : seules {sorted(COMMANDES_OK)} sont autorisées"
             if Path(argv[0]).stem == "yi":
                 argv = [sys.executable, str(RACINE / "bin" / "yi")] + argv[1:]
-            env = dict(os.environ, PYTHONUTF8="1")
-            r = subprocess.run(argv, cwd=ctx.travail, capture_output=True, text=True, encoding="utf-8",
-                               errors="replace", timeout=1800, env=env)
-            return tronquer(f"code {r.returncode}\n{r.stdout}{('STDERR:\n' + r.stderr) if r.stderr.strip() else ''}")
+            return lancer_processus(argv, ctx.travail, dict(os.environ, PYTHONUTF8="1"))
+        if nom in ("short", "page"):
+            argv = arguments_outil(a)
+            if not argv:
+                return f"{nom} : argv vide"
+            moteur = RACINE / "references" / "kit-short-viral" / "skills" / "shorts" / "engine" / (
+                "short.mjs" if nom == "short" else "vision-web.mjs")
+            if not moteur.is_file():
+                return f"{moteur.name} introuvable : {moteur} (mission 1 non faite ?)"
+            if nom == "short":
+                if len(argv) < 2 or argv[0].startswith("-"):
+                    return "short : attendu [sous-commande, projet, ...options]"
+                # short.mjs fait path.resolve(argv[1]) : le projet doit être absolu, sinon il serait
+                # cherché dans engine/ plutôt que dans le dossier de travail du créateur.
+                projet = ctx.chemin(argv[1], ecriture=True)
+                argv = [argv[0], str(projet), *argv[2:]]
+            elif argv[0] in ("faces", "matte"):
+                attendu = 3 if argv[0] == "faces" else 4
+                if len(argv) != attendu:
+                    return f"page {argv[0]} : {attendu - 1} chemin(s) attendu(s)"
+                argv = [argv[0], *(str(ctx.chemin(p, ecriture=True)) for p in argv[1:])]
+            # Le moteur résout ses propres imports depuis ENGINE ; cwd sert aux médias et au .env du créateur.
+            env = dict(os.environ, PYTHONUTF8="1", SHORT_EDITING_HOME=os.environ.get("SHORT_EDITING_HOME") or str(ctx.travail))
+            return lancer_processus(["node", str(moteur), *argv], ctx.travail, env)
         if nom == "memoire_lire":
             return lire_memoire(ctx) or "(mémoire vide)"
         if nom == "memoire_ajouter":
@@ -279,8 +331,9 @@ class Modele:
     def appeler(self, messages, outils):
         corps = {"model": self.modele, "messages": messages,
                  "tools": [{"type": "function", "function": o} for o in outils], "temperature": 0.3}
+        donnees = json.dumps(corps).encode("utf-8")   # les tentatives renvoient exactement la même requête
         for essai in range(8):
-            req = urllib.request.Request(self.url, json.dumps(corps).encode("utf-8"), {
+            req = urllib.request.Request(self.url, data=donnees, headers={
                 "Content-Type": "application/json", "Authorization": f"Bearer {self.cle or 'none'}",
                 "User-Agent": "yi-agent/1.0", "Accept": "application/json"})
             try:

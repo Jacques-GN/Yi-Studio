@@ -1,12 +1,8 @@
 {
   "name": "yi",
-  "displayName": "YouTube Ingénieur",
+  "displayName": "YI Studio",
   "version": "0.3.6",
-  "description": "L'équipe d'agents YouTube offerte : emballage, miniatures, script et relecteur, dérush, montage, description et publication, en conversation avec ton assistant.",
-  "author": {
-    "name": "Yannis Haismann",
-    "url": "https://yannishaismann.com"
-  },
+  "description": "Studio local de production vidéo : dérush, montage, motion design, sous-titres, revue au timecode, export 16:9 et 9:16. En conversation avec ton assistant.",
   "skills": "./skills",
-  "homepage": "https://yannishaismann.com/skill-montage-youtube"
+  "homepage": "https://github.com/YI-Studio"
 }

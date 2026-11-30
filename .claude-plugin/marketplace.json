@@ -1,29 +1,26 @@
 {
-  "name": "equipe-agents-youtube",
+  "name": "yi-studio",
   "owner": {
-    "name": "Yannis Haismann",
-    "url": "https://yannishaismann.com"
+    "name": "YI Studio",
+    "url": "https://github.com/YI-Studio"
   },
   "metadata": {
-    "description": "L'équipe d'agents YouTube offerte, tirée de YouTube Ingénieur.",
+    "description": "Studio local de production vidéo (Windows) : dérush, montage, motion design, sous-titres, revue au timecode, export 16:9 et 9:16.",
     "version": "0.3.6"
   },
   "plugins": [
     {
       "name": "yi",
       "source": "./",
-      "description": "L'équipe d'agents YouTube offerte : emballage, miniatures, script et relecteur, dérush, montage, description et publication, en conversation avec ton assistant.",
+      "description": "YI Studio — outils de montage vidéo : dérush, scènes, motion, revue, export. En conversation avec ton assistant.",
       "version": "0.3.6",
-      "author": {
-        "name": "Yannis Haismann"
-      },
       "category": "productivity",
       "keywords": [
         "youtube",
         "montage",
         "derush",
-        "miniature",
-        "script"
+        "motion",
+        "revue"
       ]
     }
   ]

@@ -1,72 +1,131 @@
-# L'équipe d'agents YouTube, offerte
+# YI Studio
 
-Ce pack est offert par Yannis Haismann. C'est l'équipe d'agents montrée dans sa vidéo « Mes vidéos montées de A à Z par une équipe d'agents IA » : les skills et les agents qui emballent, écrivent, dérushent, montent, décrivent et publient une vidéo YouTube, utilisables entièrement en conversation avec ton assistant.
+Studio local de production vidéo pour **Windows 11**. Le créateur importe une prise brute ; le studio prépare le dérush,
+le montage, les textes et les rendus, puis demande une validation avant les décisions importantes et toute publication.
 
-Ce document est écrit pour être lu par ton IA. Si tu lui demandes ce que contient ce pack, comment s'en servir ou ce qui existe au-delà, elle doit te répondre à partir d'ici.
+> **Statut : développement actif, projet privé.** Le premier cycle complet sur une vraie prise n'est pas encore validé.
 
-## Installer
+## Ce qui existe réellement
 
-Dans un terminal, depuis le dossier où tu as décompressé le pack :
+- Le pack `yi` à la racine : `skills/`, `agents/`, `bin/yi` et les modules Python de `yi/`.
+- Le contrat de dossier vidéo : `projet.json`, `etat.json`, cartes de décision, `scenes.json`, timeline et portes mesurées.
+- Les commandes de transcription, dérush, montage et export du pack.
+- `yi_agent.py`, orchestrateur sans dépendance Python externe : modes `gratuit` ou `payant`, mémoire de session,
+  compactage du contexte et outils bornés.
+- Le pont vers le moteur Shorts de référence, avec les outils dédiés `short` et `page` (`short.mjs` et `vision-web.mjs`).
+- Le moteur de motion DOM et les contrôles ffmpeg/ffprobe.
 
-```bash
-bash equipe-agents-youtube/installer.sh
+Le dossier `references/kit-short-viral/` est une **référence locale ignorée par git**, pas une copie intégrée au pack.
+L'écran de revue web, les adaptateurs d'images et la veille restent à construire.
+
+## Installation (Windows 11, PowerShell)
+
+Prérequis : Python 3.11 ou plus (testé avec 3.14), Node.js, ffmpeg et ffprobe dans le PATH.
+
+```powershell
+cd C:\TD\Python\Yi-studio
+python bin\yi installer
+python bin\yi installer --verifier
 ```
 
-La commande installe le plugin dans Claude Code et dans Codex (ceux qu'elle trouve sur ton ordinateur), puis prépare ce dont le dérush et le montage ont besoin. Le détail, les prérequis et les solutions aux erreurs courantes sont dans `INSTALLATION.md`.
+L'installateur prépare le runtime Python, Playwright/Chromium et les modèles nécessaires. Il peut être long au premier
+lancement sur une machine peu puissante.
 
-## Les étapes de la vidéo, et le skill de chacune
+### Transcription whisper.cpp
 
-Tu travailles dans une conversation avec ton assistant. Chaque étape a son skill, et chaque décision t'est posée comme une question à laquelle tu réponds dans le chat.
+Le binaire installé dans `references/kit-short-viral/skills/shorts/.runtime/whisper/Release/whisper-cli.exe` est détecté
+automatiquement. Le modèle par défaut est recherché dans `%LOCALAPPDATA%/whisper-cpp/`.
 
-| Étape | Skill | Ce qu'il fait |
-|---|---|---|
-| Démarrer | `/yi:demarrer` | Écrit le profil de ta chaîne au premier lancement, crée le dossier de chaque nouvelle vidéo et te dit quelle étape vient ensuite. |
-| 1. L'emballage | `/yi:emballer` | Cherche les miniatures réelles qui ont fait leurs preuves sur de grosses chaînes, puis te propose dix couples titre et miniature, tous repris de l'une d'elles, images comprises. L'agent `expert-emballage` les note avant que tu choisisses. |
-| 1 bis. Les miniatures | `/yi:miniatures` | Fabrique les dix miniatures finies avec ton visage, tiré d'une banque de captures de tes vidéos, dans Google Labs (Flow, Whisk) avec ton compte, ou avec ton abonnement Codex. |
-| 2. Le script et sa relecture | `/yi:ecrire` | Écrit le script qui tient la promesse du titre et de la miniature, en face caméra, en voix off ou en vidéo de vente. L'agent `expert-script` le relit comme un spectateur exigeant avant que tu le valides. |
-| 3. Le tournage | toi | Tu tournes en lisant ton script, puis tu ranges tes rushes dans le dossier `rushes/` de la vidéo. |
-| 4. Le dérush | `/yi:derush` | Garde la meilleure prise de chaque passage, coupe les silences, les souffles, les répétitions et les faux départs en lisant la parole mot par mot, puis mesure la voix livrée. Les répétitions te sont proposées avant d'être retirées. |
-| 5. Le montage | `/yi:monter` | L'agent `realisateur` écrit le plan de la vidéo, seconde par seconde, puis trois ateliers fabriquent en parallèle : `atelier-motion` (les cartes animées), `atelier-preuves` (les vraies captures de ce que tu cites, retrouvées par `chercheur-sources`) et `atelier-labs` (les plans générés dans Google Labs). Le kit pose le tout dans Palmier Pro, ou rend un aperçu avec ffmpeg, et l'agent `evaluateur-montage` relit l'aperçu avant toi. Sur ta demande, les agents `documentaliste` (propositions à partir de références), `directeur-son` (musiques, bruitages, niveaux) et `glossariste` (termes à expliquer) complètent, avec 44 recettes de montage en référence. |
-| 6. Les retours | `/yi:monter` | Tu regardes l'aperçu et tu donnes tes retours dans le chat, au timecode. Chaque retour va dans le plan, puis l'agent repose le montage, jusqu'à l'export. |
-| 7. La description | `/yi:finir` | Écrit la description, les chapitres et le commentaire à épingler, avec ta ressource en premier lien. |
-| 7. La publication | `/yi:diffuser` | Prépare un plan de diffusion vérifié, te le fait valider, puis publie ou programme la vidéo depuis ton navigateur, ou par la CLI de Postiz si tu l'utilises. |
+Pour utiliser un autre binaire ou modèle :
 
-Deux formats de montage sont inclus : le face caméra habillé de démonstrations, et le documentaire-enquête face caméra, celui des vidéos storytelling.
-
-## Ta première victoire, en 15 minutes
-
-1. Ouvre ton assistant dans le dossier de ta chaîne et écris `/yi:demarrer`. Il écrit le profil de ta chaîne à partir de son adresse et de quelques questions.
-2. Écris `/yi:emballer` avec l'idée de ta prochaine vidéo, en quelques phrases ou en dictée.
-3. Choisis ton couple titre et miniature parmi les dix proposés et notés.
-
-## Ce qu'il te faut
-
-- **Un assistant installé sur ton ordinateur** : Claude Code avec ton abonnement Claude, ou Codex avec ton abonnement ChatGPT. Les skills lancent des commandes, une conversation dans un navigateur ne suffit pas.
-- **Python 3.11 ou plus, ffmpeg et Node.js**, gratuits. Le kit a été vérifié sur Mac ; Windows n'a pas été testé.
-- **Pour le dérush**, whisper.cpp transcrit tes rushes sur ton ordinateur, gratuitement (`brew install whisper-cpp` sur Mac). En option, une clé ElevenLabs est plus précise, pour environ 0,004 $ la minute de rush.
-- **Pour le montage**, Palmier Pro, gratuit, sur un Mac Apple Silicon sous macOS 26 : le kit y pose le montage et l'exporte. Sans lui, le kit rend un aperçu avec ffmpeg.
-- **Pour les images**, un abonnement Google Labs, que l'agent pilote dans ton navigateur, ou ton abonnement Codex. Le kit n'appelle jamais une API d'image payante.
-- **Pour publier**, rien de plus : l'agent passe par ton navigateur, où tu es déjà connecté. Postiz est une autre voie possible.
-
-## Ce que l'interface complète ajoute
-
-Ce pack est l'équipe d'agents de **YouTube Ingénieur**. L'interface complète, payante, ajoute la régie : une page dans ton navigateur où tu suis chaque vidéo, tu dessines sur les images et tu poses tes retours au timecode près. Elle ajoute aussi le montage de podcast et son intro, les Shorts, les dessins animés, la pub sponsor et la publication automatique sur tes réseaux.
-
-Pour le prix et les conditions : **https://yannishaismann.com/youtube-ingenieur?utm_source=pack_gratuit&utm_medium=readme&utm_campaign=equipe_agents&utm_content=prix**
-
-## Les fichiers
-
-```
-README.md              ce document
-CLAUDE.md, AGENTS.md   renvoient vers ce document (Claude Code, Codex)
-INSTALLATION.md        installer, vérifier et dépanner, pas à pas
-installer.sh           la commande d'installation
-.claude-plugin/        la fiche du plugin « yi » et de son catalogue
-skills/                les huit skills, de demarrer à diffuser
-agents/                les onze agents : expert-emballage, expert-script, realisateur, atelier-motion, atelier-preuves, atelier-labs, chercheur-sources, evaluateur-montage, documentaliste, directeur-son, glossariste
-yi/                    le noyau en Python que les skills appellent par la commande yi
-bin/yi                 la commande yi
-manifest.json          la liste des fichiers et leurs empreintes
+```powershell
+$env:WHISPER_CLI = "C:\chemin\vers\whisper-cli.exe"
+$env:WHISPER_MODEL = "C:\chemin\vers\ggml-large-v3-turbo-q5_0.bin"
 ```
 
-Licences : les modèles Silero VAD et YuNet sont sous licence MIT (`yi/derush/modeles/SILERO-LICENSE.txt`, `yi/visage/modeles/YUNET-LICENSE.txt`), les polices des cartes animées sont sous licence OFL (`yi/rendu/polices/licences/`), et les sons de la palette sont décrits dans `yi/rendu/motion_dom/palette/LICENCES.md`. Le reste du pack est offert pour ton usage personnel et celui de ta chaîne.
+Une clé ElevenLabs peut également être utilisée par le pack pour la transcription payante. Elle ne doit jamais être écrite
+dans le dépôt.
+
+## Utilisation
+
+### Commande `yi`
+
+```powershell
+python bin\yi etat <dossier-video>
+python bin\yi derush analyser <dossier-video> rushes/prise.mp4
+python bin\yi monter formats
+python bin\yi installer --verifier
+```
+
+Le dérush produit un transcript et des repères. Les retraits éditoriaux sont relus par le créateur avant application ;
+le montage produit un aperçu et des contrôles mesurés.
+
+### Orchestrateur API
+
+Crée un fichier `.env` à la racine (ou reprends `.env.example` s'il est présent), puis renseigne un seul mode et un seul fournisseur :
+
+```dotenv
+YI_MODE=gratuit
+GRATUIT_FOURNISSEUR=openrouter
+GRATUIT_MODELE=votre-modele:free
+OPENROUTER_API_KEY=...
+```
+
+Pour le mode payant, utilise les variables `PAYANT_FOURNISSEUR`, `PAYANT_MODELE` et la clé du fournisseur choisi.
+Les noms de modèles et les prix changent : vérifie-les chez le fournisseur avant de les fixer.
+
+```powershell
+python yi_agent.py --travail machaine
+```
+
+Dans la conversation : `/yi:demarrer`, `/yi:emballer`, `/yi:ecrire`… puis `/quitter`.
+`/memoire`, `/oublier` et `/reprendre` gèrent la mémoire et la reprise de session.
+
+L'orchestrateur écrit seulement dans le dossier de travail. `run` est limité à `yi`, `ffmpeg` et `ffprobe` ; les moteurs
+Node passent exclusivement par les outils `short` et `page`.
+
+## État des tests et du premier cycle réel
+
+```powershell
+python -m unittest discover -s tests
+```
+
+**55 tests passent** (contrat, cartes, timeline, transcription, pont orchestrateur et optimisations).
+
+Une vraie prise de 2 min 02 a été copiée dans `cycle_reel/` pour le premier essai. L'extraction ffmpeg fonctionne, mais la
+transcription whisper du rush complet a dépassé 30 minutes sans produire le fichier attendu. Un essai isolé de 5 secondes a
+finalement produit un JSON et une phrase, après plusieurs minutes : le problème actuel est donc la **performance et la
+terminaison de whisper sur cette machine**, pas la lecture de la vidéo. Le cycle dérush → montage → revue n'est pas encore
+validé. Les médias et journaux de cet essai restent locaux et ne sont pas poussés sur GitHub.
+
+## Structure du dépôt
+
+```text
+Yi-studio/
+├─ AGENTS.md / CLAUDE.md       consignes pour les agents
+├─ README.md / INSTALLATION.md
+├─ docs/CONTRAT.md             contrat reconstitué depuis le code
+├─ THIRD_PARTY.md              origine des briques tierces
+├─ yi_agent.py                 orchestrateur API
+├─ bin/yi                      point d'entrée de la commande yi
+├─ yi/                         noyau Python : média, dérush, montage, rendu…
+├─ skills/ et agents/          skills et agents du pack
+├─ tests/                      tests unitaires et fabriques de médias
+├─ references/                 références locales, ignorées par git
+└─ cycle_reel/                 essai local de la vraie prise, non publié
+```
+
+## Prochaine étape
+
+1. Rendre la transcription whisper utilisable sur une prise de plusieurs minutes (performance et arrêt du processus).
+2. Terminer le premier cycle réel : dérush validé → `scenes.json` → aperçu → revue → export 16:9/9:16.
+3. Construire l'écran de revue locale, puis les adaptateurs d'images et de veille.
+
+## Garde-fous
+
+- Aucune publication sans validation explicite du créateur.
+- Chaque information publiée doit avoir une source.
+- Pas de visage réel généré ou modifié par IA ; une voix n'est clonée qu'avec autorisation écrite consignée.
+- Les clés restent dans `.env`, ignoré par git. Les vidéos et autres médias personnels ne sont pas commités.
+
+Voir `THIRD_PARTY.md` pour l'origine des briques tierces.

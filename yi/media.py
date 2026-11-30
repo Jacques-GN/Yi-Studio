@@ -57,7 +57,8 @@ def executer(commande, reglages=None):
     argv = [outil, *commande[1:]]
     if commande[0] == "ffmpeg":
         argv[1:1] = ["-nostdin", "-hide_banner", "-threads", str(r["machine"]["fils_ffmpeg"])]
-    resultat = subprocess.run(priorite_basse(argv, r["machine"]["nice"]), capture_output=True, text=True,
+    resultat = subprocess.run(priorite_basse(argv, r["machine"]["nice"]), stdin=subprocess.DEVNULL,
+                              capture_output=True, text=True, encoding="utf-8", errors="replace",
                               **options_priorite_basse())
     if resultat.returncode != 0:
         derniere = (resultat.stderr.strip().splitlines() or ["?"])[-1]
@@ -84,11 +85,23 @@ def champ_ffprobe(sortie):
     return next((x.strip() for x in ligne[0].split(",") if x.strip()), "") if ligne else ""
 
 
+_SONDES = {}
+_SONDES_MAX = 256
+
+
 def sonder(fichier, reglages=None):
-    """Durée et flux d'un fichier : {duree_s, video: {largeur, hauteur, ips, duree_s} | None, audio: {...} | None}."""
+    """Durée et flux d'un fichier : {duree_s, video: {...} | None, audio: {...} | None}.
+
+    Un montage sonde plusieurs fois les mêmes sources (géométrie, timeline, contrôles). Le résultat
+    est réutilisé seulement si taille et date de modification n'ont pas changé : un fichier réencodé
+    au même chemin est donc toujours relu."""
     fichier = Path(fichier)
     if not fichier.is_file():
         raise FileNotFoundError(fichier)
+    stat = fichier.stat()
+    cle = (str(fichier.resolve()), stat.st_mtime_ns, stat.st_size)
+    if cle in _SONDES:
+        return _SONDES[cle]
     sortie = executer(["ffprobe", "-v", "error", "-print_format", "json", "-show_format", "-show_streams", str(fichier)],
                       reglages).stdout
     donnees = json.loads(sortie)
@@ -103,6 +116,9 @@ def sonder(fichier, reglages=None):
         elif flux.get("codec_type") == "audio" and infos["audio"] is None:
             infos["audio"] = {"frequence_hz": int(flux.get("sample_rate") or 0), "canaux": flux.get("channels"),
                               "codec": flux.get("codec_name"), "duree_s": duree}
+    if len(_SONDES) >= _SONDES_MAX:
+        _SONDES.pop(next(iter(_SONDES)))
+    _SONDES[cle] = infos
     return infos
 
 

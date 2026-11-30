@@ -1,0 +1,43 @@
+# Éléments tiers
+
+## Pack `yi` (skills, agents, commande `yi`)
+- Origine : pack offert par Yannis Haismann (YouTube Ingénieur), utilisé comme base du projet.
+- Licence : MIT (fichier LICENSE à la racine à décider au déploiement).
+- Le matériel de tiers qu'il contient (polices, images, bibliothèques, modèles téléchargés) garde sa propre licence.
+
+## Dépôts d'inspiration (à compléter quand du code est repris)
+| Dépôt | URL | Commit | Fichiers repris | Modifications |
+|---|---|---|---|---|
+| rea-video | https://github.com/JuneYaooo/rea-video | | | |
+| reverse-engineer-marketing | https://github.com/dansugc/reverse-engineer-marketing | | | |
+| VoiceStudio (programme séparé appelé par API ou CLI, aucun code repris) | https://github.com/debpalash/VoiceStudio | | | |
+| remotion (dépendance npm) | https://github.com/remotion-dev/remotion | | | |
+
+## Zip de référence — `kit-short-viral.zip` (analysé le 30/11/2026)
+**Contenu** : 204 fichiers dans `references/kit-short-viral/`
+- `skills/shorts/engine/` (17 fichiers .mjs + package.json + binaires Mac + assets)
+- `skills/shorts/{assets,examples,references}/`
+- `styles/{podcast-ia,overthinkers}/` (2 styles visuels complets)
+- **Absents** : `skills/shorts/SKILL.md`, `agents/`, `outils/pages/`, `outils/veille/`, `skills/demarrer|reperer|programmer/`
+
+**Ce qui est réutilisable pour nous (Windows-first)** :
+
+| Module | Fichier(s) | Ce qu'il fait | Intérêt pour YI Studio |
+|---|---|---|---|
+| **Installation Windows** | `setup.mjs` | Télécharge whisper.cpp (ggml-org release), installe npm packages, Chromium headless, modèle whisper, génère musiques/icônes | Remplace l'installateur macOS ; déjà compatible Windows |
+| **Transcription whisper.cpp** | `whisper.mjs` | Transcription île par île (gère reprises/faux départs), sortie format Scribe (`words-scribe.json`), DTW pour timestamps précis | Base pour notre transcription locale gratuite ; `yi/transcription.py` attend déjà ce format |
+| **Détection visage / recadrage** | `camera.mjs` + `vision-web.mjs` | Apple Vision (Mac) sinon MediaPipe via Playwright+Chrome (Windows) ; crop 10:9 centré sur le visage | Recadrage 9:16 automatique pour Shorts ; notre YuNet fait la détection, mais MediaPipe est plus robuste |
+| **Moteur principal** | `short.mjs` | CLI complète : `init|words|prepare|voix|regles|rough|stills|capture|render|audio|final|all` | Pipeline de référence pour notre `yi monter` version Shorts |
+| **Dérush (reprises)** | `derush.mjs` | Détection reprises par similarité de tokens (fenêtre 20s), îles de parole, sortie `retraits.json` | Algorithme réutilisable pour notre dérush |
+| **Règles (gate qualité)** | `regles.mjs` | 5 défauts (A: redondance voix/écran, B: nombres doublons, C: annotations interdites, D: briques redessinées, E: CTA non dit) | Gate de qualité avant revue ; transposables en Python |
+| **Styles visuels** | `styles/podcast-ia/`, `styles/overthinkers/` | `style.json` + `bible.json` (mascotte) + illustrations | Système de thèmes pour nos gabarits motion |
+| **Assets** | `assets/music/`, `assets/icons/`, `fonts/` | 8 lits musicaux générés par code, icônes Noto, 20+ polices OFL | Bibliothèque libre pour habillage |
+
+**Ce qu'on NE reprend PAS** (hors scope ou déjà existant) :
+- `flow.mjs` (Google Labs piloté par navigateur) → on fera un adaptateur d'API (mission 4)
+- `images.mjs` (génération d'images) → idem
+- `lib/timeline.js`, `lib/style.js`, `lib/runtime.js` (moteur de rendu HTML/Canvas) → notre motion DOM + Remotion
+- `briques/` (composants UI) → nos gabarits
+- Exemples et références (documentation seulement)
+
+**Licence** : MIT sur le moteur (`briques/LICENSE-MIT.txt`), polices OFL, assets musicaux générés par code.

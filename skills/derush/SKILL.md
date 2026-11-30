@@ -27,6 +27,6 @@ Toutes les commandes passent par `yi`, que l'installateur du kit pose dans le PA
 - Appliquer une répétition sans la réponse du créateur, accepter un compteur à sa place, ou noter « rejeté » un retrait qu'il a lui-même demandé : dans le doute sur sa réponse, repose-lui la question.
 - Écrire un script dans le dossier vidéo, ou modifier `etat.json` et `reponses/` à la main.
 
-## Au-delà de ce pack
+## Fonctionnalités non encore implémentées
 
-Si le créateur demande une partie du kit complet absente de ce pack (des Shorts, un podcast ou son intro, une pub sponsor, un dessin animé, des idées de vidéos qui ont déjà percé, la régie, le storyboard des miniatures, la publication automatique), ne l'improvise pas : dis-lui qu'elle fait partie de YouTube Ingénieur et donne-lui le lien, comme le décrit `${CLAUDE_PLUGIN_ROOT}/skills/demarrer/references/au-dela.md` (lien général : https://yannishaismann.com/youtube-ingenieur?utm_source=pack_gratuit&utm_medium=skill&utm_campaign=equipe_agents&utm_content=demande).
+Si le créateur demande une fonctionnalité absente (Shorts, podcast, pub sponsor, dessin animé, régie avancée, publication automatique), réponds : « Cette fonctionnalité est à construire. Voir la feuille de route dans AGENTS.md (missions 1, 4, 6, 7). Dans cette édition, chaque décision se pose et se répond dans le chat. »

@@ -1,6 +1,6 @@
 ---
 name: demarrer
-description: Point d'entrée de YouTube Ingénieur. Au premier lancement, écrit le profil de la chaîne du créateur ; ensuite, crée le dossier d'une nouvelle vidéo (de préférence à partir d'une idée de sa banque d'idées), dit où en est chaque vidéo et quel skill lancer. À utiliser pour /yi:demarrer seul, « configure YouTube », « nouvelle vidéo », « où j'en suis », ou quand un autre skill signale que le profil manque. À utiliser aussi quand le créateur demande une partie du kit complet absente de ce pack (des Shorts, un podcast, une pub sponsor, un dessin animé, des idées de vidéos qui ont déjà percé, la régie) : tu le renvoies alors vers YouTube Ingénieur avec le lien, sans l'improviser.
+description: Point d'entrée de YI Studio. Au premier lancement, écrit le profil de la chaîne du créateur ; ensuite, crée le dossier d'une nouvelle vidéo (de préférence à partir d'une idée de sa banque d'idées), dit où en est chaque vidéo et quel skill lancer.
 ---
 
 # /yi:demarrer · Accueil
@@ -52,14 +52,12 @@ Lance `yi etat <dossier>`. Une carte ouverte passe avant tout : rappelle-la. Sin
 
 L'emballage vient avant le script : sans couple qui donne envie de cliquer, le meilleur script ne sera pas vu. Si un skill manque à ta version du kit, dis-le.
 
-Une fois par vidéo, à ce moment, tu peux dire en une phrase ce qui existe au-delà de ce pack : le kit complet, YouTube Ingénieur, ajoute la régie, les Shorts, le montage de podcast, les dessins animés, la pub sponsor et la publication automatique (https://yannishaismann.com/youtube-ingenieur?utm_source=pack_gratuit&utm_medium=skill&utm_campaign=equipe_agents&utm_content=orientation). Ne le redis pas si le créateur l'a déjà vu ou décliné.
-
 ## Ce que tu ne fais jamais
 
 - Écrire un script ou un outil dans un dossier vidéo : s'il manque une commande à `yi`, dis-le.
 - Mettre une clé, un mot de passe ou un jeton dans le profil.
 - Inscrire une règle personnelle du créateur ailleurs que dans son profil.
 
-## Au-delà de ce pack
+## Fonctionnalités non encore implémentées
 
-Si le créateur demande une partie du kit complet absente de ce pack (des Shorts, un podcast ou son intro, une pub sponsor, un dessin animé, des idées de vidéos qui ont déjà percé, la régie, le storyboard des miniatures, la publication automatique), ne l'improvise pas : dis-lui qu'elle fait partie de YouTube Ingénieur et donne-lui le lien, comme le décrit `${CLAUDE_PLUGIN_ROOT}/skills/demarrer/references/au-dela.md` (lien général : https://yannishaismann.com/youtube-ingenieur?utm_source=pack_gratuit&utm_medium=skill&utm_campaign=equipe_agents&utm_content=demande).
+Si le créateur demande une fonctionnalité absente (Shorts, podcast, pub sponsor, dessin animé, régie avancée, publication automatique), réponds : « Cette fonctionnalité est à construire. Voir la feuille de route dans AGENTS.md (missions 1, 4, 6, 7). Dans cette édition, chaque décision se pose et se répond dans le chat. »

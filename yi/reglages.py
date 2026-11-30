@@ -16,7 +16,7 @@ from pathlib import Path
 
 DEFAUTS = {
     "travail": {
-        "dossier": "~/YouTube Ingénieur",   # contient <chaîne>/<vidéo>/projet.json
+        "dossier": "~/YI Studio",   # contient <chaîne>/<vidéo>/projet.json
     },
     "machine": {
         "nice": 17,          # priorité basse : le créateur utilise son ordinateur pendant les traitements

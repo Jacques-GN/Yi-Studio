@@ -1,4 +1,4 @@
-"""yi : le noyau d'outils de YouTube Ingénieur v1."""
+"""yi : le noyau d'outils de YI Studio v1."""
 import os
 import subprocess
 import sys
@@ -40,9 +40,9 @@ _ffmpeg_complet_devant()
 
 
 # Les clés de transcription et de voix : l'environnement d'abord, sinon le trousseau macOS, où `yi installer --cle`
-# les range (service « youtube-ingenieur », compte = nom de la variable). Elles ne sont jamais écrites dans un fichier.
+# les range (service « yi-studio », compte = nom de la variable). Elles ne sont jamais écrites dans un fichier.
 CLES = ("ELEVENLABS_API_KEY", "REPLICATE_API_TOKEN")
-TROUSSEAU = "youtube-ingenieur"
+TROUSSEAU = "yi-studio"
 
 
 def lire_trousseau(nom):

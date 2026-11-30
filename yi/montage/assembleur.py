@@ -548,6 +548,8 @@ class Assemblage:
         if not burn.is_file():
             self.alertes.append(f"clip de burn introuvable : {burn}")
             return []
+        # Un seul ffprobe pour le clip de burn, quel que soit le nombre de transitions.
+        avec_audio = sonder(burn, self.r)["audio"] is not None
         sortie, fin_prec = [], -1.0
         for b in bornes:
             if b <= 0 or b >= self.duree - 0.05:
@@ -558,7 +560,7 @@ class Assemblage:
             fin = min(self.duree, debut + self.m["burn_duree_s"])
             sortie.append({"piste": "V5", "sorte": "burn", "id": f"burn-{b:.2f}", "debut": debut, "fin": fin,
                            "fichier": str(burn), "entree": self.m["burn_debut_s"], "nom": "burn (mode Écran)"})
-            if sonder(burn, self.r)["audio"] is not None:
+            if avec_audio:
                 sortie.append({"piste": "A3", "sorte": "bruitage", "id": f"burn-son-{b:.2f}", "debut": debut, "fin": fin,
                                "fichier": str(burn), "entree": self.m["burn_debut_s"], "gain_db": self.m["burn_gain_db"],
                                "nom": "son du burn"})

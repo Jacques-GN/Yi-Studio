@@ -63,7 +63,8 @@ def _node(arguments, reglages, verrou=False):
     argv = priorite_basse([node, str(MOTEUR / "rendu.cjs"), *[str(a) for a in arguments]], r["machine"]["nice"])
 
     def lancer():
-        return subprocess.run(argv, capture_output=True, text=True, env=_env(r), **options_priorite_basse())
+        return subprocess.run(argv, stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8",
+                              errors="replace", env=_env(r), **options_priorite_basse())
 
     if verrou:
         with verrou_lourd(r):
@@ -90,12 +91,23 @@ def verifier(reglages=None):
     return donnees
 
 
+_DISPONIBILITES = {}
+
+
 def disponible(reglages=None):
-    try:
-        verifier(reglages)
-        return True
-    except MotionIndisponible:
-        return False
+    """Le moteur est-il utilisable ? Une seule ouverture de Chromium par runtime et par processus.
+
+    L'assembleur appelle cette fonction pour chaque texte ; sans ce cache, un plan avec dix textes
+    lançait dix navigateurs avant même de commencer le rendu."""
+    r = _reglages(reglages)
+    cle = (os.environ.get("PLAYWRIGHT_PATH", ""), str(chemin(r["montage"]["runtime_rendu"])))
+    if cle not in _DISPONIBILITES:
+        try:
+            verifier(r)
+            _DISPONIBILITES[cle] = True
+        except MotionIndisponible:
+            _DISPONIBILITES[cle] = False
+    return _DISPONIBILITES[cle]
 
 
 # Projet de motion ------------------------------------------------------------------------------------------------

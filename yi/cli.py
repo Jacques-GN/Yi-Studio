@@ -14,8 +14,6 @@ from . import VERSION
 from .cartes import DejaRepondue, attendre, poser, repondre
 from .contrat import STATUTS_ETAPE, ContratInvalide
 from .projet import Projet, VerrouIndisponible
-from .diffusion import EnvoiImpossible
-from .generation import GenerateurIndisponible
 from .reglages import ReglagesInvalides
 
 
@@ -576,13 +574,27 @@ def _derush_controler(args):
         raise PorteFermee()
 
 
-# Les commandes du kit complet, absentes de cette édition : `yi` répond par un renvoi, pas par une erreur d'usage.
-_KIT_COMPLET = {('shorts',): ('les Shorts font', 'https://yannishaismann.com/youtube-ingenieur?utm_source=pack_gratuit&utm_medium=commande&utm_campaign=equipe_agents&utm_content=shorts', ''), ('pub',): ('la pub sponsor fait', 'https://yannishaismann.com/youtube-ingenieur?utm_source=pack_gratuit&utm_medium=commande&utm_campaign=equipe_agents&utm_content=pub', ''), ('dessins',): ('les dessins animés font', 'https://yannishaismann.com/youtube-ingenieur?utm_source=pack_gratuit&utm_medium=commande&utm_campaign=equipe_agents&utm_content=dessins', ''), ('veille',): ('le repérage des vidéos qui ont déjà percé fait', 'https://yannishaismann.com/youtube-ingenieur?utm_source=pack_gratuit&utm_medium=commande&utm_campaign=equipe_agents&utm_content=reperage', ''), ('regie',): ('la régie fait', 'https://yannishaismann.com/youtube-ingenieur?utm_source=pack_gratuit&utm_medium=commande&utm_campaign=equipe_agents&utm_content=regie', ' Dans cette édition, chaque décision se pose et se répond dans le chat.'), ('lien',): ('la régie fait', 'https://yannishaismann.com/youtube-ingenieur?utm_source=pack_gratuit&utm_medium=commande&utm_campaign=equipe_agents&utm_content=regie', ' Dans cette édition, chaque décision se pose et se répond dans le chat.'), ('exemple',): ('la première mission de la régie fait', 'https://yannishaismann.com/youtube-ingenieur?utm_source=pack_gratuit&utm_medium=commande&utm_campaign=equipe_agents&utm_content=regie', ' Dans cette édition, chaque décision se pose et se répond dans le chat.'), ('monter', 'intro'): ("l'intro de podcast fait", 'https://yannishaismann.com/youtube-ingenieur?utm_source=pack_gratuit&utm_medium=commande&utm_campaign=equipe_agents&utm_content=podcast', ''), ('monter', 'intro-moments'): ("l'intro de podcast fait", 'https://yannishaismann.com/youtube-ingenieur?utm_source=pack_gratuit&utm_medium=commande&utm_campaign=equipe_agents&utm_content=podcast', ''), ('monter', 'intro-ecarts'): ("l'intro de podcast fait", 'https://yannishaismann.com/youtube-ingenieur?utm_source=pack_gratuit&utm_medium=commande&utm_campaign=equipe_agents&utm_content=podcast', ''), ('diffuser', 'comptes'): ('la publication automatique fait', 'https://yannishaismann.com/youtube-ingenieur?utm_source=pack_gratuit&utm_medium=commande&utm_campaign=equipe_agents&utm_content=publication', ' Dans cette édition, /yi:diffuser publie depuis ton navigateur ou par Postiz.'), ('diffuser', 'publier'): ('la publication automatique fait', 'https://yannishaismann.com/youtube-ingenieur?utm_source=pack_gratuit&utm_medium=commande&utm_campaign=equipe_agents&utm_content=publication', ' Dans cette édition, /yi:diffuser publie depuis ton navigateur ou par Postiz.')}
+# Commandes non implémentées dans cette édition : `yi` répond « à construire » avec la feuille de route.
+# Clé : tuple(argv) -> (sujet, message_feuille_de_route)
+_KIT_COMPLET = {
+    ('shorts',): ('les Shorts', 'à construire — mission 1 (étudier kit-short-viral) → mission 2 (moteur Windows) → mission 3 (pont orchestrateur)'),
+    ('pub',): ('la pub sponsor', 'à construire — après vidéo longue'),
+    ('dessins',): ('les dessins animés', 'à construire — après vidéo longue'),
+    ('veille',): ('le repérage des vidéos qui ont déjà percé', 'à construire — mission 6 (adaptateurs veille)'),
+    ('regie',): ('la régie', 'à construire — mission 4 (écran de revue) ; dans cette édition, chaque décision se pose et se répond dans le chat.'),
+    ('lien',): ('la régie', 'à construire — mission 4 (écran de revue) ; dans cette édition, chaque décision se pose et se répond dans le chat.'),
+    ('exemple',): ('la première mission de la régie', 'à construire — mission 4 (écran de revue)'),
+    ('monter', 'intro'): ("l'intro de podcast", 'à construire — après vidéo longue'),
+    ('monter', 'intro-moments'): ("l'intro de podcast (moments)", 'à construire — après vidéo longue'),
+    ('monter', 'intro-ecarts'): ("l'intro de podcast (écarts)", 'à construire — après vidéo longue'),
+    ('diffuser', 'comptes'): ('la publication automatique (comptes)', 'à construire — mission 6 (publication) ; dans cette édition, yi diffuser publie depuis ton navigateur.'),
+    ('diffuser', 'publier'): ('la publication automatique', 'à construire — mission 6 (publication) ; dans cette édition, yi diffuser publie depuis ton navigateur.'),
+}
 _TYPES_DU_KIT = {'shorts': ('shorts',), 'pub': ('pub',)}
 
 
 def _au_dela(argv):
-    """Le renvoi vers le kit complet quand la commande demandée en fait partie, sinon None."""
+    """Renvoie un message « à construire » pour les commandes non implémentées, sinon None."""
     cle = None
     if argv[:1] == ["creer"]:
         for i, mot in enumerate(argv):
@@ -593,12 +605,12 @@ def _au_dela(argv):
             cle = tuple(argv[:n])
     if cle is None:
         return None
-    sujet, adresse, ici = _KIT_COMPLET[cle]
-    return f"yi : {sujet} partie de YouTube Ingénieur, le kit complet.{ici}\n{adresse}"
+    sujet, message = _KIT_COMPLET[cle]
+    return f"yi : {sujet} — {message}"
 
 
 def analyseur():
-    p = argparse.ArgumentParser(prog="yi", description="Outils de YouTube Ingénieur v1.")
+    p = argparse.ArgumentParser(prog="yi", description="YI Studio — outils de montage vidéo v1.")
     p.add_argument("--version", action="version", version=f"yi {VERSION}")
     sous = p.add_subparsers(dest="commande", required=True)
 
@@ -856,14 +868,18 @@ def analyseur():
 
 
 def main(argv=None):
-    from .media import ErreurMedia
-    from .transcription import CleManquante, ErreurTranscription
-    from .visage import VisageIndisponible
     renvoi = _au_dela(sys.argv[1:] if argv is None else list(argv))
     if renvoi:
         print(renvoi, file=sys.stderr)
         return 2
     args = analyseur().parse_args(argv)
+    # Imports retardés : `yi --help` et les commandes légères ne doivent pas charger urllib,
+    # la transcription, la diffusion et les modèles de visage.
+    from .media import ErreurMedia
+    from .transcription import CleManquante, ErreurTranscription
+    from .visage import VisageIndisponible
+    from .diffusion import EnvoiImpossible
+    from .generation import GenerateurIndisponible
     try:
         args.action(args)
     except TimeoutError as erreur:
