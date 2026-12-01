@@ -81,7 +81,7 @@ fichiers à la demande, cache des sondes ffprobe et de la disponibilité Chromiu
 
 ### Premier essai sur une vraie prise (30/11/2026)
 - `cycle_reel/rushes/prise.mp4` : 121,94 s, 360×640, 30 i/s, copie locale d'une prise fournie par le créateur ; média et journaux
-  non commités.
+  commités avec le projet (seul `.env` reste hors dépôt, `.env.example` sert de modèle).
 - `yi derush analyser` a été interrompu après 120 s puis après 30 min : extraction FLAC réussie, mais aucun `r0.mots.json` complet.
 - Sur un extrait de 5 s, `whisper-cli.exe` a fini par écrire un JSON avec « l'IA c'est vraiment une révolution mais surtout pour les
   experts », après plusieurs minutes. Le problème à traiter est la lenteur/terminaison de whisper sur cette machine, pas le chemin du rush.

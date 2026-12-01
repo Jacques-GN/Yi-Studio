@@ -1,0 +1,17 @@
+{
+ "duration_seconds": 5.001,
+ "language_code": "fr",
+ "text": "...",
+ "service": "whisper",
+ "words": [
+  {
+   "text": "...",
+   "start": 0.0,
+   "end": 4.99,
+   "type": "word",
+   "speaker_id": null
+  }
+ ],
+ "empreinte": "3a6a19ba59a387bf785f5ac957161527f2793f1e2666afe3c2c107d2d5f44e28",
+ "duree_appel_s": 458.9
+}

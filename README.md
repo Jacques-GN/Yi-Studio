@@ -96,7 +96,8 @@ Une vraie prise de 2 min 02 a été copiée dans `cycle_reel/` pour le premier e
 transcription whisper du rush complet a dépassé 30 minutes sans produire le fichier attendu. Un essai isolé de 5 secondes a
 finalement produit un JSON et une phrase, après plusieurs minutes : le problème actuel est donc la **performance et la
 terminaison de whisper sur cette machine**, pas la lecture de la vidéo. Le cycle dérush → montage → revue n'est pas encore
-validé. Les médias et journaux de cet essai restent locaux et ne sont pas poussés sur GitHub.
+validé. La prise, les extraits d'essai et les journaux sont versionnés dans `cycle_reel/` pour pouvoir rejouer le cycle ; seul
+`.env` reste hors du dépôt.
 
 ## Structure du dépôt
 
@@ -112,7 +113,7 @@ Yi-studio/
 ├─ skills/ et agents/          skills et agents du pack
 ├─ tests/                      tests unitaires et fabriques de médias
 ├─ references/                 références locales, ignorées par git
-└─ cycle_reel/                 essai local de la vraie prise, non publié
+└─ cycle_reel/                 essai de la vraie prise (vidéo, journaux, transcript)
 ```
 
 ## Prochaine étape
@@ -126,6 +127,7 @@ Yi-studio/
 - Aucune publication sans validation explicite du créateur.
 - Chaque information publiée doit avoir une source.
 - Pas de visage réel généré ou modifié par IA ; une voix n'est clonée qu'avec autorisation écrite consignée.
-- Les clés restent dans `.env`, ignoré par git. Les vidéos et autres médias personnels ne sont pas commités.
+- Les clés restent dans `.env`, ignoré par git ; `.env.example` sert de modèle sans valeur réelle.
+- La prise d'essai de `cycle_reel/` est versionnée avec l'accord du créateur ; les autres médias personnels ne le sont pas.
 
 Voir `THIRD_PARTY.md` pour l'origine des briques tierces.
