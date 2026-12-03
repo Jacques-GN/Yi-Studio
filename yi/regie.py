@@ -150,6 +150,14 @@ def creer_serveur(projet, port=0):
         def log_message(self, format_, *args):   # pas de journal des requêtes : la CLI parle, pas le serveur
             pass
 
+        def handle_one_request(self):
+            """Un navigateur qui ferme un onglet coupe parfois une connexion avant la réponse : ce n'est pas une
+            erreur de la régie, et cela ne doit pas remplir le terminal de tracebacks."""
+            try:
+                super().handle_one_request()
+            except ConnectionError:
+                self.close_connection = True
+
         def _autorise(self):
             """Host de boucle locale avec le bon port, et Origin de même origine s'il est là. Sinon 403."""
             hote = self.headers.get("Host", "")
