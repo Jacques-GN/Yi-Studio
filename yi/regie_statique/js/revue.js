@@ -4,11 +4,11 @@
 
 import { chargerRevue } from "./api.js";
 import { etat, restaurerBrouillon, sur } from "./etat.js";
-import { afficher as afficherBarreLaterale, basculerBarreLaterale, chercher, choisirVersion, allerAuPlan } from "./sidebar.js";
+import { afficher as afficherBarreLaterale, basculerBarreLaterale, chercher, choisirVersion } from "./sidebar.js";
 import { afficherTemps, basculerLecture, basculerMuet, brancher as brancherLecteur, sauter, vitesseSuivante, video } from "./lecteur.js";
-import { afficherPistes, basculerPistes, brancher as brancherTimeline, gratter, reglerZoom } from "./timeline.js";
+import { afficherPistes, basculerPistes, brancher as brancherTimeline, choisirSousTitre, gratter, reglerZoom } from "./timeline.js";
 import { afficher as afficherTranscript, brancher as brancherTranscript, couperSelection, viderSelection } from "./transcript.js";
-import { afficher as afficherRetours, brancher as brancherRetours, chercherTemps, changerPortee, copier, decider, filtrer, mode, reprendreReponse, resoudreRetour, supprimerRetour, soumettre } from "./feedback.js";
+import { afficher as afficherRetours, brancher as brancherRetours, chercherTemps, changerPortee, clearSousTitre, copier, decider, filtrer, mode, reprendreReponse, resoudreRetour, supprimerRetour, soumettre } from "./feedback.js";
 import { showToast } from "./toast.js";
 
 const $ = (id) => document.getElementById(id);
@@ -30,7 +30,7 @@ async function charger() {
   $("transcriptContainer").textContent = "Chargement de la revue…";
   $("timelineMetaText").textContent = "Chargement…";
   statut("Chargement", false);
-  ["validateBtn", "reviseBtn", "feedbackInput", "feedbackSubmitBtn", "modeCommentBtn", "modeCutBtn"]
+  ["validateBtn", "reviseBtn", "feedbackInput", "feedbackSubmitBtn", "modeCommentBtn", "modeCutBtn", "modeSubtitleBtn"]
     .map($).filter(Boolean).forEach(bouton => { bouton.disabled = true; });
   try {
     donnees = await chargerRevue(new URLSearchParams(location.search).get("version"));
@@ -41,7 +41,7 @@ async function charger() {
     return;
   }
 
-  ["validateBtn", "reviseBtn", "feedbackInput", "feedbackSubmitBtn", "modeCommentBtn", "modeCutBtn"]
+  ["validateBtn", "reviseBtn", "feedbackInput", "feedbackSubmitBtn", "modeCommentBtn", "modeCutBtn", "modeSubtitleBtn"]
     .map($).filter(Boolean).forEach(bouton => { bouton.disabled = false; });
   etat.carte = donnees.carte;
   etat.revue = donnees.carte.revue;
@@ -57,7 +57,7 @@ async function charger() {
   $("projectTitle").textContent = etat.projetTitre || "Projet";
   $("projectTitle").onclick = () => showToast(`Projet : ${etat.projetTitre}`);
   $("headerActiveTitle").textContent = `${etat.version} - Montage Final`;
-  $("timelineMetaText").textContent = `${etat.scenes.length} clips · wheel zooms`;
+  $("timelineMetaText").textContent = `${etat.scenes.length} plans · wheel zooms`;
   const titreVide = document.querySelector("#emptyFeedbackState h3");
   if (titreVide) titreVide.textContent = `No feedback on this version (${etat.version})`;
 
@@ -122,6 +122,10 @@ function surTouche(evenement) {
     evenement.preventDefault();
     mode("comment");
     $("feedbackInput").focus();
+  } else if (evenement.key.toLowerCase() === "s") {
+    evenement.preventDefault();
+    mode("sous_titre");
+    $("feedbackInput").focus();
   } else if (evenement.key.toLowerCase() === "p") {
     outil("draw");
   } else if (evenement.key.toLowerCase() === "v") {
@@ -173,7 +177,8 @@ Object.assign(window, {
   toggleSidebar: basculerBarreLaterale,
   filterSidebarItems: chercher,
   choisirVersion,
-  allerAuPlan,
+  choisirSousTitre,
+  clearSousTitre,
   togglePlay: basculerLecture,
   skipTime: sauter,
   cycleSpeed: vitesseSuivante,

@@ -57,14 +57,24 @@ def contexte(projet, doc, dossier):
         contexte["cadre"] = {"largeur": doc["largeur"], "hauteur": doc["hauteur"]}
     if doc.get("format"):
         contexte["nom_format"] = doc["format"]
-    # Les pistes de la timeline : ce que le wireframe montre en dur (Overlay, Split, Pop, code-noir) vient d'ici.
-    elements = []
+    # Les pistes de la timeline : MOTION pour le motion design et les images, SOUS-TITRE pour les textes de scène.
+    scenes_par_id = {s["id"]: s for s in doc["scenes"]}
+    elements, motion, sous_titres = [], [], []
     for e in doc.get("elements") or []:
         bornes = _bornes(e)
-        if bornes:
-            elements.append({"id": e["id"], "type": e["type"], "debut": bornes[0], "fin": bornes[1],
-                             "scene": e.get("scene")})
+        if not bornes:
+            continue
+        element = {"id": e["id"], "type": e["type"], "debut": bornes[0], "fin": bornes[1],
+                   "scene": e.get("scene")}
+        elements.append(element)
+        if e["type"] == "texte" and e.get("sous_titre"):
+            scene = scenes_par_id.get(e.get("scene"), {})
+            sous_titres.append({**element, "texte": scene.get("texte", "")})
+        else:
+            motion.append(element)
     contexte["elements"] = elements
+    contexte["motion"] = motion
+    contexte["sous_titres"] = sous_titres
     contexte["son"] = [{"id": s["id"], "type": s["type"], "debut": bornes[0], "fin": bornes[1]}
                        for s in (doc.get("son") or []) for bornes in [_bornes(s)] if bornes]
     rapport = dossier / "rapport.json"

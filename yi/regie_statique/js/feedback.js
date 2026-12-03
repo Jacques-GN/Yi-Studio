@@ -7,6 +7,7 @@ import { envoyerReponse } from "./api.js";
 import { escapeHTML, formatTimecode, libelleType } from "./format.js";
 import { allerA, horlogeVoix } from "./lecteur.js";
 import { afficher as afficherTranscript, couperSelection } from "./transcript.js";
+import { afficherPistes } from "./timeline.js";
 import { showToast } from "./toast.js";
 
 const $ = (id) => document.getElementById(id);
@@ -35,10 +36,12 @@ function carteRetour(item) {
   const carte = document.createElement("div");
   carte.className = `p-3 rounded-xl bg-bgSecondary border ${item.resolved ? "border-borderSubtle/50 opacity-60" : "border-borderSubtle"} flex flex-col gap-2 transition-all`;
 
-  const couleur = item.type === "coupe"
-    ? "bg-rose-500/15 text-rose-400 border-rose-500/30"
-    : "bg-blue-500/15 text-blue-400 border-blue-500/30";
-  const timecode = item.type === "coupe" && item.fin_s != null
+  const couleurs = {
+    coupe: "bg-rose-500/15 text-rose-400 border-rose-500/30",
+    sous_titre: "bg-violet-500/15 text-violet-300 border-violet-500/30",
+  };
+  const couleur = couleurs[item.type] || "bg-blue-500/15 text-blue-400 border-blue-500/30";
+  const timecode = (item.type === "coupe" || item.type === "sous_titre") && item.fin_s != null
     ? `${formatTimecode(item.t_s)} → ${formatTimecode(item.fin_s)}`
     : formatTimecode(item.t_s);
 
@@ -71,7 +74,8 @@ function carteRetour(item) {
         </div>
         ${outils}
       </div>
-      <p class="text-xs text-zinc-200 leading-relaxed ${item.resolved ? "line-through text-zinc-500" : ""}">${escapeHTML(item.note || (item.type === "dessin" ? "Dessin sur l'image" : ""))}</p>`;
+      ${item.type === "sous_titre" && item.citation ? `<p class="text-[11px] text-zinc-500 leading-relaxed line-through break-words">${escapeHTML(item.citation)}</p>` : ""}
+      <p class="text-xs text-zinc-200 leading-relaxed break-words ${item.resolved ? "line-through text-zinc-500" : ""}">${escapeHTML(item.note || (item.type === "dessin" ? "Dessin sur l'image" : ""))}</p>`;
   return carte;
 }
 
@@ -107,20 +111,54 @@ export function afficher() {
 
 /* ---------- saisie ---------- */
 
+const INACTIF = "flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium text-zinc-400 hover:text-zinc-200 hover:bg-bgSecondary border border-transparent transition-colors";
+const MODES = {
+  comment: {
+    bouton: "modeCommentBtn",
+    actif: "flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium bg-blue-500/15 text-blue-400 border border-blue-500/30 transition-colors",
+    placeholder: "Describe what you want to change...",
+  },
+  cut: {
+    bouton: "modeCutBtn",
+    actif: "flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium bg-rose-500/15 text-rose-400 border border-rose-500/30 transition-colors",
+    placeholder: "Specify what segment to cut...",
+  },
+  sous_titre: {
+    bouton: "modeSubtitleBtn",
+    actif: "flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium bg-violet-500/15 text-violet-300 border border-violet-500/30 transition-colors",
+    placeholder: "Corrige le sous-titre choisi dans la piste SUBS…",
+  },
+};
+
+function majSousTitre() {
+  const ligne = $("subtitleSelectionRow");
+  if (!ligne) return;
+  const visible = etat.modeSaisie === "sous_titre" && Boolean(etat.sousTitre);
+  ligne.classList.toggle("hidden", !visible);
+  ligne.classList.toggle("flex", visible);
+  if (visible) {
+    $("subtitleSelectionText").textContent =
+      `${formatTimecode(etat.sousTitre.debut)} → ${formatTimecode(etat.sousTitre.fin)}`;
+  }
+}
+
+export function clearSousTitre() {
+  etat.sousTitre = null;
+  majSousTitre();
+  afficherPistes();
+}
+
 export function mode(modeVoulu) {
-  if (etat.reponse) return;
+  if (etat.reponse || !MODES[modeVoulu]) return;
   etat.modeSaisie = modeVoulu;
-  const commentaire = $("modeCommentBtn");
-  const coupe = $("modeCutBtn");
-  const zone = $("feedbackInput");
-  if (modeVoulu === "comment") {
-    commentaire.className = "flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium bg-blue-500/15 text-blue-400 border border-blue-500/30 transition-colors";
-    coupe.className = "flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium text-zinc-400 hover:text-zinc-200 hover:bg-bgSecondary border border-transparent transition-colors";
-    zone.placeholder = "Describe what you want to change...";
-  } else {
-    coupe.className = "flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium bg-rose-500/15 text-rose-400 border border-rose-500/30 transition-colors";
-    commentaire.className = "flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium text-zinc-400 hover:text-zinc-200 hover:bg-bgSecondary border border-transparent transition-colors";
-    zone.placeholder = "Specify what segment to cut...";
+  Object.entries(MODES).forEach(([cle, config]) => {
+    const bouton = $(config.bouton);
+    if (bouton) bouton.className = cle === modeVoulu ? config.actif : INACTIF;
+  });
+  $("feedbackInput").placeholder = MODES[modeVoulu].placeholder;
+  majSousTitre();
+  if (modeVoulu === "sous_titre" && !etat.sousTitre) {
+    showToast("Clique un sous-titre dans la piste SUBS, puis corrige son texte ici");
   }
 }
 
@@ -154,6 +192,30 @@ export function soumettre() {
     }
     couperSelection();
     zone.value = "";
+    return;
+  }
+  if (etat.modeSaisie === "sous_titre") {
+    const cible = etat.sousTitre;
+    if (!cible) {
+      showToast("Clique d'abord un sous-titre dans la piste SUBS");
+      return;
+    }
+    if (!texte) { zone.focus(); return; }
+    // Une seule correction par sous-titre dans le brouillon : la nouvelle remplace l'ancienne.
+    const existante = etat.retours.find(r => r.type === "sous_titre" && r.t_s === cible.debut && r.fin_s === cible.fin);
+    if (existante) {
+      existante.note = texte;
+      existante.citation = cible.texte || "";
+      existante.resolved = false;
+      filtrer(etat.filtre);
+      sauverBrouillon();
+    } else {
+      ajouterRetour({ type: "sous_titre", t_s: cible.debut, fin_s: cible.fin, note: texte,
+                      citation: cible.texte || "" });
+    }
+    zone.value = "";
+    clearSousTitre();
+    showToast("Correction de sous-titre ajoutée aux retours");
     return;
   }
   if (!texte) { zone.focus(); return; }
@@ -199,10 +261,11 @@ export async function copier() {
   const ouverts = etat.retours.filter(r => !r.resolved);
   if (!ouverts.length) { showToast("Aucun retour ouvert à copier"); return; }
   const texte = ouverts.map(r => {
-    const timecode = r.type === "coupe" && r.fin_s != null
+    const timecode = (r.type === "coupe" || r.type === "sous_titre") && r.fin_s != null
       ? `${formatTimecode(r.t_s)} → ${formatTimecode(r.fin_s)}`
       : formatTimecode(r.t_s);
-    return `[${timecode}] (${libelleType(r.type)}) ${r.note || ""}`;
+    const avant = r.type === "sous_titre" && r.citation ? ` (avant : ${r.citation})` : "";
+    return `[${timecode}] (${libelleType(r.type)}) ${r.note || ""}${avant}`;
   }).join("\n");
   try {
     await navigator.clipboard.writeText(texte);
@@ -223,6 +286,7 @@ function retoursPourLeContrat() {
   return etat.retours.map(r => {
     const retour = { id: r.id, type: r.type, t_s: r.t_s, note: r.note, portee: r.portee };
     if (r.fin_s != null) retour.fin_s = r.fin_s;
+    if (r.citation) retour.citation = r.citation;
     if (r.type === "dessin" && r.traits) retour.traits = r.traits;
     if (r.zone) retour.zone = r.zone;
     return retour;
@@ -230,7 +294,7 @@ function retoursPourLeContrat() {
 }
 
 function boutons() {
-  return ["validateBtn", "reviseBtn", "feedbackInput", "feedbackSubmitBtn", "modeCommentBtn", "modeCutBtn"]
+  return ["validateBtn", "reviseBtn", "feedbackInput", "feedbackSubmitBtn", "modeCommentBtn", "modeCutBtn", "modeSubtitleBtn"]
     .map($).filter(Boolean);
 }
 
@@ -251,10 +315,10 @@ export async function decider(role) {
     $("feedbackInput").focus();
     return;
   }
-  const vides = etat.retours.filter(r => r.type === "commentaire" && !String(r.note || "").trim());
+  const vides = etat.retours.filter(r => ["commentaire", "sous_titre"].includes(r.type) && !String(r.note || "").trim());
   if (vides.length) {
     filtrer("all");
-    showToast(`${vides.length} commentaire(s) sans texte : écris-les ou supprime-les avant d'envoyer.`);
+    showToast(`${vides.length} retour(s) sans texte : écris-les ou supprime-les avant d'envoyer.`);
     return;
   }
   const verbe = valeur === valider ? "Valider ce montage" : "Envoyer ces retours pour retoucher le montage";
@@ -295,6 +359,14 @@ export function reprendreReponse(reponse) {
 
 export function brancher() {
   sur("coupe", payload => { ajouterRetour(payload); });
+  sur("sousTitre", st => {
+    if (etat.reponse) { showToast("Cette revue a déjà une réponse : lecture seule."); return; }
+    mode("sous_titre");
+    const zone = $("feedbackInput");
+    zone.value = st.texte || "";
+    majSousTitre();
+    zone.focus();
+  });
   const zone = $("feedbackInput");
   if (zone) {
     zone.addEventListener("keydown", (evenement) => {

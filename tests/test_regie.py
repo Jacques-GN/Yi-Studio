@@ -38,7 +38,12 @@ class RegieTest(unittest.TestCase):
         self.passage = self.racine / relatif
         doc = scenes_json_minimal(12.0, derush="etapes/derush/v1", sortie=self.passage / "scenes.json")
         doc["largeur"], doc["hauteur"] = 1080, 1920
-        doc["elements"] = [{"id": "e1", "type": "texte", "scene": "s01", "debut": 0.5, "fin": 4.0, "mots": "exacts"}]
+        doc["scenes"][0]["texte"] = "Bonjour à tous"
+        doc["elements"] = [
+            {"id": "e1", "type": "texte", "scene": "s01", "debut": 0.5, "fin": 4.0, "mots": "exacts",
+             "sous_titre": True},
+            {"id": "e2", "type": "motion", "scene": "s01", "debut": 5.0, "fin": 6.5, "module": "test"},
+        ]
         doc["son"] = [{"id": "b1", "type": "bruitage", "fichier": "etapes/monter/v1/apercu.mp4",
                        "debut": 2.0, "fin": 2.5}]
         (self.passage / "scenes.json").write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
@@ -80,7 +85,16 @@ class RegieTest(unittest.TestCase):
         self.assertEqual({p["cle"] for p in revue["portees"]}, {"video", "style"})
         self.assertEqual(revue["cadre"], {"largeur": 1080, "hauteur": 1920})
         self.assertEqual(revue["nom_format"], "face-camera-demos")
-        self.assertEqual(revue["elements"], [{"id": "e1", "type": "texte", "debut": 0.5, "fin": 4.0, "scene": "s01"}])
+        self.assertEqual(revue["elements"], [
+            {"id": "e1", "type": "texte", "debut": 0.5, "fin": 4.0, "scene": "s01"},
+            {"id": "e2", "type": "motion", "debut": 5.0, "fin": 6.5, "scene": "s01"},
+        ])
+        self.assertEqual(revue["sous_titres"], [
+            {"id": "e1", "type": "texte", "debut": 0.5, "fin": 4.0, "scene": "s01", "texte": "Bonjour à tous"},
+        ])
+        self.assertEqual(revue["motion"], [
+            {"id": "e2", "type": "motion", "debut": 5.0, "fin": 6.5, "scene": "s01"},
+        ])
         self.assertEqual(revue["son"], [{"id": "b1", "type": "bruitage", "debut": 2.0, "fin": 2.5}])
 
     def test_api_revue_mots_et_medias(self):
@@ -156,9 +170,23 @@ class RegieTest(unittest.TestCase):
         code, _ = self.post({"carte": "monter-v1-revue", "valeur": "valider", "retours": []})
         self.assertEqual(code, 409)                                    # jamais deux réponses à la même carte
 
+    def test_retour_sous_titre_accepte(self):
+        retours = [{"id": "st1", "t_s": 1.0, "fin_s": 2.5, "type": "sous_titre",
+                    "note": "Nouveau sous-titre", "citation": "Ancien", "portee": "video"}]
+        code, corps = self.post({"carte": "monter-v1-revue", "valeur": "retoucher", "texte": "", "retours": retours})
+        self.assertEqual(code, 200, corps)
+        reponse = json.loads((self.racine / "reponses" / "monter-v1-revue.json").read_text(encoding="utf-8"))
+        self.assertEqual(reponse["retours"][0]["type"], "sous_titre")
+        self.assertEqual(reponse["retours"][0]["note"], "Nouveau sous-titre")
+        self.assertEqual(reponse["retours"][0]["citation"], "Ancien")
+
     def test_reponses_invalides_refusees(self):
         sans_note = [{"id": "r1", "t_s": 1.0, "type": "commentaire", "note": "", "portee": "video"}]
         code, _ = self.post({"carte": "monter-v1-revue", "valeur": "valider", "retours": sans_note})
+        self.assertEqual(code, 400)
+        sous_titre_vide = [{"id": "st1", "t_s": 1.0, "fin_s": 2.0, "type": "sous_titre", "note": "",
+                            "portee": "video"}]
+        code, _ = self.post({"carte": "monter-v1-revue", "valeur": "valider", "retours": sous_titre_vide})
         self.assertEqual(code, 400)
         code, _ = self.post({"carte": "monter-v1-revue", "valeur": "n-importe-quoi", "retours": []})
         self.assertEqual(code, 400)

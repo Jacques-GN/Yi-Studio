@@ -26,7 +26,7 @@ COULEUR = re.compile(r"^#[0-9A-Fa-f]{6}$")
 STATUTS_TRI = {"garder", "retirer"}
 ID_ELEMENT = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,79}$")
 MAX_ELEMENTS_TRI = 300
-TYPES_RETOUR = {"commentaire", "coupe", "dessin"}
+TYPES_RETOUR = {"commentaire", "coupe", "dessin", "sous_titre"}
 STATUTS_RETOUR_CONNU = {"ouvert", "corrige"}
 FORMATS_REVUE = {"16:9", "9:16", "1:1", "4:5"}
 LETTRE = re.compile(r"^[A-Z]$")
@@ -456,8 +456,8 @@ def valider_retour(retour, portees=()):
             _exiger(isinstance(zone, dict) and set(zone) == {"x0", "x1", "y0", "y1"}
                     and all(isinstance(v, (int, float)) and 0 <= v <= 100 for v in zone.values()),
                     "dessin : zone {x0, x1, y0, y1} en pourcentages")
-    elif not retour.get("note", "").strip() and type_ == "commentaire":
-        raise ContratInvalide("retour : un commentaire a besoin d'une note")
+    elif not retour.get("note", "").strip() and type_ in {"commentaire", "sous_titre"}:
+        raise ContratInvalide("retour : un commentaire ou un sous-titre corrigé a besoin d'un texte")
     return retour
 
 

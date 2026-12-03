@@ -87,7 +87,7 @@
     </style>
 </head>
 
-<body class="bg-bgMain text-zinc-200 font-sans antialiased h-screen w-screen overflow-hidden flex flex-col select-none">
+<body class="bg-bgMain text-zinc-200 font-sans antialiased min-h-screen w-full overflow-x-hidden lg:h-screen lg:overflow-hidden flex flex-col select-none">
 
     <!-- Toast Notification Container (Replaces alert()) -->
     <div id="toastContainer" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none flex flex-col gap-2"></div>
@@ -118,7 +118,7 @@
                 <span class="hidden sm:inline text-zinc-600">/</span>
 
                 <!-- Active Clip/Version Dropdown Trigger -->
-                <div class="flex items-center gap-1.5 px-2 py-1 rounded-lg bg-bgSecondary/80 border border-borderSubtle/80 text-zinc-100 font-semibold truncate">
+                <div class="flex items-center gap-1.5 px-2 py-1 rounded-lg bg-bgSecondary/80 border border-borderSubtle/80 text-zinc-100 font-semibold truncate max-w-[132px] sm:max-w-none">
                     <span id="headerActiveTitle" class="truncate">v1 - Montage Final</span>
                     <svg class="w-3.5 h-3.5 text-zinc-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
@@ -135,28 +135,28 @@
         <!-- Right: Toolbar Actions -->
         <div class="flex items-center gap-1.5 sm:gap-2">
             <!-- Folder Icon -->
-            <button onclick="showToast('Explorateur de fichiers du projet')" title="Fichiers du projet" class="p-2 text-zinc-400 hover:text-zinc-100 hover:bg-bgTertiary rounded-lg transition-colors">
+            <button onclick="showToast('Explorateur de fichiers du projet')" title="Fichiers du projet" class="hidden md:flex p-2 text-zinc-400 hover:text-zinc-100 hover:bg-bgTertiary rounded-lg transition-colors">
                 <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z" />
                 </svg>
             </button>
 
             <!-- Sun / Theme Icon -->
-            <button onclick="showToast('Thème sombre actif')" title="Apparence" class="p-2 text-zinc-400 hover:text-zinc-100 hover:bg-bgTertiary rounded-lg transition-colors">
+            <button onclick="showToast('Thème sombre actif')" title="Apparence" class="hidden md:flex p-2 text-zinc-400 hover:text-zinc-100 hover:bg-bgTertiary rounded-lg transition-colors">
                 <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
                 </svg>
             </button>
 
             <!-- More (...) Icon -->
-            <button onclick="showToast('Options supplémentaires')" title="Plus d'options" class="p-2 text-zinc-400 hover:text-zinc-100 hover:bg-bgTertiary rounded-lg transition-colors">
+            <button onclick="showToast('Options supplémentaires')" title="Plus d'options" class="hidden md:flex p-2 text-zinc-400 hover:text-zinc-100 hover:bg-bgTertiary rounded-lg transition-colors">
                 <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h.01M12 12h.01M19 12h.01M6 12a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0z" />
                 </svg>
             </button>
 
             <!-- Copy Feedback Button -->
-            <button id="copyFeedbackBtn" onclick="copyAllFeedback()" class="flex items-center gap-2 px-3 py-1.5 bg-bgSecondary hover:bg-bgTertiary border border-borderSubtle hover:border-borderHover text-zinc-200 text-xs font-medium rounded-lg transition-all active:scale-95 whitespace-nowrap shrink-0">
+            <button id="copyFeedbackBtn" onclick="copyAllFeedback()" class="hidden sm:flex items-center gap-2 px-3 py-1.5 bg-bgSecondary hover:bg-bgTertiary border border-borderSubtle hover:border-borderHover text-zinc-200 text-xs font-medium rounded-lg transition-all active:scale-95 whitespace-nowrap shrink-0">
                 <svg class="w-3.5 h-3.5 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
                 </svg>
@@ -171,23 +171,23 @@
                 <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
                 </svg>
-                <span>Valider</span>
+                <span class="hidden sm:inline">Valider</span>
             </button>
 
             <button id="reviseBtn" onclick="submitDecision('retoucher')" title="Envoyer les retours pour retoucher le montage" class="flex items-center gap-1.5 px-3 py-1.5 bg-blue-500/15 hover:bg-blue-500/25 border border-blue-500/30 text-blue-400 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0">
                 <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
                 </svg>
-                <span>Retoucher</span>
+                <span class="hidden sm:inline">Retoucher</span>
             </button>
         </div>
     </header>
 
     <!-- MAIN WORKSPACE -->
-    <div class="flex-1 flex flex-col lg:flex-row overflow-hidden">
+    <div class="flex-1 flex flex-col lg:flex-row overflow-visible lg:overflow-hidden">
 
-        <!-- LEFT SIDEBAR: VERSIONS & PROJECT CLIPS/MEDIA -->
-        <aside id="leftSidebar" class="w-full lg:w-[265px] xl:w-[285px] bg-bgPanel border-b lg:border-b-0 lg:border-r border-borderSubtle flex flex-col shrink-0 max-h-[34vh] lg:max-h-full transition-all duration-200">
+        <!-- LEFT SIDEBAR: VERSIONS -->
+        <aside id="leftSidebar" class="w-full lg:w-[265px] xl:w-[285px] bg-bgPanel border-b lg:border-b-0 lg:border-r border-borderSubtle flex flex-col shrink-0 max-h-none lg:max-h-full transition-all duration-200">
 
             <!-- Quick Search / Filter Bar -->
             <div class="p-3 border-b border-borderSubtle shrink-0">
@@ -195,14 +195,14 @@
                     <svg class="w-3.5 h-3.5 text-zinc-500 absolute left-2.5 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
                     </svg>
-                    <input id="mediaSearchInput" type="text" oninput="filterSidebarItems(this.value)" placeholder="Rechercher un clip, une version..." class="w-full bg-bgSecondary border border-borderSubtle focus:border-blue-500/50 rounded-lg pl-8 pr-3 py-1.5 text-xs text-zinc-200 placeholder-zinc-500 focus:outline-none transition-colors">
+                    <input id="mediaSearchInput" type="text" oninput="filterSidebarItems(this.value)" placeholder="Rechercher une version..." class="w-full bg-bgSecondary border border-borderSubtle focus:border-blue-500/50 rounded-lg pl-8 pr-3 py-1.5 text-xs text-zinc-200 placeholder-zinc-500 focus:outline-none transition-colors">
                 </div>
             </div>
 
-            <!-- Scrollable Versions & Media List -->
-            <div class="flex-1 overflow-y-auto p-3 flex flex-col gap-4">
+            <!-- Scrollable Versions List -->
+            <div class="flex-none lg:flex-1 overflow-y-auto p-3 flex flex-col gap-4">
 
-                <!-- Section 1: Versions -->
+                <!-- Versions -->
                 <div id="versionsSection" class="flex flex-col gap-1.5">
                     <div class="flex items-center justify-between px-1">
                         <span class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Versions</span>
@@ -214,32 +214,20 @@
                     </div>
                 </div>
 
-                <!-- Section 2: Clips & Médias du projet -->
-                <div id="clipsSection" class="flex flex-col gap-2">
-                    <div class="flex items-center justify-between px-1">
-                        <span class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Clips & Médias du projet</span>
-                        <span id="clipsCountLabel" class="text-[10px] font-mono text-zinc-600">0</span>
-                    </div>
-
-                    <div id="clipsList" class="flex flex-col gap-2">
-                        <!-- Rendered dynamically via JS -->
-                    </div>
-                </div>
-
             </div>
 
-            <!-- Sidebar Bottom Storage / AI Render Info -->
+            <!-- Sidebar Bottom Status / Format Info -->
             <div class="p-3 border-t border-borderSubtle bg-bgMain/40 flex items-center justify-between text-[11px] text-zinc-500 shrink-0">
                 <div class="flex items-center gap-1.5">
                     <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-                    <span>Sync IA active</span>
+                    <span>Projet local</span>
                 </div>
-                <span id="sidebarFormat" class="font-mono text-[10px] text-zinc-400">— clips · 9:16</span>
+                <span id="sidebarFormat" class="font-mono text-[10px] text-zinc-400">9:16</span>
             </div>
         </aside>
 
         <!-- CENTER ZONE: Video Player, Timeline & Transcript -->
-        <main class="flex-1 bg-bgMain flex flex-col overflow-y-auto px-4 sm:px-8 py-4 justify-between gap-4">
+        <main class="flex-1 bg-bgMain flex flex-col overflow-visible lg:overflow-y-auto px-3 sm:px-8 py-4 justify-between gap-4">
 
             <!-- 1. VERTICAL VIDEO PLAYER (9:16) -->
             <div class="flex justify-center items-center shrink-0 pt-1">
@@ -280,7 +268,7 @@
                             </svg>
                             <span>Edit</span>
                         </button>
-                        <span id="timelineMetaText" class="text-zinc-500 text-xs">— clips · wheel zooms</span>
+                        <span id="timelineMetaText" class="text-zinc-500 text-xs">— plans · wheel zooms</span>
                     </div>
 
                     <!-- Right: Zoom Controls & Grid Layout -->
@@ -312,36 +300,19 @@
                         <div class="w-2.5 h-2.5 -ml-[4px] -mt-1 bg-white rounded-full shadow"></div>
                     </div>
 
-                    <!-- Collapsible Multi-Tracks (MOTION, LAYOUT, SFX, MUSIC) -->
+                    <!-- Collapsible tracks: MOTION for motion design and images, SOUS-TITRE for text corrections -->
                     <div id="multiTracksContainer" class="tracks-transition overflow-hidden max-h-[220px] opacity-100 mb-2 flex flex-col gap-1.5">
 
-                        <!-- Track 1: MOTION : les éléments visuels de scenes.json -->
+                        <!-- MOTION : les motion designs et les images ajoutés à la vidéo -->
                         <div class="flex items-center gap-3 h-5">
                             <span class="w-14 text-[10px] font-semibold tracking-wider text-zinc-500 uppercase shrink-0">MOTION</span>
                             <div id="pisteMotion" class="flex-1 h-full flex items-center gap-1 overflow-hidden"></div>
                         </div>
 
-                        <!-- Track 2: LAYOUT : le format du montage, sur toute la durée -->
+                        <!-- SOUS-TITRE : les sous-titres du montage ; un clic ouvre la correction manuelle -->
                         <div class="flex items-center gap-3 h-5">
-                            <span class="w-14 text-[10px] font-semibold tracking-wider text-zinc-500 uppercase shrink-0">LAYOUT</span>
-                            <div id="pisteLayout" class="flex-1 h-full flex items-center"></div>
-                        </div>
-
-                        <!-- Track 3: SFX (two sub-rows like screenshot 2), rempli par revue.son -->
-                        <div class="flex items-start gap-3">
-                            <span class="w-14 text-[10px] font-semibold tracking-wider text-zinc-500 uppercase shrink-0 pt-1">SFX</span>
-                            <div class="flex-1 flex flex-col gap-1">
-                                <!-- SFX Row 1 -->
-                                <div id="pisteSfx1" class="h-4 w-full flex items-center gap-1"></div>
-                                <!-- SFX Row 2 -->
-                                <div id="pisteSfx2" class="h-4 w-full flex items-center"></div>
-                            </div>
-                        </div>
-
-                        <!-- Track 4: MUSIC : les musiques de revue.son -->
-                        <div class="flex items-center gap-3 h-5">
-                            <span class="w-14 text-[10px] font-semibold tracking-wider text-zinc-500 uppercase shrink-0">MUSIC</span>
-                            <div id="pisteMUSIC" class="flex-1 h-full flex items-center"></div>
+                            <span class="w-14 text-[10px] font-semibold tracking-wider text-zinc-500 uppercase shrink-0">SUBS</span>
+                            <div id="pisteSousTitre" class="flex-1 h-full flex items-center overflow-hidden"></div>
                         </div>
 
                     </div>
@@ -453,7 +424,7 @@
         </main>
 
         <!-- RIGHT SIDEBAR: FEEDBACK PANEL (Clean, no webcam overlay) -->
-        <aside class="w-full lg:w-[370px] xl:w-[400px] bg-bgPanel border-t lg:border-t-0 lg:border-l border-borderSubtle flex flex-col shrink-0 h-[45vh] lg:h-full">
+        <aside class="w-full lg:w-[370px] xl:w-[400px] bg-bgPanel border-t lg:border-t-0 lg:border-l border-borderSubtle flex flex-col shrink-0 h-auto lg:h-full">
 
             <!-- Feedback Header & Filter Tabs -->
             <div class="h-12 px-4 border-b border-borderSubtle flex items-center justify-between shrink-0">
@@ -473,7 +444,7 @@
             </div>
 
             <!-- Feedback List / Empty State -->
-            <div id="feedbackListContainer" class="flex-1 overflow-y-auto p-4 flex flex-col">
+            <div id="feedbackListContainer" class="flex-1 overflow-y-auto p-4 flex flex-col max-h-[45vh] lg:max-h-none">
                 <!-- Empty State (Shown when 0 items match filter) -->
                 <div id="emptyFeedbackState" class="my-auto flex flex-col items-center justify-center text-center px-4 py-8">
                     <div class="w-9 h-9 rounded-xl bg-bgSecondary border border-borderSubtle flex items-center justify-center text-zinc-400 mb-3">
@@ -484,7 +455,7 @@
                     <h3 class="text-xs font-semibold text-zinc-200 mb-1.5">No feedback on this version (v1)</h3>
                     <p class="text-xs text-zinc-500 leading-relaxed max-w-[270px]">
                         Play the video, press <kbd class="px-1.5 py-0.5 bg-bgSecondary border border-borderSubtle rounded text-[10px] font-mono text-zinc-300">C</kbd> and write what you want to change. To cut, select words in the transcript (or click
-                        one word) then press <kbd class="px-1.5 py-0.5 bg-bgSecondary border border-borderSubtle rounded text-[10px] font-mono text-zinc-300">Delete</kbd>. Drop an image anywhere to attach it.
+                        one word) then press <kbd class="px-1.5 py-0.5 bg-bgSecondary border border-borderSubtle rounded text-[10px] font-mono text-zinc-300">Delete</kbd>. Click a block in the SUBS track to correct a subtitle manually.
                     </p>
                 </div>
 
@@ -495,8 +466,8 @@
             <!-- Bottom Input Area (Clean & Full Width, no webcam) -->
             <div class="p-3.5 border-t border-borderSubtle bg-bgPanel flex flex-col gap-2.5 shrink-0">
 
-                <!-- Mode Tabs: Comment / Cut -->
-                <div class="flex items-center gap-1.5">
+                <!-- Mode Tabs: Comment / Cut / Sous-titre -->
+                <div class="flex items-center gap-1.5 flex-wrap">
                     <button id="modeCommentBtn" onclick="setInputMode('comment')" class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium bg-blue-500/15 text-blue-400 border border-blue-500/30 transition-colors">
                         <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
@@ -509,6 +480,24 @@
                             <path stroke-linecap="round" stroke-linejoin="round" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121m0 5.758a3 3 0 10-4.243 4.243 3 3 0 004.243-4.243zm0-5.758a3 3 0 10-4.243-4.243 3 3 0 004.243 4.243z" />
                         </svg>
                         <span>Cut</span>
+                    </button>
+
+                    <button id="modeSubtitleBtn" onclick="setInputMode('sous_titre')" class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium text-zinc-400 hover:text-zinc-200 hover:bg-bgSecondary border border-transparent transition-colors">
+                        <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v14H4zM7 13h4m2 0h4M7 16h2m2 0h6" />
+                        </svg>
+                        <span>Sous-titre</span>
+                    </button>
+                </div>
+
+                <!-- Le sous-titre choisi dans la piste SUBS, avant correction -->
+                <div id="subtitleSelectionRow" class="hidden items-center gap-2 text-xs text-zinc-400">
+                    <span class="shrink-0">Sous-titre</span>
+                    <span id="subtitleSelectionText" class="px-2 py-0.5 rounded-md bg-bgSecondary border border-borderSubtle font-mono text-[11px] text-zinc-200 truncate"></span>
+                    <button onclick="clearSousTitre()" title="Choisir un autre sous-titre" class="ml-auto p-1 text-zinc-500 hover:text-zinc-200 rounded transition-colors">
+                        <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
                     </button>
                 </div>
 
@@ -540,6 +529,8 @@
                         <span><kbd class="px-1 py-0.2 bg-bgSecondary border border-borderSubtle rounded font-mono text-[10px] text-zinc-300">C</kbd> write</span>
                         <span>·</span>
                         <span><kbd class="px-1 py-0.2 bg-bgSecondary border border-borderSubtle rounded font-mono text-[10px] text-zinc-300">Enter</kbd> add</span>
+                        <span class="hidden sm:inline">·</span>
+                        <span class="hidden sm:inline"><kbd class="px-1 py-0.2 bg-bgSecondary border border-borderSubtle rounded font-mono text-[10px] text-zinc-300">S</kbd> sous-titre</span>
                     </div>
                     <span class="text-zinc-600 font-mono text-[10px]">v1.0</span>
                 </div>

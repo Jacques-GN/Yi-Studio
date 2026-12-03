@@ -23,7 +23,10 @@ export function escapeHTML(str) {
 }
 
 export function libelleType(type) {
-  return type === "coupe" ? "CUT" : type === "dessin" ? "DRAW" : "COMMENT";
+  if (type === "coupe") return "CUT";
+  if (type === "dessin") return "DRAW";
+  if (type === "sous_titre") return "SUB";
+  return "COMMENT";
 }
 
 /* Les types d'éléments de `scenes.json` (voir yi/montage/scenes.py) et les deux types de son. */

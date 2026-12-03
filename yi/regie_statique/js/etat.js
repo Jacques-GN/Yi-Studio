@@ -38,6 +38,7 @@ export const etat = {
   zoom: 2.8,
   outil: "inspect",
   modeSaisie: "comment",
+  sousTitre: null,       // le bloc de la piste SUBS choisi pour une correction manuelle
   recherche: "",
   barreLaterale: true,
   // interne
