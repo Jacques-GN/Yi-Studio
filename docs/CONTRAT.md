@@ -170,6 +170,19 @@ Obsolète (22/10/2026), conservé pour lecture seulement.
 
 Champs détaillés : voir `yi/contrat.py:valider_revue`.
 
+La revue est servie par **`yi regie <dossier>`** (`yi/regie.py`, page `yi/regie_statique/`), sur `127.0.0.1` seulement :
+contrôle de `Host` (boucle locale + port) et d'`Origin`, aucun en-tête CORS, médias servis par chemin relatif validé
+avec plages HTTP (`Range`), types limités à la vidéo, l'image et le son. `GET /api/revue` donne la carte, les mots du
+transcript (`t`, `fin`, `texte`), `ouverture_s` (décalage aperçu/voix) et la réponse éventuelle ; `POST /api/repondre`
+appelle `cartes.repondre` avec `source: "regie"`, donc une seule réponse possible (409 ensuite). Le brouillon de la
+revue reste dans le navigateur (`localStorage`), il n'écrit rien dans le dossier vidéo.
+
+La page est celle du wireframe du créateur (`wirefram.html`, non suivi par git) ; Tailwind et les polices sont servis
+depuis `yi/regie_statique/tiers/` par `/statique/<chemin>` (borné à ce dossier), donc la revue marche hors ligne.
+`GET /api/revue?version=v1` sert une version déjà revue (lecture seule si elle a une réponse) ; la réponse ne contient
+que des versions ayant un `apercu.mp4` et leur carte `revue`. Le contexte (`transcription`, `scenes`, `format`,
+`duree_s`) est recalculé au chargement (`montage.revue.contexte`), même pour une carte posée avant ces champs.
+
 ### 3.5 Section `tri` (carte de type `tri`)
 
 ```json

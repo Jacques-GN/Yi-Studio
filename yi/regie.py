@@ -1,0 +1,316 @@
+"""La régie locale : la revue d'un montage dans le navigateur, sur 127.0.0.1 seulement.
+
+`yi regie <dossier>` sert la carte de revue du passage courant (la pose si besoin, par `montage.revue.poser`) et ouvre
+la page : lecteur de l'aperçu, transcript qui suit la lecture, retours au timecode avec leur portée (« Cette vidéo » /
+« Le style »), puis « Valider » ou « Retoucher ». La réponse part par `cartes.repondre`, comme une réponse du chat :
+`yi monter suivante` et l'apprentissage du style n'ont rien de particulier à faire. `?version=v1` affiche une autre
+version déjà revue, en lecture seule si elle a une réponse.
+
+Aucun cadriciel, aucune dépendance : `http.server`, une page HTML et un script. Deux garde-fous, parce qu'une page web
+quelconque ne doit pas pouvoir répondre à la place du créateur :
+- `Host` doit nommer la boucle locale avec le bon port (sinon 403) — le DNS rebinding est ainsi refusé ;
+- `Origin`, quand il est présent, doit être cette même origine (sinon 403), et aucun en-tête CORS n'est jamais émis.
+
+Les médias ne sont servis que depuis le dossier vidéo, par chemin relatif validé (`Projet.chemin`), avec les plages HTTP
+qu'exige la lecture vidéo. Une carte n'a qu'une réponse : la seconde tentative reçoit 409, rien n'est réécrit.
+"""
+import json
+import webbrowser
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import parse_qs, unquote, urlparse
+
+from . import cartes
+from .contrat import ContratInvalide
+from .controles import dossier_passage
+from .montage import revue as R
+from .montage import scenes as S
+from .projet import lire_texte
+from .transcription import mots as mots_prononces
+
+STATIQUE = Path(__file__).resolve().parent / "regie_statique"
+TYPES_MIME = {".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8",
+              ".js": "text/javascript; charset=utf-8", ".woff2": "font/woff2", ".woff": "font/woff"}
+MEDIAS = {".mp4": "video/mp4", ".mov": "video/quicktime", ".webm": "video/webm", ".m4v": "video/mp4",
+          ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".wav": "audio/wav", ".mp3": "audio/mpeg"}
+HOTES_LOCAUX = {"127.0.0.1", "localhost", "::1", "[::1]"}
+MAX_POST_OCTETS = 1_000_000
+
+
+class RevueIntrouvable(ContratInvalide):
+    pass
+
+
+def carte_revue(projet, version=None, poser_si_absente=True):
+    """La carte de revue d'une version de `monter` (la courante par défaut), posée si elle n'existe pas encore.
+    Rend (carte, passage). Une version passée en paramètre doit déjà avoir sa carte : on ne pose pas de revue sur
+    une vieille version."""
+    if version is not None:
+        if not (version.startswith("v") and version[1:].isdigit()):
+            raise RevueIntrouvable(f"version inconnue : {version}")
+        relatif = f"etapes/monter/{version}"
+        identifiant = f"monter-{version}-revue"
+    else:
+        relatif = dossier_passage(projet, "monter")
+        n = relatif.rsplit("/v", 1)[1]
+        identifiant = f"monter-v{n}-revue"
+    etat = projet.etat()
+    carte = next((c for c in etat["cartes"] if c["id"] == identifiant), None)
+    if carte is None and poser_si_absente and version is None:
+        R.poser(projet)
+        carte = next(c for c in projet.etat()["cartes"] if c["id"] == identifiant)
+    if carte is None:
+        raise RevueIntrouvable(f"aucune carte de revue pour {relatif}")
+    if carte.get("type") != "revue":
+        raise RevueIntrouvable(f"{identifiant} n'est pas une revue avec vidéo : rends l'aperçu (`yi monter assembler`)")
+    return carte, relatif
+
+
+def _versions(projet):
+    """Les versions du montage qui ont un aperçu et une carte de revue, de la plus récente à la plus ancienne."""
+    cartes_connues = {c["id"]: c for c in projet.etat()["cartes"]}
+    base = projet.chemin("etapes/monter")
+    sorties = []
+    for dossier in base.glob("v*"):
+        nom = dossier.name
+        if not dossier.is_dir() or not nom[1:].isdigit() or not (dossier / "apercu.mp4").is_file():
+            continue
+        carte = cartes_connues.get(f"monter-{nom}-revue")
+        if carte is None:
+            continue
+        duree = None
+        rapport = dossier / "rapport.json"
+        if rapport.is_file():
+            duree = json.loads(lire_texte(rapport)).get("duree_voix_s")
+        clips = 0
+        scenes = dossier / "scenes.json"
+        if scenes.is_file():
+            clips = len(json.loads(lire_texte(scenes)).get("scenes") or [])
+        sorties.append({"id": nom, "duree_s": duree, "clips": clips, "statut": carte["statut"]})
+    sorties.sort(key=lambda v: int(v["id"][1:]), reverse=True)
+    return sorties
+
+
+def etat_revue(projet, version=None):
+    """Tout ce que la page affiche, en un seul document : la carte, sa réponse éventuelle, les mots à suivre, les
+    versions du montage. Le contexte (transcript, scènes, format) est recalculé pour la version demandée, même si sa
+    carte a été posée avant que ces champs n'existent."""
+    carte, relatif = carte_revue(projet, version)
+    revue = dict(carte["revue"])
+    dossier = projet.chemin(relatif)
+    if (dossier / "scenes.json").is_file():
+        revue.update(R.contexte(projet, S.lire(dossier / "scenes.json"), dossier))
+    if not revue.get("video") and (dossier / "apercu.mp4").is_file():
+        revue["video"] = f"{relatif}/apercu.mp4"
+    carte = {**carte, "revue": revue}
+    mots = []
+    if revue.get("transcription"):
+        canonique = json.loads(lire_texte(projet.chemin(revue["transcription"])))
+        mots = [{"t": m["start"], "fin": m.get("end") or m["start"], "texte": str(m["text"])}
+                for m in mots_prononces(canonique)]
+    ouverture_s = 0.0
+    rapport = dossier / "rapport.json"
+    if rapport.is_file():   # une ouverture décale les timecodes de l'aperçu par rapport à l'horloge de la voix
+        ouverture_s = float(json.loads(lire_texte(rapport)).get("ouverture_s") or 0.0)
+    return {"carte": carte, "passage": relatif, "version": relatif.rsplit("/", 1)[1],
+            "titre": projet.projet().get("titre", ""), "versions": _versions(projet),
+            "reponse": cartes.lire_reponse(projet, carte["id"]), "mots": mots, "ouverture_s": ouverture_s,
+            "medias": {cle: f"/media/{revue[cle]}" for cle in ("video", "affiche") if revue.get(cle)}}
+
+
+def repondre(projet, carte_id, donnees):
+    """La réponse de la régie, validée et écrite une seule fois par le contrat des cartes."""
+    valeur = donnees.get("valeur")
+    if not isinstance(valeur, str):
+        raise ContratInvalide("réponse : `valeur` est obligatoire")
+    texte = donnees.get("texte") or ""
+    if not isinstance(texte, str):
+        raise ContratInvalide("réponse : `texte` doit être un texte")
+    retours = donnees.get("retours") or []
+    if not isinstance(retours, list):
+        raise ContratInvalide("réponse : `retours` doit être une liste")
+    return cartes.repondre(projet, carte_id, valeur, texte, source="regie", complements={"retours": retours})
+
+
+def _hote_sans_port(hote):
+    return hote.rsplit(":", 1)[0].strip("[]") if hote.count(":") == 1 else hote.strip("[]")
+
+
+def creer_serveur(projet, port=0):
+    """Un serveur de régie sur la boucle locale. `port=0` : le système choisit un port libre (jamais de conflit)."""
+
+    class Regie(BaseHTTPRequestHandler):
+        protocol_version = "HTTP/1.1"
+        server_version = "YiRegie/1"
+
+        # ---------- plomberie ----------
+
+        def log_message(self, format_, *args):   # pas de journal des requêtes : la CLI parle, pas le serveur
+            pass
+
+        def _autorise(self):
+            """Host de boucle locale avec le bon port, et Origin de même origine s'il est là. Sinon 403."""
+            hote = self.headers.get("Host", "")
+            nom, _, port = hote.rpartition(":")
+            if _hote_sans_port(nom) not in HOTES_LOCAUX or port != str(self.server.server_address[1]):
+                self._json(403, {"erreur": "hôte refusé : la régie ne répond que sur sa propre adresse locale"})
+                return False
+            origine = self.headers.get("Origin")
+            if origine and urlparse(origine).netloc != hote:
+                self._json(403, {"erreur": "origine refusée : une autre page ne peut pas répondre à ta place"})
+                return False
+            return True
+
+        def _octets(self, code, corps, mime, taille=None, extra=None):
+            self.send_response(code)
+            self.send_header("Content-Type", mime)
+            self.send_header("Content-Length", str(len(corps) if taille is None else taille))
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("X-Content-Type-Options", "nosniff")
+            for cle, valeur in (extra or {}).items():
+                self.send_header(cle, valeur)
+            self.end_headers()
+            if self.command != "HEAD" and corps:
+                self.wfile.write(corps)
+
+        def _json(self, code, donnees):
+            self._octets(code, json.dumps(donnees, ensure_ascii=False).encode("utf-8"), "application/json; charset=utf-8")
+
+        def _texte(self, code, message):
+            self._octets(code, message.encode("utf-8"), "text/plain; charset=utf-8")
+
+        def _statique(self, relatif):
+            """Un fichier de la page (HTML, script, Tailwind, polices), borné au dossier `regie_statique`."""
+            base = STATIQUE.resolve()
+            fichier = (base / relatif).resolve()
+            if fichier != base and base not in fichier.parents:
+                self._json(403, {"erreur": "chemin refusé : la page ne sort pas de son dossier"})
+                return
+            mime = TYPES_MIME.get(fichier.suffix.lower())
+            if mime is None:
+                self._json(403, {"erreur": "ce type de fichier n'est pas servi par la régie"})
+                return
+            if not fichier.is_file():
+                self._texte(404, f"introuvable : {relatif}")
+                return
+            self._octets(200, fichier.read_bytes(), mime)
+
+        # ---------- routes ----------
+
+        def do_GET(self):
+            if not self._autorise():
+                return
+            url = urlparse(self.path)
+            chemin = unquote(url.path)
+            if chemin == "/":
+                self._octets(200, (STATIQUE / "revue.html").read_bytes(), TYPES_MIME[".html"])
+            elif chemin.startswith("/statique/"):
+                self._statique(chemin[len("/statique/"):])
+            elif chemin == "/api/revue":
+                version = parse_qs(url.query).get("version", [None])[0] or None
+                try:
+                    self._json(200, etat_revue(self.server.projet, version))
+                except (ContratInvalide, FileNotFoundError) as erreur:
+                    self._json(409, {"erreur": str(erreur)})
+            elif chemin.startswith("/media/"):
+                self._media(chemin[len("/media/"):])
+            else:
+                self._texte(404, "introuvable")
+
+        def do_HEAD(self):
+            self.do_GET()
+
+        def do_POST(self):
+            if not self._autorise():
+                return
+            if unquote(urlparse(self.path).path) != "/api/repondre":
+                self._texte(404, "introuvable")
+                return
+            try:
+                taille = int(self.headers.get("Content-Length") or 0)
+            except ValueError:
+                self._json(400, {"erreur": "Content-Length illisible"})
+                return
+            if not 0 < taille <= MAX_POST_OCTETS:
+                self._json(413, {"erreur": "corps de requête vide ou trop grand"})
+                return
+            try:
+                donnees = json.loads(self.rfile.read(taille).decode("utf-8"))
+            except (json.JSONDecodeError, UnicodeDecodeError) as erreur:
+                self._json(400, {"erreur": f"JSON illisible : {erreur}"})
+                return
+            try:
+                if not isinstance(donnees, dict):
+                    raise ContratInvalide("la réponse doit être un objet")
+                reponse = repondre(self.server.projet, donnees.get("carte"), donnees)
+            except cartes.DejaRepondue as erreur:
+                self._json(409, {"erreur": str(erreur)})
+            except (ContratInvalide, FileNotFoundError) as erreur:
+                self._json(400, {"erreur": str(erreur)})
+            else:
+                self._json(200, {"ok": True, "reponse": reponse})
+
+        # ---------- médias, avec plages pour la lecture vidéo ----------
+
+        def _media(self, relatif):
+            try:
+                fichier = self.server.projet.chemin(relatif)
+            except ContratInvalide as erreur:
+                self._json(403, {"erreur": str(erreur)})
+                return
+            mime = MEDIAS.get(fichier.suffix.lower())
+            if mime is None:
+                self._json(403, {"erreur": "ce type de fichier n'est pas servi par la régie"})
+                return
+            if not fichier.is_file():
+                self._texte(404, f"introuvable : {relatif}")
+                return
+            total = fichier.stat().st_size
+            debut, fin = 0, total - 1
+            plage = self.headers.get("Range", "")
+            if plage.startswith("bytes="):   # une seule plage, comme en envoie le lecteur vidéo du navigateur
+                try:
+                    a, _, b = plage[6:].partition("-")
+                    if a:
+                        debut, fin = int(a), (min(int(b), total - 1) if b else total - 1)
+                    else:            # plage suffixe « bytes=-500 » : les 500 derniers octets
+                        debut, fin = max(0, total - int(b or 0)), total - 1
+                except ValueError:
+                    self._json(400, {"erreur": "plage mal formée"})
+                    return
+                if debut > fin or debut >= total:
+                    self._octets(416, b"", mime, 0, {"Content-Range": f"bytes */{total}"})
+                    return
+            with fichier.open("rb") as f:
+                f.seek(debut)
+                corps = f.read(fin - debut + 1)
+            extra = {"Accept-Ranges": "bytes"}
+            if plage:
+                extra["Content-Range"] = f"bytes {debut}-{fin}/{total}"
+            self._octets(206 if plage else 200, corps, mime, extra=extra)
+
+    serveur = ThreadingHTTPServer(("127.0.0.1", port), Regie)
+    serveur.projet = projet
+    serveur.daemon_threads = True
+    return serveur
+
+
+def adresse(serveur):
+    return f"http://127.0.0.1:{serveur.server_address[1]}/"
+
+
+def servir(projet, port=0, ouvrir=True):
+    """Sert la revue jusqu'à Ctrl+C. Renvoie l'adresse si le serveur s'arrête."""
+    _, relatif = carte_revue(projet)       # la carte est posée avant d'ouvrir, pour ne pas servir une page vide
+    serveur = creer_serveur(projet, port)
+    url = adresse(serveur)
+    print(f"régie sur {url} — la revue du montage {relatif}. Ctrl+C pour arrêter.")
+    if ouvrir:
+        webbrowser.open(url)
+    try:
+        serveur.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        serveur.server_close()
+    return url

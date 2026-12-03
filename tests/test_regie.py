@@ -1,0 +1,169 @@
+"""La régie locale : la carte de revue servie, les médias à plages, la réponse écrite une seule fois, Host/Origin."""
+import json
+import threading
+import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from urllib.error import HTTPError
+from urllib.request import Request, urlopen
+
+from yi import regie
+from yi.montage import revue as R
+from yi.projet import Projet
+
+from fabrique import mots_json_de_test, scenes_json_minimal
+
+
+def appel(url, methode="GET", donnees=None, entetes=None):
+    """(code, corps) sans lever d'exception sur les 4xx : c'est ce qu'on veut vérifier."""
+    corps = json.dumps(donnees).encode("utf-8") if donnees is not None else None
+    requete = Request(url, data=corps, method=methode)
+    if corps:
+        requete.add_header("Content-Type", "application/json")
+    for cle, valeur in (entetes or {}).items():
+        requete.add_header(cle, valeur)
+    try:
+        with urlopen(requete, timeout=10) as reponse:
+            return reponse.status, reponse.read()
+    except HTTPError as erreur:
+        return erreur.code, erreur.read()
+
+
+class RegieTest(unittest.TestCase):
+    def setUp(self):
+        self._temp = TemporaryDirectory()
+        self.racine = Path(self._temp.name)
+        self.projet = Projet.creer(self.racine, "Prise d'essai", "ma-chaine")
+        _, relatif = self.projet.nouvelle_version("monter")
+        self.passage = self.racine / relatif
+        doc = scenes_json_minimal(12.0, derush="etapes/derush/v1", sortie=self.passage / "scenes.json")
+        doc["largeur"], doc["hauteur"] = 1080, 1920
+        (self.passage / "scenes.json").write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
+        (self.passage / "apercu.mp4").write_bytes(b"0123456789abcdef" * 64)
+        (self.passage / "porte.json").write_text('{"ok": true}', encoding="utf-8")
+        (self.passage / "rapport.json").write_text('{"duree_voix_s": 12.0, "ouverture_s": 1.5}', encoding="utf-8")
+        derush = self.racine / "etapes" / "derush" / "v1"
+        derush.mkdir(parents=True)
+        (derush / "voix.wav").write_bytes(b"RIFF")
+        mots_json_de_test([(0.0, 2.0, "L'IA est une révolution"), (2.0, 4.0, "surtout pour les experts")],
+                          derush / "mots.json")
+        regie.carte_revue(self.projet)      # comme `servir` : la carte est posée avant de répondre aux requêtes
+        self.serveur = regie.creer_serveur(self.projet)
+        self.port = self.serveur.server_address[1]
+        self.thread = threading.Thread(target=self.serveur.serve_forever, daemon=True)
+        self.thread.start()
+        self.url = regie.adresse(self.serveur)
+
+    def tearDown(self):
+        self.serveur.shutdown()
+        self.serveur.server_close()
+        self.thread.join(timeout=5)
+        self._temp.cleanup()
+
+    def get(self, chemin, entetes=None):
+        return appel(self.url.rstrip("/") + chemin, entetes=entetes)
+
+    def post(self, donnees, entetes=None):
+        return appel(self.url.rstrip("/") + "/api/repondre", "POST", donnees, entetes)
+
+    def test_carte_enrichie_pour_la_regie(self):
+        carte, relatif = regie.carte_revue(self.projet)
+        self.assertEqual(relatif, "etapes/monter/v1")
+        revue = carte["revue"]
+        self.assertEqual(revue["format"], "9:16")
+        self.assertEqual(revue["transcription"], "etapes/derush/v1/mots.json")
+        self.assertEqual(revue["duree_s"], 12.0)
+        self.assertEqual(revue["scenes"][0]["t_s"], 0)
+        self.assertEqual({p["cle"] for p in revue["portees"]}, {"video", "style"})
+
+    def test_api_revue_mots_et_medias(self):
+        code, corps = self.get("/api/revue")
+        self.assertEqual(code, 200)
+        donnees = json.loads(corps)
+        self.assertEqual(donnees["medias"]["video"], "/media/etapes/monter/v1/apercu.mp4")
+        self.assertEqual(donnees["ouverture_s"], 1.5)
+        self.assertEqual(donnees["titre"], "Prise d'essai")
+        self.assertGreater(len(donnees["mots"]), 4)
+        self.assertEqual(donnees["mots"][0]["texte"], "L'IA")
+        self.assertIn("t", donnees["mots"][0])
+        self.assertIsNone(donnees["reponse"])
+        self.assertEqual(donnees["version"], "v1")
+        self.assertEqual(donnees["versions"][0]["id"], "v1")
+        self.assertEqual(donnees["versions"][0]["clips"], len(donnees["carte"]["revue"]["scenes"]))
+
+    def test_api_revue_version_demandee(self):
+        code, corps = self.get("/api/revue?version=v1")
+        self.assertEqual(code, 200)
+        self.assertEqual(json.loads(corps)["version"], "v1")
+        self.assertEqual(self.get("/api/revue?version=v9")[0], 409)
+
+    def test_page_et_script_servis(self):
+        code, corps = self.get("/")
+        self.assertEqual(code, 200)
+        self.assertIn(b"revue.js", corps)
+        self.assertEqual(self.get("/statique/revue.js")[0], 200)
+        self.assertEqual(self.get("/statique/tiers/tailwind.js")[0], 200)
+        self.assertEqual(self.get("/statique/tiers/polices.css")[0], 200)
+        self.assertEqual(self.get("/statique/autre.js")[0], 404)
+        self.assertEqual(self.get("/statique/%2e%2e/etat.json")[0], 403)
+
+    def test_hote_etranger_refuse(self):
+        code, _ = self.get("/api/revue", {"Host": "exemple.evil"})
+        self.assertEqual(code, 403)
+        code, _ = self.get("/api/revue", {"Host": f"127.0.0.1:{self.port}"})
+        self.assertEqual(code, 200)
+
+    def test_origine_etrangere_refusee(self):
+        reponse = {"carte": "monter-v1-revue", "valeur": "valider", "retours": []}
+        code, _ = self.post(reponse, {"Origin": "http://exemple.evil"})
+        self.assertEqual(code, 403)
+        code, _ = self.post(reponse, {"Origin": f"http://127.0.0.1:{self.port}"})
+        self.assertEqual(code, 200)
+
+    def test_media_avec_plage(self):
+        code, corps = self.get("/media/etapes/monter/v1/apercu.mp4", {"Range": "bytes=0-3"})
+        self.assertEqual(code, 206)
+        self.assertEqual(corps, b"0123")
+        code, corps = self.get("/media/etapes/monter/v1/apercu.mp4", {"Range": "bytes=-4"})
+        self.assertEqual(code, 206)
+        self.assertEqual(corps, b"cdef")          # plage suffixe : les quatre derniers octets
+        self.assertEqual(self.get("/media/etapes/monter/v1/apercu.mp4")[0], 200)
+        code, _ = self.get("/media/etapes/monter/v1/apercu.mp4", {"Range": "bytes=99999-"})
+        self.assertEqual(code, 416)
+
+    def test_media_chemins_et_types_refuses(self):
+        self.assertEqual(self.get("/media/../etat.json")[0], 403)
+        self.assertEqual(self.get("/media/etat.json")[0], 403)          # le JSON du projet n'est pas un média
+        self.assertEqual(self.get("/media/etapes/monter/v1/absent.mp4")[0], 404)
+
+    def test_reponse_ecrite_une_seule_fois(self):
+        retours = [{"id": "r1", "t_s": 3.2, "type": "commentaire", "note": "Trop lent", "portee": "style"}]
+        code, corps = self.post({"carte": "monter-v1-revue", "valeur": "retoucher", "texte": "Bien", "retours": retours})
+        self.assertEqual(code, 200, corps)
+        reponse = json.loads((self.racine / "reponses" / "monter-v1-revue.json").read_text(encoding="utf-8"))
+        self.assertEqual(reponse["source"], "regie")
+        self.assertEqual(reponse["retours"][0]["portee"], "style")
+        self.assertEqual(reponse["valeur"], "retoucher")
+        code, _ = self.post({"carte": "monter-v1-revue", "valeur": "valider", "retours": []})
+        self.assertEqual(code, 409)                                    # jamais deux réponses à la même carte
+
+    def test_reponses_invalides_refusees(self):
+        sans_note = [{"id": "r1", "t_s": 1.0, "type": "commentaire", "note": "", "portee": "video"}]
+        code, _ = self.post({"carte": "monter-v1-revue", "valeur": "valider", "retours": sans_note})
+        self.assertEqual(code, 400)
+        code, _ = self.post({"carte": "monter-v1-revue", "valeur": "n-importe-quoi", "retours": []})
+        self.assertEqual(code, 400)
+        mauvaise_portee = [{"id": "r1", "t_s": 1.0, "type": "commentaire", "note": "x", "portee": "inconnue"}]
+        code, _ = self.post({"carte": "monter-v1-revue", "valeur": "valider", "retours": mauvaise_portee})
+        self.assertEqual(code, 400)
+        self.assertFalse((self.racine / "reponses" / "monter-v1-revue.json").exists())
+
+    def test_api_revue_apres_reponse(self):
+        self.post({"carte": "monter-v1-revue", "valeur": "valider", "texte": "Vu", "retours": []})
+        code, corps = self.get("/api/revue")
+        self.assertEqual(code, 200)
+        self.assertEqual(json.loads(corps)["reponse"]["valeur"], "valider")
+
+
+if __name__ == "__main__":
+    unittest.main()

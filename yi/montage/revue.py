@@ -27,6 +27,30 @@ def _version(relatif):
     return int(relatif.rsplit("/v", 1)[1])
 
 
+def _format(doc):
+    """Le format d'image de la revue, parmi ceux du contrat, au plus proche du cadre du document."""
+    largeur, hauteur = float(doc.get("largeur") or 1920), float(doc.get("hauteur") or 1080)
+    ratios = {"16:9": 16 / 9, "9:16": 9 / 16, "1:1": 1.0, "4:5": 0.8}
+    return min(ratios, key=lambda f: abs(ratios[f] - largeur / hauteur))
+
+
+def contexte(projet, doc, dossier):
+    """Ce que la régie montre en plus de la vidéo : le transcript à suivre mot à mot, les chapitres du plan, la durée et
+    le format. Chaque champ n'est là que si son fichier existe : une revue reste posable sur un montage partiel."""
+    contexte = {"format": _format(doc)}
+    derush = doc.get("derush")
+    if derush and projet.chemin(f"{derush}/mots.json").is_file():
+        contexte["transcription"] = f"{derush}/mots.json"
+    contexte["scenes"] = [{"t_s": s["debut"], "libelle": s.get("intention") or s.get("fonction") or s["id"]}
+                          for s in doc["scenes"]]
+    rapport = dossier / "rapport.json"
+    if rapport.is_file():
+        duree = json.loads(rapport.read_text(encoding="utf-8")).get("duree_voix_s")
+        if duree:
+            contexte["duree_s"] = duree
+    return contexte
+
+
 def poser(projet):
     relatif = dossier_passage(projet, "monter")
     dossier = projet.chemin(relatif)
@@ -34,9 +58,11 @@ def poser(projet):
     if not porte.is_file() or not json.loads(porte.read_text(encoding="utf-8"))["ok"]:
         raise PorteNonOuverte(f"la porte de {relatif} n'est pas ouverte : lance `yi monter controler` et corrige d'abord")
     n = _version(relatif)
+    doc = S.lire(dossier / "scenes.json")
     options = [("valider", "Valider"), ("retoucher", "Retoucher")]
     if (dossier / "apercu.mp4").is_file():
-        revue = {"video": f"{relatif}/apercu.mp4", "portees": PORTEES, "valider": "valider", "envoyer": "retoucher"}
+        revue = {"video": f"{relatif}/apercu.mp4", "portees": PORTEES, "valider": "valider", "envoyer": "retoucher",
+                 **contexte(projet, doc, dossier)}
         if (dossier / "planche.jpg").is_file():
             revue["affiche"] = f"{relatif}/planche.jpg"
         carte = poser_carte(projet, f"monter-v{n}-revue", "monter", f"On garde le montage v{n} ?", options, True,
@@ -45,7 +71,6 @@ def poser(projet):
         montre = [f"{relatif}/planche.jpg"] if (dossier / "planche.jpg").is_file() else []
         carte = poser_carte(projet, f"monter-v{n}-revue", "monter", f"On garde le montage v{n} ?", options, True, montre)
     cartes = [carte["id"]]
-    doc = S.lire(dossier / "scenes.json")
     for s in doc["scenes"]:
         for p in s.get("passages", []):
             lettres = sorted(p.get("propositions", {}))

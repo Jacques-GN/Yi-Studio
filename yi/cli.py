@@ -203,6 +203,11 @@ def _attendre(args):
     print(json.dumps(reponse, ensure_ascii=False))
 
 
+def _regie(args):
+    from . import regie
+    regie.servir(Projet(args.dossier), args.port, ouvrir=not args.sans_ouverture)
+
+
 def _json(donnees):
     print(json.dumps(donnees, ensure_ascii=False, indent=1))
 
@@ -581,8 +586,7 @@ _KIT_COMPLET = {
     ('pub',): ('la pub sponsor', 'à construire — après vidéo longue'),
     ('dessins',): ('les dessins animés', 'à construire — après vidéo longue'),
     ('veille',): ('le repérage des vidéos qui ont déjà percé', 'à construire — mission 6 (adaptateurs veille)'),
-    ('regie',): ('la régie', 'à construire — mission 4 (écran de revue) ; dans cette édition, chaque décision se pose et se répond dans le chat.'),
-    ('lien',): ('la régie', 'à construire — mission 4 (écran de revue) ; dans cette édition, chaque décision se pose et se répond dans le chat.'),
+    ('lien',): ('le lien de la régie', 'lance `yi regie <dossier>` : la revue s\'ouvre dans ton navigateur, en local.'),
     ('exemple',): ('la première mission de la régie', 'à construire — mission 4 (écran de revue)'),
     ('monter', 'intro'): ("l'intro de podcast", 'à construire — après vidéo longue'),
     ('monter', 'intro-moments'): ("l'intro de podcast (moments)", 'à construire — après vidéo longue'),
@@ -692,6 +696,13 @@ def analyseur():
     s = sous.add_parser("attendre", help="attend la réponse à une carte, puis l'affiche")
     s.add_argument("dossier"); s.add_argument("carte"); s.add_argument("--delai", type=float, default=3600)
     s.set_defaults(action=_attendre)
+
+    s = sous.add_parser("regie", help="ouvre la revue du montage courant dans le navigateur (127.0.0.1 seulement) : "
+                                      "lecteur, transcript suivi, retours au timecode, valider ou retoucher")
+    s.add_argument("dossier")
+    s.add_argument("--port", type=int, default=0, help="port local (par défaut : un port libre, affiché au lancement)")
+    s.add_argument("--sans-ouverture", action="store_true", help="n'ouvre pas le navigateur, affiche seulement l'adresse")
+    s.set_defaults(action=_regie)
 
     s = sous.add_parser("installer", help="prépare le Python du kit (numpy, onnxruntime) et le moteur de motion")
     s.add_argument("--verifier", action="store_true", help="dit ce qui est prêt et ce qui manque, sans rien installer")
