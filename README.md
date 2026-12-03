@@ -17,14 +17,17 @@ le montage, les textes et les rendus, puis demande une validation avant les déc
 - Le moteur de motion DOM et les contrôles ffmpeg/ffprobe.
 - **La régie de revue** (`yi regie <dossier>`, depuis le 03/12/2026) : serveur local sur `127.0.0.1` et page
   Tailwind servie hors ligne (Tailwind et les polices sont dans `yi/regie_statique/tiers/`, pas de CDN). Mise en page
-  du wireframe du créateur : colonne des versions et des plans, lecteur 9:16, timeline (pistes MOTION/LAYOUT/SFX/MUSIC
-  tirées de `scenes.json`), transcript cliquable, panneau Feedback. Le front est découpé en modules ES
-  (`yi/regie_statique/js/` : état, API, lecteur, timeline, transcript, feedback, colonne de gauche), avec un état de
-  chargement et un état d'erreur explicites. Les retours portent un timecode et une portée « Cette vidéo » /
-  « Le style », avec Valider/Retoucher (à la place du bouton Chat factice du wireframe), et chaque version affiche sa
-  réponse (Validée / À retoucher). La réponse passe par le contrat des cartes, donc la version suivante et
-  l'apprentissage du style fonctionnent sans adaptation ; `?version=v1` rouvre une version déjà revue en lecture
-  seule. Le dessin sur l'image, le panneau Options, la forme d'onde réelle et les tests Playwright restent à faire.
+  du wireframe du créateur : colonne des versions, lecteur 9:16, timeline (MOTION pour le motion design et les images,
+  SUBS pour les sous-titres), transcript cliquable, panneau Feedback. Un clic sur un sous-titre ouvre un champ de
+  correction manuelle, envoyé avec les autres retours (`type: "sous_titre"`, ancien et nouveau texte conservés). Le
+  front est découpé en modules ES (`yi/regie_statique/js/` : état, API, lecteur, timeline, transcript, feedback,
+  colonne de gauche), avec un état de chargement et un état d'erreur explicites. La page est responsive : les zones
+  s'empilent sur mobile et tablette, les trois colonnes reviennent sur grand écran. Les retours portent un timecode et
+  une portée « Cette vidéo » / « Le style », avec Valider/Retoucher (à la place du bouton Chat factice du wireframe),
+  et chaque version affiche sa réponse (Validée / À retoucher). La réponse passe par le contrat des cartes, donc la
+  version suivante et l'apprentissage du style fonctionnent sans adaptation ; `?version=v1` rouvre une version déjà
+  revue en lecture seule. Le dessin sur l'image, le panneau Options, la forme d'onde réelle et les tests Playwright
+  restent à faire ; une exposition sur le cloud demandera d'abord une authentification (reverse proxy).
 - Les sous-titres du studio : éléments `texte` calés sur les scènes (`mots: "exacts"`, `sous_titre: true`), mot à mot sur la
   voix, en police de texte de l'identité. Le 9:16 se règle par `largeur`/`hauteur` du document `scenes.json`
   (voir `docs/CONTRAT.md`, §6.2).

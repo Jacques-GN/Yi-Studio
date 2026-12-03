@@ -180,12 +180,16 @@ revue reste dans le navigateur (`localStorage`), il n'écrit rien dans le dossie
 La page est celle du wireframe du créateur (`wirefram.html`, suivi par git) ; Tailwind et les polices sont servis
 depuis `yi/regie_statique/tiers/` par `/statique/<chemin>` (borné à ce dossier), donc la revue marche hors ligne. Le
 front est découpé en modules ES sous `/statique/js/` (`revue`, `etat`, `api`, `lecteur`, `timeline`, `transcript`,
-`feedback`, `sidebar`, `format`, `toast`).
+`feedback`, `sidebar`, `format`, `toast`). La page est responsive : les trois zones s'empilent sous `lg` (mobile et
+tablette), avec défilement de la page ; à partir de `lg`, elles retrouvent les trois colonnes à hauteur fixe.
 `GET /api/revue?version=v1` sert une version déjà revue (lecture seule si elle a une réponse) ; la réponse ne contient
 que des versions ayant un `apercu.mp4` et leur carte `revue`, avec leur `valeur` de réponse (`valider` / `retoucher` /
 absente). Le contexte (`transcription`, `scenes`, `format`, `duree_s`, `cadre` `{largeur, hauteur}`, `nom_format`,
-`elements` et `son` pour les pistes de la timeline) est recalculé au chargement (`montage.revue.contexte`), même pour
-une carte posée avant ces champs.
+`elements`, `motion`, `sous_titres` et `son`) est recalculé au chargement (`montage.revue.contexte`), même pour une
+carte posée avant ces champs. `motion` regroupe les éléments qui ne sont pas des sous-titres (motion design, images,
+cartons…) ; `sous_titres` reprend les éléments `texte` marqués `sous_titre: true`, avec le `texte` de leur scène. Un
+clic sur un bloc de la piste SUBS préremplit une correction manuelle, envoyée comme un retour `type: "sous_titre"` :
+`note` est le nouveau texte, `citation` l'ancien, `t_s`/`fin_s` les bornes du sous-titre.
 
 ### 3.5 Section `tri` (carte de type `tri`)
 
@@ -459,10 +463,10 @@ Chaque retour horodaté envoyé depuis l'écran de revue :
 {
   "id": "r-123",
   "t_s": 12.5,
-  "type": "commentaire",      // "commentaire" | "coupe" | "dessin"
-  "fin_s": 14.0,              // requis si type="coupe" ou présent
-  "note": "Couper le silence",
-  "citation": "mot exact",
+  "type": "commentaire",      // "commentaire" | "coupe" | "dessin" | "sous_titre"
+  "fin_s": 14.0,              // requis si type="coupe" ou présent (bornes du sous-titre corrigé)
+  "note": "Couper le silence", // obligatoire pour "commentaire" et "sous_titre" (nouveau texte)
+  "citation": "mot exact",     // pour "sous_titre" : le texte avant correction
   "portee": "cette-video",    // ou "le-style"
   "seulement_ici": true,
   "propositions": 3,

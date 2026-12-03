@@ -72,17 +72,22 @@ La base est la carte `revue` existante (`yi/cartes.py`, `yi/contrat.py`, `yi/mon
 **Existe et vérifié dans le navigateur** : `yi regie <dossier>` (`yi/regie.py` + `yi/regie_statique/`) sert la revue du
 passage courant sur `127.0.0.1` (contrôle Host/Origin, aucun CORS, médias bornés au dossier vidéo avec plages HTTP).
 **L'interface est celle du wireframe du créateur** (`wirefram.html`, suivi par git) : barre du haut, colonne des
-versions et des plans, lecteur 9:16, timeline, transcript, panneau Feedback. La page reprend ses classes et ses libellés
-anglais (Feedback, Open, Resolved, All, Comment, Cut, At…). Quatre écarts : le faux aperçu devient la vraie
-`<video>`, le bouton « Chat » factice devient **Valider / Retoucher**, chaque carte de retour porte un petit `select`
-de portée (« Cette vidéo » / « Le style »), et les pistes MOTION/LAYOUT/SFX/MUSIC sont tirées de `scenes.json`
-(`elements`, `son`) au lieu des blocs factices (LAYOUT affiche le format ; la forme d'onde reste décorative). Tailwind
-et les polices (Inter, JetBrains Mono) sont **servis en local** (`regie_statique/tiers/`), la revue marche donc hors
-ligne ; `/statique/<chemin>` est borné à ce dossier. Le front est découpé en modules ES (`regie_statique/js/`) :
-`etat.js`, `api.js`, `lecteur.js`, `timeline.js`, `transcript.js`, `feedback.js`, `sidebar.js`, `format.js`,
-`toast.js`, `revue.js`, avec un état de chargement et un état d'erreur explicites. Sont réels le playhead, le scrub, le
-zoom, la durée, le transcript cliquable et les retours. Raccourcis : espace, ←/→ (Maj = 10 s), T = replier les pistes,
-C = écrire un retour, P/V = Draw/Inspect, Suppr = couper les mots sélectionnés.
+versions, lecteur 9:16, timeline, transcript, panneau Feedback. La page reprend ses classes et ses libellés anglais
+(Feedback, Open, Resolved, All, Comment, Cut, At…), avec les retouches du créateur du 03/12/2026 : la section
+« Clips & Médias » est retirée, SFX et LAYOUT aussi, et la timeline n'a que **MOTION** (motion design et images à
+venir, `revue.motion`) et **SUBS** (les sous-titres, `revue.sous_titres`). Le faux aperçu est la vraie `<video>`, le
+bouton « Chat » factice est **Valider / Retoucher**, chaque retour porte un `select` de portée (« Cette vidéo » /
+« Le style »). Un clic sur un sous-titre ouvre le champ **Sous-titre** du panneau Feedback, prérempli avec le texte
+actuel ; la correction part comme un retour `type: "sous_titre"` (`note` = nouveau texte, `citation` = ancien,
+`t_s`/`fin_s` = bornes), type ajouté au contrat. La forme d'onde reste décorative. Tailwind et les polices (Inter,
+JetBrains Mono) sont **servis en local** (`regie_statique/tiers/`), la revue marche donc hors ligne ;
+`/statique/<chemin>` est borné à ce dossier. Le front est découpé en modules ES (`regie_statique/js/`) : `etat.js`,
+`api.js`, `lecteur.js`, `timeline.js`, `transcript.js`, `feedback.js`, `sidebar.js`, `format.js`, `toast.js`,
+`revue.js`, avec un état de chargement et un état d'erreur explicites. Sont réels le playhead, le scrub, le zoom, la
+durée, le transcript cliquable et les retours. Raccourcis : espace, ←/→ (Maj = 10 s), T = replier les pistes,
+C = écrire un retour, S = corriger un sous-titre, P/V = Draw/Inspect, Suppr = couper les mots sélectionnés.
+**Responsive vérifié** (CDP, 390×844, 820×1180, 1440×900) : les trois zones s'empilent sous `lg`, la page défile, les
+colonnes à hauteur fixe reviennent à partir de `lg`.
 `?version=v1` affiche une version déjà revue (lecture seule si elle a une réponse) ; la liste des versions vient du
 disque (toute version avec un `apercu.mp4` et sa carte) et chaque version affiche sa réponse (**Validée** /
 **À retoucher** / **Ouverte**). La carte est **enrichie au chargement** (`R.contexte`) pour les versions posées avant
@@ -91,7 +96,10 @@ que `transcription`/`scenes`/`format` n'existent. La réponse part par `cartes.r
 « Retoucher » sans retour est bloqué.
 **Reste à faire** : dessin sur l'image (`type: "dessin"`, `traits` déjà validés par le contrat), panneau Options
 (changer image, animation, effet, voix, audio, style), forme d'onde réelle, glisser-déposer d'image, SSE, tests
-Playwright. Le serveur est testé par requêtes HTTP réelles (`tests/test_regie.py`, 11 tests), pas encore par Playwright.
+Playwright. Le serveur est testé par requêtes HTTP réelles (`tests/test_regie.py`, 12 tests, 76 au total) et la page
+par CDP ; pas encore par Playwright. Pour une mise sur le cloud, il reste un vrai sujet de sécurité : la régie n'a
+aucune authentification et refuse volontairement les hôtes non locaux ; il faudra un reverse proxy authentifié et une
+liste d'hôtes autorisés avant toute exposition.
 Leçon du premier essai : un clic accidentel sur « Retoucher » avait enregistré une réponse vide ; annulée à la demande
 du créateur (fichier de réponse supprimé, carte rouverte, ligne `reponse_annulee` au journal). Depuis, « Retoucher »
 sans retour ni note est bloqué dans la page.
