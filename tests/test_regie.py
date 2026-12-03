@@ -38,6 +38,9 @@ class RegieTest(unittest.TestCase):
         self.passage = self.racine / relatif
         doc = scenes_json_minimal(12.0, derush="etapes/derush/v1", sortie=self.passage / "scenes.json")
         doc["largeur"], doc["hauteur"] = 1080, 1920
+        doc["elements"] = [{"id": "e1", "type": "texte", "scene": "s01", "debut": 0.5, "fin": 4.0, "mots": "exacts"}]
+        doc["son"] = [{"id": "b1", "type": "bruitage", "fichier": "etapes/monter/v1/apercu.mp4",
+                       "debut": 2.0, "fin": 2.5}]
         (self.passage / "scenes.json").write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
         (self.passage / "apercu.mp4").write_bytes(b"0123456789abcdef" * 64)
         (self.passage / "porte.json").write_text('{"ok": true}', encoding="utf-8")
@@ -75,6 +78,10 @@ class RegieTest(unittest.TestCase):
         self.assertEqual(revue["duree_s"], 12.0)
         self.assertEqual(revue["scenes"][0]["t_s"], 0)
         self.assertEqual({p["cle"] for p in revue["portees"]}, {"video", "style"})
+        self.assertEqual(revue["cadre"], {"largeur": 1080, "hauteur": 1920})
+        self.assertEqual(revue["nom_format"], "face-camera-demos")
+        self.assertEqual(revue["elements"], [{"id": "e1", "type": "texte", "debut": 0.5, "fin": 4.0, "scene": "s01"}])
+        self.assertEqual(revue["son"], [{"id": "b1", "type": "bruitage", "debut": 2.0, "fin": 2.5}])
 
     def test_api_revue_mots_et_medias(self):
         code, corps = self.get("/api/revue")
@@ -90,6 +97,7 @@ class RegieTest(unittest.TestCase):
         self.assertEqual(donnees["version"], "v1")
         self.assertEqual(donnees["versions"][0]["id"], "v1")
         self.assertEqual(donnees["versions"][0]["clips"], len(donnees["carte"]["revue"]["scenes"]))
+        self.assertIsNone(donnees["versions"][0]["valeur"])
 
     def test_api_revue_version_demandee(self):
         code, corps = self.get("/api/revue?version=v1")
@@ -100,8 +108,9 @@ class RegieTest(unittest.TestCase):
     def test_page_et_script_servis(self):
         code, corps = self.get("/")
         self.assertEqual(code, 200)
-        self.assertIn(b"revue.js", corps)
-        self.assertEqual(self.get("/statique/revue.js")[0], 200)
+        self.assertIn(b"/statique/js/revue.js", corps)
+        for module in ("revue", "etat", "api", "lecteur", "timeline", "transcript", "feedback", "sidebar", "format", "toast"):
+            self.assertEqual(self.get(f"/statique/js/{module}.js")[0], 200, module)
         self.assertEqual(self.get("/statique/tiers/tailwind.js")[0], 200)
         self.assertEqual(self.get("/statique/tiers/polices.css")[0], 200)
         self.assertEqual(self.get("/statique/autre.js")[0], 404)
@@ -162,7 +171,9 @@ class RegieTest(unittest.TestCase):
         self.post({"carte": "monter-v1-revue", "valeur": "valider", "texte": "Vu", "retours": []})
         code, corps = self.get("/api/revue")
         self.assertEqual(code, 200)
-        self.assertEqual(json.loads(corps)["reponse"]["valeur"], "valider")
+        donnees = json.loads(corps)
+        self.assertEqual(donnees["reponse"]["valeur"], "valider")
+        self.assertEqual(donnees["versions"][0]["valeur"], "valider")
 
 
 if __name__ == "__main__":

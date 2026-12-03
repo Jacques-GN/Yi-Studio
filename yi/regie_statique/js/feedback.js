@@ -1,0 +1,307 @@
+/* Le panneau Feedback du wireframe : Open / Resolved / All, les retours au timecode avec leur portée, la saisie rapide
+   (Comment / Cut, raccourci C, Entrée) et les deux décisions de la carte (Valider / Retoucher). Les retours restent un
+   brouillon dans le navigateur jusqu'à la décision ; là, ils partent en une fois par `POST /api/repondre`. */
+
+import { etat, emettre, portees, sauverBrouillon, sur, viderBrouillon } from "./etat.js";
+import { envoyerReponse } from "./api.js";
+import { escapeHTML, formatTimecode, libelleType } from "./format.js";
+import { allerA, horlogeVoix } from "./lecteur.js";
+import { afficher as afficherTranscript, couperSelection } from "./transcript.js";
+import { showToast } from "./toast.js";
+
+const $ = (id) => document.getElementById(id);
+
+export function libellePortee(cle) {
+  const trouvee = portees().find(p => p.cle === cle);
+  return trouvee ? trouvee.libelle : cle;
+}
+
+/* ---------- filtres ---------- */
+
+export function filtrer(filtre) {
+  etat.filtre = filtre;
+  const onglets = { open: $("tabOpen"), resolved: $("tabResolved"), all: $("tabAll") };
+  Object.keys(onglets).forEach(cle => {
+    onglets[cle].className = cle === filtre
+      ? "px-2 py-0.5 text-xs font-medium rounded-md bg-bgTertiary text-zinc-100 shadow-sm transition-colors"
+      : "px-2 py-0.5 text-xs font-medium rounded-md text-zinc-400 hover:text-zinc-200 transition-colors";
+  });
+  afficher();
+}
+
+/* ---------- affichage ---------- */
+
+function carteRetour(item) {
+  const carte = document.createElement("div");
+  carte.className = `p-3 rounded-xl bg-bgSecondary border ${item.resolved ? "border-borderSubtle/50 opacity-60" : "border-borderSubtle"} flex flex-col gap-2 transition-all`;
+
+  const couleur = item.type === "coupe"
+    ? "bg-rose-500/15 text-rose-400 border-rose-500/30"
+    : "bg-blue-500/15 text-blue-400 border-blue-500/30";
+  const timecode = item.type === "coupe" && item.fin_s != null
+    ? `${formatTimecode(item.t_s)} → ${formatTimecode(item.fin_s)}`
+    : formatTimecode(item.t_s);
+
+  const options = portees().map(p =>
+    `<option value="${escapeHTML(p.cle)}" ${p.cle === item.portee ? "selected" : ""}>${escapeHTML(p.libelle)}</option>`).join("");
+  const portee = etat.reponse ? "" : `
+      <select onchange="changerPortee('${item.id}', this.value)" title="Portée du retour" class="px-1.5 py-0.5 rounded text-[10px] bg-bgTertiary text-zinc-300 border border-borderSubtle focus:outline-none">
+        ${options}
+      </select>`;
+  const outils = etat.reponse ? "" : `
+      <div class="flex items-center gap-1">
+        <button onclick="resoudreRetour('${item.id}')" title="${item.resolved ? "Rouvrir" : "Marquer comme résolu"}" class="p-1 text-zinc-400 hover:text-emerald-400 rounded transition-colors">
+          <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+          </svg>
+        </button>
+        <button onclick="supprimerRetour('${item.id}')" title="Supprimer" class="p-1 text-zinc-500 hover:text-rose-400 rounded transition-colors">
+          <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>`;
+
+  carte.innerHTML = `
+      <div class="flex items-center justify-between gap-1">
+        <div class="flex items-center gap-2 min-w-0">
+          <span onclick="chercherTemps(${item.t_s})" title="Revenir à cet instant" class="px-1.5 py-0.5 rounded text-[10px] font-mono bg-bgTertiary text-zinc-200 border border-borderSubtle cursor-pointer whitespace-nowrap">${timecode}</span>
+          <span class="px-1.5 py-0.5 rounded text-[10px] font-medium border ${couleur} uppercase">${libelleType(item.type)}</span>
+          ${portee}
+        </div>
+        ${outils}
+      </div>
+      <p class="text-xs text-zinc-200 leading-relaxed ${item.resolved ? "line-through text-zinc-500" : ""}">${escapeHTML(item.note || (item.type === "dessin" ? "Dessin sur l'image" : ""))}</p>`;
+  return carte;
+}
+
+export function afficher() {
+  const ouverts = etat.retours.filter(r => !r.resolved).length;
+  const resolus = etat.retours.filter(r => r.resolved).length;
+  $("countOpen").textContent = ouverts;
+  $("countResolved").textContent = resolus;
+  $("countAll").textContent = etat.retours.length;
+  $("copyCountBadge").textContent = ouverts;
+
+  const vus = etat.retours.filter(r => {
+    if (etat.filtre === "open") return !r.resolved;
+    if (etat.filtre === "resolved") return r.resolved;
+    return true;
+  });
+
+  const vide = $("emptyFeedbackState");
+  const liste = $("feedbackItemsList");
+  if (!vus.length) {
+    vide.classList.remove("hidden");
+    liste.classList.add("hidden");
+    liste.classList.remove("flex");
+    liste.innerHTML = "";
+    return;
+  }
+  vide.classList.add("hidden");
+  liste.classList.remove("hidden");
+  liste.classList.add("flex");
+  liste.innerHTML = "";
+  vus.forEach(item => liste.appendChild(carteRetour(item)));
+}
+
+/* ---------- saisie ---------- */
+
+export function mode(modeVoulu) {
+  if (etat.reponse) return;
+  etat.modeSaisie = modeVoulu;
+  const commentaire = $("modeCommentBtn");
+  const coupe = $("modeCutBtn");
+  const zone = $("feedbackInput");
+  if (modeVoulu === "comment") {
+    commentaire.className = "flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium bg-blue-500/15 text-blue-400 border border-blue-500/30 transition-colors";
+    coupe.className = "flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium text-zinc-400 hover:text-zinc-200 hover:bg-bgSecondary border border-transparent transition-colors";
+    zone.placeholder = "Describe what you want to change...";
+  } else {
+    coupe.className = "flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium bg-rose-500/15 text-rose-400 border border-rose-500/30 transition-colors";
+    commentaire.className = "flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium text-zinc-400 hover:text-zinc-200 hover:bg-bgSecondary border border-transparent transition-colors";
+    zone.placeholder = "Specify what segment to cut...";
+  }
+}
+
+export function ajouterRetour(partiel) {
+  if (etat.reponse) return null;
+  const retour = {
+    id: `r${Date.now()}-${etat.compteur++}`,
+    type: "commentaire",
+    t_s: Math.round(horlogeVoix() * 100) / 100,
+    note: "",
+    portee: portees()[0].cle,
+    resolved: false,
+    ...partiel,
+  };
+  etat.retours.unshift(retour);
+  if (etat.filtre === "resolved") etat.filtre = "open";
+  filtrer(etat.filtre);
+  sauverBrouillon();
+  return retour;
+}
+
+export function soumettre() {
+  if (etat.reponse) return;
+  const zone = $("feedbackInput");
+  const texte = zone.value.trim();
+
+  if (etat.modeSaisie === "cut") {
+    if (etat.selection.size === 0) {
+      showToast("Sélectionne d'abord les mots à couper dans le transcript");
+      return;
+    }
+    couperSelection();
+    zone.value = "";
+    return;
+  }
+  if (!texte) { zone.focus(); return; }
+  ajouterRetour({ note: texte });
+  zone.value = "";
+  showToast("Retour ajouté à la liste");
+}
+
+/* ---------- retours ---------- */
+
+export function changerPortee(id, valeur) {
+  const item = etat.retours.find(r => r.id === id);
+  if (!item || etat.reponse) return;
+  item.portee = valeur;
+  sauverBrouillon();
+}
+
+export function resoudreRetour(id) {
+  const item = etat.retours.find(r => r.id === id);
+  if (!item || etat.reponse) return;
+  item.resolved = !item.resolved;
+  afficher();
+  sauverBrouillon();
+}
+
+export function supprimerRetour(id) {
+  if (etat.reponse) return;
+  const item = etat.retours.find(r => r.id === id);
+  if (item && Array.isArray(item.mots)) {
+    item.mots.forEach(i => etat.coupes.delete(i));
+    afficherTranscript();
+  }
+  etat.retours = etat.retours.filter(r => r.id !== id);
+  afficher();
+  sauverBrouillon();
+}
+
+export function chercherTemps(t_s) {
+  allerA(t_s);
+}
+
+export async function copier() {
+  const ouverts = etat.retours.filter(r => !r.resolved);
+  if (!ouverts.length) { showToast("Aucun retour ouvert à copier"); return; }
+  const texte = ouverts.map(r => {
+    const timecode = r.type === "coupe" && r.fin_s != null
+      ? `${formatTimecode(r.t_s)} → ${formatTimecode(r.fin_s)}`
+      : formatTimecode(r.t_s);
+    return `[${timecode}] (${libelleType(r.type)}) ${r.note || ""}`;
+  }).join("\n");
+  try {
+    await navigator.clipboard.writeText(texte);
+  } catch (erreur) {
+    const zone = document.createElement("textarea");
+    zone.value = texte;
+    document.body.appendChild(zone);
+    zone.select();
+    document.execCommand("copy");
+    zone.remove();
+  }
+  showToast(`${ouverts.length} retour(s) copié(s) dans le presse-papiers`);
+}
+
+/* ---------- décision : la seule écriture dans le dossier vidéo ---------- */
+
+function retoursPourLeContrat() {
+  return etat.retours.map(r => {
+    const retour = { id: r.id, type: r.type, t_s: r.t_s, note: r.note, portee: r.portee };
+    if (r.fin_s != null) retour.fin_s = r.fin_s;
+    if (r.type === "dessin" && r.traits) retour.traits = r.traits;
+    if (r.zone) retour.zone = r.zone;
+    return retour;
+  });
+}
+
+function boutons() {
+  return ["validateBtn", "reviseBtn", "feedbackInput", "feedbackSubmitBtn", "modeCommentBtn", "modeCutBtn"]
+    .map($).filter(Boolean);
+}
+
+export function verrouiller() {
+  boutons().forEach(bouton => { bouton.disabled = true; });
+  const zone = $("feedbackInput");
+  if (zone) zone.placeholder = "Cette revue a déjà une réponse.";
+  afficher();
+}
+
+export async function decider(role) {
+  if (etat.reponse || !etat.carte) return;
+  const valider = etat.revue.valider || "valider";
+  const valeur = role === "valider" ? valider : (etat.revue.envoyer || "retoucher");
+
+  if (valeur !== valider && etat.retours.length === 0) {
+    showToast("Rien à envoyer : ajoute un retour (touche C) ou choisis « Valider ».");
+    $("feedbackInput").focus();
+    return;
+  }
+  const vides = etat.retours.filter(r => r.type === "commentaire" && !String(r.note || "").trim());
+  if (vides.length) {
+    filtrer("all");
+    showToast(`${vides.length} commentaire(s) sans texte : écris-les ou supprime-les avant d'envoyer.`);
+    return;
+  }
+  const verbe = valeur === valider ? "Valider ce montage" : "Envoyer ces retours pour retoucher le montage";
+  if (!window.confirm(`${verbe} (${etat.retours.length} retour(s)) ?`)) return;
+
+  boutons().forEach(bouton => { bouton.disabled = true; });
+  showToast("Envoi…");
+  try {
+    const donnees = await envoyerReponse({
+      carte: etat.carte.id,
+      valeur,
+      texte: "",
+      retours: retoursPourLeContrat(),
+    });
+    viderBrouillon();
+    etat.reponse = donnees.reponse || { valeur, retours: retoursPourLeContrat() };
+    verrouiller();
+    emettre("decision", { valeur });
+    showToast("Réponse enregistrée. Tu peux fermer cette page et reprendre la conversation avec l'assistant.");
+  } catch (erreur) {
+    boutons().forEach(bouton => { bouton.disabled = false; });
+    showToast(`Rien n'a été enregistré : ${erreur.message}`);
+  }
+}
+
+/* ---------- réponse déjà donnée : lecture seule ---------- */
+
+export function reprendreReponse(reponse) {
+  etat.retours = (reponse.retours || []).map((retour, i) => ({
+    ...retour,
+    id: retour.id || `reponse-${i}`,
+    resolved: false,
+    portee: retour.portee || "video",
+    note: retour.note || "",
+  }));
+  verrouiller();
+}
+
+export function brancher() {
+  sur("coupe", payload => { ajouterRetour(payload); });
+  const zone = $("feedbackInput");
+  if (zone) {
+    zone.addEventListener("keydown", (evenement) => {
+      if (evenement.key === "Enter" && !evenement.shiftKey) {
+        evenement.preventDefault();
+        soumettre();
+      }
+    });
+  }
+}

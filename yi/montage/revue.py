@@ -34,15 +34,39 @@ def _format(doc):
     return min(ratios, key=lambda f: abs(ratios[f] - largeur / hauteur))
 
 
+def _bornes(element):
+    """(debut, fin) d'un élément ou d'un son, ou None si le document ne donne pas les deux : une piste ne montre que ce
+    qui a une place dans le temps."""
+    debut, fin = element.get("debut"), element.get("fin")
+    if debut is None or fin is None or float(fin) <= float(debut):
+        return None
+    return float(debut), float(fin)
+
+
 def contexte(projet, doc, dossier):
-    """Ce que la régie montre en plus de la vidéo : le transcript à suivre mot à mot, les chapitres du plan, la durée et
-    le format. Chaque champ n'est là que si son fichier existe : une revue reste posable sur un montage partiel."""
+    """Ce que la régie montre en plus de la vidéo : le transcript à suivre mot à mot, les chapitres du plan, la durée, le
+    format, et de quoi dessiner les pistes de la timeline (éléments visuels et sons du montage). Chaque champ n'est là
+    que si son fichier existe : une revue reste posable sur un montage partiel."""
     contexte = {"format": _format(doc)}
     derush = doc.get("derush")
     if derush and projet.chemin(f"{derush}/mots.json").is_file():
         contexte["transcription"] = f"{derush}/mots.json"
     contexte["scenes"] = [{"t_s": s["debut"], "libelle": s.get("intention") or s.get("fonction") or s["id"]}
                           for s in doc["scenes"]]
+    if doc.get("largeur") and doc.get("hauteur"):
+        contexte["cadre"] = {"largeur": doc["largeur"], "hauteur": doc["hauteur"]}
+    if doc.get("format"):
+        contexte["nom_format"] = doc["format"]
+    # Les pistes de la timeline : ce que le wireframe montre en dur (Overlay, Split, Pop, code-noir) vient d'ici.
+    elements = []
+    for e in doc.get("elements") or []:
+        bornes = _bornes(e)
+        if bornes:
+            elements.append({"id": e["id"], "type": e["type"], "debut": bornes[0], "fin": bornes[1],
+                             "scene": e.get("scene")})
+    contexte["elements"] = elements
+    contexte["son"] = [{"id": s["id"], "type": s["type"], "debut": bornes[0], "fin": bornes[1]}
+                       for s in (doc.get("son") or []) for bornes in [_bornes(s)] if bornes]
     rapport = dossier / "rapport.json"
     if rapport.is_file():
         duree = json.loads(rapport.read_text(encoding="utf-8")).get("duree_voix_s")

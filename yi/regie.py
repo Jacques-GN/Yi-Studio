@@ -86,7 +86,9 @@ def _versions(projet):
         scenes = dossier / "scenes.json"
         if scenes.is_file():
             clips = len(json.loads(lire_texte(scenes)).get("scenes") or [])
-        sorties.append({"id": nom, "duree_s": duree, "clips": clips, "statut": carte["statut"]})
+        reponse = cartes.lire_reponse(projet, carte["id"])
+        sorties.append({"id": nom, "duree_s": duree, "clips": clips, "statut": carte["statut"],
+                        "valeur": (reponse or {}).get("valeur")})
     sorties.sort(key=lambda v: int(v["id"][1:]), reverse=True)
     return sorties
 
