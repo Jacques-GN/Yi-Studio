@@ -71,23 +71,27 @@ utile : transcrire un court audio de synthèse.
 La base est la carte `revue` existante (`yi/cartes.py`, `yi/contrat.py`, `yi/montage/revue.py`, `apprendre.py`) + `docs/CONTRAT.md`.
 **Existe et vérifié dans le navigateur** : `yi regie <dossier>` (`yi/regie.py` + `yi/regie_statique/`) sert la revue du
 passage courant sur `127.0.0.1` (contrôle Host/Origin, aucun CORS, médias bornés au dossier vidéo avec plages HTTP).
-**L'interface est celle du wireframe du créateur** (`wirefram.html`, non suivi par git) : barre du haut, colonne des
+**L'interface est celle du wireframe du créateur** (`wirefram.html`, suivi par git) : barre du haut, colonne des
 versions et des plans, lecteur 9:16, timeline, transcript, panneau Feedback. La page reprend ses classes et ses libellés
-anglais (Feedback, Open, Resolved, All, Comment, Cut, At…). Trois écarts seulement : le faux aperçu devient la vraie
-`<video>`, le bouton « Chat » factice devient **Valider / Retoucher**, et chaque carte de retour porte un petit `select`
-de portée (« Cette vidéo » / « Le style »). Tailwind et les polices (Inter, JetBrains Mono) sont **servis en local**
-(`regie_statique/tiers/`), la revue marche donc hors ligne ; `/statique/<chemin>` est borné à ce dossier. Les pistes
-MOTION/LAYOUT/SFX/MUSIC et la forme d'onde restent décoratives comme dans le wireframe ; sont réels le playhead, le
-scrub, le zoom, la durée, le transcript cliquable et les retours. Raccourcis : espace, ←/→ (Maj = 10 s),
-T = replier les pistes, C = écrire un retour, P/V = Draw/Inspect, Suppr = couper les mots sélectionnés.
+anglais (Feedback, Open, Resolved, All, Comment, Cut, At…). Quatre écarts : le faux aperçu devient la vraie
+`<video>`, le bouton « Chat » factice devient **Valider / Retoucher**, chaque carte de retour porte un petit `select`
+de portée (« Cette vidéo » / « Le style »), et les pistes MOTION/LAYOUT/SFX/MUSIC sont tirées de `scenes.json`
+(`elements`, `son`) au lieu des blocs factices (LAYOUT affiche le format ; la forme d'onde reste décorative). Tailwind
+et les polices (Inter, JetBrains Mono) sont **servis en local** (`regie_statique/tiers/`), la revue marche donc hors
+ligne ; `/statique/<chemin>` est borné à ce dossier. Le front est découpé en modules ES (`regie_statique/js/`) :
+`etat.js`, `api.js`, `lecteur.js`, `timeline.js`, `transcript.js`, `feedback.js`, `sidebar.js`, `format.js`,
+`toast.js`, `revue.js`, avec un état de chargement et un état d'erreur explicites. Sont réels le playhead, le scrub, le
+zoom, la durée, le transcript cliquable et les retours. Raccourcis : espace, ←/→ (Maj = 10 s), T = replier les pistes,
+C = écrire un retour, P/V = Draw/Inspect, Suppr = couper les mots sélectionnés.
 `?version=v1` affiche une version déjà revue (lecture seule si elle a une réponse) ; la liste des versions vient du
-disque (toute version avec un `apercu.mp4` et sa carte). La carte est **enrichie au chargement** (`R.contexte`) pour
-les versions posées avant que `transcription`/`scenes`/`format` n'existent. La réponse part par `cartes.repondre`
-(`source: "regie"`), donc `yi monter suivante` et `apprendre.py` n'ont rien de spécial à faire. Brouillon en
-`localStorage`, jamais une réponse ; « Retoucher » sans retour est bloqué.
+disque (toute version avec un `apercu.mp4` et sa carte) et chaque version affiche sa réponse (**Validée** /
+**À retoucher** / **Ouverte**). La carte est **enrichie au chargement** (`R.contexte`) pour les versions posées avant
+que `transcription`/`scenes`/`format` n'existent. La réponse part par `cartes.repondre` (`source: "regie"`), donc
+`yi monter suivante` et `apprendre.py` n'ont rien de spécial à faire. Brouillon en `localStorage`, jamais une réponse ;
+« Retoucher » sans retour est bloqué.
 **Reste à faire** : dessin sur l'image (`type: "dessin"`, `traits` déjà validés par le contrat), panneau Options
-(changer image, animation, effet, voix, audio, style), SSE, tests Playwright. Le serveur est testé par requêtes HTTP
-réelles (`tests/test_regie.py`, 11 tests), pas encore par Playwright.
+(changer image, animation, effet, voix, audio, style), forme d'onde réelle, glisser-déposer d'image, SSE, tests
+Playwright. Le serveur est testé par requêtes HTTP réelles (`tests/test_regie.py`, 11 tests), pas encore par Playwright.
 Leçon du premier essai : un clic accidentel sur « Retoucher » avait enregistré une réponse vide ; annulée à la demande
 du créateur (fichier de réponse supprimé, carte rouverte, ligne `reponse_annulee` au journal). Depuis, « Retoucher »
 sans retour ni note est bloqué dans la page.

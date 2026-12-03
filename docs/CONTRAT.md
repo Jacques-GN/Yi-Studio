@@ -177,11 +177,15 @@ transcript (`t`, `fin`, `texte`), `ouverture_s` (décalage aperçu/voix) et la r
 appelle `cartes.repondre` avec `source: "regie"`, donc une seule réponse possible (409 ensuite). Le brouillon de la
 revue reste dans le navigateur (`localStorage`), il n'écrit rien dans le dossier vidéo.
 
-La page est celle du wireframe du créateur (`wirefram.html`, non suivi par git) ; Tailwind et les polices sont servis
-depuis `yi/regie_statique/tiers/` par `/statique/<chemin>` (borné à ce dossier), donc la revue marche hors ligne.
+La page est celle du wireframe du créateur (`wirefram.html`, suivi par git) ; Tailwind et les polices sont servis
+depuis `yi/regie_statique/tiers/` par `/statique/<chemin>` (borné à ce dossier), donc la revue marche hors ligne. Le
+front est découpé en modules ES sous `/statique/js/` (`revue`, `etat`, `api`, `lecteur`, `timeline`, `transcript`,
+`feedback`, `sidebar`, `format`, `toast`).
 `GET /api/revue?version=v1` sert une version déjà revue (lecture seule si elle a une réponse) ; la réponse ne contient
-que des versions ayant un `apercu.mp4` et leur carte `revue`. Le contexte (`transcription`, `scenes`, `format`,
-`duree_s`) est recalculé au chargement (`montage.revue.contexte`), même pour une carte posée avant ces champs.
+que des versions ayant un `apercu.mp4` et leur carte `revue`, avec leur `valeur` de réponse (`valider` / `retoucher` /
+absente). Le contexte (`transcription`, `scenes`, `format`, `duree_s`, `cadre` `{largeur, hauteur}`, `nom_format`,
+`elements` et `son` pour les pistes de la timeline) est recalculé au chargement (`montage.revue.contexte`), même pour
+une carte posée avant ces champs.
 
 ### 3.5 Section `tri` (carte de type `tri`)
 
