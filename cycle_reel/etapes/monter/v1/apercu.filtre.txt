@@ -1,0 +1,4 @@
+[0:v]fps=30.0,scale=404:720:force_original_aspect_ratio=increase,crop=404:720,setsar=1,zoompan=z='(1+0.0600*(between(in,62,76)+between(in,106,146)+between(in,300,385)+between(in,409,613)+between(in,633,711)+between(in,806,815)+between(in,826,857)+between(in,892,904)+between(in,957,996)+between(in,1034,1207)+between(in,1346,1381)+between(in,1443,1472)+between(in,1576,1639)+between(in,1668,1748)+between(in,1812,1896)+between(in,1977,2027)+between(in,2045,2066)+between(in,2088,2254)+between(in,2319,2343)+between(in,2424,2487)+between(in,2514,2594)+between(in,2640,2685)+between(in,2781,2860)))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=404x720:fps=30.0,setpts=PTS-STARTPTS,format=yuv420p[c0];
+[c0]format=yuv420p[v];
+[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.0dB,adelay=0:all=1[s1];
+[s1]amix=inputs=1:normalize=0:duration=longest,apad=whole_dur=97.7415,atrim=duration=97.7415[a]

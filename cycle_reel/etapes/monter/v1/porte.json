@@ -1,0 +1,85 @@
+{
+ "etape": "monter",
+ "passage": "etapes/monter/v1",
+ "quand": "2026-12-01T15:25:36Z",
+ "ok": true,
+ "controles": [
+  {
+   "nom": "fichiers",
+   "ok": true,
+   "mesure": 4,
+   "attendu": 4,
+   "detail": ""
+  },
+  {
+   "nom": "plan",
+   "ok": true,
+   "mesure": 0,
+   "attendu": "0 erreur dans scenes.json",
+   "detail": ""
+  },
+  {
+   "nom": "couverture",
+   "ok": true,
+   "mesure": 0,
+   "attendu": "0 défaut",
+   "detail": ""
+  },
+  {
+   "nom": "noirs",
+   "ok": true,
+   "mesure": 0,
+   "attendu": "0 passage noir",
+   "detail": ""
+  },
+  {
+   "nom": "gels",
+   "ok": true,
+   "mesure": 0,
+   "attendu": "0 image figée plus de 1.5 s",
+   "detail": ""
+  },
+  {
+   "nom": "flashs",
+   "ok": true,
+   "mesure": 0,
+   "attendu": "0 image isolée",
+   "detail": ""
+  },
+  {
+   "nom": "sonie",
+   "ok": true,
+   "mesure": -13.9,
+   "attendu": "-14.0 ± 1.0 LUFS",
+   "detail": ""
+  },
+  {
+   "nom": "crete_vraie",
+   "ok": true,
+   "mesure": -1.0,
+   "attendu": "≤ -1.0 dBTP",
+   "detail": ""
+  },
+  {
+   "nom": "duree",
+   "ok": true,
+   "mesure": 97.744,
+   "attendu": "97.742 ± 0.1 s",
+   "detail": ""
+  },
+  {
+   "nom": "synchro",
+   "ok": true,
+   "mesure": 0.01,
+   "attendu": "écart ≤ 0.05 s",
+   "detail": ""
+  },
+  {
+   "nom": "format",
+   "ok": true,
+   "mesure": "404x720@30",
+   "attendu": "404x720",
+   "detail": ""
+  }
+ ]
+}

@@ -3,7 +3,8 @@
 Studio local de production vidéo pour **Windows 11**. Le créateur importe une prise brute ; le studio prépare le dérush,
 le montage, les textes et les rendus, puis demande une validation avant les décisions importantes et toute publication.
 
-> **Statut : développement actif, projet privé.** Le premier cycle complet sur une vraie prise n'est pas encore validé.
+> **Statut : développement actif, projet privé.** Le premier cycle complet sur une vraie prise est validé (01/12/2026) :
+> dérush → montage → aperçu 9:16 sous-titré. La transcription whisper reste lente sur la machine de développement.
 
 ## Ce qui existe réellement
 
@@ -14,6 +15,9 @@ le montage, les textes et les rendus, puis demande une validation avant les déc
   compactage du contexte et outils bornés.
 - Le pont vers le moteur Shorts de référence, avec les outils dédiés `short` et `page` (`short.mjs` et `vision-web.mjs`).
 - Le moteur de motion DOM et les contrôles ffmpeg/ffprobe.
+- Les sous-titres du studio : éléments `texte` calés sur les scènes (`mots: "exacts"`, `sous_titre: true`), mot à mot sur la
+  voix, en police de texte de l'identité. Le 9:16 se règle par `largeur`/`hauteur` du document `scenes.json`
+  (voir `docs/CONTRAT.md`, §6.2).
 
 Le dossier `references/kit-short-viral/` est une **référence locale ignorée par git**, pas une copie intégrée au pack.
 L'écran de revue web, les adaptateurs d'images et la veille restent à construire.
@@ -90,14 +94,26 @@ Node passent exclusivement par les outils `short` et `page`.
 python -m unittest discover -s tests
 ```
 
-**55 tests passent** (contrat, cartes, timeline, transcription, pont orchestrateur et optimisations).
+**64 tests passent** (contrat, cartes, timeline, transcription, gabarits de texte, pont orchestrateur et optimisations).
 
-Une vraie prise de 2 min 02 a été copiée dans `cycle_reel/` pour le premier essai. L'extraction ffmpeg fonctionne, mais la
-transcription whisper du rush complet a dépassé 30 minutes sans produire le fichier attendu. Un essai isolé de 5 secondes a
-finalement produit un JSON et une phrase, après plusieurs minutes : le problème actuel est donc la **performance et la
-terminaison de whisper sur cette machine**, pas la lecture de la vidéo. Le cycle dérush → montage → revue n'est pas encore
-validé. La prise, les extraits d'essai et les journaux sont versionnés dans `cycle_reel/` pour pouvoir rejouer le cycle ; seul
-`.env` reste hors du dépôt.
+Une vraie prise de 2 min 02 (360×640) est versionnée dans `cycle_reel/` avec l'accord du créateur. Le cycle a été mené au
+bout et validé le 01/12/2026 :
+
+- **Dérush v3** : 121,94 s → 97,74 s, 47 morceaux, 17 jointures, porte passée avec les compteurs explicitement acceptés.
+- **Montage v1** : aperçu 9:16 validé, puis **v2** avec les 19 sous-titres du studio, validé aussi.
+- Résultat : `cycle_reel/etapes/monter/v2/apercu.mp4`, 404×720@30, 97,74 s, −13,9 LUFS.
+
+Deux limites connues, à ne pas présenter comme résolues :
+
+- **Whisper reste lent** sur la machine de développement : la transcription d'une prise de cette durée prend très
+  longtemps. La performance et la terminaison du processus restent à traiter.
+- La prise d'origine contient déjà des textes incrustés. Le karaoké du bas est sorti du cadre par un recadrage de la
+  caméra ; la bulle de l'auteur en haut (0–2,5 s) n'est pas effaçable proprement (delogo et resserrement essayés), donc
+  les sous-titres du studio ne commencent qu'à 2,5 s.
+
+Seuls les livrables et les journaux sont versionnés : les artefacts régénérables (`travail/`, `renders/`, `cache/`,
+`apercu.mp4`, caméra recadrée…) sont ignorés par git, soit environ 450 Mo qui ne doivent pas entrer dans l'historique.
+Seul `.env` contient des secrets et reste hors du dépôt.
 
 ## Structure du dépôt
 
@@ -119,7 +135,7 @@ Yi-studio/
 ## Prochaine étape
 
 1. Rendre la transcription whisper utilisable sur une prise de plusieurs minutes (performance et arrêt du processus).
-2. Terminer le premier cycle réel : dérush validé → `scenes.json` → aperçu → revue → export 16:9/9:16.
+2. Décliner le cycle validé : export 16:9, puis autres prises (le cycle 9:16 est validé sur la prise d'essai).
 3. Construire l'écran de revue locale, puis les adaptateurs d'images et de veille.
 
 ## Garde-fous

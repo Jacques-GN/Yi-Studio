@@ -1,0 +1,1972 @@
+[
+ {
+  "mot": "L'IA,",
+  "debut_s": 0.03,
+  "fin_s": 0.22
+ },
+ {
+  "mot": "c'est",
+  "debut_s": 0.22,
+  "fin_s": 0.48
+ },
+ {
+  "mot": "vraiment",
+  "debut_s": 0.48,
+  "fin_s": 0.7
+ },
+ {
+  "mot": "une",
+  "debut_s": 0.7,
+  "fin_s": 0.82
+ },
+ {
+  "mot": "révolution,",
+  "debut_s": 0.82,
+  "fin_s": 1.3
+ },
+ {
+  "mot": "mais",
+  "debut_s": 1.32,
+  "fin_s": 1.54
+ },
+ {
+  "mot": "surtout",
+  "debut_s": 1.61,
+  "fin_s": 2.04
+ },
+ {
+  "mot": "pour",
+  "debut_s": 2.095,
+  "fin_s": 2.225
+ },
+ {
+  "mot": "les",
+  "debut_s": 2.375,
+  "fin_s": 2.546
+ },
+ {
+  "mot": "experts,",
+  "debut_s": 2.608,
+  "fin_s": 3.228
+ },
+ {
+  "mot": "coachs,",
+  "debut_s": 3.561,
+  "fin_s": 4.116
+ },
+ {
+  "mot": "consultants,",
+  "debut_s": 4.116,
+  "fin_s": 4.556
+ },
+ {
+  "mot": "en",
+  "debut_s": 4.576,
+  "fin_s": 4.776
+ },
+ {
+  "mot": "fait,",
+  "debut_s": 4.776,
+  "fin_s": 4.876
+ },
+ {
+  "mot": "des",
+  "debut_s": 4.923,
+  "fin_s": 5.218
+ },
+ {
+  "mot": "personnes",
+  "debut_s": 5.298,
+  "fin_s": 5.478
+ },
+ {
+  "mot": "qui",
+  "debut_s": 5.498,
+  "fin_s": 5.638
+ },
+ {
+  "mot": "ont",
+  "debut_s": 5.638,
+  "fin_s": 5.698
+ },
+ {
+  "mot": "une",
+  "debut_s": 5.738,
+  "fin_s": 5.818
+ },
+ {
+  "mot": "expertise,",
+  "debut_s": 5.858,
+  "fin_s": 6.318
+ },
+ {
+  "mot": "qui",
+  "debut_s": 6.523,
+  "fin_s": 6.818
+ },
+ {
+  "mot": "ont",
+  "debut_s": 6.818,
+  "fin_s": 6.858
+ },
+ {
+  "mot": "de",
+  "debut_s": 6.858,
+  "fin_s": 6.978
+ },
+ {
+  "mot": "l'expérience",
+  "debut_s": 6.978,
+  "fin_s": 7.518
+ },
+ {
+  "mot": "depuis",
+  "debut_s": 7.518,
+  "fin_s": 7.798
+ },
+ {
+  "mot": "des",
+  "debut_s": 7.798,
+  "fin_s": 7.978
+ },
+ {
+  "mot": "années",
+  "debut_s": 7.978,
+  "fin_s": 8.278
+ },
+ {
+  "mot": "et",
+  "debut_s": 8.368,
+  "fin_s": 8.598
+ },
+ {
+  "mot": "qui",
+  "debut_s": 8.598,
+  "fin_s": 8.738
+ },
+ {
+  "mot": "connaissent",
+  "debut_s": 8.738,
+  "fin_s": 9.018
+ },
+ {
+  "mot": "super",
+  "debut_s": 9.018,
+  "fin_s": 9.378
+ },
+ {
+  "mot": "bien",
+  "debut_s": 9.378,
+  "fin_s": 9.558
+ },
+ {
+  "mot": "leur",
+  "debut_s": 9.558,
+  "fin_s": 9.718
+ },
+ {
+  "mot": "sujet.",
+  "debut_s": 9.718,
+  "fin_s": 9.978
+ },
+ {
+  "mot": "Parce",
+  "debut_s": 10.013,
+  "fin_s": 10.438
+ },
+ {
+  "mot": "que",
+  "debut_s": 10.438,
+  "fin_s": 10.538
+ },
+ {
+  "mot": "la",
+  "debut_s": 10.538,
+  "fin_s": 10.638
+ },
+ {
+  "mot": "plupart",
+  "debut_s": 10.638,
+  "fin_s": 10.838
+ },
+ {
+  "mot": "des",
+  "debut_s": 10.838,
+  "fin_s": 10.998
+ },
+ {
+  "mot": "gens,",
+  "debut_s": 10.998,
+  "fin_s": 11.078
+ },
+ {
+  "mot": "ils",
+  "debut_s": 11.078,
+  "fin_s": 11.178
+ },
+ {
+  "mot": "pensent",
+  "debut_s": 11.178,
+  "fin_s": 11.438
+ },
+ {
+  "mot": "que",
+  "debut_s": 11.508,
+  "fin_s": 11.598
+ },
+ {
+  "mot": "l'IA",
+  "debut_s": 11.598,
+  "fin_s": 11.878
+ },
+ {
+  "mot": "va",
+  "debut_s": 11.878,
+  "fin_s": 12.018
+ },
+ {
+  "mot": "pouvoir",
+  "debut_s": 12.018,
+  "fin_s": 12.198
+ },
+ {
+  "mot": "faire",
+  "debut_s": 12.268,
+  "fin_s": 12.358
+ },
+ {
+  "mot": "le",
+  "debut_s": 12.418,
+  "fin_s": 12.458
+ },
+ {
+  "mot": "travail",
+  "debut_s": 12.628,
+  "fin_s": 12.678
+ },
+ {
+  "mot": "à",
+  "debut_s": 12.888,
+  "fin_s": 13.053
+ },
+ {
+  "mot": "leur",
+  "debut_s": 13.053,
+  "fin_s": 13.193
+ },
+ {
+  "mot": "place.",
+  "debut_s": 13.193,
+  "fin_s": 13.513
+ },
+ {
+  "mot": "Par",
+  "debut_s": 13.658,
+  "fin_s": 13.952
+ },
+ {
+  "mot": "exemple,",
+  "debut_s": 13.952,
+  "fin_s": 14.193
+ },
+ {
+  "mot": "je",
+  "debut_s": 14.193,
+  "fin_s": 14.393
+ },
+ {
+  "mot": "sais",
+  "debut_s": 14.393,
+  "fin_s": 14.472
+ },
+ {
+  "mot": "pas,",
+  "debut_s": 14.472,
+  "fin_s": 14.553
+ },
+ {
+  "mot": "je",
+  "debut_s": 14.722,
+  "fin_s": 14.952
+ },
+ {
+  "mot": "veux",
+  "debut_s": 14.952,
+  "fin_s": 15.072
+ },
+ {
+  "mot": "plus",
+  "debut_s": 15.072,
+  "fin_s": 15.193
+ },
+ {
+  "mot": "de",
+  "debut_s": 15.193,
+  "fin_s": 15.272
+ },
+ {
+  "mot": "visibilité",
+  "debut_s": 15.272,
+  "fin_s": 15.752
+ },
+ {
+  "mot": "sur",
+  "debut_s": 15.818,
+  "fin_s": 16.112
+ },
+ {
+  "mot": "les",
+  "debut_s": 16.112,
+  "fin_s": 16.233
+ },
+ {
+  "mot": "réseaux,",
+  "debut_s": 16.233,
+  "fin_s": 16.553
+ },
+ {
+  "mot": "je",
+  "debut_s": 16.582,
+  "fin_s": 16.812
+ },
+ {
+  "mot": "demande",
+  "debut_s": 16.812,
+  "fin_s": 17.072
+ },
+ {
+  "mot": "à",
+  "debut_s": 17.072,
+  "fin_s": 17.193
+ },
+ {
+  "mot": "l'IA",
+  "debut_s": 17.193,
+  "fin_s": 17.413
+ },
+ {
+  "mot": "et",
+  "debut_s": 17.413,
+  "fin_s": 17.612
+ },
+ {
+  "mot": "l'IA",
+  "debut_s": 17.612,
+  "fin_s": 17.832
+ },
+ {
+  "mot": "va",
+  "debut_s": 17.832,
+  "fin_s": 17.992
+ },
+ {
+  "mot": "m'aider,",
+  "debut_s": 17.992,
+  "fin_s": 18.233
+ },
+ {
+  "mot": "elle",
+  "debut_s": 18.233,
+  "fin_s": 18.392
+ },
+ {
+  "mot": "va",
+  "debut_s": 18.392,
+  "fin_s": 18.453
+ },
+ {
+  "mot": "me",
+  "debut_s": 18.453,
+  "fin_s": 18.532
+ },
+ {
+  "mot": "donner",
+  "debut_s": 18.532,
+  "fin_s": 18.612
+ },
+ {
+  "mot": "la",
+  "debut_s": 18.612,
+  "fin_s": 18.733
+ },
+ {
+  "mot": "bonne",
+  "debut_s": 18.733,
+  "fin_s": 18.832
+ },
+ {
+  "mot": "réponse",
+  "debut_s": 18.832,
+  "fin_s": 19.093
+ },
+ {
+  "mot": "parce",
+  "debut_s": 19.093,
+  "fin_s": 19.252
+ },
+ {
+  "mot": "que",
+  "debut_s": 19.252,
+  "fin_s": 19.352
+ },
+ {
+  "mot": "c'est",
+  "debut_s": 19.352,
+  "fin_s": 19.492
+ },
+ {
+  "mot": "l'intelligence",
+  "debut_s": 19.492,
+  "fin_s": 19.932
+ },
+ {
+  "mot": "artificielle.",
+  "debut_s": 19.932,
+  "fin_s": 20.453
+ },
+ {
+  "mot": "Pas",
+  "debut_s": 20.507,
+  "fin_s": 20.802
+ },
+ {
+  "mot": "du",
+  "debut_s": 20.802,
+  "fin_s": 20.962
+ },
+ {
+  "mot": "tout.",
+  "debut_s": 20.962,
+  "fin_s": 21.082
+ },
+ {
+  "mot": "Moi,",
+  "debut_s": 21.135,
+  "fin_s": 21.495
+ },
+ {
+  "mot": "je",
+  "debut_s": 21.495,
+  "fin_s": 21.615
+ },
+ {
+  "mot": "sais,",
+  "debut_s": 21.615,
+  "fin_s": 21.815
+ },
+ {
+  "mot": "les",
+  "debut_s": 21.815,
+  "fin_s": 21.975
+ },
+ {
+  "mot": "réponses",
+  "debut_s": 21.975,
+  "fin_s": 22.255
+ },
+ {
+  "mot": "qu'ils",
+  "debut_s": 22.255,
+  "fin_s": 22.375
+ },
+ {
+  "mot": "donnent,",
+  "debut_s": 22.375,
+  "fin_s": 22.595
+ },
+ {
+  "mot": "elles",
+  "debut_s": 22.61,
+  "fin_s": 23.035
+ },
+ {
+  "mot": "sont",
+  "debut_s": 23.035,
+  "fin_s": 23.215
+ },
+ {
+  "mot": "éclatées.",
+  "debut_s": 23.215,
+  "fin_s": 23.695
+ },
+ {
+  "mot": "Et",
+  "debut_s": 23.742,
+  "fin_s": 23.972
+ },
+ {
+  "mot": "ça,",
+  "debut_s": 24.137,
+  "fin_s": 24.432
+ },
+ {
+  "mot": "t'as",
+  "debut_s": 24.432,
+  "fin_s": 24.592
+ },
+ {
+  "mot": "dû",
+  "debut_s": 24.592,
+  "fin_s": 24.692
+ },
+ {
+  "mot": "le",
+  "debut_s": 24.692,
+  "fin_s": 24.832
+ },
+ {
+  "mot": "voir",
+  "debut_s": 24.832,
+  "fin_s": 25.052
+ },
+ {
+  "mot": "si",
+  "debut_s": 25.052,
+  "fin_s": 25.232
+ },
+ {
+  "mot": "jamais",
+  "debut_s": 25.232,
+  "fin_s": 25.452
+ },
+ {
+  "mot": "t'as",
+  "debut_s": 25.452,
+  "fin_s": 25.612
+ },
+ {
+  "mot": "une",
+  "debut_s": 25.612,
+  "fin_s": 25.712
+ },
+ {
+  "mot": "expertise.",
+  "debut_s": 25.712,
+  "fin_s": 26.112
+ },
+ {
+  "mot": "Dans",
+  "debut_s": 26.272,
+  "fin_s": 26.312
+ },
+ {
+  "mot": "n'importe",
+  "debut_s": 26.532,
+  "fin_s": 26.592
+ },
+ {
+  "mot": "quelle",
+  "debut_s": 26.692,
+  "fin_s": 26.732
+ },
+ {
+  "mot": "expertise,",
+  "debut_s": 26.933,
+  "fin_s": 26.973
+ },
+ {
+  "mot": "tu",
+  "debut_s": 27.232,
+  "fin_s": 27.272
+ },
+ {
+  "mot": "sais",
+  "debut_s": 27.432,
+  "fin_s": 27.472
+ },
+ {
+  "mot": "qu'il",
+  "debut_s": 27.567,
+  "fin_s": 27.688
+ },
+ {
+  "mot": "n'est",
+  "debut_s": 27.747,
+  "fin_s": 27.787
+ },
+ {
+  "mot": "pas",
+  "debut_s": 27.868,
+  "fin_s": 27.908
+ },
+ {
+  "mot": "meilleur",
+  "debut_s": 28.147,
+  "fin_s": 28.188
+ },
+ {
+  "mot": "que",
+  "debut_s": 28.287,
+  "fin_s": 28.328
+ },
+ {
+  "mot": "toi,",
+  "debut_s": 28.488,
+  "fin_s": 28.527
+ },
+ {
+  "mot": "l'IA,",
+  "debut_s": 28.635,
+  "fin_s": 28.864
+ },
+ {
+  "mot": "par",
+  "debut_s": 28.974,
+  "fin_s": 29.065
+ },
+ {
+  "mot": "rapport",
+  "debut_s": 29.165,
+  "fin_s": 29.325
+ },
+ {
+  "mot": "à",
+  "debut_s": 29.747,
+  "fin_s": 29.912
+ },
+ {
+  "mot": "ton",
+  "debut_s": 30.209,
+  "fin_s": 30.505
+ },
+ {
+  "mot": "expérience,",
+  "debut_s": 30.505,
+  "fin_s": 30.944
+ },
+ {
+  "mot": "la",
+  "debut_s": 30.944,
+  "fin_s": 31.165
+ },
+ {
+  "mot": "connaissance",
+  "debut_s": 31.165,
+  "fin_s": 31.465
+ },
+ {
+  "mot": "que",
+  "debut_s": 31.465,
+  "fin_s": 31.625
+ },
+ {
+  "mot": "tu",
+  "debut_s": 31.625,
+  "fin_s": 31.724
+ },
+ {
+  "mot": "as.",
+  "debut_s": 31.724,
+  "fin_s": 31.864
+ },
+ {
+  "mot": "Et",
+  "debut_s": 31.912,
+  "fin_s": 32.132
+ },
+ {
+  "mot": "puis,",
+  "debut_s": 32.387,
+  "fin_s": 32.812
+ },
+ {
+  "mot": "comment",
+  "debut_s": 32.812,
+  "fin_s": 33.052
+ },
+ {
+  "mot": "tu",
+  "debut_s": 33.305,
+  "fin_s": 33.535
+ },
+ {
+  "mot": "réfléchis,",
+  "debut_s": 33.535,
+  "fin_s": 34.115
+ },
+ {
+  "mot": "trouver",
+  "debut_s": 34.492,
+  "fin_s": 35.047
+ },
+ {
+  "mot": "des",
+  "debut_s": 35.047,
+  "fin_s": 35.167
+ },
+ {
+  "mot": "solutions.",
+  "debut_s": 35.167,
+  "fin_s": 35.527
+ },
+ {
+  "mot": "L'IA",
+  "debut_s": 35.667,
+  "fin_s": 36.027
+ },
+ {
+  "mot": "va",
+  "debut_s": 36.027,
+  "fin_s": 36.188
+ },
+ {
+  "mot": "être",
+  "debut_s": 36.188,
+  "fin_s": 36.307
+ },
+ {
+  "mot": "super",
+  "debut_s": 36.307,
+  "fin_s": 36.648
+ },
+ {
+  "mot": "puissante",
+  "debut_s": 36.648,
+  "fin_s": 36.947
+ },
+ {
+  "mot": "si",
+  "debut_s": 36.947,
+  "fin_s": 37.068
+ },
+ {
+  "mot": "jamais",
+  "debut_s": 37.068,
+  "fin_s": 37.227
+ },
+ {
+  "mot": "tu",
+  "debut_s": 37.227,
+  "fin_s": 37.367
+ },
+ {
+  "mot": "l'utilises",
+  "debut_s": 37.367,
+  "fin_s": 37.627
+ },
+ {
+  "mot": "comme",
+  "debut_s": 37.627,
+  "fin_s": 37.807
+ },
+ {
+  "mot": "outil.",
+  "debut_s": 37.807,
+  "fin_s": 38.267
+ },
+ {
+  "mot": "C'est-à-dire,",
+  "debut_s": 38.288,
+  "fin_s": 39.087
+ },
+ {
+  "mot": "toi,",
+  "debut_s": 39.167,
+  "fin_s": 39.428
+ },
+ {
+  "mot": "t'as",
+  "debut_s": 39.527,
+  "fin_s": 39.568
+ },
+ {
+  "mot": "la",
+  "debut_s": 39.627,
+  "fin_s": 39.667
+ },
+ {
+  "mot": "connaissance",
+  "debut_s": 39.867,
+  "fin_s": 40.227
+ },
+ {
+  "mot": "et",
+  "debut_s": 40.29,
+  "fin_s": 40.52
+ },
+ {
+  "mot": "tu",
+  "debut_s": 40.52,
+  "fin_s": 40.66
+ },
+ {
+  "mot": "l'utilises",
+  "debut_s": 40.66,
+  "fin_s": 41.26
+ },
+ {
+  "mot": "pour",
+  "debut_s": 41.26,
+  "fin_s": 41.62
+ },
+ {
+  "mot": "pouvoir,",
+  "debut_s": 41.62,
+  "fin_s": 42.06
+ },
+ {
+  "mot": "ce",
+  "debut_s": 42.45,
+  "fin_s": 42.68
+ },
+ {
+  "mot": "que",
+  "debut_s": 42.68,
+  "fin_s": 42.8
+ },
+ {
+  "mot": "toi,",
+  "debut_s": 43.18,
+  "fin_s": 43.54
+ },
+ {
+  "mot": "tu",
+  "debut_s": 43.54,
+  "fin_s": 43.68
+ },
+ {
+  "mot": "dois",
+  "debut_s": 43.68,
+  "fin_s": 43.82
+ },
+ {
+  "mot": "faire",
+  "debut_s": 43.82,
+  "fin_s": 44.02
+ },
+ {
+  "mot": "en",
+  "debut_s": 44.02,
+  "fin_s": 44.14
+ },
+ {
+  "mot": "fait,",
+  "debut_s": 44.14,
+  "fin_s": 44.24
+ },
+ {
+  "mot": "manuellement,",
+  "debut_s": 44.28,
+  "fin_s": 44.68
+ },
+ {
+  "mot": "tu",
+  "debut_s": 44.903,
+  "fin_s": 45.133
+ },
+ {
+  "mot": "le",
+  "debut_s": 45.133,
+  "fin_s": 45.252
+ },
+ {
+  "mot": "délègues",
+  "debut_s": 45.252,
+  "fin_s": 45.653
+ },
+ {
+  "mot": "à",
+  "debut_s": 45.653,
+  "fin_s": 45.792
+ },
+ {
+  "mot": "l'IA.",
+  "debut_s": 45.792,
+  "fin_s": 46.062
+ },
+ {
+  "mot": "Et",
+  "debut_s": 46.072,
+  "fin_s": 46.303
+ },
+ {
+  "mot": "là,",
+  "debut_s": 46.367,
+  "fin_s": 46.663
+ },
+ {
+  "mot": "quand",
+  "debut_s": 46.737,
+  "fin_s": 47.163
+ },
+ {
+  "mot": "tu",
+  "debut_s": 47.163,
+  "fin_s": 47.282
+ },
+ {
+  "mot": "l'utilises",
+  "debut_s": 47.282,
+  "fin_s": 47.663
+ },
+ {
+  "mot": "comme",
+  "debut_s": 47.663,
+  "fin_s": 47.843
+ },
+ {
+  "mot": "ça,",
+  "debut_s": 47.843,
+  "fin_s": 48.023
+ },
+ {
+  "mot": "là,",
+  "debut_s": 48.11,
+  "fin_s": 48.405
+ },
+ {
+  "mot": "t'as",
+  "debut_s": 48.405,
+  "fin_s": 48.585
+ },
+ {
+  "mot": "des",
+  "debut_s": 48.585,
+  "fin_s": 48.705
+ },
+ {
+  "mot": "résultats.",
+  "debut_s": 48.705,
+  "fin_s": 49.12
+ },
+ {
+  "mot": "Là,",
+  "debut_s": 49.135,
+  "fin_s": 49.43
+ },
+ {
+  "mot": "tu",
+  "debut_s": 49.46,
+  "fin_s": 49.69
+ },
+ {
+  "mot": "ne",
+  "debut_s": 49.69,
+  "fin_s": 49.75
+ },
+ {
+  "mot": "feras",
+  "debut_s": 49.75,
+  "fin_s": 49.93
+ },
+ {
+  "mot": "pas",
+  "debut_s": 49.93,
+  "fin_s": 50.09
+ },
+ {
+  "mot": "partie",
+  "debut_s": 50.09,
+  "fin_s": 50.41
+ },
+ {
+  "mot": "des",
+  "debut_s": 50.435,
+  "fin_s": 50.73
+ },
+ {
+  "mot": "entrepreneurs",
+  "debut_s": 50.73,
+  "fin_s": 51.45
+ },
+ {
+  "mot": "qui",
+  "debut_s": 51.595,
+  "fin_s": 51.89
+ },
+ {
+  "mot": "disent,",
+  "debut_s": 51.89,
+  "fin_s": 52.05
+ },
+ {
+  "mot": "oui,",
+  "debut_s": 52.21,
+  "fin_s": 52.25
+ },
+ {
+  "mot": "j'utilise",
+  "debut_s": 52.542,
+  "fin_s": 53.227
+ },
+ {
+  "mot": "l'IA,",
+  "debut_s": 53.227,
+  "fin_s": 53.568
+ },
+ {
+  "mot": "mais",
+  "debut_s": 54.027,
+  "fin_s": 54.387
+ },
+ {
+  "mot": "j'ai",
+  "debut_s": 54.672,
+  "fin_s": 55.032
+ },
+ {
+  "mot": "pas",
+  "debut_s": 55.032,
+  "fin_s": 55.133
+ },
+ {
+  "mot": "gagné",
+  "debut_s": 55.133,
+  "fin_s": 55.332
+ },
+ {
+  "mot": "d'argent.",
+  "debut_s": 55.332,
+  "fin_s": 55.612
+ },
+ {
+  "mot": "Je",
+  "debut_s": 55.622,
+  "fin_s": 55.852
+ },
+ {
+  "mot": "pourrais",
+  "debut_s": 55.852,
+  "fin_s": 56.012
+ },
+ {
+  "mot": "même",
+  "debut_s": 56.012,
+  "fin_s": 56.133
+ },
+ {
+  "mot": "te",
+  "debut_s": 56.193,
+  "fin_s": 56.232
+ },
+ {
+  "mot": "donner",
+  "debut_s": 56.283,
+  "fin_s": 56.352
+ },
+ {
+  "mot": "un",
+  "debut_s": 56.572,
+  "fin_s": 56.753
+ },
+ {
+  "mot": "autre",
+  "debut_s": 56.753,
+  "fin_s": 56.893
+ },
+ {
+  "mot": "exemple",
+  "debut_s": 56.902,
+  "fin_s": 57.133
+ },
+ {
+  "mot": "parce",
+  "debut_s": 57.232,
+  "fin_s": 57.313
+ },
+ {
+  "mot": "qu'en",
+  "debut_s": 57.453,
+  "fin_s": 57.492
+ },
+ {
+  "mot": "ce",
+  "debut_s": 57.512,
+  "fin_s": 57.553
+ },
+ {
+  "mot": "moment,",
+  "debut_s": 57.712,
+  "fin_s": 57.753
+ },
+ {
+  "mot": "je",
+  "debut_s": 57.893,
+  "fin_s": 57.932
+ },
+ {
+  "mot": "suis",
+  "debut_s": 58.033,
+  "fin_s": 58.072
+ },
+ {
+  "mot": "beaucoup",
+  "debut_s": 58.325,
+  "fin_s": 58.945
+ },
+ {
+  "mot": "sur",
+  "debut_s": 58.945,
+  "fin_s": 59.105
+ },
+ {
+  "mot": "le",
+  "debut_s": 59.105,
+  "fin_s": 59.205
+ },
+ {
+  "mot": "montage",
+  "debut_s": 59.205,
+  "fin_s": 59.365
+ },
+ {
+  "mot": "vidéo",
+  "debut_s": 59.365,
+  "fin_s": 59.685
+ },
+ {
+  "mot": "avec",
+  "debut_s": 59.745,
+  "fin_s": 60.105
+ },
+ {
+  "mot": "l'IA.",
+  "debut_s": 60.105,
+  "fin_s": 60.365
+ },
+ {
+  "mot": "C'est",
+  "debut_s": 60.413,
+  "fin_s": 60.838
+ },
+ {
+  "mot": "parce",
+  "debut_s": 60.838,
+  "fin_s": 60.998
+ },
+ {
+  "mot": "que",
+  "debut_s": 60.998,
+  "fin_s": 61.098
+ },
+ {
+  "mot": "moi,",
+  "debut_s": 61.098,
+  "fin_s": 61.218
+ },
+ {
+  "mot": "je",
+  "debut_s": 61.218,
+  "fin_s": 61.298
+ },
+ {
+  "mot": "me",
+  "debut_s": 61.298,
+  "fin_s": 61.378
+ },
+ {
+  "mot": "suis",
+  "debut_s": 61.378,
+  "fin_s": 61.438
+ },
+ {
+  "mot": "formé",
+  "debut_s": 61.438,
+  "fin_s": 61.718
+ },
+ {
+  "mot": "sur",
+  "debut_s": 61.718,
+  "fin_s": 61.818
+ },
+ {
+  "mot": "le",
+  "debut_s": 61.818,
+  "fin_s": 61.898
+ },
+ {
+  "mot": "montage",
+  "debut_s": 61.898,
+  "fin_s": 62.058
+ },
+ {
+  "mot": "vidéo.",
+  "debut_s": 62.058,
+  "fin_s": 62.298
+ },
+ {
+  "mot": "Donc,",
+  "debut_s": 62.298,
+  "fin_s": 62.458
+ },
+ {
+  "mot": "je",
+  "debut_s": 62.498,
+  "fin_s": 62.538
+ },
+ {
+  "mot": "sais,",
+  "debut_s": 62.618,
+  "fin_s": 62.658
+ },
+ {
+  "mot": "par",
+  "debut_s": 62.738,
+  "fin_s": 62.778
+ },
+ {
+  "mot": "exemple,",
+  "debut_s": 62.878,
+  "fin_s": 62.918
+ },
+ {
+  "mot": "comment",
+  "debut_s": 63.138,
+  "fin_s": 63.178
+ },
+ {
+  "mot": "monter",
+  "debut_s": 63.265,
+  "fin_s": 63.755
+ },
+ {
+  "mot": "le",
+  "debut_s": 63.755,
+  "fin_s": 63.875
+ },
+ {
+  "mot": "vidéo.",
+  "debut_s": 63.875,
+  "fin_s": 64.095
+ },
+ {
+  "mot": "C'est",
+  "debut_s": 64.115,
+  "fin_s": 64.375
+ },
+ {
+  "mot": "un",
+  "debut_s": 64.375,
+  "fin_s": 64.455
+ },
+ {
+  "mot": "truc",
+  "debut_s": 64.455,
+  "fin_s": 64.535
+ },
+ {
+  "mot": "tout",
+  "debut_s": 64.535,
+  "fin_s": 64.655
+ },
+ {
+  "mot": "bête,",
+  "debut_s": 64.655,
+  "fin_s": 64.835
+ },
+ {
+  "mot": "mais",
+  "debut_s": 64.835,
+  "fin_s": 65.075
+ },
+ {
+  "mot": "si",
+  "debut_s": 65.075,
+  "fin_s": 65.195
+ },
+ {
+  "mot": "tu",
+  "debut_s": 65.195,
+  "fin_s": 65.295
+ },
+ {
+  "mot": "ne",
+  "debut_s": 65.295,
+  "fin_s": 65.375
+ },
+ {
+  "mot": "le",
+  "debut_s": 65.375,
+  "fin_s": 65.415
+ },
+ {
+  "mot": "sais",
+  "debut_s": 65.415,
+  "fin_s": 65.515
+ },
+ {
+  "mot": "pas.",
+  "debut_s": 65.515,
+  "fin_s": 65.675
+ },
+ {
+  "mot": "Par",
+  "debut_s": 66.044,
+  "fin_s": 66.134
+ },
+ {
+  "mot": "exemple,",
+  "debut_s": 66.234,
+  "fin_s": 66.274
+ },
+ {
+  "mot": "à",
+  "debut_s": 66.374,
+  "fin_s": 66.414
+ },
+ {
+  "mot": "chaque",
+  "debut_s": 66.574,
+  "fin_s": 66.614
+ },
+ {
+  "mot": "cut",
+  "debut_s": 66.854,
+  "fin_s": 66.894
+ },
+ {
+  "mot": "que",
+  "debut_s": 67.034,
+  "fin_s": 67.074
+ },
+ {
+  "mot": "tu",
+  "debut_s": 67.174,
+  "fin_s": 67.214
+ },
+ {
+  "mot": "fais,",
+  "debut_s": 67.354,
+  "fin_s": 67.394
+ },
+ {
+  "mot": "il",
+  "debut_s": 67.718,
+  "fin_s": 67.758
+ },
+ {
+  "mot": "faut",
+  "debut_s": 67.938,
+  "fin_s": 67.978
+ },
+ {
+  "mot": "faire",
+  "debut_s": 68.288,
+  "fin_s": 68.328
+ },
+ {
+  "mot": "un",
+  "debut_s": 68.448,
+  "fin_s": 68.488
+ },
+ {
+  "mot": "zoom",
+  "debut_s": 68.708,
+  "fin_s": 68.748
+ },
+ {
+  "mot": "et",
+  "debut_s": 68.945,
+  "fin_s": 69.175
+ },
+ {
+  "mot": "dézoomer",
+  "debut_s": 69.175,
+  "fin_s": 69.555
+ },
+ {
+  "mot": "à",
+  "debut_s": 69.638,
+  "fin_s": 69.803
+ },
+ {
+  "mot": "chaque",
+  "debut_s": 69.803,
+  "fin_s": 70.023
+ },
+ {
+  "mot": "cut",
+  "debut_s": 70.448,
+  "fin_s": 70.743
+ },
+ {
+  "mot": "et",
+  "debut_s": 70.753,
+  "fin_s": 70.983
+ },
+ {
+  "mot": "de",
+  "debut_s": 70.983,
+  "fin_s": 71.083
+ },
+ {
+  "mot": "garder",
+  "debut_s": 71.083,
+  "fin_s": 71.303
+ },
+ {
+  "mot": "les",
+  "debut_s": 71.303,
+  "fin_s": 71.483
+ },
+ {
+  "mot": "yeux",
+  "debut_s": 71.483,
+  "fin_s": 71.683
+ },
+ {
+  "mot": "exact",
+  "debut_s": 71.683,
+  "fin_s": 72.063
+ },
+ {
+  "mot": "au",
+  "debut_s": 72.063,
+  "fin_s": 72.243
+ },
+ {
+  "mot": "même",
+  "debut_s": 72.243,
+  "fin_s": 72.403
+ },
+ {
+  "mot": "endroit",
+  "debut_s": 72.403,
+  "fin_s": 72.783
+ },
+ {
+  "mot": "où",
+  "debut_s": 72.973,
+  "fin_s": 73.203
+ },
+ {
+  "mot": "tu",
+  "debut_s": 73.203,
+  "fin_s": 73.283
+ },
+ {
+  "mot": "as",
+  "debut_s": 73.283,
+  "fin_s": 73.343
+ },
+ {
+  "mot": "zoomé",
+  "debut_s": 73.343,
+  "fin_s": 73.603
+ },
+ {
+  "mot": "ou",
+  "debut_s": 73.603,
+  "fin_s": 73.743
+ },
+ {
+  "mot": "tu",
+  "debut_s": 73.743,
+  "fin_s": 73.843
+ },
+ {
+  "mot": "as",
+  "debut_s": 73.843,
+  "fin_s": 73.903
+ },
+ {
+  "mot": "dézoomé.",
+  "debut_s": 73.903,
+  "fin_s": 74.243
+ },
+ {
+  "mot": "Et",
+  "debut_s": 74.243,
+  "fin_s": 74.423
+ },
+ {
+  "mot": "ça",
+  "debut_s": 74.423,
+  "fin_s": 74.503
+ },
+ {
+  "mot": "donne",
+  "debut_s": 74.503,
+  "fin_s": 74.663
+ },
+ {
+  "mot": "un",
+  "debut_s": 74.663,
+  "fin_s": 74.803
+ },
+ {
+  "mot": "effet,",
+  "debut_s": 74.803,
+  "fin_s": 75.083
+ },
+ {
+  "mot": "en",
+  "debut_s": 75.195,
+  "fin_s": 75.425
+ },
+ {
+  "mot": "fait,",
+  "debut_s": 75.425,
+  "fin_s": 75.545
+ },
+ {
+  "mot": "où",
+  "debut_s": 75.555,
+  "fin_s": 75.785
+ },
+ {
+  "mot": "la",
+  "debut_s": 75.785,
+  "fin_s": 75.905
+ },
+ {
+  "mot": "personne",
+  "debut_s": 75.905,
+  "fin_s": 76.125
+ },
+ {
+  "mot": "ne",
+  "debut_s": 76.125,
+  "fin_s": 76.225
+ },
+ {
+  "mot": "voit",
+  "debut_s": 76.225,
+  "fin_s": 76.365
+ },
+ {
+  "mot": "pas",
+  "debut_s": 76.365,
+  "fin_s": 76.545
+ },
+ {
+  "mot": "que",
+  "debut_s": 76.545,
+  "fin_s": 76.665
+ },
+ {
+  "mot": "tu",
+  "debut_s": 76.665,
+  "fin_s": 76.725
+ },
+ {
+  "mot": "as",
+  "debut_s": 76.725,
+  "fin_s": 76.765
+ },
+ {
+  "mot": "cuté",
+  "debut_s": 76.765,
+  "fin_s": 77.025
+ },
+ {
+  "mot": "en",
+  "debut_s": 77.025,
+  "fin_s": 77.125
+ },
+ {
+  "mot": "fait.",
+  "debut_s": 77.125,
+  "fin_s": 77.265
+ },
+ {
+  "mot": "Ça,",
+  "debut_s": 77.38,
+  "fin_s": 77.53
+ },
+ {
+  "mot": "tu",
+  "debut_s": 77.53,
+  "fin_s": 77.69
+ },
+ {
+  "mot": "ne",
+  "debut_s": 77.69,
+  "fin_s": 77.91
+ },
+ {
+  "mot": "sais",
+  "debut_s": 77.91,
+  "fin_s": 77.95
+ },
+ {
+  "mot": "pas.",
+  "debut_s": 77.95,
+  "fin_s": 78.09
+ },
+ {
+  "mot": "Même",
+  "debut_s": 78.143,
+  "fin_s": 78.503
+ },
+ {
+  "mot": "si",
+  "debut_s": 78.503,
+  "fin_s": 78.603
+ },
+ {
+  "mot": "tu",
+  "debut_s": 78.603,
+  "fin_s": 78.723
+ },
+ {
+  "mot": "connais",
+  "debut_s": 78.723,
+  "fin_s": 78.923
+ },
+ {
+  "mot": "l'intelligence",
+  "debut_s": 78.923,
+  "fin_s": 79.263
+ },
+ {
+  "mot": "artificielle,",
+  "debut_s": 79.263,
+  "fin_s": 79.683
+ },
+ {
+  "mot": "tu",
+  "debut_s": 79.683,
+  "fin_s": 79.783
+ },
+ {
+  "mot": "as",
+  "debut_s": 79.783,
+  "fin_s": 79.823
+ },
+ {
+  "mot": "l'outil",
+  "debut_s": 79.823,
+  "fin_s": 80.123
+ },
+ {
+  "mot": "super",
+  "debut_s": 80.123,
+  "fin_s": 80.463
+ },
+ {
+  "mot": "puissant.",
+  "debut_s": 80.463,
+  "fin_s": 80.783
+ },
+ {
+  "mot": "Tu",
+  "debut_s": 80.835,
+  "fin_s": 81.065
+ },
+ {
+  "mot": "vas",
+  "debut_s": 81.065,
+  "fin_s": 81.145
+ },
+ {
+  "mot": "dire,",
+  "debut_s": 81.145,
+  "fin_s": 81.265
+ },
+ {
+  "mot": "fais-moi",
+  "debut_s": 81.265,
+  "fin_s": 81.645
+ },
+ {
+  "mot": "des",
+  "debut_s": 82.11,
+  "fin_s": 82.405
+ },
+ {
+  "mot": "recharges.",
+  "debut_s": 82.405,
+  "fin_s": 82.905
+ },
+ {
+  "mot": "Il",
+  "debut_s": 82.955,
+  "fin_s": 83.185
+ },
+ {
+  "mot": "ne",
+  "debut_s": 83.185,
+  "fin_s": 83.285
+ },
+ {
+  "mot": "va",
+  "debut_s": 83.285,
+  "fin_s": 83.325
+ },
+ {
+  "mot": "pas",
+  "debut_s": 83.325,
+  "fin_s": 83.405
+ },
+ {
+  "mot": "le",
+  "debut_s": 83.405,
+  "fin_s": 83.465
+ },
+ {
+  "mot": "faire,",
+  "debut_s": 83.465,
+  "fin_s": 83.625
+ },
+ {
+  "mot": "ça.",
+  "debut_s": 83.625,
+  "fin_s": 83.765
+ },
+ {
+  "mot": "Si",
+  "debut_s": 83.818,
+  "fin_s": 84.048
+ },
+ {
+  "mot": "jamais",
+  "debut_s": 84.048,
+  "fin_s": 84.388
+ },
+ {
+  "mot": "tu",
+  "debut_s": 84.658,
+  "fin_s": 84.888
+ },
+ {
+  "mot": "as",
+  "debut_s": 84.888,
+  "fin_s": 84.948
+ },
+ {
+  "mot": "déjà",
+  "debut_s": 84.948,
+  "fin_s": 85.168
+ },
+ {
+  "mot": "l'expérience,",
+  "debut_s": 85.168,
+  "fin_s": 85.768
+ },
+ {
+  "mot": "tu",
+  "debut_s": 85.768,
+  "fin_s": 85.948
+ },
+ {
+  "mot": "es",
+  "debut_s": 85.948,
+  "fin_s": 86.028
+ },
+ {
+  "mot": "un",
+  "debut_s": 86.028,
+  "fin_s": 86.128
+ },
+ {
+  "mot": "monteur",
+  "debut_s": 86.128,
+  "fin_s": 86.488
+ },
+ {
+  "mot": "depuis",
+  "debut_s": 86.488,
+  "fin_s": 86.728
+ },
+ {
+  "mot": "des...",
+  "debut_s": 86.728,
+  "fin_s": 86.948
+ },
+ {
+  "mot": "Tu",
+  "debut_s": 87.338,
+  "fin_s": 87.568
+ },
+ {
+  "mot": "as",
+  "debut_s": 87.568,
+  "fin_s": 87.628
+ },
+ {
+  "mot": "énormément",
+  "debut_s": 87.628,
+  "fin_s": 87.868
+ },
+ {
+  "mot": "d'expérience.",
+  "debut_s": 87.868,
+  "fin_s": 88.448
+ },
+ {
+  "mot": "Eh",
+  "debut_s": 88.768,
+  "fin_s": 88.998
+ },
+ {
+  "mot": "bien,",
+  "debut_s": 88.998,
+  "fin_s": 89.038
+ },
+ {
+  "mot": "tu",
+  "debut_s": 89.038,
+  "fin_s": 89.178
+ },
+ {
+  "mot": "vas",
+  "debut_s": 89.178,
+  "fin_s": 89.298
+ },
+ {
+  "mot": "faire",
+  "debut_s": 89.298,
+  "fin_s": 89.438
+ },
+ {
+  "mot": "des",
+  "debut_s": 89.468,
+  "fin_s": 89.638
+ },
+ {
+  "mot": "montages",
+  "debut_s": 89.668,
+  "fin_s": 90.098
+ },
+ {
+  "mot": "super",
+  "debut_s": 90.235,
+  "fin_s": 90.66
+ },
+ {
+  "mot": "incroyables.",
+  "debut_s": 90.66,
+  "fin_s": 91.1
+ },
+ {
+  "mot": "Ça",
+  "debut_s": 91.26,
+  "fin_s": 91.32
+ },
+ {
+  "mot": "n'a",
+  "debut_s": 91.32,
+  "fin_s": 91.42
+ },
+ {
+  "mot": "pas",
+  "debut_s": 91.42,
+  "fin_s": 91.46
+ },
+ {
+  "mot": "besoin",
+  "debut_s": 91.46,
+  "fin_s": 91.58
+ },
+ {
+  "mot": "d'être",
+  "debut_s": 91.59,
+  "fin_s": 92.0
+ },
+ {
+  "mot": "incroyable",
+  "debut_s": 92.0,
+  "fin_s": 92.36
+ },
+ {
+  "mot": "pour",
+  "debut_s": 92.36,
+  "fin_s": 92.54
+ },
+ {
+  "mot": "ce",
+  "debut_s": 92.54,
+  "fin_s": 92.68
+ },
+ {
+  "mot": "que",
+  "debut_s": 92.68,
+  "fin_s": 92.74
+ },
+ {
+  "mot": "nous,",
+  "debut_s": 92.74,
+  "fin_s": 92.88
+ },
+ {
+  "mot": "on",
+  "debut_s": 92.88,
+  "fin_s": 93.0
+ },
+ {
+  "mot": "fait.",
+  "debut_s": 93.0,
+  "fin_s": 93.14
+ },
+ {
+  "mot": "Mais",
+  "debut_s": 93.421,
+  "fin_s": 93.781
+ },
+ {
+  "mot": "tu",
+  "debut_s": 94.191,
+  "fin_s": 94.421
+ },
+ {
+  "mot": "vas",
+  "debut_s": 94.421,
+  "fin_s": 94.561
+ },
+ {
+  "mot": "forcément",
+  "debut_s": 94.561,
+  "fin_s": 94.901
+ },
+ {
+  "mot": "avoir",
+  "debut_s": 94.901,
+  "fin_s": 95.081
+ },
+ {
+  "mot": "des",
+  "debut_s": 95.081,
+  "fin_s": 95.181
+ },
+ {
+  "mot": "meilleurs",
+  "debut_s": 95.181,
+  "fin_s": 95.341
+ },
+ {
+  "mot": "montages",
+  "debut_s": 95.341,
+  "fin_s": 95.781
+ },
+ {
+  "mot": "que",
+  "debut_s": 96.054,
+  "fin_s": 96.349
+ },
+ {
+  "mot": "quelqu'un",
+  "debut_s": 96.349,
+  "fin_s": 96.729
+ },
+ {
+  "mot": "qui",
+  "debut_s": 96.774,
+  "fin_s": 97.069
+ },
+ {
+  "mot": "ne",
+  "debut_s": 97.069,
+  "fin_s": 97.249
+ },
+ {
+  "mot": "connaissait",
+  "debut_s": 97.249,
+  "fin_s": 97.529
+ },
+ {
+  "mot": "rien",
+  "debut_s": 97.529,
+  "fin_s": 97.729
+ },
+ {
+  "mot": "au",
+  "debut_s": 97.729,
+  "fin_s": 97.809
+ },
+ {
+  "mot": "montage.",
+  "debut_s": 97.809,
+  "fin_s": 98.069
+ }
+]

@@ -389,7 +389,7 @@ def controle(racine, id_, instants, dossier=None, reglages=None):
     arguments = [Path(racine).resolve(), id_, "--controle", ",".join(f"{t:g}" for t in instants)]
     if dossier:
         arguments += ["--dossier", dossier]
-    code, sortie, stderr = _node(arguments, reglages)
+    _, sortie, stderr = _node(arguments, reglages)
     if sortie is None:
         raise ErreurMotion(f"contrôle de {id_} impossible : {stderr.strip()[-300:]}")
     if sortie.get("erreurs"):
@@ -451,7 +451,7 @@ def determinisme(racine, id_, instants, reglages=None):
     """Rend deux fois chaque instant (séparés par d'autres images) et compare. Verdict par image : identique, écart de
     rastérisation (invisible) ou différent (l'état dépend de l'historique : horloge, aléatoire sans graine, cache)."""
     racine = Path(racine).resolve()
-    code, sortie, stderr = _node([racine, id_, "--determinisme", ",".join(f"{t:g}" for t in instants)], reglages)
+    _, sortie, stderr = _node([racine, id_, "--determinisme", ",".join(f"{t:g}" for t in instants)], reglages)
     if sortie is None:
         raise ErreurMotion(f"déterminisme de {id_} impossible : {stderr.strip()[-300:]}")
     verdicts, ok = [], True
@@ -478,7 +478,7 @@ def comparer(passages, references, rendus, sortie, moment=0.6, reglages=None):
     ecrites = []
     for p in passages:
         images = []
-        for i, ref in enumerate(p["refs"][:3]):
+        for ref in p["refs"][:3]:
             images.append(Path(references) / "extraits" / f"{ref}.mp4")
         for lettre in "abc"[:len(p["refs"][:3])]:
             trouve = next((Path(rendus) / f"{p['id']}-{lettre}{ext}" for ext in (".mp4", ".mov", ".webm")

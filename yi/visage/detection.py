@@ -172,7 +172,7 @@ def expression(img, points):
     joues = np.concatenate([a[130:160, 58:88].reshape(-1, 3), a[130:160, 136:166].reshape(-1, 3)])
     peau = float(np.median(_luminance(joues))) + 1e-6
     fenetres = [lum[int(y - 8):int(y + 8), int(x - 16):int(x + 16)] for x, y in g[:2]]
-    mx, my = (g[3] + g[4]) / 2
+    my = (g[3] + g[4])[1] / 2
     bouche_rgb = a[int(my - 14):int(my + 18), int(g[3, 0] + 10):int(g[4, 0] - 10)]
     bl = _luminance(bouche_rgb)
     dents = (bl > peau) & (bouche_rgb.max(-1) - bouche_rgb.min(-1) < 0.10)

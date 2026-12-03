@@ -1,0 +1,23 @@
+{
+ "passage": "etapes/monter/v1",
+ "format": "face-camera-demos",
+ "ips": 30.0,
+ "largeur": 1080,
+ "hauteur": 1920,
+ "duree_voix_s": 97.742,
+ "clips": 2,
+ "inserts": 0,
+ "calques": 0,
+ "burns": 0,
+ "textes": {},
+ "rendu": {
+  "fichier": "etapes/monter/v1/apercu.mp4",
+  "sonie": {
+   "lufs": -13.9,
+   "lra": 4.7,
+   "crete_vraie_dbtp": -1.0
+  }
+ },
+ "variantes": [],
+ "alertes": []
+}

@@ -163,8 +163,14 @@ class Assemblage:
         return M
 
     def _mots_texte(self, e):
-        """Les mots à afficher avec leurs instants : le texte écrit, calé mot à mot sur la voix."""
-        dits = [m for m in self.derush.mots() if e["debut"] - 0.3 <= m["start"] < e["fin"] + 0.1]
+        """Les mots à afficher avec leurs instants : le texte écrit, calé mot à mot sur la voix.
+
+        Un élément `mots: "exacts"` (sous-titres découpés à la main) ne prend que les mots commencés dans son intervalle :
+        sans cette règle, la marge de 0,3 s avant l'élément rejouerait les derniers mots de l'élément précédent."""
+        if e.get("mots") == "exacts":
+            dits = [m for m in self.derush.mots() if e["debut"] <= m["start"] < e["fin"]]
+        else:
+            dits = [m for m in self.derush.mots() if e["debut"] - 0.3 <= m["start"] < e["fin"] + 0.1]
         accents = {S.normaliser_mot(a) for a in e.get("accent", [])}
         if not e.get("texte"):
             return [{"texte": str(m["text"]).strip(), "t": m["start"], "fin": m.get("end") or m["start"],
@@ -195,7 +201,8 @@ class Assemblage:
             module = f"txt-{e['id']}"
             # textes muets dans le montage long : aucun son de mot
             code = gabarits.phrase(module, e["debut"], e["fin"] - e["debut"], mots, fond, int(round(self.ips)),
-                                   self.largeur, self.hauteur, titre=e.get("texte") or "", clic=False)
+                                   self.largeur, self.hauteur, titre=e.get("texte") or "", clic=False,
+                                   sous_titre=bool(e.get("sous_titre")))
             M.ecrire_module(self.racine_motion, module, code)
             journal = M.rendre(self.racine_motion, module, reglages=self.r)
             clip = self._clip_motion(e, journal, piste="V3" if fond == "noir" else "V4", sorte=e["type"])
@@ -608,7 +615,6 @@ class Assemblage:
             entrees += ["-f", "lavfi", "-t", "0.04", "-i", "anullsrc=r=48000:cl=mono"]
         courant = f"c{k}"
         k += 1
-        echelle = H / 1080
         textes = []
         burns = []
         for c in sorted((c for c in clips if c["piste"].startswith("V") and c["sorte"] != "camera"),
@@ -648,7 +654,7 @@ class Assemblage:
             fichier_texte.parent.mkdir(parents=True, exist_ok=True)
             fichier_texte.write_text(c["texte"], encoding="utf-8")
             from ..rendu.motion_dom import gabarits
-            taille = int((gabarits.TAILLE_CARTON_PX if c["sorte"] == "carton" else gabarits.TAILLE_CAMERA_PX) * echelle)
+            taille = gabarits.taille_texte(W, H, carton=(c["sorte"] == "carton"))
             y = "(h-text_h)/2" if c["sorte"] == "carton" else f"h*0.833"
             fond = (f"drawbox=x=0:y=0:w=iw:h=ih:color=black:t=fill:enable='between(t,{d - a:.4f},{f - a:.4f})',"
                     if c["sorte"] == "carton" else "")

@@ -1,0 +1,64 @@
+{
+ "etape": "derush",
+ "passage": "etapes/derush/v3",
+ "quand": "2026-12-01T15:19:20Z",
+ "ok": true,
+ "controles": [
+  {
+   "nom": "mots_coupes",
+   "ok": true,
+   "mesure": 7,
+   "attendu": 0,
+   "detail": "mots entamés, perdus, interrompus ou en sourdine · accepté par le créateur (derush-v3-porte)"
+  },
+  {
+   "nom": "bruits",
+   "ok": true,
+   "mesure": 0,
+   "attendu": 0,
+   "detail": "bruit hors parole > fond + 30 dB pendant 0.04 s"
+  },
+  {
+   "nom": "pauses",
+   "ok": true,
+   "mesure": 31,
+   "attendu": 0,
+   "detail": "pause entendue > 0.45 s hors suspens écrit · accepté par le créateur (derush-v3-porte)"
+  },
+  {
+   "nom": "redites",
+   "ok": true,
+   "mesure": 7,
+   "attendu": 0,
+   "detail": "suite redite à moins de 12 mots · accepté par le créateur (derush-v3-porte)"
+  },
+  {
+   "nom": "morceaux_muets",
+   "ok": true,
+   "mesure": 0,
+   "attendu": 0,
+   "detail": "morceau sans parole < 0.4 s (image muette)"
+  },
+  {
+   "nom": "jointures_lentes",
+   "ok": true,
+   "mesure": 13,
+   "attendu": 0,
+   "detail": "silence entendu à une jointure > 0.15 s · accepté par le créateur (derush-v3-porte)"
+  },
+  {
+   "nom": "mots_finaux",
+   "ok": true,
+   "mesure": 394,
+   "attendu": "> 0",
+   "detail": "lecture neuve de la voix livrée"
+  },
+  {
+   "nom": "duree",
+   "ok": true,
+   "mesure": 97.742,
+   "attendu": "97.7415 ± 0.05 s",
+   "detail": ""
+  }
+ ]
+}

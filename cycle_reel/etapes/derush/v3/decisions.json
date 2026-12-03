@@ -1,0 +1,1077 @@
+{
+ "methode": "M4",
+ "carte": "derush-v3-1",
+ "retraits": [
+  {
+   "du": 351,
+   "au": 352,
+   "type": "prise_abandonnee",
+   "confiance": "sure",
+   "raison": "phrase laissée en suspens (« un monteur depuis des... »), reprise juste après par « Tu as énormément d'expérience »",
+   "texte": "depuis des..."
+  }
+ ],
+ "rejetes": [],
+ "suspens": [],
+ "garder": [
+  [
+   0.0,
+   2.0805
+  ],
+  [
+   2.225,
+   2.7475
+  ],
+  [
+   3.255,
+   4.2175
+  ],
+  [
+   4.96,
+   6.3325
+  ],
+  [
+   6.68,
+   11.78
+  ],
+  [
+   12.17,
+   15.0575
+  ],
+  [
+   15.2925,
+   16.055
+  ],
+  [
+   17.8655,
+   24.74
+  ],
+  [
+   25.16,
+   25.7975
+  ],
+  [
+   26.575,
+   29.1925
+  ],
+  [
+   29.705,
+   32.8725
+  ],
+  [
+   32.9625,
+   33.3025
+  ],
+  [
+   33.5925,
+   33.9425
+  ],
+  [
+   34.5575,
+   35.6175
+  ],
+  [
+   36.3505,
+   37.4875
+  ],
+  [
+   37.79,
+   38.2325
+  ],
+  [
+   38.37,
+   40.1125
+  ],
+  [
+   41.395,
+   42.7575
+  ],
+  [
+   42.9245,
+   44.1625
+  ],
+  [
+   44.42,
+   50.2275
+  ],
+  [
+   50.725,
+   55.3475
+  ],
+  [
+   55.565,
+   56.75
+  ],
+  [
+   56.81,
+   58.8525
+  ],
+  [
+   59.04,
+   60.075
+  ],
+  [
+   61.12,
+   64.5375
+  ],
+  [
+   65.15,
+   67.2925
+  ],
+  [
+   67.5575,
+   68.52
+  ],
+  [
+   69.33,
+   72.0375
+  ],
+  [
+   72.395,
+   74.4925
+  ],
+  [
+   74.77,
+   77.6325
+  ],
+  [
+   79.065,
+   81.7425
+  ],
+  [
+   82.0735,
+   83.7775
+  ],
+  [
+   84.0635,
+   84.6425
+  ],
+  [
+   84.8225,
+   85.5525
+  ],
+  [
+   86.535,
+   87.2675
+  ],
+  [
+   87.77,
+   93.3375
+  ],
+  [
+   93.525,
+   95.66
+  ],
+  [
+   96.105,
+   96.9375
+  ],
+  [
+   97.255,
+   99.9575
+  ],
+  [
+   100.345,
+   102.4825
+  ],
+  [
+   102.6925,
+   103.5625
+  ],
+  [
+   104.21,
+   106.9325
+  ],
+  [
+   107.5925,
+   109.0975
+  ],
+  [
+   109.3575,
+   110.9025
+  ],
+  [
+   111.43,
+   114.5875
+  ],
+  [
+   114.7965,
+   117.4775
+  ],
+  [
+   117.7,
+   120.0825
+  ]
+ ],
+ "sourdines": [
+  [
+   2.08,
+   2.1105,
+   -12.0
+  ],
+  [
+   17.8355,
+   17.875,
+   -26.7
+  ],
+  [
+   33.9505,
+   34.0405,
+   -19.7
+  ],
+  [
+   33.9955,
+   34.0405,
+   -15.5
+  ],
+  [
+   36.3205,
+   36.36,
+   -11.3
+  ],
+  [
+   36.3205,
+   36.36,
+   -11.5
+  ],
+  [
+   77.7125,
+   77.7575,
+   -20.9
+  ],
+  [
+   84.6275,
+   84.6725,
+   -14.9
+  ],
+  [
+   88.3005,
+   88.3475,
+   -16.3
+  ]
+ ],
+ "fondu_s": 0.01,
+ "journal": [
+  {
+   "debut": 2.08,
+   "fin": 2.225,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.14 s"
+  },
+  {
+   "debut": 2.833,
+   "fin": 3.255,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 4.218,
+   "fin": 4.96,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 6.397,
+   "fin": 6.68,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 11.78,
+   "fin": 12.17,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.38 s"
+  },
+  {
+   "debut": 15.058,
+   "fin": 15.293,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 16.055,
+   "fin": 17.865,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.38 s"
+  },
+  {
+   "debut": 24.74,
+   "fin": 25.16,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.38 s"
+  },
+  {
+   "debut": 25.862,
+   "fin": 26.575,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.38 s"
+  },
+  {
+   "debut": 29.347,
+   "fin": 29.647,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.38 s"
+  },
+  {
+   "debut": 32.873,
+   "fin": 32.963,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 33.303,
+   "fin": 33.593,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 34.011,
+   "fin": 34.523,
+   "type": "bruit",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 35.618,
+   "fin": 36.351,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 37.488,
+   "fin": 37.79,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 38.233,
+   "fin": 38.37,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 40.185,
+   "fin": 41.395,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.38 s"
+  },
+  {
+   "debut": 42.758,
+   "fin": 42.925,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 44.163,
+   "fin": 44.42,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 50.308,
+   "fin": 50.725,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 55.348,
+   "fin": 55.565,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 56.75,
+   "fin": 56.81,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.16 s"
+  },
+  {
+   "debut": 58.923,
+   "fin": 59.04,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 60.075,
+   "fin": 61.12,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.38 s"
+  },
+  {
+   "debut": 64.537,
+   "fin": 65.15,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 67.293,
+   "fin": 67.557,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 68.52,
+   "fin": 69.295,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.38 s"
+  },
+  {
+   "debut": 72.037,
+   "fin": 72.395,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 74.552,
+   "fin": 74.77,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.38 s"
+  },
+  {
+   "debut": 77.728,
+   "fin": 79.065,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 81.742,
+   "fin": 82.073,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.38 s"
+  },
+  {
+   "debut": 83.777,
+   "fin": 84.063,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 84.642,
+   "fin": 84.822,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 85.552,
+   "fin": 86.535,
+   "type": "bruit",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 87.348,
+   "fin": 87.77,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 93.493,
+   "fin": 93.525,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 95.66,
+   "fin": 96.105,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.38 s"
+  },
+  {
+   "debut": 97.008,
+   "fin": 97.255,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.38 s"
+  },
+  {
+   "debut": 99.99,
+   "fin": 100.345,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.38 s"
+  },
+  {
+   "debut": 102.592,
+   "fin": 102.667,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.38 s"
+  },
+  {
+   "debut": 103.587,
+   "fin": 104.157,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.38 s"
+  },
+  {
+   "debut": 106.933,
+   "fin": 107.593,
+   "type": "repetition",
+   "sous_type": "prise_abandonnee",
+   "texte": "depuis des...",
+   "raison": "phrase laissée en suspens (« un monteur depuis des... »), reprise juste après par « Tu as énormément d'expérience »",
+   "confiance": "sure"
+  },
+  {
+   "debut": 109.097,
+   "fin": 109.357,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.38 s"
+  },
+  {
+   "debut": 110.902,
+   "fin": 111.43,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  },
+  {
+   "debut": 114.588,
+   "fin": 114.796,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause fin ramenée à 0.38 s"
+  },
+  {
+   "debut": 117.477,
+   "fin": 117.7,
+   "type": "silence",
+   "texte": "",
+   "raison": "pause phrase ramenée à 0.20 s"
+  }
+ ],
+ "boucle": [
+  {
+   "tour": 0,
+   "pauses_trop_longues": 47,
+   "bruits": 0,
+   "duree_s": 100.5,
+   "morceaux": 45
+  },
+  {
+   "tour": 1,
+   "pauses_trop_longues": 46,
+   "bruits": 0,
+   "duree_s": 99.36,
+   "morceaux": 47
+  },
+  {
+   "tour": 2,
+   "pauses_trop_longues": 48,
+   "bruits": 2,
+   "duree_s": 99.29,
+   "morceaux": 47
+  },
+  {
+   "tour": 3,
+   "pauses_trop_longues": 47,
+   "bruits": 1,
+   "duree_s": 99.23,
+   "morceaux": 47
+  }
+ ],
+ "jointures": [
+  {
+   "jointure": 0,
+   "mots": "mais surtout / pour les",
+   "silence_avant_s": 0.01,
+   "silence_apres_s": 0.01,
+   "tete_apres_s": 0.01,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 1,
+   "mots": "pour les / experts,",
+   "silence_avant_s": 0.1,
+   "silence_apres_s": 0.09,
+   "tete_apres_s": 0.09,
+   "queue_apres_s": 0.0,
+   "modifiee": true,
+   "note": ""
+  },
+  {
+   "jointure": 2,
+   "mots": "experts, / coachs, consultants,",
+   "silence_avant_s": 0.0,
+   "silence_apres_s": 0.0,
+   "tete_apres_s": 0.0,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 3,
+   "mots": "en fait, / des personnes",
+   "silence_avant_s": 0.18,
+   "silence_apres_s": 0.18,
+   "tete_apres_s": 0.18,
+   "queue_apres_s": 0.0,
+   "modifiee": true,
+   "note": ""
+  },
+  {
+   "jointure": 4,
+   "mots": "leur sujet. / Parce que",
+   "silence_avant_s": 0.0,
+   "silence_apres_s": 0.0,
+   "tete_apres_s": 0.0,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 5,
+   "mots": "le travail / à leur",
+   "silence_avant_s": 0.0,
+   "silence_apres_s": 0.0,
+   "tete_apres_s": 0.0,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 6,
+   "mots": "leur place. / Par exemple,",
+   "silence_avant_s": 0.03,
+   "silence_apres_s": 0.03,
+   "tete_apres_s": 0.0,
+   "queue_apres_s": 0.03,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 7,
+   "mots": "l'intelligence artificielle. / Pas du",
+   "silence_avant_s": 0.25,
+   "silence_apres_s": 0.25,
+   "tete_apres_s": 0.25,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 8,
+   "mots": "du tout. / Moi, je",
+   "silence_avant_s": 0.23,
+   "silence_apres_s": 0.23,
+   "tete_apres_s": 0.23,
+   "queue_apres_s": 0.0,
+   "modifiee": true,
+   "note": ""
+  },
+  {
+   "jointure": 9,
+   "mots": "sont éclatées. / Et ça,",
+   "silence_avant_s": 0.2,
+   "silence_apres_s": 0.11,
+   "tete_apres_s": 0.11,
+   "queue_apres_s": 0.0,
+   "modifiee": true,
+   "note": ""
+  },
+  {
+   "jointure": 10,
+   "mots": "n'importe quelle / expertise,",
+   "silence_avant_s": 0.0,
+   "silence_apres_s": 0.0,
+   "tete_apres_s": 0.0,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 11,
+   "mots": "expertise, / tu sais",
+   "silence_avant_s": 0.02,
+   "silence_apres_s": 0.02,
+   "tete_apres_s": 0.0,
+   "queue_apres_s": 0.02,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 12,
+   "mots": "tu sais / qu'il n'est",
+   "silence_avant_s": 0.13,
+   "silence_apres_s": 0.05,
+   "tete_apres_s": 0.05,
+   "queue_apres_s": 0.0,
+   "modifiee": true,
+   "note": ""
+  },
+  {
+   "jointure": 13,
+   "mots": "que toi, / l'IA, par",
+   "silence_avant_s": 0.01,
+   "silence_apres_s": 0.01,
+   "tete_apres_s": 0.0,
+   "queue_apres_s": 0.01,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 14,
+   "mots": "par rapport / à",
+   "silence_avant_s": 0.01,
+   "silence_apres_s": 0.01,
+   "tete_apres_s": 0.01,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 15,
+   "mots": "à / ton expérience,",
+   "silence_avant_s": 0.05,
+   "silence_apres_s": 0.05,
+   "tete_apres_s": 0.05,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 16,
+   "mots": "tu as. / Et puis,",
+   "silence_avant_s": 0.21,
+   "silence_apres_s": 0.14,
+   "tete_apres_s": 0.09,
+   "queue_apres_s": 0.05,
+   "modifiee": true,
+   "note": ""
+  },
+  {
+   "jointure": 17,
+   "mots": "puis, comment / tu réfléchis,",
+   "silence_avant_s": 0.05,
+   "silence_apres_s": 0.07,
+   "tete_apres_s": 0.01,
+   "queue_apres_s": 0.06,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 18,
+   "mots": "tu réfléchis, / trouver des",
+   "silence_avant_s": 0.0,
+   "silence_apres_s": 0.01,
+   "tete_apres_s": 0.0,
+   "queue_apres_s": 0.01,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 19,
+   "mots": "la connaissance / et tu",
+   "silence_avant_s": 0.25,
+   "silence_apres_s": 0.17,
+   "tete_apres_s": 0.17,
+   "queue_apres_s": 0.0,
+   "modifiee": true,
+   "note": ""
+  },
+  {
+   "jointure": 20,
+   "mots": "fait, manuellement, / tu le",
+   "silence_avant_s": 0.16,
+   "silence_apres_s": 0.16,
+   "tete_apres_s": 0.16,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": "resserrage annulé : le silence tombait sous le minimum (risque de mot rogné)"
+  },
+  {
+   "jointure": 21,
+   "mots": "à l'IA. / Et là,",
+   "silence_avant_s": 0.0,
+   "silence_apres_s": 0.0,
+   "tete_apres_s": 0.0,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 22,
+   "mots": "comme ça, / là, t'as",
+   "silence_avant_s": 0.19,
+   "silence_apres_s": 0.18,
+   "tete_apres_s": 0.18,
+   "queue_apres_s": 0.0,
+   "modifiee": true,
+   "note": ""
+  },
+  {
+   "jointure": 23,
+   "mots": "des résultats. / Là, tu",
+   "silence_avant_s": 0.14,
+   "silence_apres_s": 0.14,
+   "tete_apres_s": 0.13,
+   "queue_apres_s": 0.01,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 24,
+   "mots": "disent, oui, / j'utilise l'IA,",
+   "silence_avant_s": 0.0,
+   "silence_apres_s": 0.0,
+   "tete_apres_s": 0.0,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 25,
+   "mots": "l'IA, mais / j'ai pas",
+   "silence_avant_s": 0.0,
+   "silence_apres_s": 0.0,
+   "tete_apres_s": 0.0,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 26,
+   "mots": "gagné d'argent. / Je pourrais",
+   "silence_avant_s": 0.24,
+   "silence_apres_s": 0.2,
+   "tete_apres_s": 0.2,
+   "queue_apres_s": 0.0,
+   "modifiee": true,
+   "note": ""
+  },
+  {
+   "jointure": 27,
+   "mots": "je suis / beaucoup sur",
+   "silence_avant_s": 0.19,
+   "silence_apres_s": 0.19,
+   "tete_apres_s": 0.18,
+   "queue_apres_s": 0.01,
+   "modifiee": false,
+   "note": "resserrage annulé : le silence tombait sous le minimum (risque de mot rogné)"
+  },
+  {
+   "jointure": 28,
+   "mots": "avec l'IA. / C'est parce",
+   "silence_avant_s": 0.31,
+   "silence_apres_s": 0.32,
+   "tete_apres_s": 0.32,
+   "queue_apres_s": 0.0,
+   "modifiee": true,
+   "note": ""
+  },
+  {
+   "jointure": 29,
+   "mots": "exemple, comment / monter le",
+   "silence_avant_s": 0.22,
+   "silence_apres_s": 0.0,
+   "tete_apres_s": 0.0,
+   "queue_apres_s": 0.0,
+   "modifiee": true,
+   "note": ""
+  },
+  {
+   "jointure": 30,
+   "mots": "sais pas. / Par exemple,",
+   "silence_avant_s": 0.27,
+   "silence_apres_s": 0.23,
+   "tete_apres_s": 0.13,
+   "queue_apres_s": 0.1,
+   "modifiee": false,
+   "note": "resserrage annulé : le silence tombait sous le minimum (risque de mot rogné)"
+  },
+  {
+   "jointure": 31,
+   "mots": "tu fais, / il faut",
+   "silence_avant_s": 0.08,
+   "silence_apres_s": 0.08,
+   "tete_apres_s": 0.04,
+   "queue_apres_s": 0.04,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 32,
+   "mots": "il faut / faire un",
+   "silence_avant_s": 0.0,
+   "silence_apres_s": 0.0,
+   "tete_apres_s": 0.0,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 33,
+   "mots": "un zoom / et dézoomer",
+   "silence_avant_s": 0.01,
+   "silence_apres_s": 0.02,
+   "tete_apres_s": 0.01,
+   "queue_apres_s": 0.01,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 34,
+   "mots": "et dézoomer / à chaque",
+   "silence_avant_s": 0.15,
+   "silence_apres_s": 0.13,
+   "tete_apres_s": 0.13,
+   "queue_apres_s": 0.0,
+   "modifiee": true,
+   "note": ""
+  },
+  {
+   "jointure": 35,
+   "mots": "un effet, / en fait,",
+   "silence_avant_s": 0.15,
+   "silence_apres_s": 0.15,
+   "tete_apres_s": 0.15,
+   "queue_apres_s": 0.0,
+   "modifiee": true,
+   "note": ""
+  },
+  {
+   "jointure": 36,
+   "mots": "en fait. / Ça, tu",
+   "silence_avant_s": 0.06,
+   "silence_apres_s": 0.08,
+   "tete_apres_s": 0.04,
+   "queue_apres_s": 0.04,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 37,
+   "mots": "sais pas. / Même si",
+   "silence_avant_s": 0.3,
+   "silence_apres_s": 0.29,
+   "tete_apres_s": 0.29,
+   "queue_apres_s": 0.0,
+   "modifiee": true,
+   "note": ""
+  },
+  {
+   "jointure": 38,
+   "mots": "super puissant. / Tu vas",
+   "silence_avant_s": 0.2,
+   "silence_apres_s": 0.21,
+   "tete_apres_s": 0.19,
+   "queue_apres_s": 0.02,
+   "modifiee": true,
+   "note": ""
+  },
+  {
+   "jointure": 39,
+   "mots": "des recharges. / Il ne",
+   "silence_avant_s": 0.23,
+   "silence_apres_s": 0.0,
+   "tete_apres_s": 0.0,
+   "queue_apres_s": 0.0,
+   "modifiee": true,
+   "note": ""
+  },
+  {
+   "jointure": 40,
+   "mots": "faire, ça. / Si jamais",
+   "silence_avant_s": 0.11,
+   "silence_apres_s": 0.05,
+   "tete_apres_s": 0.05,
+   "queue_apres_s": 0.0,
+   "modifiee": true,
+   "note": ""
+  },
+  {
+   "jointure": 41,
+   "mots": "un monteur / Tu as",
+   "silence_avant_s": 0.0,
+   "silence_apres_s": 0.0,
+   "tete_apres_s": 0.0,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 42,
+   "mots": "énormément d'expérience. / Eh bien,",
+   "silence_avant_s": 0.0,
+   "silence_apres_s": 0.02,
+   "tete_apres_s": 0.02,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 43,
+   "mots": "des montages / super incroyables.",
+   "silence_avant_s": 0.04,
+   "silence_apres_s": 0.01,
+   "tete_apres_s": 0.01,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 44,
+   "mots": "on fait. / Mais tu",
+   "silence_avant_s": 0.0,
+   "silence_apres_s": 0.0,
+   "tete_apres_s": 0.0,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": ""
+  },
+  {
+   "jointure": 45,
+   "mots": "meilleurs montages / que quelqu'un",
+   "silence_avant_s": 0.03,
+   "silence_apres_s": 0.0,
+   "tete_apres_s": 0.0,
+   "queue_apres_s": 0.0,
+   "modifiee": false,
+   "note": ""
+  }
+ ],
+ "resserrage": {
+  "morceaux_muets_retires": 0,
+  "jointures_resserrees": 17
+ },
+ "note_temps": "temps sur la ligne globale : temps du rush + decalage_s"
+}

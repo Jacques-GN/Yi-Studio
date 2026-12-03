@@ -1,0 +1,201 @@
+{
+ "nom": "Premier cycle réel · v2",
+ "fps": {
+  "num": 30,
+  "den": 1
+ },
+ "largeur": 1080,
+ "hauteur": 1920,
+ "duree_images": 2932,
+ "clips": [
+  {
+   "piste": "A1",
+   "fichier": "etapes/derush/v3/voix.wav",
+   "debut": 0,
+   "fin": 2932,
+   "entree": 0,
+   "nom": "Voix",
+   "sorte": "voix"
+  },
+  {
+   "piste": "V1",
+   "fichier": "etapes/monter/cache/angle-prise-d6b38cfbdde6.mp4",
+   "debut": 0,
+   "fin": 2932,
+   "entree": 0,
+   "nom": "Caméra · prise",
+   "sorte": "camera"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s01.mov",
+   "debut": 75,
+   "fin": 299,
+   "entree": 0,
+   "nom": "st-s01",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s02.mov",
+   "debut": 299,
+   "fin": 407,
+   "entree": 0,
+   "nom": "st-s02",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s03.mov",
+   "debut": 407,
+   "fin": 522,
+   "entree": 0,
+   "nom": "st-s03",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s04.mov",
+   "debut": 523,
+   "fin": 614,
+   "entree": 0,
+   "nom": "st-s04",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s05.mov",
+   "debut": 614,
+   "fin": 711,
+   "entree": 0,
+   "nom": "st-s05",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s06.mov",
+   "debut": 711,
+   "fin": 810,
+   "entree": 0,
+   "nom": "st-s06",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s07.mov",
+   "debut": 811,
+   "fin": 957,
+   "entree": 0,
+   "nom": "st-s07",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s08.mov",
+   "debut": 957,
+   "fin": 1068,
+   "entree": 0,
+   "nom": "st-s08",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s09.mov",
+   "debut": 1068,
+   "fin": 1382,
+   "entree": 0,
+   "nom": "st-s09",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s10.mov",
+   "debut": 1382,
+   "fin": 1475,
+   "entree": 0,
+   "nom": "st-s10",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s11.mov",
+   "debut": 1475,
+   "fin": 1668,
+   "entree": 0,
+   "nom": "st-s11",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s12.mov",
+   "debut": 1668,
+   "fin": 1812,
+   "entree": 0,
+   "nom": "st-s12",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s13.mov",
+   "debut": 1812,
+   "fin": 1923,
+   "entree": 0,
+   "nom": "st-s13",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s14.mov",
+   "debut": 1923,
+   "fin": 2227,
+   "entree": 0,
+   "nom": "st-s14",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s15.mov",
+   "debut": 2227,
+   "fin": 2319,
+   "entree": 0,
+   "nom": "st-s15",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s16.mov",
+   "debut": 2319,
+   "fin": 2424,
+   "entree": 0,
+   "nom": "st-s16",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s17.mov",
+   "debut": 2424,
+   "fin": 2515,
+   "entree": 0,
+   "nom": "st-s17",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s18.mov",
+   "debut": 2515,
+   "fin": 2715,
+   "entree": 0,
+   "nom": "st-s18",
+   "sorte": "texte"
+  },
+  {
+   "piste": "V4",
+   "fichier": "etapes/monter/motion/renders/txt-st-s19.mov",
+   "debut": 2715,
+   "fin": 2932,
+   "entree": 0,
+   "nom": "st-s19",
+   "sorte": "texte"
+  }
+ ]
+}

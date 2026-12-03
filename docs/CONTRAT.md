@@ -348,10 +348,18 @@ Un **nombre** (secondes sur l'horloge de la sortie du dérush) **ou** un **mot d
 | `insert` | média opaque plein cadre (vidéo/image) | `fichier`, `entree`, `vitesse`, `zoom`, `marge`, `surligne` |
 | `calque` | média transparent posé sur l'image | `fichier`, `entree`, `vitesse`, `zoom` |
 | `motion` | module du moteur DOM (`modules/<module>.js`) | `module` |
-| `texte` | phrase centrée en bas, mot à mot sur la voix | `texte`, `accent` (liste de mots) |
+| `texte` | phrase centrée en bas, mot à mot sur la voix | `texte`, `accent` (liste de mots), `mots`, `sous_titre` |
 | `carton` | phrase centrée seule sur noir | `texte`, `accent` |
 | `vignette` | angle caméra en vignette (haut-droite) | `angle` |
 | `plan` | angle caméra plein cadre (multicaméra) | `angle` |
+
+Champs d'un élément `texte` (sous-titres) :
+- `mots: "exacts"` : ne prendre que les mots **commencés** dans `[debut, fin[`, sans la marge de 0,3 s, et ne pas
+  resserrer l'élément sur ses mots. À utiliser quand `debut`/`fin` sont déjà des bornes exactes (sous-titres calés sur
+  les scènes) : deux éléments qui se suivent ne se chevauchent alors jamais, donc pas de doublon à la frontière.
+- `sous_titre: true` : police de **texte** de l'identité (sans empattement, lisible en petit) au lieu de la police de
+  titre. Un sous-titre se lit, un titre se regarde.
+- Sans `texte`, les mots affichés sont ceux de la voix sur l'intervalle ; avec `texte`, c'est le texte écrit qui prime.
 
 ### 6.3 Raccords (champ facultatif `raccord`)
 `"glisse" | "zoom" | "continuite" | "burn"` — s'applique aux éléments visuels (`insert`, `calque`, `motion`, `texte`, `carton`).

@@ -75,9 +75,13 @@ Technique : serveur Python sur `127.0.0.1` (contrôle Host/Origin), SSE, HTML/JS
 
 ## 8. Étape 0 : hygiène (faite)
 `docs/CONTRAT.md` **créé** (reconstitué depuis le code). Pas de `DROITS.md` (licence MIT, on tranche au déploiement). `README.md` et `AGENTS.md` à jour.
-Nettoyage de l'auteur d'origine et des renvois commerciaux en cours. `tests/` contient 55 tests, tous lancés avec succès le
-30/11/2026. Dernière passe : chemins du pont `short`/`page` corrigés, `run` limité à `yi`/`ffmpeg`/`ffprobe`, lectures de
+Nettoyage de l'auteur d'origine et des renvois commerciaux en cours. `tests/` contient 64 tests, tous lancés avec succès le
+01/12/2026. Dernière passe : chemins du pont `short`/`page` corrigés, `run` limité à `yi`/`ffmpeg`/`ffprobe`, lectures de
 fichiers à la demande, cache des sondes ffprobe et de la disponibilité Chromium, sorties ffmpeg/whisper en UTF-8.
+01/12/2026 : passe de propreté (imports et variables mortes retirés, fins de fichiers, aucun changement de comportement),
+champs `mots: "exacts"` et `sous_titre` documentés dans `docs/CONTRAT.md`, fichiers d'essai sortis de `cycle_reel/` et de la
+racine. Profil de `yi monter assembler` : ~24 s sur 26 s sont de l'attente des sous-processus (ffmpeg, Chromium) — le Python
+n'est pas le goulot, inutile d'optimiser le code pour la vitesse ; les rendus sont déjà cachés par empreinte.
 
 ### Premier essai sur une vraie prise (30/11/2026)
 - `cycle_reel/rushes/prise.mp4` : 121,94 s, 360×640, 30 i/s, copie locale d'une prise fournie par le créateur ; média et journaux
@@ -85,15 +89,26 @@ fichiers à la demande, cache des sondes ffprobe et de la disponibilité Chromiu
 - `yi derush analyser` a été interrompu après 120 s puis après 30 min : extraction FLAC réussie, mais aucun `r0.mots.json` complet.
 - Sur un extrait de 5 s, `whisper-cli.exe` a fini par écrire un JSON avec « l'IA c'est vraiment une révolution mais surtout pour les
   experts », après plusieurs minutes. Le problème à traiter est la lenteur/terminaison de whisper sur cette machine, pas le chemin du rush.
-- **Le premier cycle complet n'est donc pas validé** : ne pas passer au montage ni prétendre que la transcription temps réel fonctionne.
+- À cette date, le cycle n'était pas bouclé et whisper restait trop lent sur cette machine.
+
+### Premier cycle validé par le créateur (01/12/2026)
+- Dérush **v3** accepté (121,94 s → 97,74 s, 47 morceaux, 17 jointures), porte passée avec les compteurs explicitement acceptés.
+- Montage **v1** 9:16 validé (« c'est pas mal »), puis **v2** avec les sous-titres du studio, validé aussi (« c'est parfait »).
+- **v2** : `etapes/monter/v2/apercu.mp4`, 404×720@30, 97,74 s, −13,9 LUFS. Caméra recadrée `rushes/prise-nue.mp4`
+  (`crop=256:456:50:0`) pour sortir le karaoké brûlé du bas ; 19 éléments `texte` (`mots: "exacts"`, `sous_titre: true`),
+  calés sur les scènes. Le 9:16 se règle par `largeur`/`hauteur` du document, pas par un format dédié.
+- Limite connue : la bulle de l'auteur en haut (0–2,5 s) n'est pas effaçable proprement (delogo et resserrement essayés,
+  tous deux mauvais). Elle reste donc seule à l'écran et les sous-titres du studio commencent à 2,5 s.
+- **Whisper reste lent** : la transcription de cette prise a pris très longtemps. Ne pas promettre de transcription
+  rapide tant que ce point n'est pas traité. L'orchestrateur, c'est l'agent dans le chat ; la régie web est remise.
 
 ## 9. Ordre de travail
 0. Hygiène **faite** (CONTRAT.md, docs, nettoyage identité en cours).
 1. Étudier le zip `kit-short-viral.zip` dans `references/` (optionnel, pour s'inspirer).
 2. Installer whisper.cpp Windows + tester transcription (moteur Shorts ou pack).
 3. Pont orchestrateur (`yi_agent.py` → commandes `short`/`page` fermées) **fait et vérifié**.
-4. **Premier cycle : un Short monté depuis une prise brute** (dérush → scènes → rendu 16:9/9:16 → revue), avec une vraie prise
-   fournie par le créateur. **En attente d'une transcription whisper assez rapide et qui se termine correctement.**
+4. **Premier cycle : un Short monté depuis une prise brute** (dérush → scènes → rendu 9:16 → revue) **fait et validé le
+   01/12/2026** (dérush v3, montage v1 puis v2 sous-titré). Reste en suspens : la lenteur de whisper, et le 16:9 non rendu.
 5. Écran de revue (retours au timecode, dessin, portées, options).
 6. Adaptateurs images (Flow-compatible) et veille (YouTube API / yt-dlp).
 7. Vidéo longue (moteur de référence : pack `yi monter assembler` vs module Shorts `short.mjs`), puis voix off, preuves, publication.

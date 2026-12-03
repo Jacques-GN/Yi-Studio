@@ -36,6 +36,8 @@ Schéma (version 1) :
         "surligne": "le texte exact cité",        // insert image : texte (ou liste de textes) à surligner
         "module": "p01-a",                        // motion : modules/<module>.js du projet de motion
         "texte": "Trois étapes suffisent", "accent": ["étapes"],              // texte, carton
+        "mots": "exacts",                         // texte : ne prendre que les mots commencés dans l'intervalle (sous-titres)
+        "sous_titre": true,                       // texte : police de texte (sans empattement), plus lisible en petit
         "angle": "invite"                         // plan, vignette
       }],
       "son": [{"id": "m1", "type": "musique" | "bruitage", "fichier": "…", "debut": 0, "fin": 42.0,
@@ -264,7 +266,7 @@ class Horloge:
         return round((fin if valeur.get("fin") else debut) + float(valeur.get("decalage", 0.0)), 4)
 
     def entre(self, debut, fin):
-        return [m for (m, d, f) in self.mots if d >= debut - 0.05 and d < fin]
+        return [m for (m, d, _) in self.mots if d >= debut - 0.05 and d < fin]
 
     def resserrer(self, texte, debut, fin):
         """(début, fin) d'un texte ou d'un carton resserrés sur ses mots : TEXTE_AVANCE_S avant le premier mot écrit
@@ -308,7 +310,7 @@ def resoudre(doc, horloge):
             e["fin"] = horloge.temps(e["fin"], e["debut"])
         elif "duree" in e:
             e["fin"] = round(e["debut"] + float(e["duree"]), 4)
-        if e["type"] in ("texte", "carton") and "fin" in e and e["fin"] > e["debut"]:
+        if e["type"] in ("texte", "carton") and "fin" in e and e["fin"] > e["debut"] and e.get("mots") != "exacts":
             e["debut"], e["fin"] = horloge.resserrer(e.get("texte"), e["debut"], e["fin"])
     for son in sortie.get("son", []):
         son["debut"] = horloge.temps(son["debut"], 0.0)

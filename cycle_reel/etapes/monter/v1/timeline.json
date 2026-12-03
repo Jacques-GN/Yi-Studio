@@ -1,0 +1,30 @@
+{
+ "nom": "Premier cycle réel · v1",
+ "fps": {
+  "num": 30,
+  "den": 1
+ },
+ "largeur": 1080,
+ "hauteur": 1920,
+ "duree_images": 2932,
+ "clips": [
+  {
+   "piste": "A1",
+   "fichier": "etapes/derush/v3/voix.wav",
+   "debut": 0,
+   "fin": 2932,
+   "entree": 0,
+   "nom": "Voix",
+   "sorte": "voix"
+  },
+  {
+   "piste": "V1",
+   "fichier": "etapes/derush/v3/derush.mp4",
+   "debut": 0,
+   "fin": 2932,
+   "entree": 0,
+   "nom": "Caméra dérushée",
+   "sorte": "camera"
+  }
+ ]
+}

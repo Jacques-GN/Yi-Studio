@@ -10,7 +10,6 @@ sort du plan, signalé lui aussi.
 Le recalage ouvre la version suivante du montage (comme `yi monter suivante`) : scenes.json recalé, realisation.json
 recopié, recalage.json qui dit ce qui a bougé.
 """
-import json
 import shutil
 
 from ..controles import dossier_passage

@@ -1,0 +1,5521 @@
+{
+ "duration_seconds": 97.742,
+ "language_code": "fr",
+ "text": "L'IA, c'est vraiment une révolution, mais surtout pour les experts, coachs, consultants en fait, des personnes qui ont une expertise, qui ont de l'expérience depuis des années et qui connaissent super bien leur sujet. Parce que la plupart des gens, ils pensent que l'IA va pouvoir faire le travail à leur place. Par exemple, je sais pas, tu veux plus de visibilité sur les réseaux, je demande à l'IA. Et l'IA va m'aider, elle va me donner la bonne réponse parce que c'est l'intelligence artificielle. Pas du tout. Moi, je sais, les réponses qu'ils donnent, elles sont éclatées. Et ça, t'as dû le voir, c'est déjà bêté d'expertise dans n'importe quelle expertise. Tu sais, il n'est pas meilleur que toi. L'IA par rapport à ton expérience, la connaissance que tu as. Et puis comment tu réfléchis, trouver des solutions. L'IA va être super puissante si jamais tu l'utilises comme outil. C'est-à-dire, toi, t'as la connaissance et tu l'utilises pour pouvoir, ce que toi, tu dois faire en fait manuellement, tu le délègues à l'IA. Et là, quand tu l'utilises comme ça, là, t'as des résultats. Là, tu ne feras pas partie des entrepreneurs qui disent, oui, j'utilise l'IA, mais j'ai pas gagné d'argent. Je pourrais même te donner un autre exemple. Parce qu'en ce moment, je suis beaucoup sur le montage vidéo avec l'IA. C'est parce que moi, je me suis formé sur le montage vidéo. Donc, je sais par exemple comment monter le vidéo. C'est un truc tout bête, mais si tu ne le sais pas. Par exemple, à chaque cut que tu fais, il faut faire un zoom et dézoomer à chaque cut et de garder les yeux exacts au même endroit où tu as zoomé ou tu as dézoomé. Et ça donne un effet en fait où la personne ne voit pas que tu as cuté en fait. Et ça, tu ne sais pas. Même si tu connais les télégiens artificiels, tu as l'outil super puissant. Tu vas dire fais moi des recharges. Il ne va pas le faire ça. Si jamais tu as déjà l'expérience, tu es un monteur, tu as énormément d'expérience, tu vas faire des montages super incroyables. Même si ce n'est pas besoin d'être incroyable pour ce que nous, on fait. Mais tu vas forcément avoir des meilleurs montages que quelqu'un qui ne connaissait rien au montage.",
+ "service": "whisper",
+ "words": [
+  {
+   "text": "L'IA,",
+   "start": 0.03,
+   "end": 0.22,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 0.22,
+   "end": 0.24,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "c'est",
+   "start": 0.24,
+   "end": 0.48,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 0.48,
+   "end": 0.48,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "vraiment",
+   "start": 0.48,
+   "end": 0.7,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 0.7,
+   "end": 0.78,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "une",
+   "start": 0.78,
+   "end": 0.82,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 0.82,
+   "end": 0.92,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "révolution,",
+   "start": 0.92,
+   "end": 1.3,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 1.3,
+   "end": 1.45,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "mais",
+   "start": 1.45,
+   "end": 1.54,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 1.54,
+   "end": 1.56,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "surtout",
+   "start": 1.56,
+   "end": 2.04,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 2.04,
+   "end": 2.1,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "pour",
+   "start": 2.1,
+   "end": 2.36,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 2.36,
+   "end": 2.36,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "les",
+   "start": 2.36,
+   "end": 2.56,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 2.56,
+   "end": 2.72,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "experts,",
+   "start": 2.72,
+   "end": 3.22,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 3.22,
+   "end": 3.565,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "coachs,",
+   "start": 3.565,
+   "end": 4.12,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 4.12,
+   "end": 4.12,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "consultants",
+   "start": 4.12,
+   "end": 4.56,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 4.56,
+   "end": 4.65,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "en",
+   "start": 4.65,
+   "end": 4.76,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 4.76,
+   "end": 4.76,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "fait,",
+   "start": 4.76,
+   "end": 4.86,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 4.86,
+   "end": 4.925,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "des",
+   "start": 4.925,
+   "end": 5.22,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 5.22,
+   "end": 5.24,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "personnes",
+   "start": 5.24,
+   "end": 5.48,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 5.48,
+   "end": 5.52,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "qui",
+   "start": 5.52,
+   "end": 5.64,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 5.64,
+   "end": 5.64,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ont",
+   "start": 5.64,
+   "end": 5.7,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 5.7,
+   "end": 5.72,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "une",
+   "start": 5.72,
+   "end": 5.82,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 5.82,
+   "end": 5.84,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "expertise,",
+   "start": 5.84,
+   "end": 6.34,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 6.34,
+   "end": 6.62,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "qui",
+   "start": 6.62,
+   "end": 6.8,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 6.8,
+   "end": 6.8,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ont",
+   "start": 6.8,
+   "end": 6.84,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 6.84,
+   "end": 6.9,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "de",
+   "start": 6.9,
+   "end": 6.98,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 6.98,
+   "end": 6.99,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "l'expérience",
+   "start": 6.99,
+   "end": 7.54,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 7.54,
+   "end": 7.59,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "depuis",
+   "start": 7.59,
+   "end": 7.8,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 7.8,
+   "end": 7.86,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "des",
+   "start": 7.86,
+   "end": 7.98,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 7.98,
+   "end": 7.99,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "années",
+   "start": 7.99,
+   "end": 8.26,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 8.26,
+   "end": 8.37,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "et",
+   "start": 8.37,
+   "end": 8.6,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 8.6,
+   "end": 8.6,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "qui",
+   "start": 8.6,
+   "end": 8.74,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 8.74,
+   "end": 8.74,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "connaissent",
+   "start": 8.74,
+   "end": 9.0,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 9.0,
+   "end": 9.0,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "super",
+   "start": 9.0,
+   "end": 9.38,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 9.38,
+   "end": 9.38,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "bien",
+   "start": 9.38,
+   "end": 9.56,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 9.56,
+   "end": 9.56,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "leur",
+   "start": 9.56,
+   "end": 9.72,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 9.72,
+   "end": 9.72,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "sujet.",
+   "start": 9.72,
+   "end": 9.96,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 9.96,
+   "end": 9.995,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Parce",
+   "start": 9.995,
+   "end": 10.42,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 10.42,
+   "end": 10.42,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "que",
+   "start": 10.42,
+   "end": 10.54,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 10.54,
+   "end": 10.54,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "la",
+   "start": 10.54,
+   "end": 10.64,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 10.64,
+   "end": 10.64,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "plupart",
+   "start": 10.64,
+   "end": 10.84,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 10.84,
+   "end": 10.84,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "des",
+   "start": 10.84,
+   "end": 11.0,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 11.0,
+   "end": 11.0,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "gens,",
+   "start": 11.0,
+   "end": 11.08,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 11.08,
+   "end": 11.1,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ils",
+   "start": 11.1,
+   "end": 11.2,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 11.2,
+   "end": 11.26,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "pensent",
+   "start": 11.26,
+   "end": 11.44,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 11.44,
+   "end": 11.54,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "que",
+   "start": 11.54,
+   "end": 11.6,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 11.6,
+   "end": 11.66,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "l'IA",
+   "start": 11.66,
+   "end": 11.88,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 11.88,
+   "end": 11.88,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "va",
+   "start": 11.88,
+   "end": 12.0,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 12.0,
+   "end": 12.0,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "pouvoir",
+   "start": 12.0,
+   "end": 12.2,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 12.2,
+   "end": 12.21,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "faire",
+   "start": 12.21,
+   "end": 12.36,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 12.36,
+   "end": 12.42,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "le",
+   "start": 12.42,
+   "end": 12.46,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 12.46,
+   "end": 12.53,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "travail",
+   "start": 12.53,
+   "end": 12.68,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 12.68,
+   "end": 12.895,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "à",
+   "start": 12.895,
+   "end": 13.06,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 13.06,
+   "end": 13.06,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "leur",
+   "start": 13.06,
+   "end": 13.2,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 13.2,
+   "end": 13.2,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "place.",
+   "start": 13.2,
+   "end": 13.5,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 13.5,
+   "end": 13.665,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Par",
+   "start": 13.665,
+   "end": 13.96,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 13.96,
+   "end": 13.96,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "exemple,",
+   "start": 13.96,
+   "end": 14.22,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 14.22,
+   "end": 14.22,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "je",
+   "start": 14.22,
+   "end": 14.4,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 14.4,
+   "end": 14.4,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "sais",
+   "start": 14.4,
+   "end": 14.46,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 14.46,
+   "end": 14.46,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "pas,",
+   "start": 14.46,
+   "end": 14.54,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 14.54,
+   "end": 14.54,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 14.54,
+   "end": 14.76,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 14.76,
+   "end": 14.76,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "veux",
+   "start": 14.76,
+   "end": 15.06,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 15.06,
+   "end": 15.06,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "plus",
+   "start": 15.06,
+   "end": 15.2,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 15.2,
+   "end": 15.2,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "de",
+   "start": 15.2,
+   "end": 15.28,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 15.28,
+   "end": 15.28,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "visibilité",
+   "start": 15.28,
+   "end": 15.74,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 15.74,
+   "end": 15.825,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "sur",
+   "start": 15.825,
+   "end": 16.12,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 16.12,
+   "end": 16.12,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "les",
+   "start": 16.12,
+   "end": 16.24,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 16.24,
+   "end": 16.24,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "réseaux,",
+   "start": 16.24,
+   "end": 16.56,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 16.56,
+   "end": 16.59,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "je",
+   "start": 16.59,
+   "end": 16.82,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 16.82,
+   "end": 16.82,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "demande",
+   "start": 16.82,
+   "end": 17.08,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 17.08,
+   "end": 17.08,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "à",
+   "start": 17.08,
+   "end": 17.2,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 17.2,
+   "end": 17.2,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "l'IA.",
+   "start": 17.2,
+   "end": 17.42,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 17.42,
+   "end": 17.42,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Et",
+   "start": 17.42,
+   "end": 17.64,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 17.64,
+   "end": 17.64,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "l'IA",
+   "start": 17.64,
+   "end": 17.84,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 17.84,
+   "end": 17.84,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "va",
+   "start": 17.84,
+   "end": 17.98,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 17.98,
+   "end": 17.98,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "m'aider,",
+   "start": 17.98,
+   "end": 18.26,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 18.26,
+   "end": 18.26,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "elle",
+   "start": 18.26,
+   "end": 18.42,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 18.42,
+   "end": 18.42,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "va",
+   "start": 18.42,
+   "end": 18.46,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 18.46,
+   "end": 18.46,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "me",
+   "start": 18.46,
+   "end": 18.54,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 18.54,
+   "end": 18.54,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "donner",
+   "start": 18.54,
+   "end": 18.62,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 18.62,
+   "end": 18.62,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "la",
+   "start": 18.62,
+   "end": 18.72,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 18.72,
+   "end": 18.72,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "bonne",
+   "start": 18.72,
+   "end": 18.84,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 18.84,
+   "end": 18.84,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "réponse",
+   "start": 18.84,
+   "end": 19.08,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 19.08,
+   "end": 19.08,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "parce",
+   "start": 19.08,
+   "end": 19.26,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 19.26,
+   "end": 19.26,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "que",
+   "start": 19.26,
+   "end": 19.34,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 19.34,
+   "end": 19.34,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "c'est",
+   "start": 19.34,
+   "end": 19.5,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 19.5,
+   "end": 19.5,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "l'intelligence",
+   "start": 19.5,
+   "end": 19.88,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 19.88,
+   "end": 19.88,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "artificielle.",
+   "start": 19.88,
+   "end": 20.44,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 20.44,
+   "end": 20.505,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Pas",
+   "start": 20.505,
+   "end": 20.8,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 20.8,
+   "end": 20.8,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "du",
+   "start": 20.8,
+   "end": 20.96,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 20.96,
+   "end": 20.96,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tout.",
+   "start": 20.96,
+   "end": 21.06,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 21.06,
+   "end": 21.12,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Moi,",
+   "start": 21.12,
+   "end": 21.48,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 21.48,
+   "end": 21.48,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "je",
+   "start": 21.48,
+   "end": 21.62,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 21.62,
+   "end": 21.62,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "sais,",
+   "start": 21.62,
+   "end": 21.82,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 21.82,
+   "end": 21.82,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "les",
+   "start": 21.82,
+   "end": 21.96,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 21.96,
+   "end": 21.96,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "réponses",
+   "start": 21.96,
+   "end": 22.26,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 22.26,
+   "end": 22.26,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "qu'ils",
+   "start": 22.26,
+   "end": 22.36,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 22.36,
+   "end": 22.36,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "donnent,",
+   "start": 22.36,
+   "end": 22.58,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 22.58,
+   "end": 22.615,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "elles",
+   "start": 22.615,
+   "end": 23.04,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 23.04,
+   "end": 23.04,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "sont",
+   "start": 23.04,
+   "end": 23.2,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 23.2,
+   "end": 23.2,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "éclatées.",
+   "start": 23.2,
+   "end": 23.66,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 23.66,
+   "end": 23.77,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Et",
+   "start": 23.77,
+   "end": 24.0,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 24.0,
+   "end": 24.125,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ça,",
+   "start": 24.125,
+   "end": 24.42,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 24.42,
+   "end": 24.42,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "t'as",
+   "start": 24.42,
+   "end": 24.58,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 24.58,
+   "end": 24.58,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "dû",
+   "start": 24.58,
+   "end": 24.68,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 24.68,
+   "end": 24.68,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "le",
+   "start": 24.68,
+   "end": 24.8,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 24.8,
+   "end": 24.8,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "voir,",
+   "start": 24.8,
+   "end": 25.04,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 25.04,
+   "end": 25.04,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "c'est",
+   "start": 25.04,
+   "end": 25.26,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 25.26,
+   "end": 25.26,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "déjà",
+   "start": 25.26,
+   "end": 25.38,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 25.38,
+   "end": 25.38,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "bêté",
+   "start": 25.38,
+   "end": 25.58,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 25.58,
+   "end": 25.58,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "d'expertise",
+   "start": 25.58,
+   "end": 26.16,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 26.16,
+   "end": 26.16,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "dans",
+   "start": 26.16,
+   "end": 26.3,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 26.3,
+   "end": 26.3,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "n'importe",
+   "start": 26.3,
+   "end": 26.58,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 26.58,
+   "end": 26.58,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "quelle",
+   "start": 26.58,
+   "end": 26.74,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 26.74,
+   "end": 26.74,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "expertise.",
+   "start": 26.74,
+   "end": 26.98,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 26.98,
+   "end": 27.07,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Tu",
+   "start": 27.07,
+   "end": 27.3,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 27.3,
+   "end": 27.3,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "sais,",
+   "start": 27.3,
+   "end": 27.44,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 27.44,
+   "end": 27.45,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "il",
+   "start": 27.45,
+   "end": 27.68,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 27.68,
+   "end": 27.68,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "n'est",
+   "start": 27.68,
+   "end": 27.8,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 27.8,
+   "end": 27.8,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "pas",
+   "start": 27.8,
+   "end": 27.92,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 27.92,
+   "end": 27.92,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "meilleur",
+   "start": 27.92,
+   "end": 28.16,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 28.16,
+   "end": 28.16,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "que",
+   "start": 28.16,
+   "end": 28.32,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 28.32,
+   "end": 28.32,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "toi.",
+   "start": 28.32,
+   "end": 28.48,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 28.48,
+   "end": 28.53,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "L'IA",
+   "start": 28.53,
+   "end": 28.88,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 28.88,
+   "end": 28.93,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "par",
+   "start": 28.93,
+   "end": 29.06,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 29.06,
+   "end": 29.16,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "rapport",
+   "start": 29.16,
+   "end": 29.32,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 29.32,
+   "end": 29.84,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "à",
+   "start": 29.84,
+   "end": 29.92,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 29.92,
+   "end": 30.205,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ton",
+   "start": 30.205,
+   "end": 30.5,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 30.5,
+   "end": 30.5,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "expérience,",
+   "start": 30.5,
+   "end": 30.94,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 30.94,
+   "end": 30.94,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "la",
+   "start": 30.94,
+   "end": 31.16,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 31.16,
+   "end": 31.16,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "connaissance",
+   "start": 31.16,
+   "end": 31.46,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 31.46,
+   "end": 31.46,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "que",
+   "start": 31.46,
+   "end": 31.64,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 31.64,
+   "end": 31.64,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 31.64,
+   "end": 31.74,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 31.74,
+   "end": 31.74,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "as.",
+   "start": 31.74,
+   "end": 31.84,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 31.84,
+   "end": 31.93,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Et",
+   "start": 31.93,
+   "end": 32.16,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 32.16,
+   "end": 32.46,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "puis",
+   "start": 32.46,
+   "end": 32.82,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 32.82,
+   "end": 32.82,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "comment",
+   "start": 32.82,
+   "end": 33.04,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 33.04,
+   "end": 33.31,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 33.31,
+   "end": 33.54,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 33.54,
+   "end": 33.54,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "réfléchis,",
+   "start": 33.54,
+   "end": 34.12,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 34.12,
+   "end": 34.485,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "trouver",
+   "start": 34.485,
+   "end": 35.04,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 35.04,
+   "end": 35.04,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "des",
+   "start": 35.04,
+   "end": 35.18,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 35.18,
+   "end": 35.18,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "solutions.",
+   "start": 35.18,
+   "end": 35.54,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 35.54,
+   "end": 35.68,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "L'IA",
+   "start": 35.68,
+   "end": 36.04,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 36.04,
+   "end": 36.04,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "va",
+   "start": 36.04,
+   "end": 36.18,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 36.18,
+   "end": 36.18,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "être",
+   "start": 36.18,
+   "end": 36.32,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 36.32,
+   "end": 36.32,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "super",
+   "start": 36.32,
+   "end": 36.64,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 36.64,
+   "end": 36.64,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "puissante",
+   "start": 36.64,
+   "end": 36.96,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 36.96,
+   "end": 36.96,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "si",
+   "start": 36.96,
+   "end": 37.08,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 37.08,
+   "end": 37.08,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "jamais",
+   "start": 37.08,
+   "end": 37.24,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 37.24,
+   "end": 37.24,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 37.24,
+   "end": 37.36,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 37.36,
+   "end": 37.36,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "l'utilises",
+   "start": 37.36,
+   "end": 37.64,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 37.64,
+   "end": 37.64,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "comme",
+   "start": 37.64,
+   "end": 37.82,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 37.82,
+   "end": 37.82,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "outil.",
+   "start": 37.82,
+   "end": 38.26,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 38.26,
+   "end": 38.26,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "C'est-à-dire,",
+   "start": 38.26,
+   "end": 39.1,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 39.1,
+   "end": 39.1,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "toi,",
+   "start": 39.1,
+   "end": 39.42,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 39.42,
+   "end": 39.42,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "t'as",
+   "start": 39.42,
+   "end": 39.56,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 39.56,
+   "end": 39.56,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "la",
+   "start": 39.56,
+   "end": 39.68,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 39.68,
+   "end": 39.68,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "connaissance",
+   "start": 39.68,
+   "end": 40.2,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 40.2,
+   "end": 40.29,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "et",
+   "start": 40.29,
+   "end": 40.52,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 40.52,
+   "end": 40.52,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 40.52,
+   "end": 40.66,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 40.66,
+   "end": 40.66,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "l'utilises",
+   "start": 40.66,
+   "end": 41.26,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 41.26,
+   "end": 41.3,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "pour",
+   "start": 41.3,
+   "end": 41.66,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 41.66,
+   "end": 41.66,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "pouvoir,",
+   "start": 41.66,
+   "end": 42.04,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 42.04,
+   "end": 42.43,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ce",
+   "start": 42.43,
+   "end": 42.66,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 42.66,
+   "end": 43.105,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "que",
+   "start": 43.105,
+   "end": 43.4,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 43.4,
+   "end": 43.4,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "toi,",
+   "start": 43.4,
+   "end": 43.54,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 43.54,
+   "end": 43.54,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 43.54,
+   "end": 43.68,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 43.68,
+   "end": 43.68,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "dois",
+   "start": 43.68,
+   "end": 43.82,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 43.82,
+   "end": 43.82,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "faire",
+   "start": 43.82,
+   "end": 44.04,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 44.04,
+   "end": 44.04,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "en",
+   "start": 44.04,
+   "end": 44.14,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 44.14,
+   "end": 44.14,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "fait",
+   "start": 44.14,
+   "end": 44.22,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 44.22,
+   "end": 44.22,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "manuellement,",
+   "start": 44.22,
+   "end": 44.7,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 44.7,
+   "end": 44.91,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 44.91,
+   "end": 45.14,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 45.14,
+   "end": 45.14,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "le",
+   "start": 45.14,
+   "end": 45.26,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 45.26,
+   "end": 45.26,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "délègues",
+   "start": 45.26,
+   "end": 45.64,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 45.64,
+   "end": 45.655,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "à",
+   "start": 45.655,
+   "end": 45.82,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 45.82,
+   "end": 45.82,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "l'IA.",
+   "start": 45.82,
+   "end": 46.04,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 46.04,
+   "end": 46.08,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Et",
+   "start": 46.08,
+   "end": 46.3,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 46.3,
+   "end": 46.345,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "là,",
+   "start": 46.345,
+   "end": 46.64,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 46.64,
+   "end": 46.715,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "quand",
+   "start": 46.715,
+   "end": 47.14,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 47.14,
+   "end": 47.14,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 47.14,
+   "end": 47.26,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 47.26,
+   "end": 47.26,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "l'utilises",
+   "start": 47.26,
+   "end": 47.66,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 47.66,
+   "end": 47.66,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "comme",
+   "start": 47.66,
+   "end": 47.84,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 47.84,
+   "end": 47.84,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ça,",
+   "start": 47.84,
+   "end": 48.0,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 48.0,
+   "end": 48.105,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "là,",
+   "start": 48.105,
+   "end": 48.4,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 48.4,
+   "end": 48.4,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "t'as",
+   "start": 48.4,
+   "end": 48.58,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 48.58,
+   "end": 48.58,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "des",
+   "start": 48.58,
+   "end": 48.7,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 48.7,
+   "end": 48.7,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "résultats.",
+   "start": 48.7,
+   "end": 49.1,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 49.1,
+   "end": 49.23,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Là,",
+   "start": 49.23,
+   "end": 49.44,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 49.44,
+   "end": 49.47,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 49.47,
+   "end": 49.7,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 49.7,
+   "end": 49.7,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ne",
+   "start": 49.7,
+   "end": 49.78,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 49.78,
+   "end": 49.78,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "feras",
+   "start": 49.78,
+   "end": 49.92,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 49.92,
+   "end": 49.94,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "pas",
+   "start": 49.94,
+   "end": 50.1,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 50.1,
+   "end": 50.14,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "partie",
+   "start": 50.14,
+   "end": 50.4,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 50.4,
+   "end": 50.785,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "des",
+   "start": 50.785,
+   "end": 51.08,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 51.08,
+   "end": 51.08,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "entrepreneurs",
+   "start": 51.08,
+   "end": 51.48,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 51.48,
+   "end": 51.6,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "qui",
+   "start": 51.6,
+   "end": 51.88,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 51.88,
+   "end": 51.88,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "disent,",
+   "start": 51.88,
+   "end": 52.04,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 52.04,
+   "end": 52.2,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "oui,",
+   "start": 52.2,
+   "end": 52.24,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 52.24,
+   "end": 52.62,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "j'utilise",
+   "start": 52.62,
+   "end": 53.22,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 53.22,
+   "end": 53.24,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "l'IA,",
+   "start": 53.24,
+   "end": 53.58,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 53.58,
+   "end": 54.02,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "mais",
+   "start": 54.02,
+   "end": 54.38,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 54.38,
+   "end": 54.66,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "j'ai",
+   "start": 54.66,
+   "end": 55.02,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 55.02,
+   "end": 55.02,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "pas",
+   "start": 55.02,
+   "end": 55.12,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 55.12,
+   "end": 55.12,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "gagné",
+   "start": 55.12,
+   "end": 55.32,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 55.32,
+   "end": 55.32,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "d'argent.",
+   "start": 55.32,
+   "end": 55.54,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 55.54,
+   "end": 55.63,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Je",
+   "start": 55.63,
+   "end": 55.86,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 55.86,
+   "end": 55.86,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "pourrais",
+   "start": 55.86,
+   "end": 55.98,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 55.98,
+   "end": 56.03,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "même",
+   "start": 56.03,
+   "end": 56.12,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 56.12,
+   "end": 56.18,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "te",
+   "start": 56.18,
+   "end": 56.22,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 56.22,
+   "end": 56.3,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "donner",
+   "start": 56.3,
+   "end": 56.34,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 56.34,
+   "end": 56.57,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "un",
+   "start": 56.57,
+   "end": 56.76,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 56.76,
+   "end": 56.76,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "autre",
+   "start": 56.76,
+   "end": 56.9,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 56.9,
+   "end": 56.9,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "exemple.",
+   "start": 56.9,
+   "end": 56.98,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 56.98,
+   "end": 57.03,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Parce",
+   "start": 57.03,
+   "end": 57.28,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 57.28,
+   "end": 57.28,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "qu'en",
+   "start": 57.28,
+   "end": 57.48,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 57.48,
+   "end": 57.51,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ce",
+   "start": 57.51,
+   "end": 57.56,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 57.56,
+   "end": 57.61,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "moment,",
+   "start": 57.61,
+   "end": 57.76,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 57.76,
+   "end": 57.88,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "je",
+   "start": 57.88,
+   "end": 57.92,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 57.92,
+   "end": 58.02,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "suis",
+   "start": 58.02,
+   "end": 58.06,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 58.06,
+   "end": 58.34,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "beaucoup",
+   "start": 58.34,
+   "end": 58.94,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 58.94,
+   "end": 58.94,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "sur",
+   "start": 58.94,
+   "end": 59.1,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 59.1,
+   "end": 59.1,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "le",
+   "start": 59.1,
+   "end": 59.18,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 59.18,
+   "end": 59.18,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "montage",
+   "start": 59.18,
+   "end": 59.36,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 59.36,
+   "end": 59.4,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "vidéo",
+   "start": 59.4,
+   "end": 59.68,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 59.68,
+   "end": 59.72,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "avec",
+   "start": 59.72,
+   "end": 60.08,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 60.08,
+   "end": 60.08,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "l'IA.",
+   "start": 60.08,
+   "end": 60.36,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 60.36,
+   "end": 60.415,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "C'est",
+   "start": 60.415,
+   "end": 60.84,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 60.84,
+   "end": 60.84,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "parce",
+   "start": 60.84,
+   "end": 61.0,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 61.0,
+   "end": 61.0,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "que",
+   "start": 61.0,
+   "end": 61.1,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 61.1,
+   "end": 61.1,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "moi,",
+   "start": 61.1,
+   "end": 61.22,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 61.22,
+   "end": 61.22,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "je",
+   "start": 61.22,
+   "end": 61.3,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 61.3,
+   "end": 61.3,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "me",
+   "start": 61.3,
+   "end": 61.4,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 61.4,
+   "end": 61.4,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "suis",
+   "start": 61.4,
+   "end": 61.44,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 61.44,
+   "end": 61.44,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "formé",
+   "start": 61.44,
+   "end": 61.72,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 61.72,
+   "end": 61.72,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "sur",
+   "start": 61.72,
+   "end": 61.82,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 61.82,
+   "end": 61.82,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "le",
+   "start": 61.82,
+   "end": 61.92,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 61.92,
+   "end": 61.92,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "montage",
+   "start": 61.92,
+   "end": 62.06,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 62.06,
+   "end": 62.08,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "vidéo.",
+   "start": 62.08,
+   "end": 62.3,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 62.3,
+   "end": 62.3,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Donc,",
+   "start": 62.3,
+   "end": 62.44,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 62.44,
+   "end": 62.5,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "je",
+   "start": 62.5,
+   "end": 62.54,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 62.54,
+   "end": 62.62,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "sais",
+   "start": 62.62,
+   "end": 62.66,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 62.66,
+   "end": 62.72,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "par",
+   "start": 62.72,
+   "end": 62.76,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 62.76,
+   "end": 62.9,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "exemple",
+   "start": 62.9,
+   "end": 62.94,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 62.94,
+   "end": 63.12,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "comment",
+   "start": 63.12,
+   "end": 63.16,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 63.16,
+   "end": 63.48,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "monter",
+   "start": 63.48,
+   "end": 63.78,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 63.78,
+   "end": 63.78,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "le",
+   "start": 63.78,
+   "end": 63.86,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 63.86,
+   "end": 63.9,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "vidéo.",
+   "start": 63.9,
+   "end": 64.1,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 64.1,
+   "end": 64.12,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "C'est",
+   "start": 64.12,
+   "end": 64.38,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 64.38,
+   "end": 64.38,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "un",
+   "start": 64.38,
+   "end": 64.44,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 64.44,
+   "end": 64.44,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "truc",
+   "start": 64.44,
+   "end": 64.54,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 64.54,
+   "end": 64.54,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tout",
+   "start": 64.54,
+   "end": 64.66,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 64.66,
+   "end": 64.66,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "bête,",
+   "start": 64.66,
+   "end": 64.84,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 64.84,
+   "end": 64.84,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "mais",
+   "start": 64.84,
+   "end": 65.06,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 65.06,
+   "end": 65.06,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "si",
+   "start": 65.06,
+   "end": 65.2,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 65.2,
+   "end": 65.2,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 65.2,
+   "end": 65.3,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 65.3,
+   "end": 65.3,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ne",
+   "start": 65.3,
+   "end": 65.36,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 65.36,
+   "end": 65.36,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "le",
+   "start": 65.36,
+   "end": 65.4,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 65.4,
+   "end": 65.4,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "sais",
+   "start": 65.4,
+   "end": 65.5,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 65.5,
+   "end": 65.5,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "pas.",
+   "start": 65.5,
+   "end": 65.66,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 65.66,
+   "end": 66.02,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Par",
+   "start": 66.02,
+   "end": 66.12,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 66.12,
+   "end": 66.12,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "exemple,",
+   "start": 66.12,
+   "end": 66.26,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 66.26,
+   "end": 66.36,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "à",
+   "start": 66.36,
+   "end": 66.4,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 66.4,
+   "end": 66.51,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "chaque",
+   "start": 66.51,
+   "end": 66.58,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 66.58,
+   "end": 66.84,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "cut",
+   "start": 66.84,
+   "end": 66.88,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 66.88,
+   "end": 67.04,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "que",
+   "start": 67.04,
+   "end": 67.08,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 67.08,
+   "end": 67.16,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 67.16,
+   "end": 67.2,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 67.2,
+   "end": 67.34,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "fais,",
+   "start": 67.34,
+   "end": 67.38,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 67.38,
+   "end": 67.72,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "il",
+   "start": 67.72,
+   "end": 67.76,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 67.76,
+   "end": 67.94,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "faut",
+   "start": 67.94,
+   "end": 67.98,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 67.98,
+   "end": 68.13,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "faire",
+   "start": 68.13,
+   "end": 68.32,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 68.32,
+   "end": 68.44,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "un",
+   "start": 68.44,
+   "end": 68.48,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 68.48,
+   "end": 68.57,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "zoom",
+   "start": 68.57,
+   "end": 68.74,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 68.74,
+   "end": 68.97,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "et",
+   "start": 68.97,
+   "end": 69.2,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 69.2,
+   "end": 69.2,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "dézoomer",
+   "start": 69.2,
+   "end": 69.54,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 69.54,
+   "end": 69.655,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "à",
+   "start": 69.655,
+   "end": 69.82,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 69.82,
+   "end": 69.82,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "chaque",
+   "start": 69.82,
+   "end": 70.02,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 70.02,
+   "end": 70.425,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "cut",
+   "start": 70.425,
+   "end": 70.72,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 70.72,
+   "end": 70.75,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "et",
+   "start": 70.75,
+   "end": 70.98,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 70.98,
+   "end": 70.98,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "de",
+   "start": 70.98,
+   "end": 71.08,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 71.08,
+   "end": 71.08,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "garder",
+   "start": 71.08,
+   "end": 71.3,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 71.3,
+   "end": 71.3,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "les",
+   "start": 71.3,
+   "end": 71.48,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 71.48,
+   "end": 71.48,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "yeux",
+   "start": 71.48,
+   "end": 71.68,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 71.68,
+   "end": 71.69,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "exacts",
+   "start": 71.69,
+   "end": 72.18,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 72.18,
+   "end": 72.18,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "au",
+   "start": 72.18,
+   "end": 72.26,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 72.26,
+   "end": 72.26,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "même",
+   "start": 72.26,
+   "end": 72.4,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 72.4,
+   "end": 72.4,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "endroit",
+   "start": 72.4,
+   "end": 72.76,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 72.76,
+   "end": 72.97,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "où",
+   "start": 72.97,
+   "end": 73.2,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 73.2,
+   "end": 73.2,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 73.2,
+   "end": 73.3,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 73.3,
+   "end": 73.3,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "as",
+   "start": 73.3,
+   "end": 73.34,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 73.34,
+   "end": 73.34,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "zoomé",
+   "start": 73.34,
+   "end": 73.6,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 73.6,
+   "end": 73.6,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ou",
+   "start": 73.6,
+   "end": 73.74,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 73.74,
+   "end": 73.74,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 73.74,
+   "end": 73.84,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 73.84,
+   "end": 73.84,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "as",
+   "start": 73.84,
+   "end": 73.9,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 73.9,
+   "end": 73.9,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "dézoomé.",
+   "start": 73.9,
+   "end": 74.24,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 74.24,
+   "end": 74.24,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Et",
+   "start": 74.24,
+   "end": 74.42,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 74.42,
+   "end": 74.42,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ça",
+   "start": 74.42,
+   "end": 74.52,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 74.52,
+   "end": 74.52,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "donne",
+   "start": 74.52,
+   "end": 74.66,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 74.66,
+   "end": 74.66,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "un",
+   "start": 74.66,
+   "end": 74.78,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 74.78,
+   "end": 74.78,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "effet",
+   "start": 74.78,
+   "end": 75.08,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 75.08,
+   "end": 75.17,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "en",
+   "start": 75.17,
+   "end": 75.4,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 75.4,
+   "end": 75.4,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "fait",
+   "start": 75.4,
+   "end": 75.54,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 75.54,
+   "end": 75.55,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "où",
+   "start": 75.55,
+   "end": 75.78,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 75.78,
+   "end": 75.78,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "la",
+   "start": 75.78,
+   "end": 75.92,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 75.92,
+   "end": 75.92,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "personne",
+   "start": 75.92,
+   "end": 76.14,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 76.14,
+   "end": 76.14,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ne",
+   "start": 76.14,
+   "end": 76.24,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 76.24,
+   "end": 76.24,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "voit",
+   "start": 76.24,
+   "end": 76.36,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 76.36,
+   "end": 76.36,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "pas",
+   "start": 76.36,
+   "end": 76.54,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 76.54,
+   "end": 76.54,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "que",
+   "start": 76.54,
+   "end": 76.64,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 76.64,
+   "end": 76.64,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 76.64,
+   "end": 76.72,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 76.72,
+   "end": 76.72,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "as",
+   "start": 76.72,
+   "end": 76.76,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 76.76,
+   "end": 76.76,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "cuté",
+   "start": 76.76,
+   "end": 77.02,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 77.02,
+   "end": 77.02,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "en",
+   "start": 77.02,
+   "end": 77.12,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 77.12,
+   "end": 77.12,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "fait.",
+   "start": 77.12,
+   "end": 77.22,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 77.22,
+   "end": 77.41,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Et",
+   "start": 77.41,
+   "end": 77.5,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 77.5,
+   "end": 77.5,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ça,",
+   "start": 77.5,
+   "end": 77.54,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 77.54,
+   "end": 77.59,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 77.59,
+   "end": 77.74,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 77.74,
+   "end": 77.74,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ne",
+   "start": 77.74,
+   "end": 77.92,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 77.92,
+   "end": 77.92,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "sais",
+   "start": 77.92,
+   "end": 77.96,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 77.96,
+   "end": 77.96,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "pas.",
+   "start": 77.96,
+   "end": 78.06,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 78.06,
+   "end": 78.14,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Même",
+   "start": 78.14,
+   "end": 78.5,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 78.5,
+   "end": 78.5,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "si",
+   "start": 78.5,
+   "end": 78.6,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 78.6,
+   "end": 78.6,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 78.6,
+   "end": 78.72,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 78.72,
+   "end": 78.72,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "connais",
+   "start": 78.72,
+   "end": 78.92,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 78.92,
+   "end": 78.92,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "les",
+   "start": 78.92,
+   "end": 79.08,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 79.08,
+   "end": 79.08,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "télégiens",
+   "start": 79.08,
+   "end": 79.24,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 79.24,
+   "end": 79.24,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "artificiels,",
+   "start": 79.24,
+   "end": 79.68,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 79.68,
+   "end": 79.68,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 79.68,
+   "end": 79.8,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 79.8,
+   "end": 79.8,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "as",
+   "start": 79.8,
+   "end": 79.84,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 79.84,
+   "end": 79.84,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "l'outil",
+   "start": 79.84,
+   "end": 80.12,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 80.12,
+   "end": 80.12,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "super",
+   "start": 80.12,
+   "end": 80.46,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 80.46,
+   "end": 80.46,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "puissant.",
+   "start": 80.46,
+   "end": 80.78,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 80.78,
+   "end": 80.83,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Tu",
+   "start": 80.83,
+   "end": 81.06,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 81.06,
+   "end": 81.06,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "vas",
+   "start": 81.06,
+   "end": 81.14,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 81.14,
+   "end": 81.14,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "dire",
+   "start": 81.14,
+   "end": 81.24,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 81.24,
+   "end": 81.34,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "fais",
+   "start": 81.34,
+   "end": 81.38,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 81.38,
+   "end": 81.58,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "moi",
+   "start": 81.58,
+   "end": 81.62,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 81.62,
+   "end": 82.125,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "des",
+   "start": 82.125,
+   "end": 82.42,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 82.42,
+   "end": 82.42,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "recharges.",
+   "start": 82.42,
+   "end": 82.88,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 82.88,
+   "end": 82.95,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Il",
+   "start": 82.95,
+   "end": 83.18,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 83.18,
+   "end": 83.18,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ne",
+   "start": 83.18,
+   "end": 83.28,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 83.28,
+   "end": 83.28,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "va",
+   "start": 83.28,
+   "end": 83.32,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 83.32,
+   "end": 83.32,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "pas",
+   "start": 83.32,
+   "end": 83.4,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 83.4,
+   "end": 83.4,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "le",
+   "start": 83.4,
+   "end": 83.48,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 83.48,
+   "end": 83.48,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "faire",
+   "start": 83.48,
+   "end": 83.62,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 83.62,
+   "end": 83.62,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ça.",
+   "start": 83.62,
+   "end": 83.76,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 83.76,
+   "end": 83.89,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Si",
+   "start": 83.89,
+   "end": 84.06,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 84.06,
+   "end": 84.06,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "jamais",
+   "start": 84.06,
+   "end": 84.4,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 84.4,
+   "end": 84.65,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 84.65,
+   "end": 84.88,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 84.88,
+   "end": 84.88,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "as",
+   "start": 84.88,
+   "end": 84.96,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 84.96,
+   "end": 84.96,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "déjà",
+   "start": 84.96,
+   "end": 85.18,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 85.18,
+   "end": 85.18,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "l'expérience,",
+   "start": 85.18,
+   "end": 85.74,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 85.74,
+   "end": 85.74,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 85.74,
+   "end": 85.96,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 85.96,
+   "end": 85.96,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "es",
+   "start": 85.96,
+   "end": 86.02,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 86.02,
+   "end": 86.02,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "un",
+   "start": 86.02,
+   "end": 86.14,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 86.14,
+   "end": 86.14,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "monteur,",
+   "start": 86.14,
+   "end": 86.48,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 86.48,
+   "end": 86.48,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 86.48,
+   "end": 86.6,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 86.6,
+   "end": 86.73,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "as",
+   "start": 86.73,
+   "end": 86.96,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 86.96,
+   "end": 86.96,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "énormément",
+   "start": 86.96,
+   "end": 87.2,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 87.2,
+   "end": 87.2,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "d'expérience,",
+   "start": 87.2,
+   "end": 87.78,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 87.78,
+   "end": 88.27,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 88.27,
+   "end": 88.5,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 88.5,
+   "end": 88.5,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "vas",
+   "start": 88.5,
+   "end": 88.62,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 88.62,
+   "end": 88.62,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "faire",
+   "start": 88.62,
+   "end": 88.78,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 88.78,
+   "end": 88.78,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "des",
+   "start": 88.78,
+   "end": 88.94,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 88.94,
+   "end": 88.94,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "montages",
+   "start": 88.94,
+   "end": 89.42,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 89.42,
+   "end": 89.555,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "super",
+   "start": 89.555,
+   "end": 89.98,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 89.98,
+   "end": 89.98,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "incroyables.",
+   "start": 89.98,
+   "end": 90.42,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 90.42,
+   "end": 90.56,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Même",
+   "start": 90.56,
+   "end": 90.6,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 90.6,
+   "end": 90.6,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "si",
+   "start": 90.6,
+   "end": 90.64,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 90.64,
+   "end": 90.64,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ce",
+   "start": 90.64,
+   "end": 90.72,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 90.72,
+   "end": 90.72,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "n'est",
+   "start": 90.72,
+   "end": 90.76,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 90.76,
+   "end": 90.76,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "pas",
+   "start": 90.76,
+   "end": 90.8,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 90.8,
+   "end": 90.88,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "besoin",
+   "start": 90.88,
+   "end": 90.92,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 90.92,
+   "end": 91.12,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "d'être",
+   "start": 91.12,
+   "end": 91.34,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 91.34,
+   "end": 91.34,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "incroyable",
+   "start": 91.34,
+   "end": 91.7,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 91.7,
+   "end": 91.7,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "pour",
+   "start": 91.7,
+   "end": 91.88,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 91.88,
+   "end": 91.88,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ce",
+   "start": 91.88,
+   "end": 92.0,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 92.0,
+   "end": 92.0,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "que",
+   "start": 92.0,
+   "end": 92.08,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 92.08,
+   "end": 92.08,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "nous,",
+   "start": 92.08,
+   "end": 92.2,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 92.2,
+   "end": 92.2,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "on",
+   "start": 92.2,
+   "end": 92.34,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 92.34,
+   "end": 92.34,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "fait.",
+   "start": 92.34,
+   "end": 92.46,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 92.46,
+   "end": 92.74,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "Mais",
+   "start": 92.74,
+   "end": 93.1,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 93.1,
+   "end": 93.51,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "tu",
+   "start": 93.51,
+   "end": 93.74,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 93.74,
+   "end": 93.74,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "vas",
+   "start": 93.74,
+   "end": 93.88,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 93.88,
+   "end": 93.88,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "forcément",
+   "start": 93.88,
+   "end": 94.22,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 94.22,
+   "end": 94.22,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "avoir",
+   "start": 94.22,
+   "end": 94.4,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 94.4,
+   "end": 94.4,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "des",
+   "start": 94.4,
+   "end": 94.5,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 94.5,
+   "end": 94.5,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "meilleurs",
+   "start": 94.5,
+   "end": 94.66,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 94.66,
+   "end": 94.66,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "montages",
+   "start": 94.66,
+   "end": 95.1,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 95.1,
+   "end": 95.385,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "que",
+   "start": 95.385,
+   "end": 95.68,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 95.68,
+   "end": 95.68,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "quelqu'un",
+   "start": 95.68,
+   "end": 96.06,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 96.06,
+   "end": 96.105,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "qui",
+   "start": 96.105,
+   "end": 96.4,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 96.4,
+   "end": 96.4,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "ne",
+   "start": 96.4,
+   "end": 96.58,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 96.58,
+   "end": 96.58,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "connaissait",
+   "start": 96.58,
+   "end": 96.86,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 96.86,
+   "end": 96.86,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "rien",
+   "start": 96.86,
+   "end": 97.06,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 97.06,
+   "end": 97.06,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "au",
+   "start": 97.06,
+   "end": 97.14,
+   "type": "word",
+   "speaker_id": null
+  },
+  {
+   "text": " ",
+   "start": 97.14,
+   "end": 97.14,
+   "type": "spacing",
+   "speaker_id": null
+  },
+  {
+   "text": "montage.",
+   "start": 97.14,
+   "end": 97.42,
+   "type": "word",
+   "speaker_id": null
+  }
+ ],
+ "empreinte": "39c55f7193be0adb7f154ca65f82788a5ad796d71811492542b67693bd8e6b64",
+ "duree_appel_s": 162.0,
+ "horloge": "sortie",
+ "passage": "etapes/derush/v3"
+}

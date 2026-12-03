@@ -63,7 +63,7 @@ def flouter(source, sortie):
     """Une copie de la source où chaque visage est fortement flouté, pour une source que Flow refuse d'importer (il
     refuse certains visages connus). Le nom du fichier reste celui de la source : la copie va dans un autre dossier
     (`sources/flou/rNN.jpg`) et prend le même nom d'ingrédient dans Flow. Renvoie (chemin écrit, nombre de visages)."""
-    Image = _pil()
+    _pil()                                    # lève une erreur claire si Pillow manque, avant tout travail
     from PIL import ImageFilter
     from .visage.detection import ouvrir, visages
     img = ouvrir(source)

@@ -1,0 +1,42 @@
+{
+ "id": "txt-e-delegues",
+ "t0": 44.85,
+ "frames": 36,
+ "fps": 30,
+ "alpha": true,
+ "largeur": 1080,
+ "hauteur": 1920,
+ "duree_s": 1.2,
+ "fichier": "C:\\Jean\\Yi-Studio\\cycle_reel\\etapes\\monter\\motion\\renders\\txt-e-delegues.mov",
+ "audio": null,
+ "audio_crete_dbfs": null,
+ "sons_manquants": [],
+ "sans_banque_de_sons": false,
+ "events": [],
+ "etats_sons": null,
+ "elements_sonores": [],
+ "alertes_son": [],
+ "erreurs_js": [],
+ "secondes": 8.987,
+ "reglages": {
+  "capture": "png",
+  "affichage": 2,
+  "encodeur": null
+ },
+ "empreinte": "cfa79b55c330f972",
+ "empreinte_image": "ce450ca7aa2cfc72",
+ "empreinte_son": "0acd3e8e27d53854",
+ "events_bruts": [],
+ "sons_tus": [],
+ "poses": [],
+ "controle_sons": {
+  "ecarts": [],
+  "erreurs": [],
+  "alertes": []
+ },
+ "palette": {
+  "fichier": "C:\\Jean\\Yi-Studio\\yi\\rendu\\motion_dom\\palette\\palette.json",
+  "garde_s": 0.05,
+  "passe_haut_hz": 100.0
+ }
+}

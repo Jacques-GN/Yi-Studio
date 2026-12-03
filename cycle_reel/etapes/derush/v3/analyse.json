@@ -1,0 +1,18 @@
+{
+ "methode": "M4",
+ "quand": "2026-12-01T15:07:31Z",
+ "rushes": [
+  {
+   "chemin": "rushes/prise.mp4",
+   "flac": "travail/r0.flac",
+   "decalage_s": 0.0,
+   "duree_s": 121.9413,
+   "ips": 30.0,
+   "video": true,
+   "service": "whisper"
+  }
+ ],
+ "script": null,
+ "juge_silero": true,
+ "mots": 394
+}

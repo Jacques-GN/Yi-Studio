@@ -1,0 +1,292 @@
+{
+ "contrat": 1,
+ "methode": "M4",
+ "fondu_s": 0.01,
+ "duree_sortie_s": 97.7415,
+ "ips": 30.0,
+ "note": "chaque segment après le premier recouvre le précédent de fondu_s (fondu enchaîné du son)",
+ "segments": [
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 0.0,
+   "fin": 2.0805,
+   "sortie_debut": 0.0
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 2.225,
+   "fin": 2.7475,
+   "sortie_debut": 2.0705
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 3.255,
+   "fin": 4.2175,
+   "sortie_debut": 2.583
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 4.96,
+   "fin": 6.3325,
+   "sortie_debut": 3.5355
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 6.68,
+   "fin": 11.78,
+   "sortie_debut": 4.898
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 12.17,
+   "fin": 15.0575,
+   "sortie_debut": 9.988
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 15.2925,
+   "fin": 16.055,
+   "sortie_debut": 12.8655
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 17.8655,
+   "fin": 24.74,
+   "sortie_debut": 13.618
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 25.16,
+   "fin": 25.7975,
+   "sortie_debut": 20.4825
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 26.575,
+   "fin": 29.1925,
+   "sortie_debut": 21.11
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 29.705,
+   "fin": 32.8725,
+   "sortie_debut": 23.7175
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 32.9625,
+   "fin": 33.3025,
+   "sortie_debut": 26.875
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 33.5925,
+   "fin": 33.9425,
+   "sortie_debut": 27.205
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 34.5575,
+   "fin": 35.6175,
+   "sortie_debut": 27.545
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 36.3505,
+   "fin": 37.4875,
+   "sortie_debut": 28.595
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 37.79,
+   "fin": 38.2325,
+   "sortie_debut": 29.722
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 38.37,
+   "fin": 40.1125,
+   "sortie_debut": 30.1545
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 41.395,
+   "fin": 42.7575,
+   "sortie_debut": 31.887
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 42.9245,
+   "fin": 44.1625,
+   "sortie_debut": 33.2395
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 44.42,
+   "fin": 50.2275,
+   "sortie_debut": 34.4675
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 50.725,
+   "fin": 55.3475,
+   "sortie_debut": 40.265
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 55.565,
+   "fin": 56.75,
+   "sortie_debut": 44.8775
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 56.81,
+   "fin": 58.8525,
+   "sortie_debut": 46.0525
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 59.04,
+   "fin": 60.075,
+   "sortie_debut": 48.085
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 61.12,
+   "fin": 64.5375,
+   "sortie_debut": 49.11
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 65.15,
+   "fin": 67.2925,
+   "sortie_debut": 52.5175
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 67.5575,
+   "fin": 68.52,
+   "sortie_debut": 54.65
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 69.33,
+   "fin": 72.0375,
+   "sortie_debut": 55.6025
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 72.395,
+   "fin": 74.4925,
+   "sortie_debut": 58.3
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 74.77,
+   "fin": 77.6325,
+   "sortie_debut": 60.3875
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 79.065,
+   "fin": 81.7425,
+   "sortie_debut": 63.24
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 82.0735,
+   "fin": 83.7775,
+   "sortie_debut": 65.9075
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 84.0635,
+   "fin": 84.6425,
+   "sortie_debut": 67.6015
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 84.8225,
+   "fin": 85.5525,
+   "sortie_debut": 68.1705
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 86.535,
+   "fin": 87.2675,
+   "sortie_debut": 68.8905
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 87.77,
+   "fin": 93.3375,
+   "sortie_debut": 69.613
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 93.525,
+   "fin": 95.66,
+   "sortie_debut": 75.1705
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 96.105,
+   "fin": 96.9375,
+   "sortie_debut": 77.2955
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 97.255,
+   "fin": 99.9575,
+   "sortie_debut": 78.118
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 100.345,
+   "fin": 102.4825,
+   "sortie_debut": 80.8105
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 102.6925,
+   "fin": 103.5625,
+   "sortie_debut": 82.938
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 104.21,
+   "fin": 106.9325,
+   "sortie_debut": 83.798
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 107.5925,
+   "fin": 109.0975,
+   "sortie_debut": 86.5105
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 109.3575,
+   "fin": 110.9025,
+   "sortie_debut": 88.0055
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 111.43,
+   "fin": 114.5875,
+   "sortie_debut": 89.5405
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 114.7965,
+   "fin": 117.4775,
+   "sortie_debut": 92.688
+  },
+  {
+   "source": "rushes/prise.mp4",
+   "debut": 117.7,
+   "fin": 120.0825,
+   "sortie_debut": 95.359
+  }
+ ]
+}

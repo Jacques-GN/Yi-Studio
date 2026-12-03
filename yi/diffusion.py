@@ -183,7 +183,7 @@ def reglages_plateforme(pub):
 def postiz_commandes(projet, comptes, reglages=None):
     """Les commandes de la CLI officielle `postiz` pour ce plan. `comptes` : {plateforme: identifiant d'intégration}."""
     r = reglages if reglages is not None else charger()
-    relatif, plan, _ = valider(projet, r)
+    plan = valider(projet, r)[1]
     quand = _date(plan.get("date", "maintenant")) or datetime.now(timezone.utc)
     lignes = ["# Diffusion par la CLI officielle de Postiz (POSTIZ_API_KEY ou `postiz auth:login` ;",
               "# POSTIZ_API_URL pour une instance auto-hébergée). Une ligne par plateforme.", "set -e"]
@@ -209,6 +209,3 @@ def postiz_commandes(projet, comptes, reglages=None):
             commande += ["--settings", json.dumps(reglages, ensure_ascii=False)]
         lignes.append(" ".join(shlex.quote(c) for c in commande) + f' -m "${medias[video]}"')
     return "\n".join(lignes) + "\n"
-
-
-

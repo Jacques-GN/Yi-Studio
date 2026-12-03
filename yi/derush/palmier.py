@@ -20,7 +20,7 @@ import unicodedata
 from pathlib import Path
 
 from ..projet import ecrire_json
-from ..montage.palmier_mcp import Client, ErreurPalmier, PalmierIndisponible
+from ..montage.palmier_mcp import Client, PalmierIndisponible
 
 MANIFESTE = "travail/palmier.json"
 FIN_MOT_MAX_S = 1.2        # Palmier ne donne que le début d'un mot : il court jusqu'au suivant, au plus 1,2 s

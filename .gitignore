@@ -4,3 +4,23 @@ __pycache__/
 machaine/
 references/
 .yi.lock
+
+# Artefacts régénérables des dossiers vidéo : ils se refont à la demande (dérush, assemblage), inutiles dans
+# l'historique. Les livrables du contrat restent suivis : scenes.json, mots.json, plan.json, voix.wav, etat.json,
+# journal.jsonl, et les rushes bruts. Un fichier déjà suivi reste suivi : ces motifs ne retirent rien.
+**/etapes/**/travail/
+**/etapes/**/tranches/
+**/etapes/**/renders/
+**/etapes/**/cache/
+**/etapes/**/variantes/
+**/etapes/**/apercu/
+**/etapes/**/apercu.mp4
+**/etapes/**/final.mp4
+**/etapes/**/derush.mp4
+
+# Caméra recadrée dérivée d'un rush brut (sous-titres brûlés sortis du cadre) : régénérable par ffmpeg, le crop est
+# consigné dans AGENTS.md. Les rushes bruts, eux, restent suivis.
+**/rushes/*-nue.mp4
+
+# Vidéo de synthèse écrite par tests/fabrique.py
+/test_video.mp4

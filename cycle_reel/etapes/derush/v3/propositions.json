@@ -1,0 +1,22 @@
+{
+ "cartes": [
+  {
+   "carte": "derush-v3-1",
+   "empreinte": "c0d4f02e36c7a78c",
+   "quand": "2026-12-01T15:09:17Z"
+  }
+ ],
+ "retraits": {
+  "retraits": [
+   {
+    "du": 351,
+    "au": 352,
+    "type": "prise_abandonnee",
+    "confiance": "sure",
+    "raison": "phrase laissée en suspens (« un monteur depuis des... »), reprise juste après par « Tu as énormément d'expérience »",
+    "texte": "depuis des..."
+   }
+  ],
+  "suspens": []
+ }
+}

@@ -154,7 +154,7 @@ def couverture(morceaux, mots, marge, pause_min):
 def voix_retiree(morceaux, gardes, voise, min_s=0.25):
     """Les passages voisés plus longs que `min_s` retirés sans retrait de mots (aucune lecture n'y a vu de mot) :
     un fragment de mot avorté, le plus souvent, mais à écouter. Rend [{debut, fin, voise_s}] en temps global."""
-    trous, k = [], 0
+    trous = []
     for a, b in morceaux:
         t = a
         for d, f in gardes:

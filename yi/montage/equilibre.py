@@ -21,7 +21,6 @@ son timecode, et `valider` refuse (code de sortie non nul) tant qu'il en reste :
 """
 import json
 import re
-from pathlib import Path
 
 from ..reglages import chemin
 from . import realisation as RE

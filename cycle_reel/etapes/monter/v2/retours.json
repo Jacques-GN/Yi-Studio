@@ -1,0 +1,11 @@
+{
+ "depuis": "etapes/monter/v1",
+ "choix": {},
+ "retours": [
+  {
+   "revue": "valider",
+   "texte": "c'est pas mal"
+  }
+ ],
+ "style": []
+}
