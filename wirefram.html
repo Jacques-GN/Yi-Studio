@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Montage IA - v1 | Éditeur & Révision Vidéo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        bgMain: '#0d0e11',
+                        bgPanel: '#141519',
+                        bgSecondary: '#1c1e24',
+                        bgTertiary: '#242730',
+                        borderSubtle: '#262830',
+                        borderHover: '#3a3d4a',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar for clean dark UI */
+        
+         ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        
+         ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        
+         ::-webkit-scrollbar-thumb {
+            background: #27272A;
+            border-radius: 9999px;
+        }
+        
+         ::-webkit-scrollbar-thumb:hover {
+            background: #3F3F46;
+        }
+        /* Subtle transitions */
+        
+        .tracks-transition {
+            transition: max-height 0.25s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s ease, margin 0.25s ease;
+        }
+        /* Word selection styling */
+        
+        .transcript-word {
+            cursor: pointer;
+            border-radius: 4px;
+            padding: 1px 2px;
+            transition: background-color 0.12s ease, color 0.12s ease;
+        }
+        
+        .transcript-word:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: #ffffff;
+        }
+        
+        .transcript-word.selected {
+            background-color: rgba(59, 130, 246, 0.35);
+            color: #93C5FD;
+            box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.6);
+        }
+        
+        .transcript-word.cut {
+            text-decoration: line-through;
+            color: #71717A;
+            background-color: rgba(239, 68, 68, 0.15);
+        }
+    </style>
+</head>
+
+<body class="bg-bgMain text-zinc-200 font-sans antialiased h-screen w-screen overflow-hidden flex flex-col select-none">
+
+    <!-- Toast Notification Container (Replaces alert()) -->
+    <div id="toastContainer" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none flex flex-col gap-2"></div>
+
+    <!-- TOP BAR -->
+    <header class="h-12 bg-bgPanel border-b border-borderSubtle px-3 sm:px-4 flex items-center justify-between shrink-0 z-20 gap-2">
+        <!-- Left: Workspace & Project Breadcrumb Selector -->
+        <div class="flex items-center gap-2 sm:gap-2.5 min-w-0">
+            <!-- Toggle Sidebar Button (Mobile/Desktop) -->
+            <button onclick="toggleSidebar()" title="Afficher/Masquer l'explorateur" class="p-1.5 text-zinc-400 hover:text-zinc-100 hover:bg-bgTertiary rounded-lg transition-colors shrink-0">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h10" />
+                </svg>
+            </button>
+
+            <!-- Brand / Workspace Logo -->
+            <div class="w-7 h-7 rounded-lg bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center shadow-sm shrink-0">
+                <svg class="w-4 h-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+            </div>
+
+            <!-- Interactive Breadcrumb -->
+            <div class="flex items-center gap-1.5 text-xs sm:text-sm min-w-0 truncate">
+                <button onclick="showToast('Espace de travail : Studio IA')" class="hidden md:inline text-zinc-400 hover:text-zinc-200 font-medium transition-colors truncate">Workspace</button>
+                <span class="hidden md:inline text-zinc-600">/</span>
+                <button onclick="showToast('Projet : Projet Vidéo IA')" class="hidden sm:inline text-zinc-300 hover:text-white font-medium transition-colors truncate">Projet Vidéo IA</button>
+                <span class="hidden sm:inline text-zinc-600">/</span>
+
+                <!-- Active Clip/Version Dropdown Trigger -->
+                <div class="flex items-center gap-1.5 px-2 py-1 rounded-lg bg-bgSecondary/80 border border-borderSubtle/80 text-zinc-100 font-semibold truncate">
+                    <span id="headerActiveTitle" class="truncate">v1 - Montage Final</span>
+                    <svg class="w-3.5 h-3.5 text-zinc-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </div>
+
+                <!-- Status Pill -->
+                <span class="hidden xl:inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-medium bg-amber-500/10 text-amber-400 border border-amber-500/25 shrink-0 ml-1">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span> En cours
+                </span>
+            </div>
+        </div>
+
+        <!-- Right: Toolbar Actions -->
+        <div class="flex items-center gap-1.5 sm:gap-2">
+            <!-- Folder Icon -->
+            <button onclick="showToast('Explorateur de fichiers du projet')" title="Fichiers du projet" class="p-2 text-zinc-400 hover:text-zinc-100 hover:bg-bgTertiary rounded-lg transition-colors">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z" />
+                </svg>
+            </button>
+
+            <!-- Sun / Theme Icon -->
+            <button onclick="showToast('Thème sombre actif')" title="Apparence" class="p-2 text-zinc-400 hover:text-zinc-100 hover:bg-bgTertiary rounded-lg transition-colors">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                </svg>
+            </button>
+
+            <!-- More (...) Icon -->
+            <button onclick="showToast('Options supplémentaires')" title="Plus d'options" class="p-2 text-zinc-400 hover:text-zinc-100 hover:bg-bgTertiary rounded-lg transition-colors">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h.01M12 12h.01M19 12h.01M6 12a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0z" />
+                </svg>
+            </button>
+
+            <!-- Copy Feedback Button -->
+            <button id="copyFeedbackBtn" onclick="copyAllFeedback()" class="flex items-center gap-2 px-3 py-1.5 bg-bgSecondary hover:bg-bgTertiary border border-borderSubtle hover:border-borderHover text-zinc-200 text-xs font-medium rounded-lg transition-all active:scale-95">
+                <svg class="w-3.5 h-3.5 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span>Copier les retours</span>
+                <span id="copyCountBadge" class="px-1.5 py-0.2 bg-bgTertiary text-zinc-300 rounded text-[11px] font-mono">0</span>
+            </button>
+
+            <!-- Chat Button -->
+            <button onclick="showToast('Assistant IA prêt')" class="flex items-center gap-1.5 px-3 py-1.5 bg-bgSecondary hover:bg-bgTertiary border border-borderSubtle hover:border-borderHover text-zinc-200 text-xs font-medium rounded-lg transition-colors">
+                <svg class="w-3.5 h-3.5 text-zinc-300" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.98L2 17l1.338-3.123C2.493 12.767 2 11.434 2 10c0-3.866 3.582-7 8-7s8 3.134 8 7zM7 9H5v2h2V9zm8 0h-2v2h2V9zM9 9h2v2H9V9z" clip-rule="evenodd" />
+                </svg>
+                <span>Chat</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN WORKSPACE -->
+    <div class="flex-1 flex flex-col lg:flex-row overflow-hidden">
+
+        <!-- LEFT SIDEBAR: VERSIONS & PROJECT CLIPS/MEDIA -->
+        <aside id="leftSidebar" class="w-full lg:w-[265px] xl:w-[285px] bg-bgPanel border-b lg:border-b-0 lg:border-r border-borderSubtle flex flex-col shrink-0 max-h-[34vh] lg:max-h-full transition-all duration-200">
+
+            <!-- Quick Search / Filter Bar -->
+            <div class="p-3 border-b border-borderSubtle shrink-0">
+                <div class="relative flex items-center">
+                    <svg class="w-3.5 h-3.5 text-zinc-500 absolute left-2.5 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                    </svg>
+                    <input id="mediaSearchInput" type="text" oninput="filterSidebarItems(this.value)" placeholder="Rechercher un clip, une version..." class="w-full bg-bgSecondary border border-borderSubtle focus:border-blue-500/50 rounded-lg pl-8 pr-3 py-1.5 text-xs text-zinc-200 placeholder-zinc-500 focus:outline-none transition-colors">
+                </div>
+            </div>
+
+            <!-- Scrollable Versions & Media List -->
+            <div class="flex-1 overflow-y-auto p-3 flex flex-col gap-4">
+
+                <!-- Section 1: Versions -->
+                <div id="versionsSection" class="flex flex-col gap-1.5">
+                    <div class="flex items-center justify-between px-1">
+                        <span class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Versions</span>
+                        <span class="text-[10px] font-mono text-zinc-600">2</span>
+                    </div>
+
+                    <div id="versionsList" class="flex flex-col gap-1">
+                        <!-- Rendered dynamically via JS -->
+                    </div>
+                </div>
+
+                <!-- Section 2: Clips & Médias du projet -->
+                <div id="clipsSection" class="flex flex-col gap-2">
+                    <div class="flex items-center justify-between px-1">
+                        <span class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Clips & Médias du projet</span>
+                        <span id="clipsCountLabel" class="text-[10px] font-mono text-zinc-600">4</span>
+                    </div>
+
+                    <div id="clipsList" class="flex flex-col gap-2">
+                        <!-- Rendered dynamically via JS -->
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Sidebar Bottom Storage / AI Render Info -->
+            <div class="p-3 border-t border-borderSubtle bg-bgMain/40 flex items-center justify-between text-[11px] text-zinc-500 shrink-0">
+                <div class="flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                    <span>Sync IA active</span>
+                </div>
+                <span class="font-mono text-[10px] text-zinc-400">87 clips · 1080×1920</span>
+            </div>
+        </aside>
+
+        <!-- CENTER ZONE: Video Player, Timeline & Transcript -->
+        <main class="flex-1 bg-bgMain flex flex-col overflow-y-auto px-4 sm:px-8 py-4 justify-between gap-4">
+
+            <!-- 1. VERTICAL VIDEO PLAYER (9:16) -->
+            <div class="flex justify-center items-center shrink-0 pt-1">
+                <div id="videoContainer" onclick="togglePlay()" class="relative w-[176px] sm:w-[196px] aspect-[9/16] rounded-2xl overflow-hidden bg-zinc-900 border border-borderSubtle shadow-2xl cursor-pointer group">
+
+                    <!-- Stylized Split-Screen Video Preview Graphic -->
+                    <div class="w-full h-full flex flex-col">
+                        <!-- Top Half: Dynamic B-Roll / Multi-screen Collage -->
+                        <div id="videoTopHalf" class="h-1/2 w-full bg-gradient-to-br from-zinc-200 via-zinc-100 to-zinc-300 p-2 relative overflow-hidden flex flex-col items-center justify-center transition-colors duration-300">
+                            <!-- Decorative Floating UI Cards simulating B-roll -->
+                            <div class="grid grid-cols-3 gap-1 w-full h-full opacity-90">
+                                <div class="bg-zinc-900 rounded-md p-1 flex flex-col justify-between shadow">
+                                    <div class="w-full h-2/3 bg-amber-500/80 rounded-sm"></div>
+                                    <div class="h-1.5 w-3/4 bg-zinc-600 rounded"></div>
+                                </div>
+                                <div class="bg-zinc-950 rounded-md p-1 flex flex-col items-center justify-center shadow border border-emerald-500/40 -translate-y-1">
+                                    <span id="videoCardLine1" class="text-[7px] font-bold text-white tracking-tighter leading-none text-center">IN THIS</span>
+                                    <span id="videoCardLine2" class="text-[9px] font-extrabold text-emerald-400 tracking-tight leading-none text-center mt-0.5">SECOND</span>
+                                    <div class="w-6 h-6 rounded-full bg-zinc-700 mt-1 border border-zinc-500"></div>
+                                </div>
+                                <div class="bg-zinc-900 rounded-md p-1 flex flex-col justify-between shadow">
+                                    <div class="w-full h-2/3 bg-blue-500/80 rounded-sm"></div>
+                                    <div class="h-1.5 w-2/3 bg-zinc-600 rounded"></div>
+                                </div>
+                            </div>
+                            <!-- Subtle animated scanline when playing -->
+                            <div id="playingIndicator" class="hidden absolute top-2 right-2 flex items-center gap-1 bg-black/70 backdrop-blur-sm px-1.5 py-0.5 rounded text-[9px] font-mono text-emerald-400">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span> LIVE
+                            </div>
+                        </div>
+
+                        <!-- Bottom Half: Creator Studio Split View -->
+                        <div class="h-1/2 w-full relative overflow-hidden bg-[#3a2618] flex items-end justify-center">
+                            <!-- Warm acoustic wood slat background pattern -->
+                            <div class="absolute inset-0 opacity-40" style="background-image: repeating-linear-gradient(90deg, #1f1209 0px, #1f1209 4px, #5c3a21 4px, #5c3a21 10px);"></div>
+                            <!-- Ambient studio glow -->
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/20"></div>
+
+                            <!-- Stylized Creator Avatar / Silhouette -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <!-- Cap -->
+                                <div class="w-11 h-4 bg-stone-200 rounded-t-full shadow-sm"></div>
+                                <div class="w-13 h-1.5 bg-stone-300 rounded-full -mt-0.5"></div>
+                                <!-- Head & Tinted Glasses -->
+                                <div class="w-10 h-11 bg-[#e0ac8b] rounded-b-2xl flex flex-col items-center justify-center relative shadow">
+                                    <div class="flex gap-1 -mt-1">
+                                        <div class="w-3.5 h-2.5 rounded-sm bg-rose-500/80 border border-zinc-800"></div>
+                                        <div class="w-3.5 h-2.5 rounded-sm bg-rose-500/80 border border-zinc-800"></div>
+                                    </div>
+                                </div>
+                                <!-- Black T-Shirt / Shoulders -->
+                                <div class="w-24 h-12 bg-zinc-950 rounded-t-3xl -mt-1 border-t border-zinc-800 flex justify-center pt-2">
+                                    <!-- Podcast Mic Arm -->
+                                    <div class="w-10 h-1.5 bg-zinc-700 rounded-full rotate-12 translate-x-3 translate-y-2"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Center Circular White Play/Pause Overlay Button -->
+                    <div id="videoPlayOverlay" class="absolute inset-0 bg-black/15 group-hover:bg-black/25 transition-colors flex items-center justify-center">
+                        <div class="w-11 h-11 rounded-full bg-white/95 text-zinc-950 flex items-center justify-center shadow-lg transform group-hover:scale-105 transition-transform">
+                            <svg id="videoOverlayPlayIcon" class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            <svg id="videoOverlayPauseIcon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. TIMELINE SECTION -->
+            <div class="w-full max-w-4xl mx-auto flex flex-col gap-2 shrink-0">
+
+                <!-- Timeline Toolbar -->
+                <div class="flex items-center justify-between text-xs">
+                    <!-- Left: Edit Toggle & Status Text -->
+                    <div class="flex items-center gap-2.5">
+                        <button id="editToggleBtn" onclick="toggleTracks()" class="flex items-center gap-1.5 px-2.5 py-1 bg-bgSecondary hover:bg-bgTertiary border border-borderSubtle rounded-md text-zinc-200 font-medium transition-colors">
+                            <svg id="editChevron" class="w-3.5 h-3.5 text-zinc-400 transition-transform duration-200 rotate-90" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                            </svg>
+                            <span>Edit</span>
+                        </button>
+                        <span id="timelineMetaText" class="text-zinc-500 text-xs">87 clips · wheel zooms</span>
+                    </div>
+
+                    <!-- Right: Zoom Controls & Grid Layout -->
+                    <div class="flex items-center gap-2 text-zinc-400">
+                        <button onclick="adjustZoom(-0.2)" class="p-1 hover:text-zinc-100 hover:bg-bgSecondary rounded transition-colors" title="Dézoomer">
+                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M20 12H4" />
+                            </svg>
+                        </button>
+                        <span id="zoomLevelText" class="font-mono text-[11px] text-zinc-300 min-w-[32px] text-center">2.8×</span>
+                        <button onclick="adjustZoom(0.2)" class="p-1 hover:text-zinc-100 hover:bg-bgSecondary rounded transition-colors" title="Zoomer">
+                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                            </svg>
+                        </button>
+                        <button onclick="showToast('Vue grille des pistes')" class="p-1.5 hover:text-zinc-100 hover:bg-bgSecondary rounded transition-colors ml-1" title="Affichage grille">
+                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Timeline Tracks & Waveform Container -->
+                <div id="timelineScrubber" onclick="scrubTimeline(event)" class="relative w-full py-1 cursor-pointer group">
+
+                    <!-- White Vertical Playhead -->
+                    <div id="playhead" class="absolute top-0 bottom-0 left-[0%] w-[2px] bg-white z-30 pointer-events-none shadow-[0_0_8px_rgba(255,255,255,0.8)]">
+                        <div class="w-2.5 h-2.5 -ml-[4px] -mt-1 bg-white rounded-full shadow"></div>
+                    </div>
+
+                    <!-- Collapsible Multi-Tracks (MOTION, LAYOUT, SFX, MUSIC) -->
+                    <div id="multiTracksContainer" class="tracks-transition overflow-hidden max-h-[220px] opacity-100 mb-2 flex flex-col gap-1.5">
+
+                        <!-- Track 1: MOTION -->
+                        <div class="flex items-center gap-3 h-5">
+                            <span class="w-14 text-[10px] font-semibold tracking-wider text-zinc-500 uppercase shrink-0">MOTION</span>
+                            <div class="flex-1 h-full flex items-center gap-1 overflow-hidden">
+                                <div class="h-full w-[18%] bg-blue-600/90 hover:bg-blue-500 border border-blue-400/30 rounded px-2 flex items-center text-[10px] font-medium text-white truncate">Overlay</div>
+                                <div class="h-full w-[16%] bg-blue-600/90 hover:bg-blue-500 border border-blue-400/30 rounded px-2 flex items-center text-[10px] font-medium text-white truncate">Overlay</div>
+                                <div class="h-full w-[22%] bg-blue-600/90 hover:bg-blue-500 border border-blue-400/30 rounded px-2 flex items-center text-[10px] font-medium text-white truncate">Overlay</div>
+                                <div class="h-full w-[9%] bg-blue-600/90 hover:bg-blue-500 border border-blue-400/30 rounded px-1.5 flex items-center text-[10px] font-medium text-white truncate">ov...</div>
+                                <div class="h-full w-[14%] bg-blue-600/90 hover:bg-blue-500 border border-blue-400/30 rounded px-2 flex items-center text-[10px] font-medium text-white truncate">Overlay</div>
+                                <div class="h-full w-[9%] bg-blue-600/90 hover:bg-blue-500 border border-blue-400/30 rounded px-1.5 flex items-center text-[10px] font-medium text-white truncate">ov...</div>
+                                <div class="h-full flex-1 bg-blue-600/90 hover:bg-blue-500 border border-blue-400/30 rounded px-1.5 flex items-center text-[10px] font-medium text-white truncate">over...</div>
+                            </div>
+                        </div>
+
+                        <!-- Track 2: LAYOUT -->
+                        <div class="flex items-center gap-3 h-5">
+                            <span class="w-14 text-[10px] font-semibold tracking-wider text-zinc-500 uppercase shrink-0">LAYOUT</span>
+                            <div class="flex-1 h-full flex items-center">
+                                <div class="h-full w-full bg-blue-700/80 hover:bg-blue-600/90 border border-blue-400/30 rounded px-2 flex items-center text-[10px] font-medium text-blue-100">Split</div>
+                            </div>
+                        </div>
+
+                        <!-- Track 3: SFX (Two sub-rows like screenshot 2) -->
+                        <div class="flex items-start gap-3">
+                            <span class="w-14 text-[10px] font-semibold tracking-wider text-zinc-500 uppercase shrink-0 pt-1">SFX</span>
+                            <div class="flex-1 flex flex-col gap-1">
+                                <!-- SFX Row 1 -->
+                                <div class="h-4 w-full flex items-center gap-1">
+                                    <div class="w-[5%] h-full"></div>
+                                    <div class="w-[8%] h-full bg-orange-600/90 border border-orange-400/30 rounded"></div>
+                                    <div class="w-[7%] h-full bg-orange-600/90 border border-orange-400/30 rounded"></div>
+                                    <div class="w-[8%] h-full bg-orange-600/90 border border-orange-400/30 rounded px-1.5 flex items-center text-[9px] font-semibold text-white">Pop</div>
+                                    <div class="w-[4%] h-full"></div>
+                                    <div class="w-[7%] h-full bg-orange-600/90 border border-orange-400/30 rounded"></div>
+                                    <div class="w-[8%] h-full bg-orange-600/90 border border-orange-400/30 rounded px-1.5 flex items-center text-[9px] font-semibold text-white">Pop</div>
+                                    <div class="w-[5%] h-full"></div>
+                                    <div class="w-[7%] h-full bg-orange-600/90 border border-orange-400/30 rounded"></div>
+                                    <div class="w-[8%] h-full bg-orange-600/90 border border-orange-400/30 rounded px-1.5 flex items-center text-[9px] font-semibold text-white">Pop</div>
+                                    <div class="w-[8%] h-full bg-orange-600/90 border border-orange-400/30 rounded px-1.5 flex items-center text-[9px] font-semibold text-white">Pop</div>
+                                    <div class="w-[7%] h-full bg-orange-600/90 border border-orange-400/30 rounded px-1.5 flex items-center text-[9px] font-semibold text-white">P...</div>
+                                    <div class="flex-1 h-full bg-orange-600/90 border border-orange-400/30 rounded"></div>
+                                </div>
+                                <!-- SFX Row 2 -->
+                                <div class="h-4 w-full flex items-center">
+                                    <div class="w-[54%] h-full"></div>
+                                    <div class="w-[8%] h-full bg-orange-600/90 border border-orange-400/30 rounded px-1.5 flex items-center text-[9px] font-semibold text-white">Pop</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Track 4: MUSIC -->
+                        <div class="flex items-center gap-3 h-5">
+                            <span class="w-14 text-[10px] font-semibold tracking-wider text-zinc-500 uppercase shrink-0">MUSIC</span>
+                            <div class="flex-1 h-full flex items-center">
+                                <div class="h-full w-full bg-emerald-700/80 hover:bg-emerald-600/90 border border-emerald-400/30 rounded px-2 flex items-center text-[10px] font-medium text-emerald-100">code-noir</div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Audio Waveform Track (Always Visible) -->
+                    <div class="flex items-center gap-3">
+                        <span id="audioLabelSpacer" class="w-14 text-[10px] font-semibold tracking-wider text-zinc-600 uppercase shrink-0">AUDIO</span>
+                        <div class="flex-1 h-10 bg-bgSecondary/60 border border-borderSubtle/70 rounded-lg px-1 flex items-center overflow-hidden relative">
+                            <canvas id="waveformCanvas" class="w-full h-8 block"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Subtle Timeline Scrollbar Bar -->
+                    <div class="flex items-center gap-3 mt-1.5">
+                        <span id="scrollLabelSpacer" class="w-14 shrink-0"></span>
+                        <div class="flex-1 h-1.5 bg-bgSecondary rounded-full overflow-hidden">
+                            <div class="w-1/3 h-full bg-zinc-600 rounded-full"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Playback Control Bar -->
+                <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+                    <!-- Left Controls: Play, Skip Back/Forward, Timecode -->
+                    <div class="flex items-center gap-3">
+                        <button id="mainPlayBtn" onclick="togglePlay()" class="w-8 h-8 rounded-full bg-white hover:bg-zinc-200 text-zinc-950 flex items-center justify-center shadow transition-transform active:scale-95" title="Lecture / Pause (Espace)">
+                            <svg id="barPlayIcon" class="w-4 h-4 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            <svg id="barPauseIcon" class="w-4 h-4 hidden" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                            </svg>
+                        </button>
+
+                        <!-- Rewind 5s -->
+                        <button onclick="skipTime(-5)" class="p-1.5 text-zinc-400 hover:text-zinc-100 hover:bg-bgSecondary rounded-lg transition-colors" title="Reculer de 5s">
+                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0019 16V8a1 1 0 00-1.6-.8l-5.333 4zM4.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0011 16V8a1 1 0 00-1.6-.8l-5.334 4z" />
+                            </svg>
+                        </button>
+
+                        <!-- Forward 5s -->
+                        <button onclick="skipTime(5)" class="p-1.5 text-zinc-400 hover:text-zinc-100 hover:bg-bgSecondary rounded-lg transition-colors" title="Avancer de 5s">
+                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M11.933 12.8a1 1 0 000-1.6L6.6 7.2A1 1 0 005 8v8a1 1 0 001.6.8l5.333-4zM19.933 12.8a1 1 0 000-1.6l-5.333-4A1 1 0 0013 8v8a1 1 0 001.6.8l5.333-4z" />
+                            </svg>
+                        </button>
+
+                        <!-- Timecode Display -->
+                        <div class="font-mono text-xs tracking-tight flex items-center gap-1.5 ml-1">
+                            <span id="currentTimeDisplay" class="text-zinc-100 font-medium">00:00.00</span>
+                            <span class="text-zinc-600">/</span>
+                            <span id="totalDurationDisplay" class="text-zinc-500">01:52.13</span>
+                        </div>
+                    </div>
+
+                    <!-- Right Controls: Draw [P], Inspect [V], Speed 1x, Volume -->
+                    <div class="flex items-center gap-2">
+                        <button id="drawToolBtn" onclick="toggleTool('draw')" class="flex items-center gap-1.5 px-2.5 py-1.5 bg-bgSecondary hover:bg-bgTertiary border border-borderSubtle rounded-lg text-xs text-zinc-300 transition-colors">
+                            <svg class="w-3.5 h-3.5 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
+                            </svg>
+                            <span>Draw</span>
+                            <kbd class="px-1 py-0.2 text-[10px] font-mono bg-bgTertiary text-zinc-400 border border-borderSubtle rounded">P</kbd>
+                        </button>
+
+                        <button id="inspectToolBtn" onclick="toggleTool('inspect')" class="flex items-center gap-1.5 px-2.5 py-1.5 bg-bgSecondary hover:bg-bgTertiary border border-borderSubtle rounded-lg text-xs text-zinc-300 transition-colors">
+                            <svg class="w-3.5 h-3.5 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122" />
+                            </svg>
+                            <span>Inspect</span>
+                            <kbd class="px-1 py-0.2 text-[10px] font-mono bg-bgTertiary text-zinc-400 border border-borderSubtle rounded">V</kbd>
+                        </button>
+
+                        <button id="speedBtn" onclick="cycleSpeed()" class="px-2.5 py-1.5 bg-bgSecondary hover:bg-bgTertiary border border-borderSubtle rounded-lg text-xs font-mono text-zinc-200 transition-colors">
+                            1×
+                        </button>
+
+                        <button id="muteBtn" onclick="toggleMute()" class="p-1.5 text-zinc-400 hover:text-zinc-100 hover:bg-bgSecondary rounded-lg transition-colors" title="Son">
+                            <svg id="volOnIcon" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                            </svg>
+                            <svg id="volOffIcon" class="w-4 h-4 hidden text-rose-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15zM17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. INTERACTIVE TRANSCRIPT BOX -->
+            <div class="w-full max-w-4xl mx-auto bg-bgPanel border border-borderSubtle rounded-xl p-4 flex flex-col gap-2.5 shrink-0">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                        <span class="text-xs font-semibold text-zinc-200">Transcript</span>
+                        <span id="selectedWordsBadge" class="hidden px-2 py-0.5 text-[11px] bg-blue-500/20 text-blue-300 border border-blue-500/30 rounded-full">0 mot(s) sélectionné(s)</span>
+                    </div>
+                    <button onclick="showToast('Cliquez sur des mots pour les sélectionner ou couper un passage')" class="text-zinc-500 hover:text-zinc-300 transition-colors" title="Aide sur le transcript">
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Clickable Word-by-Word Paragraph -->
+                <p id="transcriptContainer" class="text-[14px] leading-relaxed text-zinc-300 font-normal select-text"></p>
+            </div>
+
+        </main>
+
+        <!-- RIGHT SIDEBAR: FEEDBACK PANEL (Clean, no webcam overlay) -->
+        <aside class="w-full lg:w-[370px] xl:w-[400px] bg-bgPanel border-t lg:border-t-0 lg:border-l border-borderSubtle flex flex-col shrink-0 h-[45vh] lg:h-full">
+
+            <!-- Feedback Header & Filter Tabs -->
+            <div class="h-12 px-4 border-b border-borderSubtle flex items-center justify-between shrink-0">
+                <h2 class="text-sm font-semibold text-zinc-100">Feedback</h2>
+
+                <div class="flex items-center gap-1 bg-bgMain p-1 rounded-lg border border-borderSubtle/60">
+                    <button id="tabOpen" onclick="setFilter('open')" class="px-2 py-0.5 text-xs font-medium rounded-md bg-bgTertiary text-zinc-100 shadow-sm transition-colors">
+                        Open <span id="countOpen" class="ml-0.5 text-zinc-400">0</span>
+                    </button>
+                    <button id="tabResolved" onclick="setFilter('resolved')" class="px-2 py-0.5 text-xs font-medium rounded-md text-zinc-400 hover:text-zinc-200 transition-colors">
+                        Resolved <span id="countResolved" class="ml-0.5 text-zinc-500">0</span>
+                    </button>
+                    <button id="tabAll" onclick="setFilter('all')" class="px-2 py-0.5 text-xs font-medium rounded-md text-zinc-400 hover:text-zinc-200 transition-colors">
+                        All <span id="countAll" class="ml-0.5 text-zinc-500">0</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Feedback List / Empty State -->
+            <div id="feedbackListContainer" class="flex-1 overflow-y-auto p-4 flex flex-col">
+                <!-- Empty State (Shown when 0 items match filter) -->
+                <div id="emptyFeedbackState" class="my-auto flex flex-col items-center justify-center text-center px-4 py-8">
+                    <div class="w-9 h-9 rounded-xl bg-bgSecondary border border-borderSubtle flex items-center justify-center text-zinc-400 mb-3">
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xs font-semibold text-zinc-200 mb-1.5">No feedback on this version (v1)</h3>
+                    <p class="text-xs text-zinc-500 leading-relaxed max-w-[270px]">
+                        Play the video, press <kbd class="px-1.5 py-0.5 bg-bgSecondary border border-borderSubtle rounded text-[10px] font-mono text-zinc-300">C</kbd> and write what you want to change. To cut, select words in the transcript (or click
+                        one word) then press <kbd class="px-1.5 py-0.5 bg-bgSecondary border border-borderSubtle rounded text-[10px] font-mono text-zinc-300">Delete</kbd>. Drop an image anywhere to attach it.
+                    </p>
+                </div>
+
+                <!-- Dynamic Feedback Items List -->
+                <div id="feedbackItemsList" class="hidden flex-col gap-2.5"></div>
+            </div>
+
+            <!-- Bottom Input Area (Clean & Full Width, no webcam) -->
+            <div class="p-3.5 border-t border-borderSubtle bg-bgPanel flex flex-col gap-2.5 shrink-0">
+
+                <!-- Mode Tabs: Comment / Cut -->
+                <div class="flex items-center gap-1.5">
+                    <button id="modeCommentBtn" onclick="setInputMode('comment')" class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium bg-blue-500/15 text-blue-400 border border-blue-500/30 transition-colors">
+                        <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
+                        </svg>
+                        <span>Comment</span>
+                    </button>
+
+                    <button id="modeCutBtn" onclick="setInputMode('cut')" class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium text-zinc-400 hover:text-zinc-200 hover:bg-bgSecondary border border-transparent transition-colors">
+                        <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121m0 5.758a3 3 0 10-4.243 4.243 3 3 0 004.243-4.243zm0-5.758a3 3 0 10-4.243-4.243 3 3 0 004.243 4.243z" />
+                        </svg>
+                        <span>Cut</span>
+                    </button>
+                </div>
+
+                <!-- Timestamp Row: At 00:00.00 -->
+                <div class="flex items-center gap-2 text-xs text-zinc-400">
+                    <span>At</span>
+                    <span id="inputTimestampBadge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-bgSecondary border border-borderSubtle font-mono text-[11px] text-zinc-200">
+                        <svg class="w-3 h-3 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <span id="inputTimestampText">00:00.00</span>
+                    </span>
+                </div>
+
+                <!-- Comment Textarea + Integrated Submit Button -->
+                <div class="relative bg-bgSecondary border border-borderSubtle focus-within:border-blue-500/60 rounded-xl transition-colors">
+                    <textarea id="feedbackInput" rows="2" placeholder="Describe what you want to change..." class="w-full bg-transparent text-xs text-zinc-100 placeholder-zinc-500 p-3 pr-10 resize-none focus:outline-none leading-relaxed"></textarea>
+
+                    <button onclick="submitFeedback()" title="Envoyer (Entrée)" class="absolute bottom-2.5 right-2.5 w-7 h-7 rounded-lg bg-blue-600 hover:bg-blue-500 text-white flex items-center justify-center shadow transition-all active:scale-95">
+                        <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Footer Keyboard Shortcuts -->
+                <div class="flex items-center justify-between text-[11px] text-zinc-500 pt-0.5">
+                    <div class="flex items-center gap-2">
+                        <span><kbd class="px-1 py-0.2 bg-bgSecondary border border-borderSubtle rounded font-mono text-[10px] text-zinc-300">C</kbd> write</span>
+                        <span>·</span>
+                        <span><kbd class="px-1 py-0.2 bg-bgSecondary border border-borderSubtle rounded font-mono text-[10px] text-zinc-300">Enter</kbd> add</span>
+                    </div>
+                    <span class="text-zinc-600 font-mono text-[10px]">v1.0</span>
+                </div>
+
+            </div>
+        </aside>
+
+    </div>
+
+    <script>
+        // ==========================================
+        // PROJECT DATA (VERSIONS & MEDIA CLIPS)
+        // ==========================================
+        const projectVersions = [{
+            id: 'v1',
+            title: 'v1 - Montage Final',
+            versionTag: 'v1',
+            duration: 112.13,
+            durationLabel: '01:52',
+            status: 'Actuelle',
+            statusColor: 'emerald',
+            clipsCount: 87,
+            cardLine1: 'IN THIS',
+            cardLine2: 'SECOND',
+            topGradient: 'from-zinc-200 via-zinc-100 to-zinc-300',
+            transcript: "tout le monde te montre leur monteur vidéo IA, mais la méthode, ils te la mettent dans une formation. Donc, je vais te montrer gratuitement l'intégralité des choses à faire dans cette vidéo. D'abord, il te faut l'application Claude Desktop sur ton ordinateur pour configurer les outils nécessaires..."
+        }, {
+            id: 'v0',
+            title: 'v0 - Brouillon',
+            versionTag: 'v0',
+            duration: 134.50,
+            durationLabel: '02:14',
+            status: 'Brouillon',
+            statusColor: 'zinc',
+            clipsCount: 64,
+            cardLine1: 'ROUGH',
+            cardLine2: 'CUT V0',
+            topGradient: 'from-slate-300 via-slate-200 to-slate-400',
+            transcript: "Salut à tous, aujourd'hui on va voir ensemble comment automatiser le montage vidéo avec l'intelligence artificielle. Beaucoup vendent cette méthode en formation, mais je vais vous montrer étape par étape comment installer Claude Desktop et relier vos scripts..."
+        }];
+
+        const projectClips = [{
+            id: 'clip-1',
+            title: 'Intro - Monteur Vidéo IA',
+            aspect: '9:16',
+            duration: 112.13,
+            durationLabel: '01:52',
+            status: 'Validé',
+            statusColor: 'emerald',
+            thumbAccent: 'from-blue-600 to-indigo-800',
+            clipsCount: 87,
+            cardLine1: 'MONTEUR',
+            cardLine2: 'VIDÉO IA',
+            topGradient: 'from-zinc-200 via-zinc-100 to-zinc-300',
+            transcript: "tout le monde te montre leur monteur vidéo IA, mais la méthode, ils te la mettent dans une formation. Donc, je vais te montrer gratuitement l'intégralité des choses à faire dans cette vidéo. D'abord, il te faut l'application Claude Desktop sur ton..."
+        }, {
+            id: 'clip-2',
+            title: 'Démo Claude Desktop',
+            aspect: '16:9',
+            duration: 45.20,
+            durationLabel: '00:45',
+            status: 'À revoir',
+            statusColor: 'amber',
+            thumbAccent: 'from-amber-600 to-orange-800',
+            clipsCount: 34,
+            cardLine1: 'CLAUDE',
+            cardLine2: 'DESKTOP',
+            topGradient: 'from-amber-100 via-orange-100 to-amber-200',
+            transcript: "D'abord, il te faut l'application Claude Desktop sur ton ordinateur. Une fois ouverte, tu vas dans les paramètres développeur pour ajouter le serveur MCP qui va piloter automatiquement le découpage, les zooms dynamiques et les effets sonores."
+        }, {
+            id: 'clip-3',
+            title: 'B-Roll Workflow',
+            aspect: '9:16',
+            duration: 38.80,
+            durationLabel: '00:38',
+            status: 'En cours',
+            statusColor: 'blue',
+            thumbAccent: 'from-emerald-600 to-teal-800',
+            clipsCount: 29,
+            cardLine1: 'AUTO',
+            cardLine2: 'WORKFLOW',
+            topGradient: 'from-emerald-100 via-teal-100 to-emerald-200',
+            transcript: "Regarde la vitesse à laquelle la timeline se construit toute seule : chaque silence est supprimé, les overlays apparaissent au bon moment et les bruitages Pop soulignent les transitions clés sans toucher à la souris."
+        }, {
+            id: 'clip-4',
+            title: 'Conclusion & CTA',
+            aspect: '9:16',
+            duration: 24.05,
+            durationLabel: '00:24',
+            status: 'Validé',
+            statusColor: 'emerald',
+            thumbAccent: 'from-purple-600 to-pink-800',
+            clipsCount: 18,
+            cardLine1: 'ABONNE',
+            cardLine2: 'TOI MAINTENANT',
+            topGradient: 'from-purple-100 via-pink-100 to-purple-200',
+            transcript: "Maintenant tu as exactement la même configuration que les meilleurs monteurs IA. Teste ça dès aujourd'hui sur ta prochaine vidéo et dis-moi en commentaire quel gain de temps tu as obtenu !"
+        }];
+
+        // ==========================================
+        // STATE MANAGEMENT
+        // ==========================================
+        const state = {
+            activeMediaId: 'v1',
+            activeVersionLabel: 'v1',
+            sidebarVisible: true,
+            searchQuery: '',
+            isPlaying: false,
+            currentTime: 0, // in seconds
+            duration: 112.13, // 01:52.13
+            playbackSpeed: 1,
+            isMuted: false,
+            tracksExpanded: true,
+            zoomLevel: 2.8,
+            activeTool: 'inspect',
+            inputMode: 'comment', // 'comment' | 'cut'
+            currentFilter: 'open', // 'open' | 'resolved' | 'all'
+            feedbacks: [],
+            selectedWordIndices: new Set(),
+            cutWordIndices: new Set()
+        };
+
+        let wordsArray = projectVersions[0].transcript.split(' ');
+        let playbackInterval = null;
+
+        // ==========================================
+        // INITIALIZATION
+        // ==========================================
+        window.addEventListener('DOMContentLoaded', () => {
+            renderSidebar();
+            renderTranscript();
+            drawWaveform();
+            updateTimeUI();
+
+            // Resize waveform on window resize
+            window.addEventListener('resize', drawWaveform);
+
+            // Handle Enter key in textarea (without Shift)
+            const textarea = document.getElementById('feedbackInput');
+            textarea.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' && !e.shiftKey) {
+                    e.preventDefault();
+                    submitFeedback();
+                }
+            });
+
+            // Global Keyboard Shortcuts
+            document.addEventListener('keydown', (e) => {
+                const isTyping = document.activeElement.tagName === 'TEXTAREA' || document.activeElement.tagName === 'INPUT';
+
+                if (isTyping) {
+                    if (e.key === 'Escape') {
+                        document.activeElement.blur();
+                    }
+                    return;
+                }
+
+                if (e.code === 'Space') {
+                    e.preventDefault();
+                    togglePlay();
+                } else if (e.key.toLowerCase() === 't') {
+                    e.preventDefault();
+                    toggleTracks();
+                } else if (e.key.toLowerCase() === 'c') {
+                    e.preventDefault();
+                    setInputMode('comment');
+                    document.getElementById('feedbackInput').focus();
+                } else if (e.key.toLowerCase() === 'p') {
+                    toggleTool('draw');
+                } else if (e.key.toLowerCase() === 'v') {
+                    toggleTool('inspect');
+                } else if (e.key === 'Backspace' || e.key === 'Delete') {
+                    if (state.selectedWordIndices.size > 0) {
+                        e.preventDefault();
+                        cutSelectedWords();
+                    }
+                }
+            });
+        });
+
+        // ==========================================
+        // LEFT SIDEBAR: VERSIONS & CLIPS NAVIGATION
+        // ==========================================
+        function toggleSidebar() {
+            state.sidebarVisible = !state.sidebarVisible;
+            const sidebar = document.getElementById('leftSidebar');
+            if (state.sidebarVisible) {
+                sidebar.classList.remove('hidden');
+            } else {
+                sidebar.classList.add('hidden');
+            }
+            setTimeout(drawWaveform, 100);
+        }
+
+        function filterSidebarItems(query) {
+            state.searchQuery = query.toLowerCase().trim();
+            renderSidebar();
+        }
+
+        function renderSidebar() {
+            const versionsList = document.getElementById('versionsList');
+            const clipsList = document.getElementById('clipsList');
+            const clipsCountLabel = document.getElementById('clipsCountLabel');
+
+            const filteredVersions = projectVersions.filter(v =>
+                v.title.toLowerCase().includes(state.searchQuery) ||
+                v.status.toLowerCase().includes(state.searchQuery)
+            );
+
+            const filteredClips = projectClips.filter(c =>
+                c.title.toLowerCase().includes(state.searchQuery) ||
+                c.status.toLowerCase().includes(state.searchQuery)
+            );
+
+            clipsCountLabel.textContent = filteredClips.length;
+
+            // Render Versions
+            versionsList.innerHTML = filteredVersions.map(v => {
+                const isActive = state.activeMediaId === v.id;
+                const badgeClass = v.statusColor === 'emerald' ?
+                    'bg-emerald-500/15 text-emerald-400 border-emerald-500/30' :
+                    'bg-zinc-700/40 text-zinc-400 border-zinc-700';
+
+                return `
+                    <button onclick="selectMediaItem('${v.id}', 'version')" class="w-full text-left px-2.5 py-2 rounded-xl border transition-all flex items-center justify-between gap-2 ${isActive ? 'bg-bgSecondary border-blue-500/50 shadow-sm' : 'bg-transparent hover:bg-bgSecondary/60 border-transparent'}">
+                        <div class="flex items-center gap-2 min-w-0">
+                            <span class="px-1.5 py-0.5 rounded text-[10px] font-mono font-semibold ${isActive ? 'bg-blue-600 text-white' : 'bg-bgTertiary text-zinc-400'}">${v.versionTag}</span>
+                            <div class="truncate">
+                                <div class="text-xs font-medium ${isActive ? 'text-white' : 'text-zinc-300'} truncate">${v.title}</div>
+                                <div class="text-[10px] font-mono text-zinc-500">${v.durationLabel} · ${v.clipsCount} clips</div>
+                            </div>
+                        </div>
+                        <span class="px-1.5 py-0.5 rounded text-[10px] font-medium border shrink-0 ${badgeClass}">${v.status}</span>
+                    </button>
+                `;
+            }).join('');
+
+            // Render Clips & Media Cards
+            clipsList.innerHTML = filteredClips.map(c => {
+                const isActive = state.activeMediaId === c.id;
+                const statusStyles = {
+                    emerald: 'bg-emerald-500/15 text-emerald-400 border-emerald-500/25',
+                    amber: 'bg-amber-500/15 text-amber-400 border-amber-500/25',
+                    blue: 'bg-blue-500/15 text-blue-400 border-blue-500/25'
+                }[c.statusColor] || 'bg-zinc-700/40 text-zinc-400 border-zinc-700';
+
+                const thumbDimensions = c.aspect === '9:16' ? 'w-7 h-11' : 'w-11 h-7';
+
+                return `
+                    <button onclick="selectMediaItem('${c.id}', 'clip')" class="w-full text-left p-2 rounded-xl border transition-all flex items-center gap-2.5 group ${isActive ? 'bg-bgSecondary border-blue-500/50 shadow-sm' : 'bg-bgSecondary/30 hover:bg-bgSecondary/80 border-borderSubtle/60'}">
+                        <!-- Visual Thumbnail (9:16 or 16:9) -->
+                        <div class="w-11 h-11 rounded-lg bg-bgMain border border-borderSubtle flex items-center justify-center shrink-0 overflow-hidden">
+                            <div class="${thumbDimensions} rounded bg-gradient-to-br ${c.thumbAccent} flex flex-col items-center justify-center relative shadow-inner">
+                                <svg class="w-3 h-3 text-white/90" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                                <span class="text-[7px] font-mono text-white/80 leading-none mt-0.5">${c.aspect}</span>
+                            </div>
+                        </div>
+
+                        <!-- Clip Info -->
+                        <div class="flex-1 min-w-0 flex flex-col gap-1">
+                            <div class="text-xs font-medium ${isActive ? 'text-white' : 'text-zinc-200 group-hover:text-white'} truncate">${c.title}</div>
+                            <div class="flex items-center justify-between gap-1.5">
+                                <span class="text-[10px] font-mono text-zinc-500">${c.durationLabel}</span>
+                                <span class="px-1.5 py-0.2 rounded text-[9px] font-medium border ${statusStyles}">${c.status}</span>
+                            </div>
+                        </div>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function selectMediaItem(id, kind) {
+            const sourceList = kind === 'version' ? projectVersions : projectClips;
+            const item = sourceList.find(el => el.id === id);
+            if (!item) return;
+
+            // Stop playback if running
+            if (state.isPlaying) {
+                togglePlay();
+            }
+
+            state.activeMediaId = item.id;
+            state.activeVersionLabel = item.versionTag || item.id;
+            state.duration = item.duration;
+            state.currentTime = 0;
+            state.selectedWordIndices.clear();
+            state.cutWordIndices.clear();
+            wordsArray = item.transcript.split(' ');
+
+            // Update Top Header Title
+            document.getElementById('headerActiveTitle').textContent = item.title;
+
+            // Update Total Duration Display
+            document.getElementById('totalDurationDisplay').textContent = formatTimecode(item.duration);
+
+            // Update Timeline Meta Text
+            const metaText = document.getElementById('timelineMetaText');
+            metaText.textContent = state.tracksExpanded ?
+                `${item.clipsCount} clips · wheel zooms` :
+                `${item.clipsCount} clips hidden · T shows them`;
+
+            // Update Video Preview Overlay Text & Gradient
+            document.getElementById('videoCardLine1').textContent = item.cardLine1;
+            document.getElementById('videoCardLine2').textContent = item.cardLine2;
+            const topHalf = document.getElementById('videoTopHalf');
+            topHalf.className = `h-1/2 w-full bg-gradient-to-br ${item.topGradient} p-2 relative overflow-hidden flex flex-col items-center justify-center transition-colors duration-300`;
+
+            // Update Empty Feedback State Version Label if visible
+            const emptyHeading = document.querySelector('#emptyFeedbackState h3');
+            if (emptyHeading) {
+                emptyHeading.textContent = `No feedback on this version (${item.versionTag || item.title})`;
+            }
+
+            renderSidebar();
+            renderTranscript();
+            updateTimeUI();
+            showToast(`Chargé : ${item.title}`);
+        }
+
+        // ==========================================
+        // TIMELINE & TRACKS COLLAPSE/EXPAND
+        // ==========================================
+        function toggleTracks() {
+            state.tracksExpanded = !state.tracksExpanded;
+            const container = document.getElementById('multiTracksContainer');
+            const chevron = document.getElementById('editChevron');
+            const metaText = document.getElementById('timelineMetaText');
+            const audioSpacer = document.getElementById('audioLabelSpacer');
+            const scrollSpacer = document.getElementById('scrollLabelSpacer');
+
+            if (state.tracksExpanded) {
+                container.style.maxHeight = '220px';
+                container.style.opacity = '1';
+                container.style.marginBottom = '0.5rem';
+                chevron.classList.add('rotate-90');
+                metaText.textContent = '87 clips · wheel zooms';
+                audioSpacer.classList.remove('hidden');
+                scrollSpacer.classList.remove('hidden');
+            } else {
+                container.style.maxHeight = '0px';
+                container.style.opacity = '0';
+                container.style.marginBottom = '0px';
+                chevron.classList.remove('rotate-90');
+                metaText.textContent = '87 clips hidden · T shows them';
+                audioSpacer.classList.add('hidden');
+                scrollSpacer.classList.add('hidden');
+            }
+            setTimeout(drawWaveform, 260);
+        }
+
+        function adjustZoom(delta) {
+            state.zoomLevel = Math.max(1.0, Math.min(5.0, +(state.zoomLevel + delta).toFixed(1)));
+            document.getElementById('zoomLevelText').textContent = `${state.zoomLevel.toFixed(1)}×`;
+            drawWaveform();
+        }
+
+        // ==========================================
+        // AUDIO WAVEFORM RENDERER
+        // ==========================================
+        function drawWaveform() {
+            const canvas = document.getElementById('waveformCanvas');
+            if (!canvas) return;
+            const parent = canvas.parentElement;
+            const dpr = window.devicePixelRatio || 1;
+            const width = parent.clientWidth - 8;
+            const height = 32;
+
+            canvas.width = width * dpr;
+            canvas.height = height * dpr;
+            canvas.style.width = `${width}px`;
+            canvas.style.height = `${height}px`;
+
+            const ctx = canvas.getContext('2d');
+            ctx.scale(dpr, dpr);
+            ctx.clearRect(0, 0, width, height);
+
+            const barWidth = 2;
+            const gap = 1.5;
+            const totalBars = Math.floor(width / (barWidth + gap));
+            const progressRatio = state.currentTime / state.duration;
+
+            for (let i = 0; i < totalBars; i++) {
+                // Deterministic pseudo-random organic speech waveform
+                const seed = Math.sin(i * 0.45 * state.zoomLevel) * Math.cos(i * 0.17) + Math.sin(i * 1.3);
+                const pauseMask = (i % 29 === 0 || i % 30 === 0) ? 0.15 : 1;
+                const normalized = Math.min(1, Math.max(0.12, Math.abs(seed) * 0.65 * pauseMask));
+
+                const barHeight = Math.max(3, normalized * (height - 4));
+                const x = i * (barWidth + gap);
+                const y = (height - barHeight) / 2;
+
+                const isPlayed = (i / totalBars) <= progressRatio;
+                ctx.fillStyle = isPlayed ? '#E4E4E7' : '#52525B';
+                ctx.beginPath();
+                ctx.roundRect(x, y, barWidth, barHeight, 1);
+                ctx.fill();
+            }
+        }
+
+        // ==========================================
+        // VIDEO PLAYBACK & SCRUBBING
+        // ==========================================
+        function togglePlay() {
+            state.isPlaying = !state.isPlaying;
+            updatePlayIcons();
+
+            if (state.isPlaying) {
+                playbackInterval = setInterval(() => {
+                    state.currentTime += 0.05 * state.playbackSpeed;
+                    if (state.currentTime >= state.duration) {
+                        state.currentTime = 0;
+                        togglePlay();
+                    }
+                    updateTimeUI();
+                }, 50);
+            } else {
+                clearInterval(playbackInterval);
+            }
+        }
+
+        function updatePlayIcons() {
+            const barPlay = document.getElementById('barPlayIcon');
+            const barPause = document.getElementById('barPauseIcon');
+            const vidPlay = document.getElementById('videoOverlayPlayIcon');
+            const vidPause = document.getElementById('videoOverlayPauseIcon');
+            const liveBadge = document.getElementById('playingIndicator');
+
+            if (state.isPlaying) {
+                barPlay.classList.add('hidden');
+                barPause.classList.remove('hidden');
+                vidPlay.classList.add('hidden');
+                vidPause.classList.remove('hidden');
+                liveBadge.classList.remove('hidden');
+            } else {
+                barPlay.classList.remove('hidden');
+                barPause.classList.add('hidden');
+                vidPlay.classList.remove('hidden');
+                vidPause.classList.add('hidden');
+                liveBadge.classList.add('hidden');
+            }
+        }
+
+        function scrubTimeline(event) {
+            const scrubber = document.getElementById('timelineScrubber');
+            const rect = scrubber.getBoundingClientRect();
+            // Account for left label width when tracks are expanded
+            const leftOffset = state.tracksExpanded ? 68 : 0;
+            const clickX = Math.max(0, event.clientX - rect.left - leftOffset);
+            const trackWidth = Math.max(1, rect.width - leftOffset);
+            const ratio = Math.min(1, Math.max(0, clickX / trackWidth));
+
+            state.currentTime = ratio * state.duration;
+            updateTimeUI();
+        }
+
+        function skipTime(seconds) {
+            state.currentTime = Math.min(state.duration, Math.max(0, state.currentTime + seconds));
+            updateTimeUI();
+        }
+
+        function updateTimeUI() {
+            const formatted = formatTimecode(state.currentTime);
+            document.getElementById('currentTimeDisplay').textContent = formatted;
+            document.getElementById('inputTimestampText').textContent = formatted;
+
+            // Update Playhead position
+            const playhead = document.getElementById('playhead');
+            const ratio = (state.currentTime / state.duration) * 100;
+            if (state.tracksExpanded) {
+                // Offset by 68px (w-14 label + gap-3)
+                playhead.style.left = `calc(68px + (100% - 68px) * ${ratio / 100})`;
+            } else {
+                playhead.style.left = `${ratio}%`;
+            }
+
+            drawWaveform();
+        }
+
+        function formatTimecode(totalSeconds) {
+            const mins = Math.floor(totalSeconds / 60);
+            const secs = Math.floor(totalSeconds % 60);
+            const frames = Math.floor((totalSeconds % 1) * 100);
+            return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}.${String(frames).padStart(2, '0')}`;
+        }
+
+        function cycleSpeed() {
+            const speeds = [1, 1.25, 1.5, 2];
+            const idx = speeds.indexOf(state.playbackSpeed);
+            state.playbackSpeed = speeds[(idx + 1) % speeds.length];
+            document.getElementById('speedBtn').textContent = `${state.playbackSpeed}×`;
+        }
+
+        function toggleMute() {
+            state.isMuted = !state.isMuted;
+            document.getElementById('volOnIcon').classList.toggle('hidden', state.isMuted);
+            document.getElementById('volOffIcon').classList.toggle('hidden', !state.isMuted);
+        }
+
+        function toggleTool(tool) {
+            state.activeTool = tool;
+            const drawBtn = document.getElementById('drawToolBtn');
+            const inspectBtn = document.getElementById('inspectToolBtn');
+
+            if (tool === 'draw') {
+                drawBtn.classList.add('border-blue-500/60', 'bg-blue-500/10', 'text-blue-300');
+                inspectBtn.classList.remove('border-blue-500/60', 'bg-blue-500/10', 'text-blue-300');
+                showToast('Outil Annotation (Draw) activé');
+            } else {
+                inspectBtn.classList.add('border-blue-500/60', 'bg-blue-500/10', 'text-blue-300');
+                drawBtn.classList.remove('border-blue-500/60', 'bg-blue-500/10', 'text-blue-300');
+            }
+        }
+
+        // ==========================================
+        // INTERACTIVE TRANSCRIPT
+        // ==========================================
+        function renderTranscript() {
+            const container = document.getElementById('transcriptContainer');
+            container.innerHTML = '';
+
+            wordsArray.forEach((word, index) => {
+                const span = document.createElement('span');
+                span.textContent = word;
+                span.className = 'transcript-word inline-block mr-1';
+
+                if (state.selectedWordIndices.has(index)) {
+                    span.classList.add('selected');
+                }
+                if (state.cutWordIndices.has(index)) {
+                    span.classList.add('cut');
+                }
+
+                span.onclick = () => toggleWordSelection(index);
+                container.appendChild(span);
+            });
+
+            const badge = document.getElementById('selectedWordsBadge');
+            if (state.selectedWordIndices.size > 0) {
+                badge.textContent = `${state.selectedWordIndices.size} mot(s) sélectionné(s)`;
+                badge.classList.remove('hidden');
+            } else {
+                badge.classList.add('hidden');
+            }
+        }
+
+        function toggleWordSelection(index) {
+            if (state.selectedWordIndices.has(index)) {
+                state.selectedWordIndices.delete(index);
+            } else {
+                state.selectedWordIndices.add(index);
+            }
+
+            // Seek video proportionally to word position
+            state.currentTime = (index / wordsArray.length) * state.duration;
+            updateTimeUI();
+            renderTranscript();
+        }
+
+        function cutSelectedWords() {
+            if (state.selectedWordIndices.size === 0) return;
+            const sorted = Array.from(state.selectedWordIndices).sort((a, b) => a - b);
+            const snippet = sorted.map(i => wordsArray[i]).join(' ');
+
+            sorted.forEach(i => {
+                state.cutWordIndices.add(i);
+                state.selectedWordIndices.delete(i);
+            });
+
+            // Automatically add a Cut feedback item
+            state.feedbacks.unshift({
+                id: Date.now(),
+                type: 'cut',
+                timestamp: formatTimecode(state.currentTime),
+                text: `Couper le passage : "${snippet}"`,
+                resolved: false
+            });
+
+            renderTranscript();
+            renderFeedbackList();
+            showToast('Passage marqué à couper');
+        }
+
+        // ==========================================
+        // FEEDBACK PANEL MANAGEMENT
+        // ==========================================
+        function setInputMode(mode) {
+            state.inputMode = mode;
+            const commentBtn = document.getElementById('modeCommentBtn');
+            const cutBtn = document.getElementById('modeCutBtn');
+            const textarea = document.getElementById('feedbackInput');
+
+            if (mode === 'comment') {
+                commentBtn.className = 'flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium bg-blue-500/15 text-blue-400 border border-blue-500/30 transition-colors';
+                cutBtn.className = 'flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium text-zinc-400 hover:text-zinc-200 hover:bg-bgSecondary border border-transparent transition-colors';
+                textarea.placeholder = 'Describe what you want to change...';
+            } else {
+                cutBtn.className = 'flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium bg-rose-500/15 text-rose-400 border border-rose-500/30 transition-colors';
+                commentBtn.className = 'flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium text-zinc-400 hover:text-zinc-200 hover:bg-bgSecondary border border-transparent transition-colors';
+                textarea.placeholder = 'Specify what segment to cut...';
+            }
+        }
+
+        function submitFeedback() {
+            const textarea = document.getElementById('feedbackInput');
+            const text = textarea.value.trim();
+
+            if (!text && state.selectedWordIndices.size === 0) {
+                textarea.focus();
+                return;
+            }
+
+            if (state.inputMode === 'cut' && state.selectedWordIndices.size > 0 && !text) {
+                cutSelectedWords();
+                return;
+            }
+
+            const newFeedback = {
+                id: Date.now(),
+                type: state.inputMode,
+                timestamp: formatTimecode(state.currentTime),
+                text: text,
+                resolved: false
+            };
+
+            state.feedbacks.unshift(newFeedback);
+            textarea.value = '';
+            renderFeedbackList();
+            showToast('Retour ajouté à la liste');
+        }
+
+        function toggleResolveFeedback(id) {
+            const item = state.feedbacks.find(f => f.id === id);
+            if (item) {
+                item.resolved = !item.resolved;
+                renderFeedbackList();
+            }
+        }
+
+        function deleteFeedback(id) {
+            state.feedbacks = state.feedbacks.filter(f => f.id !== id);
+            renderFeedbackList();
+        }
+
+        function setFilter(filter) {
+            state.currentFilter = filter;
+            const tabs = {
+                open: document.getElementById('tabOpen'),
+                resolved: document.getElementById('tabResolved'),
+                all: document.getElementById('tabAll')
+            };
+
+            Object.keys(tabs).forEach(key => {
+                if (key === filter) {
+                    tabs[key].className = 'px-2 py-0.5 text-xs font-medium rounded-md bg-bgTertiary text-zinc-100 shadow-sm transition-colors';
+                } else {
+                    tabs[key].className = 'px-2 py-0.5 text-xs font-medium rounded-md text-zinc-400 hover:text-zinc-200 transition-colors';
+                }
+            });
+
+            renderFeedbackList();
+        }
+
+        function renderFeedbackList() {
+            const openCount = state.feedbacks.filter(f => !f.resolved).length;
+            const resolvedCount = state.feedbacks.filter(f => f.resolved).length;
+            const allCount = state.feedbacks.length;
+
+            document.getElementById('countOpen').textContent = openCount;
+            document.getElementById('countResolved').textContent = resolvedCount;
+            document.getElementById('countAll').textContent = allCount;
+            document.getElementById('copyCountBadge').textContent = openCount;
+
+            const filtered = state.feedbacks.filter(f => {
+                if (state.currentFilter === 'open') return !f.resolved;
+                if (state.currentFilter === 'resolved') return f.resolved;
+                return true;
+            });
+
+            const emptyState = document.getElementById('emptyFeedbackState');
+            const listEl = document.getElementById('feedbackItemsList');
+
+            if (filtered.length === 0) {
+                emptyState.classList.remove('hidden');
+                listEl.classList.add('hidden');
+                listEl.innerHTML = '';
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            listEl.classList.remove('hidden');
+            listEl.classList.add('flex');
+            listEl.innerHTML = '';
+
+            filtered.forEach(item => {
+                const card = document.createElement('div');
+                card.className = `p-3 rounded-xl bg-bgSecondary border ${item.resolved ? 'border-borderSubtle/50 opacity-60' : 'border-borderSubtle'} flex flex-col gap-2 transition-all`;
+
+                const badgeColor = item.type === 'cut' ?
+                    'bg-rose-500/15 text-rose-400 border-rose-500/30' :
+                    'bg-blue-500/15 text-blue-400 border-blue-500/30';
+
+                card.innerHTML = `
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-2">
+                            <span class="px-1.5 py-0.5 rounded text-[10px] font-mono bg-bgTertiary text-zinc-200 border border-borderSubtle">${item.timestamp}</span>
+                            <span class="px-1.5 py-0.5 rounded text-[10px] font-medium border ${badgeColor} uppercase">${item.type}</span>
+                        </div>
+                        <div class="flex items-center gap-1">
+                            <button onclick="toggleResolveFeedback(${item.id})" title="${item.resolved ? 'Rouvrir' : 'Marquer comme résolu'}" class="p-1 text-zinc-400 hover:text-emerald-400 rounded transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </button>
+                            <button onclick="deleteFeedback(${item.id})" title="Supprimer" class="p-1 text-zinc-500 hover:text-rose-400 rounded transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="text-xs text-zinc-200 leading-relaxed ${item.resolved ? 'line-through text-zinc-500' : ''}">${escapeHTML(item.text)}</p>
+                `;
+                listEl.appendChild(card);
+            });
+        }
+
+        function copyAllFeedback() {
+            const openItems = state.feedbacks.filter(f => !f.resolved);
+            if (openItems.length === 0) {
+                showToast('Aucun retour ouvert à copier');
+                return;
+            }
+
+            const formatted = openItems.map(f => `[${f.timestamp}] (${f.type.toUpperCase()}) ${f.text}`).join('\n');
+            const tempInput = document.createElement('textarea');
+            tempInput.value = formatted;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            showToast(`${openItems.length} retour(s) copié(s) dans le presse-papiers`);
+        }
+
+        // ==========================================
+        // HELPERS
+        // ==========================================
+        function escapeHTML(str) {
+            return str.replace(/[&<>'"]/g, tag => ({
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                "'": '&#39;',
+                '"': '&quot;'
+            }[tag]));
+        }
+
+        function showToast(message) {
+            const container = document.getElementById('toastContainer');
+            const toast = document.createElement('div');
+            toast.className = 'px-3.5 py-2 bg-bgTertiary border border-borderHover text-zinc-100 text-xs font-medium rounded-lg shadow-xl transition-all duration-300 transform translate-y-2 opacity-0';
+            toast.textContent = message;
+            container.appendChild(toast);
+
+            requestAnimationFrame(() => {
+                toast.classList.remove('translate-y-2', 'opacity-0');
+            });
+
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-2');
+                setTimeout(() => toast.remove(), 300);
+            }, 2200);
+        }
+    </script>
+</body>
+
+</html>

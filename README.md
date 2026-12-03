@@ -15,12 +15,19 @@ le montage, les textes et les rendus, puis demande une validation avant les déc
   compactage du contexte et outils bornés.
 - Le pont vers le moteur Shorts de référence, avec les outils dédiés `short` et `page` (`short.mjs` et `vision-web.mjs`).
 - Le moteur de motion DOM et les contrôles ffmpeg/ffprobe.
+- **La régie de revue** (`yi regie <dossier>`, depuis le 03/12/2026) : serveur local sur `127.0.0.1` et page
+  Tailwind servie hors ligne (Tailwind et les polices sont dans `yi/regie_statique/tiers/`, pas de CDN). Mise en page
+  du wireframe du créateur : colonne des versions et des plans, lecteur 9:16, timeline, transcript cliquable, panneau
+  Feedback. Les retours portent un timecode et une portée « Cette vidéo » / « Le style », avec Valider/Retoucher. La
+  réponse passe par le contrat des cartes, donc la version suivante et l'apprentissage du style fonctionnent sans
+  adaptation ; `?version=v1` rouvre une version déjà revue. Le dessin sur l'image, le panneau Options et les tests
+  Playwright restent à faire.
 - Les sous-titres du studio : éléments `texte` calés sur les scènes (`mots: "exacts"`, `sous_titre: true`), mot à mot sur la
   voix, en police de texte de l'identité. Le 9:16 se règle par `largeur`/`hauteur` du document `scenes.json`
   (voir `docs/CONTRAT.md`, §6.2).
 
 Le dossier `references/kit-short-viral/` est une **référence locale ignorée par git**, pas une copie intégrée au pack.
-L'écran de revue web, les adaptateurs d'images et la veille restent à construire.
+L'écran de revue web existe (voir `yi regie` ci-dessus) ; les adaptateurs d'images et la veille restent à construire.
 
 ## Installation (Windows 11, PowerShell)
 
@@ -64,6 +71,18 @@ python bin\yi installer --verifier
 Le dérush produit un transcript et des repères. Les retraits éditoriaux sont relus par le créateur avant application ;
 le montage produit un aperçu et des contrôles mesurés.
 
+### Revue dans le navigateur
+
+```powershell
+python bin\yi monter controler <dossier-video>   # ouvre la porte : sans elle, pas de revue
+python bin\yi regie <dossier-video>              # sert la revue et ouvre le navigateur (Ctrl+C pour arrêter)
+```
+
+Dans la page : espace pour lire/pauser, ←/→ pour reculer/avancer de 2 s (Maj : 10 s), **C** pour un retour
+« Cette vidéo », **D** pour un retour « Le style » à l'instant affiché. Clique un mot du transcript pour t'y rendre.
+Les retours restent dans le navigateur tant que tu n'as pas cliqué sur **Valider** ou **Retoucher** ; une carte
+n'accepte qu'une seule réponse. « Retoucher » sans retour ni note est refusé : ce serait une décision vide.
+
 ### Orchestrateur API
 
 Crée un fichier `.env` à la racine (ou reprends `.env.example` s'il est présent), puis renseigne un seul mode et un seul fournisseur :
@@ -94,7 +113,8 @@ Node passent exclusivement par les outils `short` et `page`.
 python -m unittest discover -s tests
 ```
 
-**64 tests passent** (contrat, cartes, timeline, transcription, gabarits de texte, pont orchestrateur et optimisations).
+**75 tests passent** (contrat, cartes, timeline, transcription, gabarits de texte, régie, pont orchestrateur et
+optimisations).
 
 Une vraie prise de 2 min 02 (360×640) est versionnée dans `cycle_reel/` avec l'accord du créateur. Le cycle a été mené au
 bout et validé le 01/12/2026 :
@@ -126,6 +146,7 @@ Yi-studio/
 ├─ yi_agent.py                 orchestrateur API
 ├─ bin/yi                      point d'entrée de la commande yi
 ├─ yi/                         noyau Python : média, dérush, montage, rendu…
+├─ yi/regie_statique/          page de la régie + Tailwind et polices servis en local
 ├─ skills/ et agents/          skills et agents du pack
 ├─ tests/                      tests unitaires et fabriques de médias
 ├─ references/                 références locales, ignorées par git
@@ -136,7 +157,8 @@ Yi-studio/
 
 1. Rendre la transcription whisper utilisable sur une prise de plusieurs minutes (performance et arrêt du processus).
 2. Décliner le cycle validé : export 16:9, puis autres prises (le cycle 9:16 est validé sur la prise d'essai).
-3. Construire l'écran de revue locale, puis les adaptateurs d'images et de veille.
+3. Étendre l'écran de revue (dessin sur l'image, panneau Options, tests Playwright), puis les adaptateurs d'images et
+   de veille.
 
 ## Garde-fous
 

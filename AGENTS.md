@@ -67,11 +67,30 @@ utile : transcrire un court audio de synthèse.
 - **Veille** : remplacer treg. Pistes : API officielle de YouTube et `yt-dlp` (multiplicateur = vues divisées par la médiane de la chaîne). TikTok et
   Instagram : pas d'accès officiel équivalent. Attends les liens du créateur avant de choisir.
 
-## 7. Mission 4 (ex-5) : écran de revue (après le premier montage validé)
-Le zip ne contient pas `outils/pages/`. La base sera la carte `revue` existante (`yi/cartes.py`, `yi/contrat.py`, `yi/montage/revue.py`, `apprendre.py`) + `docs/CONTRAT.md`.
-Écran : lecteur 720p + transcript synchronisé + dessin + retours (portées « Cette vidéo » / « Le style ») + panneau Options (changer image, animation, effet, voix, audio, style).
-Technique : serveur Python sur `127.0.0.1` (contrôle Host/Origin), SSE, HTML/JS sans framework, raccourcis clavier (espace, flèches, C, D). Tests Playwright.
-**Avant de coder** : lis `yi/cartes.py`, `yi/contrat.py`, `yi/montage/revue.py`, `apprendre.py` et `docs/CONTRAT.md` (existe maintenant).
+## 7. Mission 4 (ex-5) : écran de revue — **fait et vérifié le 03/12/2026**
+La base est la carte `revue` existante (`yi/cartes.py`, `yi/contrat.py`, `yi/montage/revue.py`, `apprendre.py`) + `docs/CONTRAT.md`.
+**Existe et vérifié dans le navigateur** : `yi regie <dossier>` (`yi/regie.py` + `yi/regie_statique/`) sert la revue du
+passage courant sur `127.0.0.1` (contrôle Host/Origin, aucun CORS, médias bornés au dossier vidéo avec plages HTTP).
+**L'interface est celle du wireframe du créateur** (`wirefram.html`, non suivi par git) : barre du haut, colonne des
+versions et des plans, lecteur 9:16, timeline, transcript, panneau Feedback. La page reprend ses classes et ses libellés
+anglais (Feedback, Open, Resolved, All, Comment, Cut, At…). Trois écarts seulement : le faux aperçu devient la vraie
+`<video>`, le bouton « Chat » factice devient **Valider / Retoucher**, et chaque carte de retour porte un petit `select`
+de portée (« Cette vidéo » / « Le style »). Tailwind et les polices (Inter, JetBrains Mono) sont **servis en local**
+(`regie_statique/tiers/`), la revue marche donc hors ligne ; `/statique/<chemin>` est borné à ce dossier. Les pistes
+MOTION/LAYOUT/SFX/MUSIC et la forme d'onde restent décoratives comme dans le wireframe ; sont réels le playhead, le
+scrub, le zoom, la durée, le transcript cliquable et les retours. Raccourcis : espace, ←/→ (Maj = 10 s),
+T = replier les pistes, C = écrire un retour, P/V = Draw/Inspect, Suppr = couper les mots sélectionnés.
+`?version=v1` affiche une version déjà revue (lecture seule si elle a une réponse) ; la liste des versions vient du
+disque (toute version avec un `apercu.mp4` et sa carte). La carte est **enrichie au chargement** (`R.contexte`) pour
+les versions posées avant que `transcription`/`scenes`/`format` n'existent. La réponse part par `cartes.repondre`
+(`source: "regie"`), donc `yi monter suivante` et `apprendre.py` n'ont rien de spécial à faire. Brouillon en
+`localStorage`, jamais une réponse ; « Retoucher » sans retour est bloqué.
+**Reste à faire** : dessin sur l'image (`type: "dessin"`, `traits` déjà validés par le contrat), panneau Options
+(changer image, animation, effet, voix, audio, style), SSE, tests Playwright. Le serveur est testé par requêtes HTTP
+réelles (`tests/test_regie.py`, 11 tests), pas encore par Playwright.
+Leçon du premier essai : un clic accidentel sur « Retoucher » avait enregistré une réponse vide ; annulée à la demande
+du créateur (fichier de réponse supprimé, carte rouverte, ligne `reponse_annulee` au journal). Depuis, « Retoucher »
+sans retour ni note est bloqué dans la page.
 
 ## 8. Étape 0 : hygiène (faite)
 `docs/CONTRAT.md` **créé** (reconstitué depuis le code). Pas de `DROITS.md` (licence MIT, on tranche au déploiement). `README.md` et `AGENTS.md` à jour.
@@ -100,7 +119,8 @@ n'est pas le goulot, inutile d'optimiser le code pour la vitesse ; les rendus so
 - Limite connue : la bulle de l'auteur en haut (0–2,5 s) n'est pas effaçable proprement (delogo et resserrement essayés,
   tous deux mauvais). Elle reste donc seule à l'écran et les sous-titres du studio commencent à 2,5 s.
 - **Whisper reste lent** : la transcription de cette prise a pris très longtemps. Ne pas promettre de transcription
-  rapide tant que ce point n'est pas traité. L'orchestrateur, c'est l'agent dans le chat ; la régie web est remise.
+  rapide tant que ce point n'est pas traité. L'orchestrateur, c'est l'agent dans le chat ; la régie de revue existe
+  depuis le 03/12/2026 (`yi regie`, voir §7) et se lance à la demande.
 
 ## 9. Ordre de travail
 0. Hygiène **faite** (CONTRAT.md, docs, nettoyage identité en cours).
@@ -109,7 +129,8 @@ n'est pas le goulot, inutile d'optimiser le code pour la vitesse ; les rendus so
 3. Pont orchestrateur (`yi_agent.py` → commandes `short`/`page` fermées) **fait et vérifié**.
 4. **Premier cycle : un Short monté depuis une prise brute** (dérush → scènes → rendu 9:16 → revue) **fait et validé le
    01/12/2026** (dérush v3, montage v1 puis v2 sous-titré). Reste en suspens : la lenteur de whisper, et le 16:9 non rendu.
-5. Écran de revue (retours au timecode, dessin, portées, options).
+5. Écran de revue : **cœur fait et vérifié le 03/12/2026** (`yi regie`). Reste le dessin, le panneau Options, SSE et
+   les tests Playwright.
 6. Adaptateurs images (Flow-compatible) et veille (YouTube API / yt-dlp).
 7. Vidéo longue (moteur de référence : pack `yi monter assembler` vs module Shorts `short.mjs`), puis voix off, preuves, publication.
 
@@ -127,3 +148,8 @@ seule source de vérité par information : propose un alignement (règles de sty
 ## 13. Façon de travailler avec le créateur
 Il écrit en français et veut des réponses courtes, **une seule question à la fois**. En mode plans : un résumé court dans le chat, puis attends son feu
 vert. Ne dis jamais qu'une commande ou un test a marché sans l'avoir lancé. Ne rouvre pas la question des licences. Pas de longs rapports en fichiers.
+**Commits fréquents (demande du 03/12/2026)** : chaque modification importante ou étape clé est commitée **et poussée** sur
+`origin/main` (dépôt privé), sans attendre qu'il le redemande. Petits commits thématiques, tests lancés avant, jamais de
+code cassé poussé. Le PC de développement n'est pas le sien : signer avec l'identité du dépôt (`git -c user.name=… -c
+user.email=…`, jamais de config globale), et vérifier qu'aucun secret ne part (`.env` ignoré). Il récupère ainsi son
+travail sur sa propre machine à tout moment.

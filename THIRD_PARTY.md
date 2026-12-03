@@ -41,3 +41,10 @@
 - Exemples et références (documentation seulement)
 
 **Licence** : MIT sur le moteur (`briques/LICENSE-MIT.txt`), polices OFL, assets musicaux générés par code.
+
+## Page de la régie — `yi/regie_statique/tiers/` (03/12/2026)
+Servis en local pour que la revue marche hors ligne (aucun CDN au chargement) :
+- `tailwind.js` : build « Play CDN » de Tailwind CSS 3.4 (MIT), téléchargé depuis `cdn.tailwindcss.com` et copié tel quel.
+- `polices.css` + `polices/*.woff2` : Inter et JetBrains Mono, sous-ensembles latin et latin-ext extraits de Google Fonts.
+  Les deux familles sont sous SIL Open Font License 1.1 ; les fichiers ne sont pas modifiés.
+- Le reste de la page (`revue.html`, `revue.js`) est écrit pour ce projet, à partir du wireframe du créateur.
