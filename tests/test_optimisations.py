@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import yi_agent
 from yi.media import executer as executer_media, sonder
-from yi.transcription import whisper_cli
+from yi.transcription import modele_whisper, whisper_cli
 from yi.rendu import motion_dom
 
 
@@ -66,6 +66,19 @@ class TestTranscription(unittest.TestCase):
             with patch("yi.transcription.PACK", Path(d)), patch("yi.transcription.shutil.which", return_value=None), \
                     patch.dict(os.environ, {"WHISPER_CLI": ""}):
                 self.assertEqual(whisper_cli(), str(binaire))
+
+    def test_whisper_prefere_le_runtime_et_le_modele_locaux(self):
+        with tempfile.TemporaryDirectory() as d:
+            binaire = Path(d, "references", "whisper", "Release", "whisper-cli.exe")
+            binaire.parent.mkdir(parents=True)
+            binaire.write_bytes(b"test")
+            modele = Path(d, "references", "whisper", "models", "ggml-small.bin")
+            modele.parent.mkdir(parents=True)
+            modele.write_bytes(b"test")
+            with patch("yi.transcription.PACK", Path(d)), patch("yi.transcription.shutil.which", return_value=None), \
+                    patch.dict(os.environ, {"WHISPER_CLI": "", "WHISPER_MODEL": ""}):
+                self.assertEqual(whisper_cli(), str(binaire))
+                self.assertEqual(modele_whisper(), modele)
 
 
 class TestMotion(unittest.TestCase):
