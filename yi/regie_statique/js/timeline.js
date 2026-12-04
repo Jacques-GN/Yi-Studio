@@ -1,7 +1,6 @@
-/* La timeline du wireframe, allégée pour la retouche : MOTION contient les motion designs et les images ajoutés à la
-   vidéo (`revue.motion`, calculé depuis `scenes.json`), SUBS les sous-titres (`revue.sous_titres`). Un clic sur un
-   sous-titre ouvre sa correction manuelle dans le panneau Feedback. Sont réels aussi le playhead, le scrub, le zoom
-   et la durée. La forme d'onde, elle, est décorative : elle n'est pas encore calculée sur le son du montage. */
+/* La timeline : MOTION contient les motion designs et images (`revue.motion`), SUBS les sous-titres corrigeables.
+   Playhead, scrub, zoom, durée et forme d'onde sont réels. Le zoom ouvre une fenêtre partagée par toutes les pistes ;
+   l'onde vient des niveaux RMS du mix, servis par `/api/onde`. */
 
 import { etat, emettre, sur } from "./etat.js";
 import { TYPES_ELEMENT, escapeHTML } from "./format.js";
@@ -13,21 +12,31 @@ const COULEURS = {
 };
 
 const dureePistes = () => etat.dureeVoix || Math.max(0, (etat.duree || 0) - etat.ouverture) || 1;
-const pourcent = (secondes, duree) => Math.max(0, Math.min(100, (secondes / duree) * 100));
+
+function fenetre() {
+  const total = dureePistes();
+  const visible = total / etat.zoom;
+  const debut = Math.max(0, Math.min(total - visible, etat.debutVue));
+  return { debut, visible, fin: debut + visible };
+}
+
+const pourcent = (secondes, vue) => Math.max(0, Math.min(100, ((secondes - vue.debut) / vue.visible) * 100));
 
 function bloc(debut, fin, libelle, genre, titre) {
-  const duree = dureePistes();
-  const gauche = pourcent(debut, duree);
-  const largeur = Math.max(0.8, pourcent(fin - debut, duree) - 0.35);
+  const vue = fenetre();
+  if (fin <= vue.debut || debut >= vue.fin) return "";
+  const gauche = pourcent(Math.max(debut, vue.debut), vue);
+  const largeur = Math.max(0.8, pourcent(Math.min(fin, vue.fin), vue) - gauche - 0.35);
   return `<div title="${escapeHTML(titre)}"
     class="absolute inset-y-0 rounded border px-1.5 flex items-center text-[10px] font-medium overflow-hidden whitespace-nowrap ${COULEURS[genre]}"
     style="left:${gauche.toFixed(3)}%;width:${largeur.toFixed(3)}%">${escapeHTML(libelle)}</div>`;
 }
 
 function blocSousTitre(st, index) {
-  const duree = dureePistes();
-  const gauche = pourcent(st.debut, duree);
-  const largeur = Math.max(1.2, pourcent(st.fin - st.debut, duree) - 0.2);
+  const vue = fenetre();
+  if (st.fin <= vue.debut || st.debut >= vue.fin) return "";
+  const gauche = pourcent(Math.max(st.debut, vue.debut), vue);
+  const largeur = Math.max(1.2, pourcent(Math.min(st.fin, vue.fin), vue) - gauche - 0.2);
   const actif = etat.sousTitre && etat.sousTitre.id === st.id;
   const texte = String(st.texte || "").trim() || `Sous-titre ${index + 1}`;
   const titre = `${texte} · ${st.debut.toFixed(2)}–${st.fin.toFixed(2)} s · cliquer pour corriger`;
@@ -79,7 +88,7 @@ export function choisirSousTitre(index) {
   emettre("sousTitre", st);
 }
 
-/* ---------- forme d'onde (décorative, comme dans le wireframe) ---------- */
+/* ---------- forme d'onde réelle ---------- */
 
 export function dessinerOnde() {
   const canvas = $("waveformCanvas");
@@ -101,13 +110,16 @@ export function dessinerOnde() {
   const barre = 2;
   const ecart = 1.5;
   const total = Math.floor(largeur / (barre + ecart));
-  const progression = dureePistes() > 0 ? Math.min(1, Math.max(0, horlogeVoix() / dureePistes())) : 0;
+  const vue = fenetre();
+  const progression = Math.min(1, Math.max(0, (horlogeVoix() - vue.debut) / vue.visible));
+  const niveaux = (etat.onde && etat.onde.niveaux) || [];
+  const dureeOnde = (etat.onde && etat.onde.duree_s) || dureePistes();
 
   for (let i = 0; i < total; i += 1) {
-    const graine = Math.sin(i * 0.45 * etat.zoom) * Math.cos(i * 0.17) + Math.sin(i * 1.3);
-    const pause = (i % 29 === 0 || i % 30 === 0) ? 0.15 : 1;
-    const niveau = Math.min(1, Math.max(0.12, Math.abs(graine) * 0.65 * pause));
-    const hauteurBarre = Math.max(3, niveau * (hauteur - 4));
+    const instant = vue.debut + ((i + 0.5) / total) * vue.visible;
+    const index = Math.min(niveaux.length - 1, Math.max(0, Math.floor((instant / dureeOnde) * niveaux.length)));
+    const niveau = niveaux.length ? niveaux[index] : 0;   // avant le chargement : ligne plate, jamais de faux signal
+    const hauteurBarre = Math.max(2, niveau * (hauteur - 4));
     const x = i * (barre + ecart);
     const y = (hauteur - hauteurBarre) / 2;
     ctx.fillStyle = (i / total) <= progression ? "#E4E4E7" : "#52525B";
@@ -121,7 +133,16 @@ export function dessinerOnde() {
 export function dessinerTete() {
   const tete = $("playhead");
   if (!tete) return;
-  const ratio = dureePistes() > 0 ? Math.min(1, Math.max(0, horlogeVoix() / dureePistes())) : 0;
+  const temps = horlogeVoix();
+  const vue = fenetre();
+  if (etat.zoom > 1 && (temps < vue.debut || temps > vue.fin) && !etat.boucle) {
+    etat.boucle = true;
+    etat.debutVue = temps - vue.visible / 2;
+    afficherPistes();
+    etat.boucle = false;
+    return;
+  }
+  const ratio = Math.min(1, Math.max(0, (temps - vue.debut) / vue.visible));
   tete.style.left = etat.pistesOuvertes
     ? `calc(68px + (100% - 68px) * ${ratio})`
     : `${ratio * 100}%`;
@@ -158,9 +179,12 @@ export function basculerPistes() {
 }
 
 export function reglerZoom(delta) {
+  const ancienne = fenetre();
+  const centre = Math.max(ancienne.debut, Math.min(ancienne.fin, horlogeVoix()));
   etat.zoom = Math.max(1.0, Math.min(5.0, +(etat.zoom + delta).toFixed(1)));
+  etat.debutVue = centre - (dureePistes() / etat.zoom) / 2;
   $("zoomLevelText").textContent = `${etat.zoom.toFixed(1)}×`;
-  dessinerOnde();
+  afficherPistes();
 }
 
 export function gratter(evenement) {
@@ -170,7 +194,8 @@ export function gratter(evenement) {
   const x = Math.max(0, evenement.clientX - rect.left - decalage);
   const largeur = Math.max(1, rect.width - decalage);
   const ratio = Math.min(1, Math.max(0, x / largeur));
-  allerA(ratio * dureePistes());
+  const vue = fenetre();
+  allerA(vue.debut + ratio * vue.visible);
 }
 
 export function brancher() {

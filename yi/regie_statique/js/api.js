@@ -19,6 +19,21 @@ export async function chargerRevue(version) {
   return reponseJSON(reponse);
 }
 
+export async function chargerOnde(version) {
+  const recherche = version ? `?version=${encodeURIComponent(version)}` : location.search;
+  const reponse = await fetch(`/api/onde${recherche}`, { cache: "no-store" });
+  return reponseJSON(reponse);
+}
+
+export async function envoyerImage(carte, fichier) {
+  const reponse = await fetch(`/api/image?carte=${encodeURIComponent(carte)}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/octet-stream" },
+    body: fichier,
+  });
+  return reponseJSON(reponse);
+}
+
 export async function envoyerReponse(corps) {
   const reponse = await fetch("/api/repondre", {
     method: "POST",

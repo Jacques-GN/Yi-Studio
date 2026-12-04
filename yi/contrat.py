@@ -442,6 +442,10 @@ def valider_retour(retour, portees=()):
     _texte_court(retour.get("note", ""), "retour : note")
     if retour.get("citation") is not None:
         _texte_court(retour["citation"], "retour : citation", 2000)
+    if retour.get("fichier") is not None:
+        chemin_relatif(retour["fichier"], "retour : fichier")
+        _exiger(retour["fichier"].lower().endswith((".png", ".jpg", ".jpeg", ".webp")),
+                "retour : fichier image PNG, JPEG ou WebP")
     if retour.get("portee") is not None:
         _exiger(retour["portee"] in portees, f"retour : portee parmi {sorted(portees)}")
     if retour.get("seulement_ici") is not None:     # le retour ne doit pas devenir une règle pour les vidéos suivantes
@@ -454,8 +458,10 @@ def valider_retour(retour, portees=()):
         zone = retour.get("zone")
         if zone is not None:
             _exiger(isinstance(zone, dict) and set(zone) == {"x0", "x1", "y0", "y1"}
-                    and all(isinstance(v, (int, float)) and 0 <= v <= 100 for v in zone.values()),
-                    "dessin : zone {x0, x1, y0, y1} en pourcentages")
+                    and all(isinstance(v, (int, float)) and not isinstance(v, bool) and 0 <= v <= 100
+                            for v in zone.values())
+                    and zone["x0"] <= zone["x1"] and zone["y0"] <= zone["y1"],
+                    "dessin : zone {x0, x1, y0, y1} ordonnée, en pourcentages")
     elif not retour.get("note", "").strip() and type_ in {"commentaire", "sous_titre"}:
         raise ContratInvalide("retour : un commentaire ou un sous-titre corrigé a besoin d'un texte")
     return retour

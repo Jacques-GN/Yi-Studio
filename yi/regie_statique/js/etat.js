@@ -18,7 +18,9 @@ export const etat = {
   versions: [],
   ouverture: 0,          // décalage entre l'horloge de l'aperçu et celle de la voix
   dureeVoix: 0,
+  onde: null,            // niveaux RMS réels du mix, chargés par /api/onde
   reponse: null,
+  envoiEnCours: false,
   projetTitre: "",
   version: "",
   // retours en cours de rédaction
@@ -35,10 +37,12 @@ export const etat = {
   vitesse: 1,
   muet: false,
   pistesOuvertes: true,
-  zoom: 2.8,
+  zoom: 1,
+  debutVue: 0,           // fenêtre visible de la timeline, partagée par pistes, onde et playhead
   outil: "inspect",
   modeSaisie: "comment",
   sousTitre: null,       // le bloc de la piste SUBS choisi pour une correction manuelle
+  fichierJoint: null,    // dernière image de référence téléversée dans le projet
   recherche: "",
   barreLaterale: true,
   // interne

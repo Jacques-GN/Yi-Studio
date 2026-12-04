@@ -91,6 +91,9 @@
 
     <!-- Toast Notification Container (Replaces alert()) -->
     <div id="toastContainer" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none flex flex-col gap-2"></div>
+    <div id="dropOverlay" class="hidden fixed inset-0 z-40 bg-bgMain/85 backdrop-blur-sm items-center justify-center pointer-events-none">
+        <div class="px-6 py-5 rounded-2xl border-2 border-dashed border-blue-400/60 bg-bgPanel text-sm text-zinc-100 shadow-2xl">Dépose l'image pour l'attacher aux retours</div>
+    </div>
 
     <!-- TOP BAR -->
     <header class="h-12 bg-bgPanel border-b border-borderSubtle px-3 sm:px-4 flex items-center justify-between shrink-0 z-20 gap-2">
@@ -149,7 +152,7 @@
             </button>
 
             <!-- More (...) Icon -->
-            <button onclick="showToast('Options supplémentaires')" title="Plus d'options" class="hidden md:flex p-2 text-zinc-400 hover:text-zinc-100 hover:bg-bgTertiary rounded-lg transition-colors">
+            <button onclick="showReviewPanel('options')" title="Options du montage" class="hidden md:flex p-2 text-zinc-400 hover:text-zinc-100 hover:bg-bgTertiary rounded-lg transition-colors">
                 <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h.01M12 12h.01M19 12h.01M6 12a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0z" />
                 </svg>
@@ -230,11 +233,14 @@
         <main class="flex-1 bg-bgMain flex flex-col overflow-visible lg:overflow-y-auto px-3 sm:px-8 py-4 justify-between gap-4">
 
             <!-- 1. VERTICAL VIDEO PLAYER (9:16) -->
-            <div class="flex justify-center items-center shrink-0 pt-1">
+            <div class="flex flex-col justify-center items-center shrink-0 pt-1 gap-2">
                 <div id="videoContainer" onclick="togglePlay()" class="relative w-[176px] sm:w-[196px] aspect-[9/16] rounded-2xl overflow-hidden bg-zinc-900 border border-borderSubtle shadow-2xl cursor-pointer group">
 
                     <!-- Real preview served by the local régie -->
-                    <video id="video" class="w-full h-full object-cover bg-black" playsinline preload="metadata"></video>
+                    <video id="video" class="w-full h-full object-contain bg-black" playsinline preload="metadata"></video>
+
+                    <!-- Annotation réelle de l'image courante, en coordonnées normalisées pour le contrat -->
+                    <canvas id="drawCanvas" class="hidden absolute inset-0 z-30 w-full h-full touch-none cursor-crosshair"></canvas>
 
                     <!-- Subtle animated scanline when playing -->
                     <div id="playingIndicator" class="hidden absolute top-2 right-2 z-20 flex items-center gap-1 bg-black/70 backdrop-blur-sm px-1.5 py-0.5 rounded text-[9px] font-mono text-emerald-400">
@@ -252,6 +258,12 @@
                             </svg>
                         </div>
                     </div>
+                </div>
+
+                <div id="drawActions" class="hidden items-center justify-center gap-1.5 text-xs">
+                    <button onclick="saveDrawing()" class="px-2.5 py-1 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-medium transition-colors">Ajouter le dessin</button>
+                    <button onclick="clearDrawing()" class="px-2.5 py-1 rounded-lg bg-bgSecondary hover:bg-bgTertiary border border-borderSubtle text-zinc-300 transition-colors">Effacer</button>
+                    <button onclick="cancelDrawing()" class="px-2.5 py-1 rounded-lg bg-bgSecondary hover:bg-bgTertiary border border-borderSubtle text-zinc-300 transition-colors">Annuler</button>
                 </div>
             </div>
 
@@ -278,7 +290,7 @@
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M20 12H4" />
                             </svg>
                         </button>
-                        <span id="zoomLevelText" class="font-mono text-[11px] text-zinc-300 min-w-[32px] text-center">2.8×</span>
+                        <span id="zoomLevelText" class="font-mono text-[11px] text-zinc-300 min-w-[32px] text-center">1.0×</span>
                         <button onclick="adjustZoom(0.2)" class="p-1 hover:text-zinc-100 hover:bg-bgSecondary rounded transition-colors" title="Zoomer">
                             <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
@@ -428,9 +440,13 @@
 
             <!-- Feedback Header & Filter Tabs -->
             <div class="h-12 px-4 border-b border-borderSubtle flex items-center justify-between shrink-0">
-                <h2 class="text-sm font-semibold text-zinc-100">Feedback</h2>
+                <div class="flex items-center gap-2">
+                    <button id="feedbackTab" onclick="showReviewPanel('feedback')" class="text-sm font-semibold text-zinc-100 hover:text-white transition-colors">Feedback</button>
+                    <span class="text-zinc-700">·</span>
+                    <button id="optionsTab" onclick="showReviewPanel('options')" class="text-sm font-semibold text-zinc-500 hover:text-zinc-200 transition-colors">Options</button>
+                </div>
 
-                <div class="flex items-center gap-1 bg-bgMain p-1 rounded-lg border border-borderSubtle/60">
+                <div id="feedbackFilters" class="flex items-center gap-1 bg-bgMain p-1 rounded-lg border border-borderSubtle/60">
                     <button id="tabOpen" onclick="setFilter('open')" class="px-2 py-0.5 text-xs font-medium rounded-md bg-bgTertiary text-zinc-100 shadow-sm transition-colors">
                         Open <span id="countOpen" class="ml-0.5 text-zinc-400">0</span>
                     </button>
@@ -452,19 +468,57 @@
                             <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
                         </svg>
                     </div>
-                    <h3 class="text-xs font-semibold text-zinc-200 mb-1.5">No feedback on this version (v1)</h3>
-                    <p class="text-xs text-zinc-500 leading-relaxed max-w-[270px]">
-                        Play the video, press <kbd class="px-1.5 py-0.5 bg-bgSecondary border border-borderSubtle rounded text-[10px] font-mono text-zinc-300">C</kbd> and write what you want to change. To cut, select words in the transcript (or click
-                        one word) then press <kbd class="px-1.5 py-0.5 bg-bgSecondary border border-borderSubtle rounded text-[10px] font-mono text-zinc-300">Delete</kbd>. Click a block in the SUBS track to correct a subtitle manually.
-                    </p>
+                    <h3 class="text-xs font-semibold text-zinc-200 mb-1.5">Aucun retour sur cette version (v1)</h3>
+                    <div class="text-xs text-zinc-500 leading-relaxed max-w-[290px] flex flex-col gap-2 text-left">
+                        <p>Choisis une action pour commencer ; chaque retour est enregistré au timecode de la vidéo.</p>
+                        <p><button onclick="helpFeedbackMode('comment')" class="text-blue-300 hover:text-blue-200 font-medium">Comment</button> : écris une remarque libre sur ce qui doit changer. Raccourci <kbd class="px-1 py-0.2 bg-bgSecondary border border-borderSubtle rounded text-[10px] font-mono text-zinc-300">C</kbd>, puis Entrée pour l’ajouter.</p>
+                        <p><button onclick="helpFeedbackMode('cut')" class="text-rose-300 hover:text-rose-200 font-medium">Cut</button> : marque un passage à supprimer. Clique les mots dans le transcript (Maj+clic pour une plage), puis <kbd class="px-1 py-0.2 bg-bgSecondary border border-borderSubtle rounded text-[10px] font-mono text-zinc-300">Suppr</kbd>.</p>
+                        <p><button onclick="helpFeedbackMode('sous_titre')" class="text-violet-300 hover:text-violet-200 font-medium">Sous-titre</button> : corrige le texte affiché. Choisis un bloc dans la piste SUBS, modifie le texte prérempli, puis Entrée.</p>
+                        <p>Tu peux aussi dessiner avec <kbd class="px-1 py-0.2 bg-bgSecondary border border-borderSubtle rounded text-[10px] font-mono text-zinc-300">P</kbd> ou déposer une image pour l’attacher à un retour.</p>
+                    </div>
                 </div>
 
                 <!-- Dynamic Feedback Items List -->
                 <div id="feedbackItemsList" class="hidden flex-col gap-2.5"></div>
             </div>
 
+            <!-- Options : chaque action devient un retour ciblé pour la version suivante -->
+            <div id="optionsPanel" class="hidden flex-1 overflow-y-auto p-4 flex-col gap-3 max-h-[45vh] lg:max-h-none">
+                <div>
+                    <h3 class="text-xs font-semibold text-zinc-200 mb-1">Retoucher le montage</h3>
+                    <p class="text-[11px] text-zinc-500 leading-relaxed">Le réglage est ajouté aux retours, au timecode courant. Il sera appliqué à la version suivante, sans modifier ce MP4.</p>
+                </div>
+                <label class="flex flex-col gap-1 text-[11px] text-zinc-400">Cible (élément, son ou plan)
+                    <input id="optionTarget" list="optionTargets" placeholder="Ex. st-s01, e-image-1 ou ce plan" class="w-full bg-bgSecondary border border-borderSubtle rounded-lg px-2.5 py-2 text-xs text-zinc-200 placeholder-zinc-600 focus:outline-none focus:border-blue-500/50">
+                    <datalist id="optionTargets"></datalist>
+                </label>
+                <div class="grid grid-cols-2 gap-2">
+                    <label class="flex flex-col gap-1 text-[11px] text-zinc-400">Option
+                        <select id="optionKind" onchange="optionKindChanged()" class="w-full bg-bgSecondary border border-borderSubtle rounded-lg px-2 py-2 text-xs text-zinc-200 focus:outline-none">
+                            <option value="image">Image</option>
+                            <option value="animation">Animation</option>
+                            <option value="effet">Effet</option>
+                            <option value="voix">Voix</option>
+                            <option value="audio">Audio</option>
+                            <option value="style">Style</option>
+                        </select>
+                    </label>
+                    <label class="flex flex-col gap-1 text-[11px] text-zinc-400">Action
+                        <select id="optionAction" class="w-full bg-bgSecondary border border-borderSubtle rounded-lg px-2 py-2 text-xs text-zinc-200 focus:outline-none"></select>
+                    </label>
+                </div>
+                <label class="flex flex-col gap-1 text-[11px] text-zinc-400">Valeur ou précision
+                    <input id="optionValue" placeholder="Ex. 1,1, −3 dB, sur ce plan…" class="w-full bg-bgSecondary border border-borderSubtle rounded-lg px-2.5 py-2 text-xs text-zinc-200 placeholder-zinc-600 focus:outline-none focus:border-blue-500/50">
+                </label>
+                <label class="flex items-center justify-between gap-2 text-[11px] text-zinc-400">Portée
+                    <select id="optionScope" class="bg-bgSecondary border border-borderSubtle rounded-lg px-2 py-1.5 text-xs text-zinc-200 focus:outline-none"></select>
+                </label>
+                <div id="optionAttachment" class="hidden text-[11px] text-emerald-400"></div>
+                <button id="optionAddBtn" onclick="addOptionFeedback()" class="mt-1 w-full px-3 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-medium transition-colors">Ajouter aux retours</button>
+            </div>
+
             <!-- Bottom Input Area (Clean & Full Width, no webcam) -->
-            <div class="p-3.5 border-t border-borderSubtle bg-bgPanel flex flex-col gap-2.5 shrink-0">
+            <div id="feedbackComposer" class="p-3.5 border-t border-borderSubtle bg-bgPanel flex flex-col gap-2.5 shrink-0">
 
                 <!-- Mode Tabs: Comment / Cut / Sous-titre -->
                 <div class="flex items-center gap-1.5 flex-wrap">
@@ -490,6 +544,8 @@
                     </button>
                 </div>
 
+                <p id="modeHelp" class="text-[11px] text-zinc-500 leading-relaxed">Comment : une remarque libre à l’instant affiché. Raccourci C, puis Entrée pour l’ajouter aux retours.</p>
+
                 <!-- Le sous-titre choisi dans la piste SUBS, avant correction -->
                 <div id="subtitleSelectionRow" class="hidden items-center gap-2 text-xs text-zinc-400">
                     <span class="shrink-0">Sous-titre</span>
@@ -514,7 +570,7 @@
 
                 <!-- Comment Textarea + Integrated Submit Button -->
                 <div class="relative bg-bgSecondary border border-borderSubtle focus-within:border-blue-500/60 rounded-xl transition-colors">
-                    <textarea id="feedbackInput" rows="2" placeholder="Describe what you want to change..." class="w-full bg-transparent text-xs text-zinc-100 placeholder-zinc-500 p-3 pr-10 resize-none focus:outline-none leading-relaxed"></textarea>
+                    <textarea id="feedbackInput" rows="2" placeholder="Décris ce que tu veux changer…" class="w-full bg-transparent text-xs text-zinc-100 placeholder-zinc-500 p-3 pr-10 resize-none focus:outline-none leading-relaxed"></textarea>
 
                     <button id="feedbackSubmitBtn" onclick="submitFeedback()" title="Envoyer (Entrée)" class="absolute bottom-2.5 right-2.5 w-7 h-7 rounded-lg bg-blue-600 hover:bg-blue-500 text-white flex items-center justify-center shadow transition-all active:scale-95">
                         <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
@@ -526,9 +582,9 @@
                 <!-- Footer Keyboard Shortcuts -->
                 <div class="flex items-center justify-between text-[11px] text-zinc-500 pt-0.5">
                     <div class="flex items-center gap-2">
-                        <span><kbd class="px-1 py-0.2 bg-bgSecondary border border-borderSubtle rounded font-mono text-[10px] text-zinc-300">C</kbd> write</span>
+                        <span><kbd class="px-1 py-0.2 bg-bgSecondary border border-borderSubtle rounded font-mono text-[10px] text-zinc-300">C</kbd> écrire</span>
                         <span>·</span>
-                        <span><kbd class="px-1 py-0.2 bg-bgSecondary border border-borderSubtle rounded font-mono text-[10px] text-zinc-300">Enter</kbd> add</span>
+                        <span><kbd class="px-1 py-0.2 bg-bgSecondary border border-borderSubtle rounded font-mono text-[10px] text-zinc-300">Enter</kbd> ajouter</span>
                         <span class="hidden sm:inline">·</span>
                         <span class="hidden sm:inline"><kbd class="px-1 py-0.2 bg-bgSecondary border border-borderSubtle rounded font-mono text-[10px] text-zinc-300">S</kbd> sous-titre</span>
                     </div>

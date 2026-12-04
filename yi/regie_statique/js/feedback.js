@@ -4,7 +4,7 @@
 
 import { etat, emettre, portees, sauverBrouillon, sur, viderBrouillon } from "./etat.js";
 import { envoyerReponse } from "./api.js";
-import { escapeHTML, formatTimecode, libelleType } from "./format.js";
+import { escapeHTML, formatTimecode, libelleType, mediaUrl } from "./format.js";
 import { allerA, horlogeVoix } from "./lecteur.js";
 import { afficher as afficherTranscript, couperSelection } from "./transcript.js";
 import { afficherPistes } from "./timeline.js";
@@ -31,6 +31,15 @@ export function filtrer(filtre) {
 }
 
 /* ---------- affichage ---------- */
+
+function apercuDessin(item) {
+  if (item.type !== "dessin" || !Array.isArray(item.traits)) return "";
+  const lignes = item.traits.map(trait => {
+    const points = trait.map(p => `${Number(p[0]) * 100},${Number(p[1]) * 100}`).join(" ");
+    return `<polyline points="${points}" fill="none" stroke="#F87171" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>`;
+  }).join("");
+  return `<svg viewBox="0 0 100 100" class="w-full h-28 rounded-lg bg-black/50 border border-borderSubtle" aria-label="Annotation de l'image">${lignes}</svg>`;
+}
 
 function carteRetour(item) {
   const carte = document.createElement("div");
@@ -75,6 +84,8 @@ function carteRetour(item) {
         ${outils}
       </div>
       ${item.type === "sous_titre" && item.citation ? `<p class="text-[11px] text-zinc-500 leading-relaxed line-through break-words">${escapeHTML(item.citation)}</p>` : ""}
+      ${apercuDessin(item)}
+      ${item.fichier ? `<img src="${escapeHTML(mediaUrl(item.fichier))}" alt="Image de référence jointe" class="max-h-40 w-auto max-w-full rounded-lg border border-borderSubtle object-contain bg-black/40">` : ""}
       <p class="text-xs text-zinc-200 leading-relaxed break-words ${item.resolved ? "line-through text-zinc-500" : ""}">${escapeHTML(item.note || (item.type === "dessin" ? "Dessin sur l'image" : ""))}</p>`;
   return carte;
 }
@@ -116,17 +127,20 @@ const MODES = {
   comment: {
     bouton: "modeCommentBtn",
     actif: "flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium bg-blue-500/15 text-blue-400 border border-blue-500/30 transition-colors",
-    placeholder: "Describe what you want to change...",
+    placeholder: "Décris ce que tu veux changer…",
+    aide: "Comment : une remarque libre à l’instant affiché. Raccourci C, puis Entrée pour l’ajouter aux retours.",
   },
   cut: {
     bouton: "modeCutBtn",
     actif: "flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium bg-rose-500/15 text-rose-400 border border-rose-500/30 transition-colors",
-    placeholder: "Specify what segment to cut...",
+    placeholder: "Sélectionne d’abord les mots à couper dans le transcript…",
+    aide: "Cut : sélectionne les mots à retirer dans le transcript (Maj+clic pour une plage), puis Suppr ou Entrée.",
   },
   sous_titre: {
     bouton: "modeSubtitleBtn",
     actif: "flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium bg-violet-500/15 text-violet-300 border border-violet-500/30 transition-colors",
     placeholder: "Corrige le sous-titre choisi dans la piste SUBS…",
+    aide: "Sous-titre : clique un bloc SUBS dans la timeline, corrige le texte prérempli, puis Entrée. L’ancien et le nouveau texte sont conservés.",
   },
 };
 
@@ -156,6 +170,7 @@ export function mode(modeVoulu) {
     if (bouton) bouton.className = cle === modeVoulu ? config.actif : INACTIF;
   });
   $("feedbackInput").placeholder = MODES[modeVoulu].placeholder;
+  $("modeHelp").textContent = MODES[modeVoulu].aide;
   majSousTitre();
   if (modeVoulu === "sous_titre" && !etat.sousTitre) {
     showToast("Clique un sous-titre dans la piste SUBS, puis corrige son texte ici");
@@ -287,6 +302,7 @@ function retoursPourLeContrat() {
     const retour = { id: r.id, type: r.type, t_s: r.t_s, note: r.note, portee: r.portee };
     if (r.fin_s != null) retour.fin_s = r.fin_s;
     if (r.citation) retour.citation = r.citation;
+    if (r.fichier) retour.fichier = r.fichier;
     if (r.type === "dessin" && r.traits) retour.traits = r.traits;
     if (r.zone) retour.zone = r.zone;
     return retour;
@@ -325,6 +341,7 @@ export async function decider(role) {
   if (!window.confirm(`${verbe} (${etat.retours.length} retour(s)) ?`)) return;
 
   boutons().forEach(bouton => { bouton.disabled = true; });
+  etat.envoiEnCours = true;
   showToast("Envoi…");
   try {
     const donnees = await envoyerReponse({
@@ -341,6 +358,8 @@ export async function decider(role) {
   } catch (erreur) {
     boutons().forEach(bouton => { bouton.disabled = false; });
     showToast(`Rien n'a été enregistré : ${erreur.message}`);
+  } finally {
+    etat.envoiEnCours = false;
   }
 }
 

@@ -12,7 +12,7 @@ export function afficher() {
   const conteneur = $("transcriptContainer");
   conteneur.innerHTML = "";
   if (!etat.mots.length) {
-    conteneur.textContent = "No transcript for this version.";
+    conteneur.textContent = "Aucun transcript pour cette version.";
     return;
   }
   etat.mots.forEach((mot, index) => {
@@ -108,7 +108,16 @@ export function suivreLecture() {
     if (spans[k].classList) spans[k].classList.toggle("current", k === etat.motCourant);
   }
   const courant = spans[etat.motCourant];
-  if (courant && !document.getElementById("video").paused) courant.scrollIntoView({ block: "nearest" });
+  if (courant && !document.getElementById("video").paused) {
+    // Ne jamais appeler scrollIntoView ici : il fait aussi défiler la page entière. On ne bouge que l'encadré.
+    const conteneur = $("transcriptContainer");
+    const position = courant.getBoundingClientRect().top - conteneur.getBoundingClientRect().top;
+    if (position < 0) {
+      conteneur.scrollTop += position - 8;
+    } else if (position + courant.offsetHeight > conteneur.clientHeight) {
+      conteneur.scrollTop += position + courant.offsetHeight - conteneur.clientHeight + 8;
+    }
+  }
 }
 
 export function brancher() {

@@ -1,4 +1,5 @@
 """La régie locale : la carte de revue servie, les médias à plages, la réponse écrite une seule fois, Host/Origin."""
+import http.client
 import json
 import threading
 import unittest
@@ -123,7 +124,8 @@ class RegieTest(unittest.TestCase):
         code, corps = self.get("/")
         self.assertEqual(code, 200)
         self.assertIn(b"/statique/js/revue.js", corps)
-        for module in ("revue", "etat", "api", "lecteur", "timeline", "transcript", "feedback", "sidebar", "format", "toast"):
+        for module in ("revue", "etat", "api", "lecteur", "timeline", "transcript", "feedback", "sidebar", "format",
+                       "toast", "dessin", "options", "fichiers", "evenements"):
             self.assertEqual(self.get(f"/statique/js/{module}.js")[0], 200, module)
         self.assertEqual(self.get("/statique/tiers/tailwind.js")[0], 200)
         self.assertEqual(self.get("/statique/tiers/polices.css")[0], 200)
@@ -180,6 +182,58 @@ class RegieTest(unittest.TestCase):
         self.assertEqual(reponse["retours"][0]["note"], "Nouveau sous-titre")
         self.assertEqual(reponse["retours"][0]["citation"], "Ancien")
 
+    def test_dessin_et_image_dans_les_retours(self):
+        retours = [
+            {"id": "d1", "t_s": 2.0, "type": "dessin", "note": "Ici", "portee": "video",
+             "traits": [[[0.1, 0.2], [0.3, 0.4]]], "zone": {"x0": 10, "x1": 30, "y0": 20, "y1": 40}},
+            {"id": "i1", "t_s": 3.0, "type": "commentaire", "note": "Prendre cette image", "portee": "video",
+             "fichier": "medias/revue/monter-v1-revue/reference.png"},
+        ]
+        code, corps = self.post({"carte": "monter-v1-revue", "valeur": "retoucher", "retours": retours})
+        self.assertEqual(code, 200, corps)
+        reponse = json.loads((self.racine / "reponses" / "monter-v1-revue.json").read_text(encoding="utf-8"))
+        self.assertEqual(reponse["retours"][0]["traits"], [[[0.1, 0.2], [0.3, 0.4]]])
+        self.assertEqual(reponse["retours"][1]["fichier"], "medias/revue/monter-v1-revue/reference.png")
+
+    def test_depot_image_local(self):
+        png = b"\x89PNG\r\n\x1a\n" + b"image-de-test"
+        requete = Request(self.url + "api/image?carte=monter-v1-revue", data=png, method="POST")
+        requete.add_header("Content-Type", "application/octet-stream")
+        with urlopen(requete, timeout=10) as reponse:
+            donnees = json.loads(reponse.read())
+        self.assertTrue(donnees["fichier"].startswith("medias/revue/monter-v1-revue/"))
+        self.assertTrue(donnees["fichier"].endswith(".png"))
+        self.assertEqual(self.get("/media/" + donnees["fichier"]), (200, png))
+
+        requete = Request(self.url + "api/image?carte=monter-v1-revue", data=b"<svg></svg>", method="POST")
+        with self.assertRaises(HTTPError) as refuse:
+            urlopen(requete, timeout=10)
+        self.assertEqual(refuse.exception.code, 415)
+        self.post({"carte": "monter-v1-revue", "valeur": "valider", "retours": []})
+        requete = Request(self.url + "api/image?carte=monter-v1-revue", data=png, method="POST")
+        with self.assertRaises(HTTPError) as deja:
+            urlopen(requete, timeout=10)
+        self.assertEqual(deja.exception.code, 409)
+
+    def test_evenements_sse_signale_la_reponse(self):
+        connexion = http.client.HTTPConnection("127.0.0.1", self.port, timeout=10)
+        connexion.request("GET", "/api/evenements")
+        flux = connexion.getresponse()
+        self.assertEqual(flux.status, 200)
+        self.assertEqual(flux.fp.readline().strip(), b"event: pret")
+        while flux.fp.readline().strip():
+            pass
+        self.post({"carte": "monter-v1-revue", "valeur": "valider", "retours": []})
+        evenements = []
+        for _ in range(8):
+            ligne = flux.fp.readline().strip()
+            if ligne.startswith(b"event:"):
+                evenements.append(ligne)
+            if ligne.startswith(b"data:") and b"reponse" in ligne:
+                break
+        self.assertIn(b"event: changement", evenements)
+        connexion.close()
+
     def test_reponses_invalides_refusees(self):
         sans_note = [{"id": "r1", "t_s": 1.0, "type": "commentaire", "note": "", "portee": "video"}]
         code, _ = self.post({"carte": "monter-v1-revue", "valeur": "valider", "retours": sans_note})
@@ -192,6 +246,13 @@ class RegieTest(unittest.TestCase):
         self.assertEqual(code, 400)
         mauvaise_portee = [{"id": "r1", "t_s": 1.0, "type": "commentaire", "note": "x", "portee": "inconnue"}]
         code, _ = self.post({"carte": "monter-v1-revue", "valeur": "valider", "retours": mauvaise_portee})
+        self.assertEqual(code, 400)
+        zone_inversee = [{"id": "d1", "t_s": 1.0, "type": "dessin", "note": "", "traits": [[[0, 0], [1, 1]]],
+                          "zone": {"x0": 80, "x1": 20, "y0": 0, "y1": 100}}]
+        code, _ = self.post({"carte": "monter-v1-revue", "valeur": "valider", "retours": zone_inversee})
+        self.assertEqual(code, 400)
+        mauvais_fichier = [{"id": "i1", "t_s": 1.0, "type": "commentaire", "note": "x", "fichier": "../secret.png"}]
+        code, _ = self.post({"carte": "monter-v1-revue", "valeur": "valider", "retours": mauvais_fichier})
         self.assertEqual(code, 400)
         self.assertFalse((self.racine / "reponses" / "monter-v1-revue.json").exists())
 

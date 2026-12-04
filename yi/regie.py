@@ -15,6 +15,9 @@ Les médias ne sont servis que depuis le dossier vidéo, par chemin relatif vali
 qu'exige la lecture vidéo. Une carte n'a qu'une réponse : la seconde tentative reçoit 409, rien n'est réécrit.
 """
 import json
+import os
+import time
+import uuid
 import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -25,6 +28,7 @@ from .contrat import ContratInvalide
 from .controles import dossier_passage
 from .montage import revue as R
 from .montage import scenes as S
+from .onde import ErreurOnde, niveaux as niveaux_onde
 from .projet import lire_texte
 from .transcription import mots as mots_prononces
 
@@ -32,9 +36,11 @@ STATIQUE = Path(__file__).resolve().parent / "regie_statique"
 TYPES_MIME = {".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8",
               ".js": "text/javascript; charset=utf-8", ".woff2": "font/woff2", ".woff": "font/woff"}
 MEDIAS = {".mp4": "video/mp4", ".mov": "video/quicktime", ".webm": "video/webm", ".m4v": "video/mp4",
-          ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".wav": "audio/wav", ".mp3": "audio/mpeg"}
+          ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp",
+          ".wav": "audio/wav", ".mp3": "audio/mpeg"}
 HOTES_LOCAUX = {"127.0.0.1", "localhost", "::1", "[::1]"}
 MAX_POST_OCTETS = 1_000_000
+MAX_IMAGE_OCTETS = 10_000_000
 
 
 class RevueIntrouvable(ContratInvalide):
@@ -222,6 +228,10 @@ def creer_serveur(projet, port=0):
                     self._json(200, etat_revue(self.server.projet, version))
                 except (ContratInvalide, FileNotFoundError) as erreur:
                     self._json(409, {"erreur": str(erreur)})
+            elif chemin == "/api/evenements":
+                self._evenements(parse_qs(url.query).get("version", [None])[0] or None)
+            elif chemin == "/api/onde":
+                self._onde(parse_qs(url.query).get("version", [None])[0] or None)
             elif chemin.startswith("/media/"):
                 self._media(chemin[len("/media/"):])
             else:
@@ -233,7 +243,12 @@ def creer_serveur(projet, port=0):
         def do_POST(self):
             if not self._autorise():
                 return
-            if unquote(urlparse(self.path).path) != "/api/repondre":
+            url = urlparse(self.path)
+            chemin = unquote(url.path)
+            if chemin == "/api/image":
+                self._image(parse_qs(url.query).get("carte", [""])[0])
+                return
+            if chemin != "/api/repondre":
                 self._texte(404, "introuvable")
                 return
             try:
@@ -261,6 +276,121 @@ def creer_serveur(projet, port=0):
                 self._json(200, {"ok": True, "reponse": reponse})
 
         # ---------- médias, avec plages pour la lecture vidéo ----------
+
+        def _evenements(self, version):
+            """SSE local : signale seulement qu'un fichier de la revue a changé ; le navigateur décide quoi recharger."""
+            try:
+                carte, relatif = carte_revue(self.server.projet, version)
+            except (ContratInvalide, FileNotFoundError) as erreur:
+                self._json(409, {"erreur": str(erreur)})
+                return
+            projet = self.server.projet
+            dossier = projet.chemin(relatif)
+            surveilles = {"reponse": projet.racine / "reponses" / f"{carte['id']}.json",
+                          "plan": dossier / "scenes.json", "rendu": dossier / "apercu.mp4",
+                          "rapport": dossier / "rapport.json", "versions": projet.racine / "etat.json"}
+
+            def signatures():
+                valeurs = {}
+                for nom, fichier in surveilles.items():
+                    try:
+                        statut = fichier.stat()
+                        valeurs[nom] = (statut.st_mtime_ns, statut.st_size)
+                    except FileNotFoundError:
+                        valeurs[nom] = None
+                return valeurs
+
+            self.send_response(200)
+            self.send_header("Content-Type", "text/event-stream; charset=utf-8")
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("X-Content-Type-Options", "nosniff")
+            self.send_header("X-Accel-Buffering", "no")
+            self.send_header("Connection", "close")
+            self.end_headers()
+            self.close_connection = True
+            if self.command == "HEAD":
+                return
+
+            def evenement(nom, donnees):
+                corps = f"event: {nom}\ndata: {json.dumps(donnees, ensure_ascii=False)}\n\n".encode("utf-8")
+                self.wfile.write(corps)
+                self.wfile.flush()
+
+            try:
+                precedent = signatures()
+                evenement("pret", {"version": relatif.rsplit("/", 1)[1]})
+                debut = time.monotonic()
+                while time.monotonic() - debut < 300:
+                    time.sleep(1)
+                    courant = signatures()
+                    changes = [nom for nom in surveilles if courant[nom] != precedent[nom]]
+                    if changes:
+                        evenement("changement", {"fichiers": changes})
+                    precedent = courant
+                    if int(time.monotonic() - debut) % 15 == 0:
+                        self.wfile.write(b": revue locale\n\n")
+                        self.wfile.flush()
+            except ConnectionError:
+                pass
+
+        def _image(self, carte_id):
+            """Une image de référence déposée dans la revue : type vérifié sur les octets, nom choisi par le serveur."""
+            try:
+                taille = int(self.headers.get("Content-Length") or 0)
+            except ValueError:
+                self._json(400, {"erreur": "Content-Length illisible"})
+                return
+            if not 0 < taille <= MAX_IMAGE_OCTETS:
+                self._json(413, {"erreur": "image vide ou supérieure à 10 Mo"})
+                return
+            projet = self.server.projet
+            carte = next((c for c in projet.etat()["cartes"] if c["id"] == carte_id and c.get("type") == "revue"), None)
+            if carte is None:
+                self._json(404, {"erreur": "carte de revue inconnue"})
+                return
+            if cartes.lire_reponse(projet, carte_id):
+                self._json(409, {"erreur": "cette revue a déjà une réponse"})
+                return
+            corps = self.rfile.read(taille)
+            if corps.startswith(b"\x89PNG\r\n\x1a\n"):
+                extension = ".png"
+            elif corps.startswith(b"\xff\xd8\xff"):
+                extension = ".jpg"
+            elif corps.startswith(b"RIFF") and corps[8:12] == b"WEBP":
+                extension = ".webp"
+            else:
+                self._json(415, {"erreur": "image PNG, JPEG ou WebP seulement (jamais de SVG)"})
+                return
+            relatif = f"medias/revue/{carte_id}/{uuid.uuid4().hex}{extension}"
+            fichier = projet.chemin(relatif)
+            fichier.parent.mkdir(parents=True, exist_ok=True)
+            partiel = fichier.with_suffix(fichier.suffix + ".part")
+            try:
+                partiel.write_bytes(corps)
+                os.replace(partiel, fichier)
+            finally:
+                if partiel.exists():
+                    partiel.unlink()
+            self._json(200, {"fichier": relatif, "url": f"/media/{relatif}"})
+
+        def _onde(self, version):
+            """Le vrai niveau du mix de l'aperçu, calculé une fois par version de fichier sur ce serveur."""
+            try:
+                carte, relatif = carte_revue(self.server.projet, version)
+                dossier = self.server.projet.chemin(relatif)
+                video = carte["revue"].get("video") or f"{relatif}/apercu.mp4"
+                fichier = self.server.projet.chemin(video)
+                ouverture = 0.0
+                rapport = dossier / "rapport.json"
+                if rapport.is_file():
+                    ouverture = float(json.loads(lire_texte(rapport)).get("ouverture_s") or 0.0)
+                statut = fichier.stat()
+                cle = (str(fichier), statut.st_size, statut.st_mtime_ns, ouverture)
+                if cle not in self.server.ondes:
+                    self.server.ondes[cle] = niveaux_onde(fichier, ouverture)
+                self._json(200, self.server.ondes[cle])
+            except (ContratInvalide, FileNotFoundError, ErreurOnde, ValueError) as erreur:
+                self._json(409, {"erreur": str(erreur)})
 
         def _media(self, relatif):
             try:
@@ -301,6 +431,7 @@ def creer_serveur(projet, port=0):
 
     serveur = ThreadingHTTPServer(("127.0.0.1", port), Regie)
     serveur.projet = projet
+    serveur.ondes = {}
     serveur.daemon_threads = True
     return serveur
 

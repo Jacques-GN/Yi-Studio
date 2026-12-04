@@ -2,13 +2,17 @@
    (colonne de gauche, lecteur, timeline, transcript, feedback) puis tient les raccourcis clavier. Les gestionnaires
    utilisés par les `onclick` du HTML sont exposés à la fin, sur `window` : la page reste du HTML simple. */
 
-import { chargerRevue } from "./api.js";
+import { chargerOnde, chargerRevue } from "./api.js";
 import { etat, restaurerBrouillon, sur } from "./etat.js";
+import { brancher as brancherEvenements } from "./evenements.js";
+import { activer as activerDessin, annuler as annulerDessin, brancher as brancherDessin, desactiver as desactiverDessin, effacer as effacerDessin, enregistrer as enregistrerDessin } from "./dessin.js";
 import { afficher as afficherBarreLaterale, basculerBarreLaterale, chercher, choisirVersion } from "./sidebar.js";
 import { afficherTemps, basculerLecture, basculerMuet, brancher as brancherLecteur, sauter, vitesseSuivante, video } from "./lecteur.js";
-import { afficherPistes, basculerPistes, brancher as brancherTimeline, choisirSousTitre, gratter, reglerZoom } from "./timeline.js";
+import { afficherPistes, basculerPistes, brancher as brancherTimeline, choisirSousTitre, dessinerOnde, gratter, reglerZoom } from "./timeline.js";
 import { afficher as afficherTranscript, brancher as brancherTranscript, couperSelection, viderSelection } from "./transcript.js";
 import { afficher as afficherRetours, brancher as brancherRetours, chercherTemps, changerPortee, clearSousTitre, copier, decider, filtrer, mode, reprendreReponse, resoudreRetour, supprimerRetour, soumettre } from "./feedback.js";
+import { brancher as brancherFichiers } from "./fichiers.js";
+import { afficherPanneau, ajouterOption, initialiser as initialiserOptions, optionKindChanged } from "./options.js";
 import { showToast } from "./toast.js";
 
 const $ = (id) => document.getElementById(id);
@@ -59,8 +63,12 @@ async function charger() {
   $("headerActiveTitle").textContent = `${etat.version} - Montage Final`;
   $("timelineMetaText").textContent = `${etat.scenes.length} plans · wheel zooms`;
   const titreVide = document.querySelector("#emptyFeedbackState h3");
-  if (titreVide) titreVide.textContent = `No feedback on this version (${etat.version})`;
+  if (titreVide) titreVide.textContent = `Aucun retour sur cette version (${etat.version})`;
 
+  const cadre = etat.revue.cadre || { largeur: 9, hauteur: 16 };
+  const conteneurVideo = $("videoContainer");
+  conteneurVideo.style.aspectRatio = `${cadre.largeur} / ${cadre.hauteur}`;
+  conteneurVideo.style.width = cadre.largeur >= cadre.hauteur ? "min(100%, 640px)" : "";
   video.src = donnees.medias.video;
   if (donnees.medias.affiche) video.poster = donnees.medias.affiche;
 
@@ -76,7 +84,16 @@ async function charger() {
   }
 
   afficherBarreLaterale();
+  initialiserOptions();
   afficherPistes();
+  chargerOnde(etat.version).then(onde => {
+    etat.onde = onde;
+    dessinerOnde();
+  }).catch(erreur => {
+    etat.onde = { duree_s: 0, niveaux: [] };
+    dessinerOnde();
+    showToast(`Forme d'onde indisponible : ${erreur.message}`);
+  });
   afficherTranscript();
   if (etat.reponse) {
     reprendreReponse(etat.reponse);   // lecture seule : les retours de la réponse remplacent le brouillon
@@ -84,6 +101,7 @@ async function charger() {
     afficherRetours();
   }
   afficherTemps();
+  brancherEvenements();
 }
 
 /* ---------- outils du lecteur (Draw / Inspect), comme dans le wireframe ---------- */
@@ -95,10 +113,29 @@ function outil(nom) {
   if (nom === "draw") {
     dessin.classList.add("border-blue-500/60", "bg-blue-500/10", "text-blue-300");
     inspection.classList.remove("border-blue-500/60", "bg-blue-500/10", "text-blue-300");
-    showToast("Outil Annotation (Draw) activé");
+    activerDessin();
   } else {
     inspection.classList.add("border-blue-500/60", "bg-blue-500/10", "text-blue-300");
     dessin.classList.remove("border-blue-500/60", "bg-blue-500/10", "text-blue-300");
+    desactiverDessin();
+  }
+}
+
+/* Les trois actions de l'aide vide sont cliquables : elles font la même chose que les boutons du bas, avec le geste
+   suivant expliqué, plutôt que de laisser un simple texte inerte. */
+function aideMode(nom) {
+  if (etat.reponse) { showToast("Cette revue a déjà une réponse : lecture seule."); return; }
+  if (nom === "sous_titre" && (etat.revue.sous_titres || []).length && !etat.sousTitre) {
+    choisirSousTitre(0);
+    return;
+  }
+  mode(nom);
+  if (nom === "cut") {
+    showToast("Clique les mots à couper dans le transcript ; Maj+clic sélectionne une plage, puis Suppr");
+    $("transcriptContainer").setAttribute("tabindex", "-1");
+    $("transcriptContainer").focus({ preventScroll: true });
+  } else {
+    $("feedbackInput").focus({ preventScroll: true });
   }
 }
 
@@ -153,7 +190,10 @@ function demarrer() {
   brancherTimeline();
   brancherTranscript();
   brancherRetours();
+  brancherDessin();
+  brancherFichiers();
 
+  sur("dessinTermine", () => outil("inspect"));
   sur("decision", ({ valeur }) => {
     statut(valeur === (etat.revue.valider || "valider") ? "Validé" : "À retoucher", true);
   });
@@ -187,6 +227,13 @@ Object.assign(window, {
   adjustZoom: reglerZoom,
   scrubTimeline: gratter,
   toggleTool: outil,
+  saveDrawing: enregistrerDessin,
+  clearDrawing: effacerDessin,
+  cancelDrawing: annulerDessin,
+  showReviewPanel: afficherPanneau,
+  optionKindChanged,
+  addOptionFeedback: ajouterOption,
+  helpFeedbackMode: aideMode,
   setInputMode: mode,
   submitFeedback: soumettre,
   setFilter: filtrer,

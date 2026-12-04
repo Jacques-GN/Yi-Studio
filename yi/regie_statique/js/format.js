@@ -22,6 +22,10 @@ export function escapeHTML(str) {
   }[tag]));
 }
 
+export function mediaUrl(fichier) {
+  return `/media/${String(fichier || "").split("/").map(encodeURIComponent).join("/")}`;
+}
+
 export function libelleType(type) {
   if (type === "coupe") return "CUT";
   if (type === "dessin") return "DRAW";
