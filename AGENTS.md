@@ -24,9 +24,10 @@ toucher au code. Le créateur décide ; toi, tu analyses, tu proposes, puis tu d
   `docs/CONTRAT.md` et `tests/` existent ; les tests couvrent le contrat, la timeline, les cartes et le pont orchestrateur.
 - **Zip de référence** : `kit-short-viral.zip` (204 fichiers, `skills/shorts/` + `styles/`, pas de `SKILL.md`, pas d'`agents/`, pas d'`outils/pages/`).
   Optionnel, à étudier dans `references/kit-short-viral/` (ignoré par git) pour s'inspirer du moteur Node + whisper.cpp + MediaPipe.
-- Environnement : Windows 11, PowerShell, Python 3.14, Node 26, ffmpeg OK. whisper.cpp est installé dans
-  `references/kit-short-viral/skills/shorts/.runtime/whisper/Release/whisper-cli.exe` ; le modèle est dans
-  `%LOCALAPPDATA%/whisper-cpp/`. `yi/transcription.py` retrouve ce runtime sans variable d'environnement.
+- Environnement : Windows 11, PowerShell, Python 3.14, Node 26, ffmpeg OK, **pas de GPU NVIDIA** (Core Ultra 7 155H,
+  22 threads). whisper.cpp `b5907` est installé dans `references/whisper/Release/whisper-cli.exe` ; le modèle par défaut
+  est `references/whisper/models/ggml-small.bin`. `yi/transcription.py` retrouve ce runtime local, puis celui du kit
+  Shorts et le cache `%LOCALAPPDATA%/whisper-cpp/`, sans variable d'environnement.
 
 ## 3. Décisions validées par le créateur
 - **Contrat existant** : cartes (`etat.json` + `reponses/`), `scenes.json`, `realisation.json`. On étend `yi/`. Pas de dossier `extensions/`, pas de
@@ -67,39 +68,30 @@ utile : transcrire un court audio de synthèse.
 - **Veille** : remplacer treg. Pistes : API officielle de YouTube et `yt-dlp` (multiplicateur = vues divisées par la médiane de la chaîne). TikTok et
   Instagram : pas d'accès officiel équivalent. Attends les liens du créateur avant de choisir.
 
-## 7. Mission 4 (ex-5) : écran de revue — **fait et vérifié le 03/12/2026**
-La base est la carte `revue` existante (`yi/cartes.py`, `yi/contrat.py`, `yi/montage/revue.py`, `apprendre.py`) + `docs/CONTRAT.md`.
-**Existe et vérifié dans le navigateur** : `yi regie <dossier>` (`yi/regie.py` + `yi/regie_statique/`) sert la revue du
-passage courant sur `127.0.0.1` (contrôle Host/Origin, aucun CORS, médias bornés au dossier vidéo avec plages HTTP).
-**L'interface est celle du wireframe du créateur** (`wirefram.html`, suivi par git) : barre du haut, colonne des
-versions, lecteur 9:16, timeline, transcript, panneau Feedback. La page reprend ses classes et ses libellés anglais
-(Feedback, Open, Resolved, All, Comment, Cut, At…), avec les retouches du créateur du 03/12/2026 : la section
-« Clips & Médias » est retirée, SFX et LAYOUT aussi, et la timeline n'a que **MOTION** (motion design et images à
-venir, `revue.motion`) et **SUBS** (les sous-titres, `revue.sous_titres`). Le faux aperçu est la vraie `<video>`, le
-bouton « Chat » factice est **Valider / Retoucher**, chaque retour porte un `select` de portée (« Cette vidéo » /
-« Le style »). Un clic sur un sous-titre ouvre le champ **Sous-titre** du panneau Feedback, prérempli avec le texte
-actuel ; la correction part comme un retour `type: "sous_titre"` (`note` = nouveau texte, `citation` = ancien,
-`t_s`/`fin_s` = bornes), type ajouté au contrat. La forme d'onde reste décorative. Tailwind et les polices (Inter,
-JetBrains Mono) sont **servis en local** (`regie_statique/tiers/`), la revue marche donc hors ligne ;
-`/statique/<chemin>` est borné à ce dossier. Le front est découpé en modules ES (`regie_statique/js/`) : `etat.js`,
-`api.js`, `lecteur.js`, `timeline.js`, `transcript.js`, `feedback.js`, `sidebar.js`, `format.js`, `toast.js`,
-`revue.js`, avec un état de chargement et un état d'erreur explicites. Sont réels le playhead, le scrub, le zoom, la
-durée, le transcript cliquable et les retours. Raccourcis : espace, ←/→ (Maj = 10 s), T = replier les pistes,
-C = écrire un retour, S = corriger un sous-titre, P/V = Draw/Inspect, Suppr = couper les mots sélectionnés.
-**Responsive vérifié** (CDP, 390×844, 820×1180, 1440×900) : les trois zones s'empilent sous `lg`, la page défile, les
-colonnes à hauteur fixe reviennent à partir de `lg`.
-`?version=v1` affiche une version déjà revue (lecture seule si elle a une réponse) ; la liste des versions vient du
-disque (toute version avec un `apercu.mp4` et sa carte) et chaque version affiche sa réponse (**Validée** /
-**À retoucher** / **Ouverte**). La carte est **enrichie au chargement** (`R.contexte`) pour les versions posées avant
-que `transcription`/`scenes`/`format` n'existent. La réponse part par `cartes.repondre` (`source: "regie"`), donc
-`yi monter suivante` et `apprendre.py` n'ont rien de spécial à faire. Brouillon en `localStorage`, jamais une réponse ;
-« Retoucher » sans retour est bloqué.
-**Reste à faire** : dessin sur l'image (`type: "dessin"`, `traits` déjà validés par le contrat), panneau Options
-(changer image, animation, effet, voix, audio, style), forme d'onde réelle, glisser-déposer d'image, SSE, tests
-Playwright. Le serveur est testé par requêtes HTTP réelles (`tests/test_regie.py`, 12 tests, 76 au total) et la page
-par CDP ; pas encore par Playwright. Pour une mise sur le cloud, il reste un vrai sujet de sécurité : la régie n'a
-aucune authentification et refuse volontairement les hôtes non locaux ; il faudra un reverse proxy authentifié et une
-liste d'hôtes autorisés avant toute exposition.
+## 7. Mission 4 (ex-5) : écran de revue — **terminé et vérifié le 04/12/2026**
+La base est la carte `revue` (`yi/cartes.py`, `yi/contrat.py`, `yi/montage/revue.py`, `apprendre.py`) + `docs/CONTRAT.md`.
+`yi regie <dossier>` sert la revue sur `127.0.0.1` seulement (Host/Origin, aucun CORS, médias bornés au projet avec
+plages HTTP) : **le créateur a choisi de rester sur cette version locale, pas de cloud pour le moment**.
+L'interface suit `wirefram.html` : versions, lecteur au ratio du montage (9:16 ou 16:9), timeline, transcript,
+Feedback. La timeline a **MOTION** (`revue.motion`, motion design et images) et **SUBS** (`revue.sous_titres`). Sont
+réels et vérifiés : playhead, scrub, zoom partagé par les pistes, forme d'onde RMS du mix (`yi/onde.py`, `/api/onde`,
+cache mémoire), corrections de sous-titres (`type: "sous_titre"`, `note`/`citation`/bornes), dessin souris et tactile
+(`dessin.js`, traits normalisés et zone), Options (`options.js` : image, animation, effet, voix, audio, style, chaque
+réglage devient un commentaire ciblé pour la version suivante), dépôt PNG/JPEG/WebP de 10 Mo au plus (`/api/image`,
+octets vérifiés, nom serveur, `retour.fichier`), et SSE (`/api/evenements`) qui signale réponse/plan/rendu sans écraser
+le brouillon. Draw fige la vidéo ; la carte Feedback réaffiche traits et images. Le lecteur passe en `object-contain`
+et son ratio vient de `revue.cadre`, donc la revue 16:9 n'est pas recadrée.
+Le front est découpé en modules ES (`regie_statique/js/`), Tailwind et polices restent locaux. Responsive vérifié à
+390×844, 820×1180 et 1440×900. Le suivi du transcript **ne défile que dans son encadré**, jamais la page. L'aide vide
+de Feedback est en français et cliquable ; une aide dynamique explique Comment, Cut et Sous-titre sous les boutons.
+`?version=v1` rouvre une version en lecture seule si répondue ; les versions affichent
+Validée / À retoucher / Ouverte. La réponse part par `cartes.repondre` (`source: "regie"`), une seule fois ;
+« Retoucher » sans retour reste bloqué. Brouillon `localStorage`.
+**Tests** : `tests/test_regie.py` (15 tests HTTP, dont dessin, upload et SSE) et `tests/test_regie_navigateur.cjs`
+(**11 parcours Playwright**, node:test + Playwright déjà présent dans `~/.local/share/yi-runtime`, aucune dépendance
+ajoutée) : chargement hors ligne, scroll du transcript, aide Feedback, onde, sous-titre, dessin, Options, drop PNG,
+zoom/responsive et réponse SSE.
+La fixture `tests/serveur_regie_essai.py` fabrique une vraie petite vidéo, pour ne jamais consommer une vraie carte.
 Leçon du premier essai : un clic accidentel sur « Retoucher » avait enregistré une réponse vide ; annulée à la demande
 du créateur (fichier de réponse supprimé, carte rouverte, ligne `reponse_annulee` au journal). Depuis, « Retoucher »
 sans retour ni note est bloqué dans la page.
@@ -130,19 +122,29 @@ n'est pas le goulot, inutile d'optimiser le code pour la vitesse ; les rendus so
   calés sur les scènes. Le 9:16 se règle par `largeur`/`hauteur` du document, pas par un format dédié.
 - Limite connue : la bulle de l'auteur en haut (0–2,5 s) n'est pas effaçable proprement (delogo et resserrement essayés,
   tous deux mauvais). Elle reste donc seule à l'écran et les sous-titres du studio commencent à 2,5 s.
-- **Whisper reste lent** : la transcription de cette prise a pris très longtemps. Ne pas promettre de transcription
-  rapide tant que ce point n'est pas traité. L'orchestrateur, c'est l'agent dans le chat ; la régie de revue existe
-  depuis le 03/12/2026 (`yi regie`, voir §7) et se lance à la demande.
+- La lenteur de Whisper est **résolue depuis le 04/12/2026** (voir ci-dessous). L'orchestrateur, c'est l'agent dans
+  le chat ; la régie `yi regie` se lance à la demande.
+
+### Whisper et export 16:9 résolus (04/12/2026)
+- Mesures sur la même prise, sans GPU : `large-v3-turbo-q5_0` = 20,07 s pour 5 s d'audio avec 16 threads ;
+  `ggml-small` = 3,47 s avec beam 5. Le défaut est donc `small`, 16 threads au plus (`WHISPER_THREADS` pour changer),
+  avec timeout de 900 s qui tue le processus au lieu de le laisser bloqué. La fonction réelle `_whisper` (DTW et
+  invite verbatim comprises) transcrit les 97,742 s de `derush/v3/voix.wav` en **33,58 s**, 410 mots. Pour plus de
+  précision, `WHISPER_MODEL` peut pointer sur le gros modèle, au prix de la lenteur.
+- **v3 16:9** : `cycle_reel/etapes/monter/v3/scenes.json` en 1920×1080, `motion` propre à v3, caméra
+  `rushes/prise-large.mp4` (dérivée de `prise-nue.mp4` : image verticale entière au centre, fond flou 1920×1080, sans
+  punch-in). L'aperçu 1280×720 et le master `v3/final.mp4` **1920×1080@30** sont rendus ; les deux portes sont
+  ouvertes : 97,744 s, synchro 0,01 s, −13,9 LUFS, aucun noir/gel/flash. La revue humaine du master reste à faire.
+- Le runtime whisper et les modèles de `references/` restent hors git ; `prise-large.mp4` est régénérable et ignoré.
 
 ## 9. Ordre de travail
 0. Hygiène **faite** (CONTRAT.md, docs, nettoyage identité en cours).
 1. Étudier le zip `kit-short-viral.zip` dans `references/` (optionnel, pour s'inspirer).
-2. Installer whisper.cpp Windows + tester transcription (moteur Shorts ou pack).
+2. Whisper.cpp Windows installé et mesuré ; transcription rapide **résolue le 04/12/2026** (small, 16 threads, timeout).
 3. Pont orchestrateur (`yi_agent.py` → commandes `short`/`page` fermées) **fait et vérifié**.
-4. **Premier cycle : un Short monté depuis une prise brute** (dérush → scènes → rendu 9:16 → revue) **fait et validé le
-   01/12/2026** (dérush v3, montage v1 puis v2 sous-titré). Reste en suspens : la lenteur de whisper, et le 16:9 non rendu.
-5. Écran de revue : **cœur fait et vérifié le 03/12/2026** (`yi regie`). Reste le dessin, le panneau Options, SSE et
-   les tests Playwright.
+4. **Premier cycle : un Short monté depuis une prise brute** validé le 01/12/2026 ; **export 16:9 v3 rendu et contrôlé
+   le 04/12/2026**. Reste seulement la revue humaine du master 16:9.
+5. Écran de revue : **terminé et vérifié le 04/12/2026**, tests HTTP + 11 parcours Playwright.
 6. Adaptateurs images (Flow-compatible) et veille (YouTube API / yt-dlp).
 7. Vidéo longue (moteur de référence : pack `yi monter assembler` vs module Shorts `short.mjs`), puis voix off, preuves, publication.
 

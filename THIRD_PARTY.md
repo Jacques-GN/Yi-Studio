@@ -47,4 +47,13 @@ Servis en local pour que la revue marche hors ligne (aucun CDN au chargement) :
 - `tailwind.js` : build « Play CDN » de Tailwind CSS 3.4 (MIT), téléchargé depuis `cdn.tailwindcss.com` et copié tel quel.
 - `polices.css` + `polices/*.woff2` : Inter et JetBrains Mono, sous-ensembles latin et latin-ext extraits de Google Fonts.
   Les deux familles sont sous SIL Open Font License 1.1 ; les fichiers ne sont pas modifiés.
-- Le reste de la page (`revue.html`, `revue.js`) est écrit pour ce projet, à partir du wireframe du créateur.
+- Le reste de la page (`revue.html` et les modules de `yi/regie_statique/js/`) est écrit pour ce projet, à partir du
+  wireframe du créateur.
+
+## Whisper local — `references/whisper/` (04/12/2026)
+- Binaire : `whisper-bin-x64.zip`, build **b5907** de `ggml-org/whisper.cpp`, téléchargé depuis la release officielle
+  https://github.com/ggml-org/whisper.cpp/releases/tag/b5907 (commit `5eaee0cc9024eb9e9a99469199920c8b7f5cb9ec`).
+  whisper.cpp est sous licence MIT ; le dossier `references/` est ignoré par git et aucun code n'est copié dans `yi/`.
+- Modèles Hugging Face `ggerganov/whisper.cpp` : `ggml-small.bin` (défaut) et `ggml-base.bin` (essai de vitesse, non
+  retenu pour le français). Le gros `ggml-large-v3-turbo-q5_0.bin` reste disponible dans le cache local pour une passe
+  plus précise. URL de base : https://huggingface.co/ggerganov/whisper.cpp/resolve/main/.

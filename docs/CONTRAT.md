@@ -162,7 +162,7 @@ Obsolète (22/10/2026), conservé pour lecture seulement.
   "retraits": [
     {"id": "rt1", "t_s": 12.0, "fin_s": 14.5, "texte": "Répétition", "confiance": "sure", "type": "repetition"}
   ],
-  "portees": [{"cle": "cette-video", "libelle": "Cette vidéo"}, {"cle": "le-style", "libelle": "Le style"}],
+  "portees": [{"cle": "video", "libelle": "Cette vidéo"}, {"cle": "style", "libelle": "Le style"}],
   "valider": "valider",
   "envoyer": "reprendre"
 }
@@ -175,13 +175,20 @@ contrôle de `Host` (boucle locale + port) et d'`Origin`, aucun en-tête CORS, m
 avec plages HTTP (`Range`), types limités à la vidéo, l'image et le son. `GET /api/revue` donne la carte, les mots du
 transcript (`t`, `fin`, `texte`), `ouverture_s` (décalage aperçu/voix) et la réponse éventuelle ; `POST /api/repondre`
 appelle `cartes.repondre` avec `source: "regie"`, donc une seule réponse possible (409 ensuite). Le brouillon de la
-revue reste dans le navigateur (`localStorage`), il n'écrit rien dans le dossier vidéo.
+revue reste dans le navigateur (`localStorage`) ; seules les images de référence déposées sont écrites avant la
+décision, comme médias de travail sous `medias/revue/<carte>/`. `POST /api/image?carte=…` accepte PNG/JPEG/WebP de
+10 Mo au plus, vérifie la signature des octets et choisit le nom. `GET /api/onde?version=…` renvoie les niveaux RMS
+réels du mix (`{duree_s, niveaux}`, `yi/onde.py`, cache mémoire). `GET /api/evenements?version=…` est un flux SSE de
+300 s qui signale les changements de réponse, plan, rendu, rapport ou versions, sans pousser de donnée sensible.
 
 La page est celle du wireframe du créateur (`wirefram.html`, suivi par git) ; Tailwind et les polices sont servis
 depuis `yi/regie_statique/tiers/` par `/statique/<chemin>` (borné à ce dossier), donc la revue marche hors ligne. Le
 front est découpé en modules ES sous `/statique/js/` (`revue`, `etat`, `api`, `lecteur`, `timeline`, `transcript`,
-`feedback`, `sidebar`, `format`, `toast`). La page est responsive : les trois zones s'empilent sous `lg` (mobile et
-tablette), avec défilement de la page ; à partir de `lg`, elles retrouvent les trois colonnes à hauteur fixe.
+`feedback`, `sidebar`, `format`, `toast`, `dessin`, `options`, `fichiers`, `evenements`). La page est responsive : les
+trois zones s'empilent sous `lg` (mobile et tablette), avec défilement de la page ; à partir de `lg`, elles retrouvent
+les trois colonnes à hauteur fixe. Le suivi du transcript ne défile que dans son encadré, jamais la page. Le zoom
+partage sa fenêtre entre MOTION, SUBS, onde, playhead et scrub. Draw enregistre des traits normalisés `[0..1]` et une
+zone en pourcentages ; Options produit des commentaires ciblés pour la version suivante, sans réécrire `scenes.json`.
 `GET /api/revue?version=v1` sert une version déjà revue (lecture seule si elle a une réponse) ; la réponse ne contient
 que des versions ayant un `apercu.mp4` et leur carte `revue`, avec leur `valeur` de réponse (`valider` / `retoucher` /
 absente). Le contexte (`transcription`, `scenes`, `format`, `duree_s`, `cadre` `{largeur, hauteur}`, `nom_format`,
@@ -237,7 +244,7 @@ Réponse attendue : `visuel` = `{accent, fond, polices}` parmi les options propo
   "texte": "",
   "source": "chat",                    // "chat" | "regie"
   "quand": "2026-11-27T10:35:00Z",
-  "retours": [{"id": "r-new", "t_s": 8.1, "type": "coupe", "fin_s": 9.5, "note": "Couper ici", "portee": "cette-video"}],
+  "retours": [{"id": "r-new", "t_s": 8.1, "type": "coupe", "fin_s": 9.5, "note": "Couper ici", "portee": "video"}],
   "passages": {"p01": "A"},
   "avis": {"q1": "oui"},
   "resolus": ["r1"],
@@ -467,7 +474,8 @@ Chaque retour horodaté envoyé depuis l'écran de revue :
   "fin_s": 14.0,              // requis si type="coupe" ou présent (bornes du sous-titre corrigé)
   "note": "Couper le silence", // obligatoire pour "commentaire" et "sous_titre" (nouveau texte)
   "citation": "mot exact",     // pour "sous_titre" : le texte avant correction
-  "portee": "cette-video",    // ou "le-style"
+  "fichier": "medias/revue/monter-v2-revue/ab12.png", // image jointe facultative, chemin relatif PNG/JPEG/WebP
+  "portee": "video",          // ou "style"
   "seulement_ici": true,
   "propositions": 3,
   "traits": [[[0.1, 0.2], [0.3, 0.4]]],  // type="dessin" : points normalisés [0..1]

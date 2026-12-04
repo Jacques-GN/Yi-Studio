@@ -3,8 +3,8 @@
 Studio local de production vidéo pour **Windows 11**. Le créateur importe une prise brute ; le studio prépare le dérush,
 le montage, les textes et les rendus, puis demande une validation avant les décisions importantes et toute publication.
 
-> **Statut : développement actif, projet privé.** Le premier cycle complet sur une vraie prise est validé (01/12/2026) :
-> dérush → montage → aperçu 9:16 sous-titré. La transcription whisper reste lente sur la machine de développement.
+> **Statut : développement actif, projet privé.** Le cycle sur la vraie prise est rendu en **9:16 et 16:9** ; la revue
+> locale est complète. Whisper transcrit la prise de 97 s en environ 34 s sur la machine de développement (04/12/2026).
 
 ## Ce qui existe réellement
 
@@ -17,17 +17,16 @@ le montage, les textes et les rendus, puis demande une validation avant les déc
 - Le moteur de motion DOM et les contrôles ffmpeg/ffprobe.
 - **La régie de revue** (`yi regie <dossier>`, depuis le 03/12/2026) : serveur local sur `127.0.0.1` et page
   Tailwind servie hors ligne (Tailwind et les polices sont dans `yi/regie_statique/tiers/`, pas de CDN). Mise en page
-  du wireframe du créateur : colonne des versions, lecteur 9:16, timeline (MOTION pour le motion design et les images,
-  SUBS pour les sous-titres), transcript cliquable, panneau Feedback. Un clic sur un sous-titre ouvre un champ de
-  correction manuelle, envoyé avec les autres retours (`type: "sous_titre"`, ancien et nouveau texte conservés). Le
-  front est découpé en modules ES (`yi/regie_statique/js/` : état, API, lecteur, timeline, transcript, feedback,
-  colonne de gauche), avec un état de chargement et un état d'erreur explicites. La page est responsive : les zones
-  s'empilent sur mobile et tablette, les trois colonnes reviennent sur grand écran. Les retours portent un timecode et
-  une portée « Cette vidéo » / « Le style », avec Valider/Retoucher (à la place du bouton Chat factice du wireframe),
-  et chaque version affiche sa réponse (Validée / À retoucher). La réponse passe par le contrat des cartes, donc la
-  version suivante et l'apprentissage du style fonctionnent sans adaptation ; `?version=v1` rouvre une version déjà
-  revue en lecture seule. Le dessin sur l'image, le panneau Options, la forme d'onde réelle et les tests Playwright
-  restent à faire ; une exposition sur le cloud demandera d'abord une authentification (reverse proxy).
+  du wireframe du créateur : colonne des versions, lecteur au ratio du montage (9:16 ou 16:9), timeline zoomable
+  (MOTION pour le motion design et les images, SUBS pour les sous-titres), transcript cliquable, panneau Feedback.
+  Sous-titres corrigeables, dessin réel sur l'image (souris/tactile), Options (image, animation, effet, voix, audio,
+  style), dépôt d'images PNG/JPEG/WebP, forme d'onde mesurée sur le mix et synchronisation SSE sont branchés. Le front
+  est découpé en modules ES (`yi/regie_statique/js/`), avec chargement, erreur et lecture seule après réponse. La page
+  est responsive : les zones s'empilent sur mobile et tablette, les trois colonnes reviennent sur grand écran. Les
+  retours portent un timecode et une portée « Cette vidéo » / « Le style », avec Valider/Retoucher ; chaque version
+  affiche sa réponse (Validée / À retoucher). La réponse passe par le contrat des cartes, donc la version suivante et
+  l'apprentissage du style fonctionnent sans adaptation ; `?version=v1` rouvre une version déjà revue en lecture
+  seule. Les tests Playwright (`tests/test_regie_navigateur.cjs`) couvrent les parcours principaux.
 - Les sous-titres du studio : éléments `texte` calés sur les scènes (`mots: "exacts"`, `sous_titre: true`), mot à mot sur la
   voix, en police de texte de l'identité. Le 9:16 se règle par `largeur`/`hauteur` du document `scenes.json`
   (voir `docs/CONTRAT.md`, §6.2).
@@ -50,14 +49,18 @@ lancement sur une machine peu puissante.
 
 ### Transcription whisper.cpp
 
-Le binaire installé dans `references/kit-short-viral/skills/shorts/.runtime/whisper/Release/whisper-cli.exe` est détecté
-automatiquement. Le modèle par défaut est recherché dans `%LOCALAPPDATA%/whisper-cpp/`.
+Le binaire local `references/whisper/Release/whisper-cli.exe` et le modèle `references/whisper/models/ggml-small.bin`
+sont détectés automatiquement (le runtime du kit Shorts et `%LOCALAPPDATA%/whisper-cpp/` restent acceptés). Le modèle
+`small` est le défaut : sur le PC de développement, la prise de 97 s est transcrite en **33,6 s** avec 16 threads.
+`large-v3-turbo-q5_0` reste utilisable pour une passe plus précise, mais plus lente. Un appel est arrêté proprement
+après 15 minutes.
 
-Pour utiliser un autre binaire ou modèle :
+Pour changer de binaire, de modèle ou de nombre de threads :
 
 ```powershell
 $env:WHISPER_CLI = "C:\chemin\vers\whisper-cli.exe"
 $env:WHISPER_MODEL = "C:\chemin\vers\ggml-large-v3-turbo-q5_0.bin"
+$env:WHISPER_THREADS = "16"
 ```
 
 Une clé ElevenLabs peut également être utilisée par le pack pour la transcription payante. Elle ne doit jamais être écrite
@@ -161,10 +164,9 @@ Yi-studio/
 
 ## Prochaine étape
 
-1. Rendre la transcription whisper utilisable sur une prise de plusieurs minutes (performance et arrêt du processus).
-2. Décliner le cycle validé : export 16:9, puis autres prises (le cycle 9:16 est validé sur la prise d'essai).
-3. Étendre l'écran de revue (dessin sur l'image, panneau Options, tests Playwright), puis les adaptateurs d'images et
-   de veille.
+1. Faire la revue humaine du master 16:9 (`cycle_reel/etapes/monter/v3/final.mp4`) et appliquer les retours éventuels.
+2. Construire les adaptateurs d'images et la veille YouTube.
+3. Passer à la vidéo longue, puis à la voix off, aux preuves et à la publication.
 
 ## Garde-fous
 

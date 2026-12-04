@@ -39,16 +39,21 @@ Puis : `python bin\yi installer` pour le runtime.
 
 ### La transcription (obligatoire pour le dérush)
 
-`whisper.cpp` (gratuit, local) : télécharge le binaire `whisper-cli.exe` et le modèle `ggml-large-v3-turbo-q5_0.bin` (~0,5 Go) depuis les releases officielles (ggml-org/whisper.cpp). Place-les où tu veux, puis définis les variables d'environnement :
+`whisper.cpp` (gratuit, local) : le binaire `references/whisper/Release/whisper-cli.exe` et le modèle par défaut
+`references/whisper/models/ggml-small.bin` sont détectés automatiquement. Le modèle `small` (~0,5 Go) est téléchargé une
+seule fois si absent ; sur le PC de développement, 97 s d'audio sont transcrits en 33,6 s avec 16 threads.
+
+Pour utiliser un autre binaire ou modèle (par exemple `large-v3-turbo-q5_0`, plus lent mais plus précis) :
 
 ```powershell
 $env:WHISPER_CLI = "C:\chemin\vers\whisper-cli.exe"
 $env:WHISPER_MODEL = "C:\chemin\vers\ggml-large-v3-turbo-q5_0.bin"
+$env:WHISPER_THREADS = "16"   # facultatif, 16 au plus par défaut
 ```
 
 Ou installe via le gestionnaire de paquets (ex. `scoop install whisper-cpp`) qui met `whisper-cli` dans le PATH.
-Si le moteur de référence est présent dans `references/kit-short-viral/`, son `whisper-cli.exe` est détecté automatiquement ;
-les variables ne sont alors nécessaires que pour choisir un autre binaire ou un autre modèle.
+Le runtime de `references/kit-short-viral/` et le cache `%LOCALAPPDATA%/whisper-cpp/` sont également détectés. Un appel
+qui dépasse 15 minutes est arrêté au lieu de rester bloqué.
 
 Option payante : clé ElevenLabs (Scribe v2, plus précis sur les reprises) :
 ```powershell
