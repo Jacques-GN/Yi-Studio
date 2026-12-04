@@ -1,6 +1,6 @@
 {
  "contrat": 1,
- "maj": "2026-12-03T11:46:20Z",
+ "maj": "2026-12-04T12:18:49Z",
  "etapes": {
   "derush": {
    "statut": "fait",
@@ -9,8 +9,8 @@
   },
   "monter": {
    "statut": "a_toi",
-   "version": 2,
-   "message": "Assemblage de etapes/monter/v2"
+   "version": 3,
+   "message": "Assemblage de etapes/monter/v3"
   }
  },
  "cartes": [
@@ -130,7 +130,7 @@
    ],
    "libre": true,
    "montre": [],
-   "statut": "ouverte",
+   "statut": "remplacee",
    "creee": "2026-12-03T11:23:07Z",
    "type": "revue",
    "revue": {
@@ -227,6 +227,421 @@
       "libelle": "clore sur la supériorité de l'expérience, sans promesse magique"
      }
     ],
+    "duree_s": 97.742
+   },
+   "sujet": "monter-revue",
+   "remplacee_par": "monter-v3-revue",
+   "fermee": "2026-12-04T12:18:49Z"
+  },
+  {
+   "id": "monter-v3-revue",
+   "etape": "monter",
+   "question": "On garde le montage v3 ?",
+   "options": [
+    {
+     "valeur": "valider",
+     "libelle": "Valider"
+    },
+    {
+     "valeur": "retoucher",
+     "libelle": "Retoucher"
+    }
+   ],
+   "libre": true,
+   "montre": [],
+   "statut": "ouverte",
+   "creee": "2026-12-04T12:18:49Z",
+   "type": "revue",
+   "revue": {
+    "video": "etapes/monter/v3/apercu.mp4",
+    "portees": [
+     {
+      "cle": "video",
+      "libelle": "Cette vidéo"
+     },
+     {
+      "cle": "style",
+      "libelle": "Le style"
+     }
+    ],
+    "valider": "valider",
+    "envoyer": "retoucher",
+    "format": "16:9",
+    "transcription": "etapes/derush/v3/mots.json",
+    "scenes": [
+     {
+      "t_s": 0.0,
+      "libelle": "poser le paradoxe : l'IA profite d'abord à ceux qui ont déjà une expertise"
+     },
+     {
+      "t_s": 9.977,
+      "libelle": "énoncer la croyance commune que la suite va démonter"
+     },
+     {
+      "t_s": 13.582,
+      "libelle": "prendre un cas concret et familier : demander de la visibilité à l'IA"
+     },
+     {
+      "t_s": 17.42,
+      "libelle": "pousser l'exemple jusqu'à la promesse magique qu'on entend partout"
+     },
+     {
+      "t_s": 20.473,
+      "libelle": "casser net la promesse et poser le verdict d'expert"
+     },
+     {
+      "t_s": 23.715,
+      "libelle": "rendre le constat vérifiable par le spectateur expert"
+     },
+     {
+      "t_s": 27.025,
+      "libelle": "comparer l'IA à l'expérience réelle du spectateur"
+     },
+     {
+      "t_s": 31.885,
+      "libelle": "ajouter la manière de raisonner à ce qui distingue l'expert"
+     },
+     {
+      "t_s": 35.61,
+      "libelle": "énoncer la thèse : l'IA comme outil qui prolonge la connaissance, pas comme remplaçant"
+     },
+     {
+      "t_s": 46.06,
+      "libelle": "montrer le bénéfice concret du bon usage"
+     },
+     {
+      "t_s": 49.165,
+      "libelle": "contraster avec ceux qui utilisent l'IA sans résultat"
+     },
+     {
+      "t_s": 55.585,
+      "libelle": "ouvrir le second exemple, personnel et actuel"
+     },
+     {
+      "t_s": 60.388,
+      "libelle": "établir la légitimité : le savoir-faire vient d'abord de la formation"
+     },
+     {
+      "t_s": 64.11,
+      "libelle": "donner un geste technique précis que seul un monteur connaît"
+     },
+     {
+      "t_s": 74.24,
+      "libelle": "expliquer l'effet produit par le geste"
+     },
+     {
+      "t_s": 77.315,
+      "libelle": "opposer la connaissance de l'outil au savoir-faire du métier"
+     },
+     {
+      "t_s": 80.805,
+      "libelle": "montrer la limite : l'outil ne remplace pas la compétence"
+     },
+     {
+      "t_s": 83.825,
+      "libelle": "retourner la limite en avantage pour celui qui a l'expérience"
+     },
+     {
+      "t_s": 90.49,
+      "libelle": "clore sur la supériorité de l'expérience, sans promesse magique"
+     }
+    ],
+    "cadre": {
+     "largeur": 1920,
+     "hauteur": 1080
+    },
+    "nom_format": "face-camera-demos",
+    "elements": [
+     {
+      "id": "st-s01",
+      "type": "texte",
+      "debut": 2.5,
+      "fin": 9.977,
+      "scene": "s01"
+     },
+     {
+      "id": "st-s02",
+      "type": "texte",
+      "debut": 9.977,
+      "fin": 13.582,
+      "scene": "s02"
+     },
+     {
+      "id": "st-s03",
+      "type": "texte",
+      "debut": 13.582,
+      "fin": 17.42,
+      "scene": "s03"
+     },
+     {
+      "id": "st-s04",
+      "type": "texte",
+      "debut": 17.42,
+      "fin": 20.473,
+      "scene": "s04"
+     },
+     {
+      "id": "st-s05",
+      "type": "texte",
+      "debut": 20.473,
+      "fin": 23.715,
+      "scene": "s05"
+     },
+     {
+      "id": "st-s06",
+      "type": "texte",
+      "debut": 23.715,
+      "fin": 27.025,
+      "scene": "s06"
+     },
+     {
+      "id": "st-s07",
+      "type": "texte",
+      "debut": 27.025,
+      "fin": 31.885,
+      "scene": "s07"
+     },
+     {
+      "id": "st-s08",
+      "type": "texte",
+      "debut": 31.885,
+      "fin": 35.61,
+      "scene": "s08"
+     },
+     {
+      "id": "st-s09",
+      "type": "texte",
+      "debut": 35.61,
+      "fin": 46.06,
+      "scene": "s09"
+     },
+     {
+      "id": "st-s10",
+      "type": "texte",
+      "debut": 46.06,
+      "fin": 49.165,
+      "scene": "s10"
+     },
+     {
+      "id": "st-s11",
+      "type": "texte",
+      "debut": 49.165,
+      "fin": 55.585,
+      "scene": "s11"
+     },
+     {
+      "id": "st-s12",
+      "type": "texte",
+      "debut": 55.585,
+      "fin": 60.388,
+      "scene": "s12"
+     },
+     {
+      "id": "st-s13",
+      "type": "texte",
+      "debut": 60.388,
+      "fin": 64.11,
+      "scene": "s13"
+     },
+     {
+      "id": "st-s14",
+      "type": "texte",
+      "debut": 64.11,
+      "fin": 74.24,
+      "scene": "s14"
+     },
+     {
+      "id": "st-s15",
+      "type": "texte",
+      "debut": 74.24,
+      "fin": 77.315,
+      "scene": "s15"
+     },
+     {
+      "id": "st-s16",
+      "type": "texte",
+      "debut": 77.315,
+      "fin": 80.805,
+      "scene": "s16"
+     },
+     {
+      "id": "st-s17",
+      "type": "texte",
+      "debut": 80.805,
+      "fin": 83.825,
+      "scene": "s17"
+     },
+     {
+      "id": "st-s18",
+      "type": "texte",
+      "debut": 83.825,
+      "fin": 90.49,
+      "scene": "s18"
+     },
+     {
+      "id": "st-s19",
+      "type": "texte",
+      "debut": 90.49,
+      "fin": 97.742,
+      "scene": "s19"
+     }
+    ],
+    "motion": [],
+    "sous_titres": [
+     {
+      "id": "st-s01",
+      "type": "texte",
+      "debut": 2.5,
+      "fin": 9.977,
+      "scene": "s01",
+      "texte": "L'IA, c'est vraiment une révolution, mais surtout pour les experts, coachs, consultants en fait, des personnes qui ont une expertise, qui ont de l'expérience depuis des années et qui connaissent super bien leur sujet."
+     },
+     {
+      "id": "st-s02",
+      "type": "texte",
+      "debut": 9.977,
+      "fin": 13.582,
+      "scene": "s02",
+      "texte": "Parce que la plupart des gens, ils pensent que l'IA va pouvoir faire le travail à leur place."
+     },
+     {
+      "id": "st-s03",
+      "type": "texte",
+      "debut": 13.582,
+      "fin": 17.42,
+      "scene": "s03",
+      "texte": "Par exemple, je sais pas, tu veux plus de visibilité sur les réseaux, je demande à l'IA."
+     },
+     {
+      "id": "st-s04",
+      "type": "texte",
+      "debut": 17.42,
+      "fin": 20.473,
+      "scene": "s04",
+      "texte": "Et l'IA va m'aider, elle va me donner la bonne réponse parce que c'est l'intelligence artificielle."
+     },
+     {
+      "id": "st-s05",
+      "type": "texte",
+      "debut": 20.473,
+      "fin": 23.715,
+      "scene": "s05",
+      "texte": "Pas du tout. Moi, je sais, les réponses qu'ils donnent, elles sont éclatées."
+     },
+     {
+      "id": "st-s06",
+      "type": "texte",
+      "debut": 23.715,
+      "fin": 27.025,
+      "scene": "s06",
+      "texte": "Et ça, t'as dû le voir, c'est déjà bêté d'expertise dans n'importe quelle expertise."
+     },
+     {
+      "id": "st-s07",
+      "type": "texte",
+      "debut": 27.025,
+      "fin": 31.885,
+      "scene": "s07",
+      "texte": "Tu sais, il n'est pas meilleur que toi. L'IA par rapport à ton expérience, la connaissance que tu as."
+     },
+     {
+      "id": "st-s08",
+      "type": "texte",
+      "debut": 31.885,
+      "fin": 35.61,
+      "scene": "s08",
+      "texte": "Et puis comment tu réfléchis, trouver des solutions."
+     },
+     {
+      "id": "st-s09",
+      "type": "texte",
+      "debut": 35.61,
+      "fin": 46.06,
+      "scene": "s09",
+      "texte": "L'IA va être super puissante si jamais tu l'utilises comme outil. C'est-à-dire, toi, t'as la connaissance et tu l'utilises pour pouvoir, ce que toi, tu dois faire en fait manuellement, tu le délègues à l'IA."
+     },
+     {
+      "id": "st-s10",
+      "type": "texte",
+      "debut": 46.06,
+      "fin": 49.165,
+      "scene": "s10",
+      "texte": "Et là, quand tu l'utilises comme ça, là, t'as des résultats."
+     },
+     {
+      "id": "st-s11",
+      "type": "texte",
+      "debut": 49.165,
+      "fin": 55.585,
+      "scene": "s11",
+      "texte": "Là, tu ne feras pas partie des entrepreneurs qui disent, oui, j'utilise l'IA, mais j'ai pas gagné d'argent."
+     },
+     {
+      "id": "st-s12",
+      "type": "texte",
+      "debut": 55.585,
+      "fin": 60.388,
+      "scene": "s12",
+      "texte": "Je pourrais même te donner un autre exemple. Parce qu'en ce moment, je suis beaucoup sur le montage vidéo avec l'IA."
+     },
+     {
+      "id": "st-s13",
+      "type": "texte",
+      "debut": 60.388,
+      "fin": 64.11,
+      "scene": "s13",
+      "texte": "C'est parce que moi, je me suis formé sur le montage vidéo. Donc, je sais par exemple comment monter le vidéo."
+     },
+     {
+      "id": "st-s14",
+      "type": "texte",
+      "debut": 64.11,
+      "fin": 74.24,
+      "scene": "s14",
+      "texte": "C'est un truc tout bête, mais si tu ne le sais pas. Par exemple, à chaque cut que tu fais, il faut faire un zoom et dézoomer à chaque cut et de garder les yeux exacts au même endroit où tu as zoomé ou tu as dézoomé."
+     },
+     {
+      "id": "st-s15",
+      "type": "texte",
+      "debut": 74.24,
+      "fin": 77.315,
+      "scene": "s15",
+      "texte": "Et ça donne un effet en fait où la personne ne voit pas que tu as cuté en fait."
+     },
+     {
+      "id": "st-s16",
+      "type": "texte",
+      "debut": 77.315,
+      "fin": 80.805,
+      "scene": "s16",
+      "texte": "Et ça, tu ne sais pas. Même si tu connais les télégiens artificiels, tu as l'outil super puissant."
+     },
+     {
+      "id": "st-s17",
+      "type": "texte",
+      "debut": 80.805,
+      "fin": 83.825,
+      "scene": "s17",
+      "texte": "Tu vas dire fais moi des recharges. Il ne va pas le faire ça."
+     },
+     {
+      "id": "st-s18",
+      "type": "texte",
+      "debut": 83.825,
+      "fin": 90.49,
+      "scene": "s18",
+      "texte": "Si jamais tu as déjà l'expérience, tu es un monteur, tu as énormément d'expérience, tu vas faire des montages super incroyables."
+     },
+     {
+      "id": "st-s19",
+      "type": "texte",
+      "debut": 90.49,
+      "fin": 97.742,
+      "scene": "s19",
+      "texte": "Même si ce n'est pas besoin d'être incroyable pour ce que nous, on fait. Mais tu vas forcément avoir des meilleurs montages que quelqu'un qui ne connaissait rien au montage."
+     }
+    ],
+    "son": [],
     "duree_s": 97.742
    },
    "sujet": "monter-revue"

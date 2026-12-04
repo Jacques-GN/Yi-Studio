@@ -1,0 +1,42 @@
+{
+ "id": "txt-st-s09",
+ "t0": 35.61,
+ "frames": 314,
+ "fps": 30,
+ "alpha": true,
+ "largeur": 1920,
+ "hauteur": 1080,
+ "duree_s": 10.467,
+ "fichier": "C:\\Jean\\Yi-Studio\\cycle_reel\\etapes\\monter\\v3\\motion\\renders\\txt-st-s09.mov",
+ "audio": null,
+ "audio_crete_dbfs": null,
+ "sons_manquants": [],
+ "sans_banque_de_sons": false,
+ "events": [],
+ "etats_sons": null,
+ "elements_sonores": [],
+ "alertes_son": [],
+ "erreurs_js": [],
+ "secondes": 44.654,
+ "reglages": {
+  "capture": "png",
+  "affichage": 2,
+  "encodeur": null
+ },
+ "empreinte": "1a8a763b41c895e2",
+ "empreinte_image": "064200f98fcbe4bd",
+ "empreinte_son": "0acd3e8e27d53854",
+ "events_bruts": [],
+ "sons_tus": [],
+ "poses": [],
+ "controle_sons": {
+  "ecarts": [],
+  "erreurs": [],
+  "alertes": []
+ },
+ "palette": {
+  "fichier": "C:\\Jean\\Yi-Studio\\yi\\rendu\\motion_dom\\palette\\palette.json",
+  "garde_s": 0.05,
+  "passe_haut_hz": 100.0
+ }
+}

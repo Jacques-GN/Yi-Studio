@@ -1,0 +1,23 @@
+/* Module écrit par le kit (yi/rendu/motion_dom/gabarits.py, gabarit phrase) : ne pas l'éditer, il est réécrit
+   à chaque assemblage.  */
+const GROUPES = [{"mots": [["Et", 0], ["là,", 0]], "temps": [0.02, 0.285], "debut": 0.02, "fin": 0.455}, {"mots": [["quand", 0], ["tu", 0], ["l'utilises", 0], ["comme", 0]], "temps": [0.655, 1.08, 1.2, 1.6], "debut": 0.655, "fin": 1.58}, {"mots": [["ça,", 0], ["là,", 0]], "temps": [1.78, 2.045], "debut": 1.78, "fin": 2.1399999999999997}, {"mots": [["t'as", 0], ["des", 0], ["résultats.", 0]], "temps": [2.34, 2.52, 2.64], "debut": 2.34, "fin": 2.854999999999997}];
+E.module({
+  id: "txt-st-s10", t0: 46.0600, dur: 3.1050, fps: 30, alpha: true,
+  format: '1920x1080', titre: "txt-st-s10",
+  build(S) {
+    // l'identité de la chaîne (E.identite) : police des titres et accent, même dans un projet au thème plus ancien
+    if (E.identite) { const P = E.identite.polices;
+      S.style.setProperty('--police-titre', P.texte.famille); S.style.setProperty('--police-accent', P.texte.famille);
+      S.style.setProperty('--accent', E.identite.couleurs.accent); }
+    
+    this.G = GROUPES.map(g => E.groupe(S, g.mots, { y: 900, size: 84 }));
+  },
+  sons() { },
+  render(t) {
+    this.G.forEach((grp, i) => {
+      const g = GROUPES[i], vu = t >= g.debut - 0.3 && t < g.fin + 0.3;
+      grp.g.style.visibility = vu ? 'visible' : 'hidden';
+      E.montrerMots(grp, g.temps, t, g.fin);
+    });
+  }
+});

@@ -1,0 +1,43 @@
+{
+ "passage": "etapes/monter/v3",
+ "format": "face-camera-demos",
+ "ips": 30.0,
+ "largeur": 1920,
+ "hauteur": 1080,
+ "duree_voix_s": 97.742,
+ "clips": 21,
+ "inserts": 0,
+ "calques": 19,
+ "burns": 0,
+ "textes": {
+  "st-s01": "motion_dom",
+  "st-s02": "motion_dom",
+  "st-s03": "motion_dom",
+  "st-s04": "motion_dom",
+  "st-s05": "motion_dom",
+  "st-s06": "motion_dom",
+  "st-s07": "motion_dom",
+  "st-s08": "motion_dom",
+  "st-s09": "motion_dom",
+  "st-s10": "motion_dom",
+  "st-s11": "motion_dom",
+  "st-s12": "motion_dom",
+  "st-s13": "motion_dom",
+  "st-s14": "motion_dom",
+  "st-s15": "motion_dom",
+  "st-s16": "motion_dom",
+  "st-s17": "motion_dom",
+  "st-s18": "motion_dom",
+  "st-s19": "motion_dom"
+ },
+ "rendu": {
+  "fichier": "etapes/monter/v3/final.mp4",
+  "sonie": {
+   "lufs": -13.9,
+   "lra": 4.7,
+   "crete_vraie_dbtp": -1.0
+  }
+ },
+ "variantes": [],
+ "alertes": []
+}

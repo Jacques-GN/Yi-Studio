@@ -1,0 +1,385 @@
+{
+  "contrat_scenes": 1,
+  "format": "face-camera-demos",
+  "derush": "etapes/derush/v3",
+  "largeur": 1920,
+  "hauteur": 1080,
+  "scenes": [
+    {
+      "id": "s01",
+      "debut": 0.0,
+      "fin": 9.977,
+      "texte": "L'IA, c'est vraiment une révolution, mais surtout pour les experts, coachs, consultants en fait, des personnes qui ont une expertise, qui ont de l'expérience depuis des années et qui connaissent super bien leur sujet.",
+      "fonction": "accroche",
+      "intention": "poser le paradoxe : l'IA profite d'abord à ceux qui ont déjà une expertise",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s02",
+      "debut": 9.977,
+      "fin": 13.582,
+      "texte": "Parce que la plupart des gens, ils pensent que l'IA va pouvoir faire le travail à leur place.",
+      "fonction": "promesse",
+      "intention": "énoncer la croyance commune que la suite va démonter",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s03",
+      "debut": 13.582,
+      "fin": 17.42,
+      "texte": "Par exemple, je sais pas, tu veux plus de visibilité sur les réseaux, je demande à l'IA.",
+      "fonction": "explication",
+      "intention": "prendre un cas concret et familier : demander de la visibilité à l'IA",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s04",
+      "debut": 17.42,
+      "fin": 20.473,
+      "texte": "Et l'IA va m'aider, elle va me donner la bonne réponse parce que c'est l'intelligence artificielle.",
+      "fonction": "explication",
+      "intention": "pousser l'exemple jusqu'à la promesse magique qu'on entend partout",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s05",
+      "debut": 20.473,
+      "fin": 23.715,
+      "texte": "Pas du tout. Moi, je sais, les réponses qu'ils donnent, elles sont éclatées.",
+      "fonction": "preuve",
+      "intention": "casser net la promesse et poser le verdict d'expert",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s06",
+      "debut": 23.715,
+      "fin": 27.025,
+      "texte": "Et ça, t'as dû le voir, c'est déjà bêté d'expertise dans n'importe quelle expertise.",
+      "fonction": "preuve",
+      "intention": "rendre le constat vérifiable par le spectateur expert",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s07",
+      "debut": 27.025,
+      "fin": 31.885,
+      "texte": "Tu sais, il n'est pas meilleur que toi. L'IA par rapport à ton expérience, la connaissance que tu as.",
+      "fonction": "explication",
+      "intention": "comparer l'IA à l'expérience réelle du spectateur",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s08",
+      "debut": 31.885,
+      "fin": 35.61,
+      "texte": "Et puis comment tu réfléchis, trouver des solutions.",
+      "fonction": "explication",
+      "intention": "ajouter la manière de raisonner à ce qui distingue l'expert",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s09",
+      "debut": 35.61,
+      "fin": 46.06,
+      "texte": "L'IA va être super puissante si jamais tu l'utilises comme outil. C'est-à-dire, toi, t'as la connaissance et tu l'utilises pour pouvoir, ce que toi, tu dois faire en fait manuellement, tu le délègues à l'IA.",
+      "fonction": "explication",
+      "intention": "énoncer la thèse : l'IA comme outil qui prolonge la connaissance, pas comme remplaçant",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s10",
+      "debut": 46.06,
+      "fin": 49.165,
+      "texte": "Et là, quand tu l'utilises comme ça, là, t'as des résultats.",
+      "fonction": "preuve",
+      "intention": "montrer le bénéfice concret du bon usage",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s11",
+      "debut": 49.165,
+      "fin": 55.585,
+      "texte": "Là, tu ne feras pas partie des entrepreneurs qui disent, oui, j'utilise l'IA, mais j'ai pas gagné d'argent.",
+      "fonction": "preuve",
+      "intention": "contraster avec ceux qui utilisent l'IA sans résultat",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s12",
+      "debut": 55.585,
+      "fin": 60.388,
+      "texte": "Je pourrais même te donner un autre exemple. Parce qu'en ce moment, je suis beaucoup sur le montage vidéo avec l'IA.",
+      "fonction": "transition",
+      "intention": "ouvrir le second exemple, personnel et actuel",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s13",
+      "debut": 60.388,
+      "fin": 64.11,
+      "texte": "C'est parce que moi, je me suis formé sur le montage vidéo. Donc, je sais par exemple comment monter le vidéo.",
+      "fonction": "histoire",
+      "intention": "établir la légitimité : le savoir-faire vient d'abord de la formation",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s14",
+      "debut": 64.11,
+      "fin": 74.24,
+      "texte": "C'est un truc tout bête, mais si tu ne le sais pas. Par exemple, à chaque cut que tu fais, il faut faire un zoom et dézoomer à chaque cut et de garder les yeux exacts au même endroit où tu as zoomé ou tu as dézoomé.",
+      "fonction": "demonstration",
+      "intention": "donner un geste technique précis que seul un monteur connaît",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s15",
+      "debut": 74.24,
+      "fin": 77.315,
+      "texte": "Et ça donne un effet en fait où la personne ne voit pas que tu as cuté en fait.",
+      "fonction": "explication",
+      "intention": "expliquer l'effet produit par le geste",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s16",
+      "debut": 77.315,
+      "fin": 80.805,
+      "texte": "Et ça, tu ne sais pas. Même si tu connais les télégiens artificiels, tu as l'outil super puissant.",
+      "fonction": "preuve",
+      "intention": "opposer la connaissance de l'outil au savoir-faire du métier",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s17",
+      "debut": 80.805,
+      "fin": 83.825,
+      "texte": "Tu vas dire fais moi des recharges. Il ne va pas le faire ça.",
+      "fonction": "preuve",
+      "intention": "montrer la limite : l'outil ne remplace pas la compétence",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s18",
+      "debut": 83.825,
+      "fin": 90.49,
+      "texte": "Si jamais tu as déjà l'expérience, tu es un monteur, tu as énormément d'expérience, tu vas faire des montages super incroyables.",
+      "fonction": "appel-action",
+      "intention": "retourner la limite en avantage pour celui qui a l'expérience",
+      "camera": "visible",
+      "passages": []
+    },
+    {
+      "id": "s19",
+      "debut": 90.49,
+      "fin": 97.742,
+      "texte": "Même si ce n'est pas besoin d'être incroyable pour ce que nous, on fait. Mais tu vas forcément avoir des meilleurs montages que quelqu'un qui ne connaissait rien au montage.",
+      "fonction": "promesse",
+      "intention": "clore sur la supériorité de l'expérience, sans promesse magique",
+      "camera": "visible",
+      "passages": []
+    }
+  ],
+  "elements": [
+    {
+      "id": "st-s01",
+      "type": "texte",
+      "scene": "s01",
+      "debut": 2.5,
+      "fin": 9.977,
+      "mots": "exacts",
+      "sous_titre": true
+    },
+    {
+      "id": "st-s02",
+      "type": "texte",
+      "scene": "s02",
+      "debut": 9.977,
+      "fin": 13.582,
+      "mots": "exacts",
+      "sous_titre": true
+    },
+    {
+      "id": "st-s03",
+      "type": "texte",
+      "scene": "s03",
+      "debut": 13.582,
+      "fin": 17.42,
+      "mots": "exacts",
+      "sous_titre": true
+    },
+    {
+      "id": "st-s04",
+      "type": "texte",
+      "scene": "s04",
+      "debut": 17.42,
+      "fin": 20.473,
+      "mots": "exacts",
+      "sous_titre": true
+    },
+    {
+      "id": "st-s05",
+      "type": "texte",
+      "scene": "s05",
+      "debut": 20.473,
+      "fin": 23.715,
+      "mots": "exacts",
+      "sous_titre": true
+    },
+    {
+      "id": "st-s06",
+      "type": "texte",
+      "scene": "s06",
+      "debut": 23.715,
+      "fin": 27.025,
+      "mots": "exacts",
+      "sous_titre": true
+    },
+    {
+      "id": "st-s07",
+      "type": "texte",
+      "scene": "s07",
+      "debut": 27.025,
+      "fin": 31.885,
+      "mots": "exacts",
+      "sous_titre": true
+    },
+    {
+      "id": "st-s08",
+      "type": "texte",
+      "scene": "s08",
+      "debut": 31.885,
+      "fin": 35.61,
+      "mots": "exacts",
+      "sous_titre": true
+    },
+    {
+      "id": "st-s09",
+      "type": "texte",
+      "scene": "s09",
+      "debut": 35.61,
+      "fin": 46.06,
+      "mots": "exacts",
+      "sous_titre": true
+    },
+    {
+      "id": "st-s10",
+      "type": "texte",
+      "scene": "s10",
+      "debut": 46.06,
+      "fin": 49.165,
+      "mots": "exacts",
+      "sous_titre": true
+    },
+    {
+      "id": "st-s11",
+      "type": "texte",
+      "scene": "s11",
+      "debut": 49.165,
+      "fin": 55.585,
+      "mots": "exacts",
+      "sous_titre": true
+    },
+    {
+      "id": "st-s12",
+      "type": "texte",
+      "scene": "s12",
+      "debut": 55.585,
+      "fin": 60.388,
+      "mots": "exacts",
+      "sous_titre": true
+    },
+    {
+      "id": "st-s13",
+      "type": "texte",
+      "scene": "s13",
+      "debut": 60.388,
+      "fin": 64.11,
+      "mots": "exacts",
+      "sous_titre": true
+    },
+    {
+      "id": "st-s14",
+      "type": "texte",
+      "scene": "s14",
+      "debut": 64.11,
+      "fin": 74.24,
+      "mots": "exacts",
+      "sous_titre": true
+    },
+    {
+      "id": "st-s15",
+      "type": "texte",
+      "scene": "s15",
+      "debut": 74.24,
+      "fin": 77.315,
+      "mots": "exacts",
+      "sous_titre": true
+    },
+    {
+      "id": "st-s16",
+      "type": "texte",
+      "scene": "s16",
+      "debut": 77.315,
+      "fin": 80.805,
+      "mots": "exacts",
+      "sous_titre": true,
+      "texte": "Et ça, tu ne sais pas. Même si tu connais l'intelligence artificielle, tu as l'outil super puissant."
+    },
+    {
+      "id": "st-s17",
+      "type": "texte",
+      "scene": "s17",
+      "debut": 80.805,
+      "fin": 83.825,
+      "mots": "exacts",
+      "sous_titre": true
+    },
+    {
+      "id": "st-s18",
+      "type": "texte",
+      "scene": "s18",
+      "debut": 83.825,
+      "fin": 90.49,
+      "mots": "exacts",
+      "sous_titre": true
+    },
+    {
+      "id": "st-s19",
+      "type": "texte",
+      "scene": "s19",
+      "debut": 90.49,
+      "fin": 97.742,
+      "mots": "exacts",
+      "sous_titre": true
+    }
+  ],
+  "son": [],
+  "camera": {
+    "angles": {
+      "prise": {
+        "fichier": "rushes/prise-large.mp4",
+        "decalage": 0.0
+      }
+    },
+    "angle_defaut": "prise",
+    "punch_in": false
+  },
+  "motion": "etapes/monter/v3/motion"
+}

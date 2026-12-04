@@ -32,3 +32,11 @@
 {"quand": "2026-12-03T11:23:07Z", "type": "carte", "carte": "monter-v2-revue", "etape": "monter", "question": "On garde le montage v2 ?"}
 {"quand": "2026-12-03T11:32:29Z", "type": "reponse", "carte": "monter-v2-revue", "valeur": "retoucher", "source": "regie"}
 {"quand": "2026-12-03T11:46:20Z", "type": "reponse_annulee", "carte": "monter-v2-revue", "valeur": "retoucher", "quand_reponse": "2026-12-03T11:32:29Z", "raison": "clic accidentel du createur pendant les essais de la regie, annule a sa demande"}
+{"quand": "2026-12-03T16:46:14Z", "type": "etape", "etape": "monter", "statut": "en_cours", "version": 3}
+{"quand": "2026-12-03T16:46:14Z", "type": "etape", "etape": "monter", "statut": "en_cours", "depuis": "etapes/monter/v2", "choix": {}}
+{"quand": "2026-12-03T16:48:47Z", "type": "etape", "etape": "monter", "statut": "en_cours", "message": "Assemblage de etapes/monter/v3"}
+{"quand": "2026-12-03T17:01:55Z", "type": "porte", "etape": "monter", "passage": "etapes/monter/v3", "ok": true, "echecs": []}
+{"quand": "2026-12-03T17:02:49Z", "type": "etape", "etape": "monter", "statut": "en_cours", "message": "Assemblage de etapes/monter/v3"}
+{"quand": "2026-12-03T17:05:05Z", "type": "porte", "etape": "monter", "passage": "etapes/monter/v3", "ok": true, "echecs": []}
+{"quand": "2026-12-04T12:18:49Z", "type": "carte_remplacee", "carte": "monter-v2-revue", "etape": "monter", "par": "monter-v3-revue"}
+{"quand": "2026-12-04T12:18:49Z", "type": "carte", "carte": "monter-v3-revue", "etape": "monter", "question": "On garde le montage v3 ?"}

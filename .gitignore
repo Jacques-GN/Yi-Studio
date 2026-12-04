@@ -18,9 +18,10 @@ references/
 **/etapes/**/final.mp4
 **/etapes/**/derush.mp4
 
-# Caméra recadrée dérivée d'un rush brut (sous-titres brûlés sortis du cadre) : régénérable par ffmpeg, le crop est
-# consigné dans AGENTS.md. Les rushes bruts, eux, restent suivis.
+# Caméras dérivées d'un rush brut (recadrage 9:16 ou fond flou 16:9) : régénérables par ffmpeg, les recettes sont
+# consignées dans AGENTS.md. Les rushes bruts, eux, restent suivis.
 **/rushes/*-nue.mp4
+**/rushes/*-large.mp4
 
 # Vidéo de synthèse écrite par tests/fabrique.py
 /test_video.mp4
