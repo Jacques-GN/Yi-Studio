@@ -58,6 +58,11 @@ class RegieTest(unittest.TestCase):
                           derush / "mots.json")
         regie.carte_revue(self.projet)      # comme `servir` : la carte est posée avant de répondre aux requêtes
         self.serveur = regie.creer_serveur(self.projet)
+        self.notifications = []
+        def notifier(projet, carte_id, reponse):
+            self.notifications.append((carte_id, reponse))
+            return {"envoye": True, "session": "test"}
+        self.serveur.notifier = notifier
         self.port = self.serveur.server_address[1]
         self.thread = threading.Thread(target=self.serveur.serve_forever, daemon=True)
         self.thread.start()
@@ -161,6 +166,16 @@ class RegieTest(unittest.TestCase):
         self.assertEqual(self.get("/media/etat.json")[0], 403)          # le JSON du projet n'est pas un média
         self.assertEqual(self.get("/media/etapes/monter/v1/absent.mp4")[0], 404)
 
+    def test_message_notification_contient_les_retours(self):
+        message = regie._texte_notification("monter-v1-revue", {"valeur": "retoucher", "retours": [
+            {"type": "sous_titre", "t_s": 2.0, "fin_s": 3.5, "note": "Texte corrigé"},
+            {"type": "commentaire", "t_s": 4.0, "note": "Monter les sous-titres"},
+        ]})
+        self.assertIn("monter-v1-revue", message)
+        self.assertIn("Texte corrigé", message)
+        self.assertIn("Monter les sous-titres", message)
+        self.assertIn("2.00 s → 3.50 s", message)
+
     def test_reponse_ecrite_une_seule_fois(self):
         retours = [{"id": "r1", "t_s": 3.2, "type": "commentaire", "note": "Trop lent", "portee": "style"}]
         code, corps = self.post({"carte": "monter-v1-revue", "valeur": "retoucher", "texte": "Bien", "retours": retours})
@@ -169,6 +184,8 @@ class RegieTest(unittest.TestCase):
         self.assertEqual(reponse["source"], "regie")
         self.assertEqual(reponse["retours"][0]["portee"], "style")
         self.assertEqual(reponse["valeur"], "retoucher")
+        self.assertEqual(self.notifications[0][0], "monter-v1-revue")
+        self.assertEqual(json.loads(corps)["notification"], {"envoye": True, "session": "test"})
         code, _ = self.post({"carte": "monter-v1-revue", "valeur": "valider", "retours": []})
         self.assertEqual(code, 409)                                    # jamais deux réponses à la même carte
 

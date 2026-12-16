@@ -10,7 +10,7 @@ import { afficher as afficherBarreLaterale, basculerBarreLaterale, chercher, cho
 import { afficherTemps, basculerLecture, basculerMuet, brancher as brancherLecteur, sauter, vitesseSuivante, video } from "./lecteur.js";
 import { afficherPistes, basculerPistes, brancher as brancherTimeline, choisirSousTitre, dessinerOnde, gratter, reglerZoom } from "./timeline.js";
 import { afficher as afficherTranscript, brancher as brancherTranscript, couperSelection, viderSelection } from "./transcript.js";
-import { afficher as afficherRetours, brancher as brancherRetours, chercherTemps, changerPortee, clearSousTitre, copier, decider, filtrer, mode, reprendreReponse, resoudreRetour, supprimerRetour, soumettre } from "./feedback.js";
+import { afficher as afficherRetours, annulerDecision, brancher as brancherRetours, chercherTemps, changerPortee, clearSousTitre, confirmerDecision, copier, decider, filtrer, mode, reprendreReponse, resoudreRetour, supprimerRetour, soumettre } from "./feedback.js";
 import { brancher as brancherFichiers } from "./fichiers.js";
 import { afficherPanneau, ajouterOption, initialiser as initialiserOptions, optionKindChanged } from "./options.js";
 import { showToast } from "./toast.js";
@@ -243,4 +243,6 @@ Object.assign(window, {
   chercherTemps,
   copyAllFeedback: copier,
   submitDecision: decider,
+  cancelDecision: annulerDecision,
+  confirmDecision: confirmerDecision,
 });
