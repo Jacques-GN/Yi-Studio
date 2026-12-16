@@ -174,7 +174,10 @@ La revue est servie par **`yi regie <dossier>`** (`yi/regie.py`, page `yi/regie_
 contrôle de `Host` (boucle locale + port) et d'`Origin`, aucun en-tête CORS, médias servis par chemin relatif validé
 avec plages HTTP (`Range`), types limités à la vidéo, l'image et le son. `GET /api/revue` donne la carte, les mots du
 transcript (`t`, `fin`, `texte`), `ouverture_s` (décalage aperçu/voix) et la réponse éventuelle ; `POST /api/repondre`
-appelle `cartes.repondre` avec `source: "regie"`, donc une seule réponse possible (409 ensuite). Le brouillon de la
+appelle `cartes.repondre` avec `source: "regie"`, donc une seule réponse possible (409 ensuite). Après une deuxième
+confirmation dans la page, la route transmet aussi le détail à la session OpenCode (`OPENCODE_SESSION_ID` ou
+`YI_OPENCODE_SESSION`) et renvoie `notification: {envoye, raison?}` à côté de `reponse` ; un échec de notification
+n'annule jamais la réponse écrite. Le brouillon de la
 revue reste dans le navigateur (`localStorage`) ; seules les images de référence déposées sont écrites avant la
 décision, comme médias de travail sous `medias/revue/<carte>/`. `POST /api/image?carte=…` accepte PNG/JPEG/WebP de
 10 Mo au plus, vérifie la signature des octets et choisit le nom. `GET /api/onde?version=…` renvoie les niveaux RMS

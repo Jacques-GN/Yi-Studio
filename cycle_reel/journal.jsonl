@@ -40,3 +40,4 @@
 {"quand": "2026-12-03T17:05:05Z", "type": "porte", "etape": "monter", "passage": "etapes/monter/v3", "ok": true, "echecs": []}
 {"quand": "2026-12-04T12:18:49Z", "type": "carte_remplacee", "carte": "monter-v2-revue", "etape": "monter", "par": "monter-v3-revue"}
 {"quand": "2026-12-04T12:18:49Z", "type": "carte", "carte": "monter-v3-revue", "etape": "monter", "question": "On garde le montage v3 ?"}
+{"quand": "2026-12-04T14:59:08Z", "type": "reponse", "carte": "monter-v3-revue", "valeur": "retoucher", "source": "regie"}

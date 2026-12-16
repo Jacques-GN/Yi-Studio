@@ -86,8 +86,12 @@ Le front est découpé en modules ES (`regie_statique/js/`), Tailwind et polices
 de Feedback est en français et cliquable ; une aide dynamique explique Comment, Cut et Sous-titre sous les boutons.
 `?version=v1` rouvre une version en lecture seule si répondue ; les versions affichent
 Validée / À retoucher / Ouverte. La réponse part par `cartes.repondre` (`source: "regie"`), une seule fois ;
-« Retoucher » sans retour reste bloqué. Brouillon `localStorage`.
-**Tests** : `tests/test_regie.py` (15 tests HTTP, dont dessin, upload et SSE) et `tests/test_regie_navigateur.cjs`
+« Retoucher » sans retour reste bloqué. Brouillon `localStorage`. **Depuis le 04/12/2026, l'envoi exige une deuxième
+confirmation** dans une boîte dédiée (annulation sans écriture), puis `avertir_assistant` poste immédiatement le détail
+des retours à la session OpenCode (`OPENCODE_SESSION_ID` ou `YI_OPENCODE_SESSION`, CLI local auto-détecté). La page
+affiche « L'assistant les a bien reçues » seulement si le service a répondu ; sinon elle dit que la réponse est
+enregistrée mais que la notification a échoué, sans jamais perdre la réponse.
+**Tests** : `tests/test_regie.py` (16 tests HTTP, dont dessin, upload, notification et SSE) et `tests/test_regie_navigateur.cjs`
 (**11 parcours Playwright**, node:test + Playwright déjà présent dans `~/.local/share/yi-runtime`, aucune dépendance
 ajoutée) : chargement hors ligne, scroll du transcript, aide Feedback, onde, sous-titre, dessin, Options, drop PNG,
 zoom/responsive et réponse SSE.
