@@ -147,17 +147,16 @@ def _cli_opencode():
     configure = os.environ.get("OPENCODE_CLI")
     if configure and Path(configure).expanduser().is_file():
         return str(Path(configure).expanduser())
-    for nom in ("opencode-cli", "opencode"):
-        trouve = shutil.which(nom)
-        if trouve:
-            return trouve
+    trouve = shutil.which("opencode-cli")
+    if trouve:
+        return trouve
     appdata = os.environ.get("APPDATA")
-    if appdata:
+    if appdata:   # le CLI Desktop sait retrouver le service et son auth ; le raccourci npm peut être cassé
         candidats = list((Path(appdata) / "ai.opencode.desktop" / "cli").glob("*/opencode-cli.exe"))
         candidats.sort(key=lambda p: p.stat().st_mtime, reverse=True)
         if candidats:
             return str(candidats[0])
-    return None
+    return shutil.which("opencode")
 
 
 def _texte_notification(carte_id, reponse):
