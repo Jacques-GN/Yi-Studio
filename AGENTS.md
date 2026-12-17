@@ -163,7 +163,27 @@ seule source de vérité par information : propose un alignement (règles de sty
 - Aucune publication sans validation du créateur ; chaque information publiée a une source ; jamais de visage réel généré ou modifié par IA ; une
   voix n'est clonée qu'avec autorisation écrite consignée ; mentionner les contenus IA quand la plateforme l'exige.
 
-## 13. Façon de travailler avec le créateur
+## 13. Outils et portabilité (décidé le 17/12/2026)
+Le projet doit être repris sur un autre PC (Windows 11, **8 Go de RAM minimum**) par un agent qui n'a pas l'historique de la
+conversation. Pour tout dépôt extérieur (rea-video, HyperFrames, kit-short-viral…) :
+- **Petite brique** (quelques fonctions, un fichier, aucune dépendance lourde) : copiée dans `yi/`, avec l'attribution et la
+  licence notées dans `THIRD_PARTY.md`.
+- **Outil clé** : jamais copié, jamais approximé. Il est installé et **imposé** : `yi installer` l'installe, `yi verifier`
+  refuse de lancer un travail s'il manque (code 5, commande exacte affichée). **Pas de repli dégradé** : on installe, on ne
+  produit pas une version au rabais.
+- **Outil hors cœur** (Blender, 3D lourde) : la fonction est indisponible, jamais approximée ; il s'installe quand une vidéo
+  le déclare.
+Deux niveaux :
+- **Socle** (toujours, imposé) : Python du kit, ffmpeg/ffprobe, Playwright + Chromium, Whisper `small`, OCR RapidOCR,
+  `rea-video` et ses modèles, moteur `motion_dom`. Il doit produire une vidéo du genre de `Download 2` (motion code),
+  `Download 3` (face caméra + UI) et `Download 5` (habillage texte/son ; le rendu 3D lui-même demande Blender).
+- **Extensions déclarées par la vidéo** : `blender`, `three`, etc., listées dans le projet de la vidéo ; `yi verifier` exige
+  le socle plus ces extensions, rien de plus.
+Une vidéo validée **épingle les versions** des outils utilisés (même principe que `yi methodes verifier`) ; reproduire cette
+vidéo exige les mêmes versions, sinon le projet le dit. Manifeste et installation : `docs/OUTILS.md`. Références :
+`docs/REFERENCES.md`. Carte du dépôt : `docs/ARCHITECTURE.md`.
+
+## 14. Façon de travailler avec le créateur
 Il écrit en français et veut des réponses courtes, **une seule question à la fois**. En mode plans : un résumé court dans le chat, puis attends son feu
 vert. Ne dis jamais qu'une commande ou un test a marché sans l'avoir lancé. Ne rouvre pas la question des licences. Pas de longs rapports en fichiers.
 **Commits fréquents (demande du 03/12/2026)** : chaque modification importante ou étape clé est commitée **et poussée** sur

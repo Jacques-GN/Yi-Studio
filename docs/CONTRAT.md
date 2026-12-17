@@ -527,4 +527,38 @@ Un lecteur v1 ignore les champs qu'il ne connaît pas ; un fichier v1 reste lisi
 
 ---
 
-*Document reconstitué depuis `yi/contrat.py`, `yi/projet.py`, `yi/cartes.py`, `yi/montage/scenes.py`, `yi/montage/realisation.py`, `yi/transcription.py`, `yi/idees.py`, `yi/reglages.py` — 27/11/2026.*
+## 13. Fiche de style d'une référence (`skills/monter/bibliotheque/`)
+
+Une vidéo de référence analysée donne une fiche versionnée avec le pack :
+
+```
+skills/monter/bibliotheque/<id>/
+  fiche.json    données structurées
+  fiche.md      résumé lisible
+```
+
+`<id>` est stable (par exemple `download-2-remotion`). Le montage le cite : chaque passage d'atelier `motion` porte
+`reference` (texte ou `{"id": …}`), lu par `yi/montage/realisation.py` (`reference_id`) ; `yi/montage/equilibre.py` refuse un
+passage motion sans référence.
+
+`fiche.json` (version 1) :
+
+| Champ | Contenu |
+|---|---|
+| `version` | `1` |
+| `id` | identifiant stable de la référence |
+| `source` | `fichier`, `sha256`, `duree_s`, `largeur`, `hauteur`, `ips`, `ratio` |
+| `production` | `[{type, secondes, part}]` : `code_render`, `screen_capture`, `cg_3d`, `ai_video`, `footage` |
+| `rythme` | `plans`, `coupes_par_minute`, `duree_mediane_s`, `plus_court_s`, `plus_long_s` |
+| `plans` | `[{n, debut_s, fin_s, duree_s, transition}]` |
+| `textes` | `lignes_sous_titre`, `mots_par_ligne_median`, `entrees` (hard in, type-on, fade, pop), `mots_cles_colores` |
+| `son` | `bpm`, `coupes_sur_beat`, `effets`, `familles` (whoosh, clic, pop…), `effets_sur_texte` |
+| `regles` | phrases courtes réutilisables par le monteur |
+
+La fiche ne remplace pas `scenes.json` : elle **guide** le motion (gabarits de sous-titres, palette de sons, rythme) et ne
+décrit jamais le contenu d'une vidéo du créateur. Une fiche se régénère à partir du `breakdown.json` de rea-video ; les
+médias lourds restent dans le runtime local, jamais dans git.
+
+---
+
+*Document reconstitué depuis `yi/contrat.py`, `yi/projet.py`, `yi/cartes.py`, `yi/montage/scenes.py`, `yi/montage/realisation.py`, `yi/transcription.py`, `yi/idees.py`, `yi/reglages.py` — 27/11/2026 ; section 13 ajoutée le 17/12/2026.*
