@@ -1,6 +1,6 @@
 {
  "contrat": 1,
- "maj": "2026-12-04T14:59:08Z",
+ "maj": "2026-12-17T11:36:00Z",
  "etapes": {
   "derush": {
    "statut": "fait",
@@ -8,9 +8,9 @@
    "message": "Derush v3 : 121,94 s vers 97,74 s"
   },
   "monter": {
-   "statut": "a_toi",
-   "version": 3,
-   "message": "Assemblage de etapes/monter/v3"
+   "statut": "en_cours",
+   "version": 4,
+   "message": "Assemblage de etapes/monter/v4"
   }
  },
  "cartes": [

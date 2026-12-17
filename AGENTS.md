@@ -141,13 +141,28 @@ n'est pas le goulot, inutile d'optimiser le code pour la vitesse ; les rendus so
   ouvertes : 97,744 s, synchro 0,01 s, −13,9 LUFS, aucun noir/gel/flash. La revue humaine du master reste à faire.
 - Le runtime whisper et les modèles de `references/` restent hors git ; `prise-large.mp4` est régénérable et ignoré.
 
+### Sous-titres v4 et briques de style (17/12/2026)
+- `scenes.json` (`docs/CONTRAT.md` §6.2) accepte pour `texte`/`carton` : `entree` (`monte`, `franche`, `machine`), `mots_par_groupe`
+  (1 à 6), `son_entree` (souffle court, rôle `transition` de la palette, au départ de chaque ligne, vérifié sur les
+  poses : écart 0 image).
+- `yi/rendu/motion_dom/gabarits.py` : un sous-titre prend par défaut **3 mots par ligne au plus** (répartition 3+1 →
+  2+2 via `grouper(..., repartir=True)`, jamais de ligne seule), la position `POSITION_SOUS_TITRE_PART = 0,76` (au lieu
+  de 0,833), l'entrée **franche** (`hard in`, mot visible dès son instant) ; `entree="machine"` fait un type-on lettre à
+  lettre ; `moteur.js` (`E.groupe`/`E.montrerMots`) gère les trois entrées. Dernière ligne : la fin ne passe jamais avant
+  son début (défaut corrigé à `l'IA.` en fin de `st-s09`).
+- **v4** : `yi monter suivante cycle_reel` depuis v3 (motion propre `v4/motion`), `st-s09` reçoit le texte corrigé de la
+  note 35,61 s (identique mot à mot à la transcription). Aperçu et master 16:9 rendus, **porte ouverte** (97,744 s,
+  synchro 0,01 s, −13,9 LUFS, aucun noir/gel/flash) ; images contrôlées (« tu le délègues » sur 3 mots, plus haut).
+  Suite complète : 105 tests OK. Reste la revue humaine de v4.
+
 ## 9. Ordre de travail
 0. Hygiène **faite** (CONTRAT.md, docs, nettoyage identité en cours).
 1. Étudier le zip `kit-short-viral.zip` dans `references/` (optionnel, pour s'inspirer).
 2. Whisper.cpp Windows installé et mesuré ; transcription rapide **résolue le 04/12/2026** (small, 16 threads, timeout).
 3. Pont orchestrateur (`yi_agent.py` → commandes `short`/`page` fermées) **fait et vérifié**.
 4. **Premier cycle : un Short monté depuis une prise brute** validé le 01/12/2026 ; **export 16:9 v3 rendu et contrôlé
-   le 04/12/2026**. Reste seulement la revue humaine du master 16:9.
+   le 04/12/2026**, puis **v4** (retouches de revue : sous-titres 2–3 mots, plus haut, entrée franche, `st-s09` corrigé)
+   rendue et porte ouverte le 17/12/2026. Reste la revue humaine de v4.
 5. Écran de revue : **terminé et vérifié le 04/12/2026**, tests HTTP + 11 parcours Playwright.
 6. Adaptateurs images (Flow-compatible) et veille (YouTube API / yt-dlp).
 7. Vidéo longue (moteur de référence : pack `yi monter assembler` vs module Shorts `short.mjs`), puis voix off, preuves, publication.

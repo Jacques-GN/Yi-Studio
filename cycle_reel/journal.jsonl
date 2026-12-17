@@ -41,3 +41,9 @@
 {"quand": "2026-12-04T12:18:49Z", "type": "carte_remplacee", "carte": "monter-v2-revue", "etape": "monter", "par": "monter-v3-revue"}
 {"quand": "2026-12-04T12:18:49Z", "type": "carte", "carte": "monter-v3-revue", "etape": "monter", "question": "On garde le montage v3 ?"}
 {"quand": "2026-12-04T14:59:08Z", "type": "reponse", "carte": "monter-v3-revue", "valeur": "retoucher", "source": "regie"}
+{"quand": "2026-12-17T11:15:26Z", "type": "etape", "etape": "monter", "statut": "en_cours", "version": 4}
+{"quand": "2026-12-17T11:15:26Z", "type": "etape", "etape": "monter", "statut": "en_cours", "depuis": "etapes/monter/v3", "choix": {}}
+{"quand": "2026-12-17T11:18:48Z", "type": "etape", "etape": "monter", "statut": "en_cours", "message": "Assemblage de etapes/monter/v4"}
+{"quand": "2026-12-17T11:35:31Z", "type": "porte", "etape": "monter", "passage": "etapes/monter/v4", "ok": false, "echecs": ["fichiers"]}
+{"quand": "2026-12-17T11:36:00Z", "type": "etape", "etape": "monter", "statut": "en_cours", "message": "Assemblage de etapes/monter/v4"}
+{"quand": "2026-12-17T11:37:09Z", "type": "porte", "etape": "monter", "passage": "etapes/monter/v4", "ok": true, "echecs": []}
