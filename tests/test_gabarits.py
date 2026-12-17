@@ -68,6 +68,68 @@ class TestGroupes(unittest.TestCase):
         self.assertIn("P.texte.famille", sous_titre)
 
 
+class TestSousTitre(unittest.TestCase):
+    """Sous-titres inspirés des fiches de style : 2–3 mots, plus haut, entrée franche, souffle optionnel."""
+
+    def _mots(self, n):
+        return [{"texte": f"mot{i}", "t": i * 0.4, "fin": i * 0.4 + 0.3} for i in range(n)]
+
+    def test_deux_a_trois_mots_par_ligne(self):
+        for n in (5, 8, 12, 17):
+            groupes = gabarits.grouper(self._mots(n), gabarits.MOTS_PAR_GROUPE_SOUS_TITRE, repartir=True)
+            tailles = [len(g) for g in groupes]
+            self.assertTrue(all(2 <= t <= 3 for t in tailles), (n, tailles))
+            self.assertEqual(sum(tailles), n)
+
+    def test_trois_plus_un_devient_deux_plus_deux(self):
+        mots = self._mots(4)
+        groupes = gabarits.grouper(mots, 3, repartir=True)
+        self.assertEqual([len(g) for g in groupes], [2, 2])
+        self.assertEqual([m["texte"] for g in groupes for m in g], [m["texte"] for m in mots])
+
+    def test_sous_titre_plus_haut_et_entree_franche(self):
+        code = gabarits.phrase("st", 0.0, 3.0, self._mots(6), "transparent", 30, 1920, 1080, sous_titre=True)
+        self.assertIn(f"y: {round(1080 * gabarits.POSITION_SOUS_TITRE_PART)}", code)
+        self.assertIn('entree: "franche"', code)
+        self.assertNotIn("E.son(grp.spans[0]", code)
+        titre = gabarits.phrase("tx", 0.0, 3.0, self._mots(6), "transparent", 30, 1920, 1080)
+        self.assertIn(f"y: {round(1080 * 0.833)}", titre)
+        self.assertIn('entree: "monte"', titre)
+
+    def test_entree_machine_et_souffle(self):
+        code = gabarits.phrase("st", 0.0, 3.0, self._mots(6), "transparent", 30, 1080, 1920, sous_titre=True,
+                               entree="machine", son_entree=True)
+        self.assertIn('entree: "machine"', code)
+        self.assertIn("this.G.forEach(grp => E.son(grp.spans[0], 'transition', 'secondaire', 'souffle'));", code)
+        with self.assertRaises(ValueError):
+            gabarits.phrase("st", 0.0, 3.0, self._mots(2), entree="inconnue")
+
+    def test_mots_par_groupe_choisi(self):
+        code = gabarits.phrase("st", 0.0, 3.0, self._mots(6), "transparent", 30, 1080, 1920, par_groupe=2)
+        groupes = json.loads(re.search(r"const GROUPES = (\[.*?\]);", code, re.S).group(1))
+        self.assertEqual([len(g["mots"]) for g in groupes], [2, 2, 2])
+
+    def test_scenes_valide_les_options_de_texte(self):
+        base = {"contrat_scenes": 1, "format": "face-camera-demos", "derush": "etapes/derush/v1",
+                "scenes": [{"id": "s01", "debut": 0, "fin": 6, "fonction": "autre", "intention": "test", "passages": []}],
+                "elements": [{"id": "t1", "type": "texte", "debut": 0.0, "fin": 5.0, "sous_titre": True,
+                              "entree": "machine", "mots_par_groupe": 3, "son_entree": True}]}
+        S.valider_structure(base)
+        for champ, valeur in (("entree", "flou"), ("mots_par_groupe", 9), ("mots_par_groupe", True),
+                              ("son_entree", "oui")):
+            mauvais = json.loads(json.dumps(base))
+            mauvais["elements"][0][champ] = valeur
+            with self.assertRaises(S.ScenesInvalides):
+                S.valider_structure(mauvais)
+
+    def test_derniere_ligne_visible(self):
+        # dernière ligne : la fin ne passe jamais avant son début (bug de la dernière ligne trop courte)
+        mots = [{"texte": "l'IA.", "t": 5.0, "fin": 5.2}]
+        code = gabarits.phrase("st", 0.0, 5.15, mots, "transparent", 30, 1920, 1080, sous_titre=True)
+        g = json.loads(re.search(r"const GROUPES = (\[.*?\]);", code, re.S).group(1))[0]
+        self.assertGreaterEqual(g["fin"], g["debut"])
+
+
 class TestMotsExacts(unittest.TestCase):
     def test_element_exact_garde_ses_bornes(self):
         doc = {"contrat_scenes": 1, "format": "face-camera-demos", "derush": "etapes/derush/v1",

@@ -379,7 +379,7 @@ Un **nombre** (secondes sur l'horloge de la sortie du dérush) **ou** un **mot d
 | `insert` | média opaque plein cadre (vidéo/image) | `fichier`, `entree`, `vitesse`, `zoom`, `marge`, `surligne` |
 | `calque` | média transparent posé sur l'image | `fichier`, `entree`, `vitesse`, `zoom` |
 | `motion` | module du moteur DOM (`modules/<module>.js`) | `module` |
-| `texte` | phrase centrée en bas, mot à mot sur la voix | `texte`, `accent` (liste de mots), `mots`, `sous_titre` |
+| `texte` | phrase centrée en bas, mot à mot sur la voix | `texte`, `accent` (liste de mots), `mots`, `sous_titre`, `entree`, `mots_par_groupe`, `son_entree` |
 | `carton` | phrase centrée seule sur noir | `texte`, `accent` |
 | `vignette` | angle caméra en vignette (haut-droite) | `angle` |
 | `plan` | angle caméra plein cadre (multicaméra) | `angle` |
@@ -389,7 +389,15 @@ Champs d'un élément `texte` (sous-titres) :
   resserrer l'élément sur ses mots. À utiliser quand `debut`/`fin` sont déjà des bornes exactes (sous-titres calés sur
   les scènes) : deux éléments qui se suivent ne se chevauchent alors jamais, donc pas de doublon à la frontière.
 - `sous_titre: true` : police de **texte** de l'identité (sans empattement, lisible en petit) au lieu de la police de
-  titre. Un sous-titre se lit, un titre se regarde.
+  titre. Un sous-titre se lit, un titre se regarde. Suit les fiches de style (`download-2`, `download-5`) : 3 mots par
+  ligne au plus (2 à 3 après répartition), placé plus haut (`POSITION_SOUS_TITRE_PART = 0,76` contre 0,833 pour un
+  texte), entrée franche (`hard in`) par défaut.
+- `entree` (texte, carton) : `"monte"` (défaut hors sous-titre), `"franche"` (hard in), `"machine"` (type-on, lettre à
+  lettre). Un sous-titre prend `"franche"` par défaut.
+- `mots_par_groupe` (texte, carton) : mots par ligne, de 1 à 6 (défaut : 3 pour un sous-titre ou un carton, 4 sur la
+  caméra).
+- `son_entree: true` (texte, carton) : un souffle court (rôle `transition` de la palette, secondaire) au départ de
+  chaque ligne.
 - Sans `texte`, les mots affichés sont ceux de la voix sur l'intervalle ; avec `texte`, c'est le texte écrit qui prime.
 
 ### 6.3 Raccords (champ facultatif `raccord`)
