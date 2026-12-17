@@ -875,6 +875,8 @@ def analyseur():
     ajouter_motion(sous)
     from .idees import ajouter_cli as ajouter_idees
     ajouter_idees(sous)
+    from .reference import ajouter_cli as ajouter_reference
+    ajouter_reference(sous)
     return p
 
 
@@ -888,6 +890,7 @@ def main(argv=None):
     # la transcription, la diffusion et les modèles de visage.
     from .media import ErreurMedia
     from .transcription import CleManquante, ErreurTranscription
+    from .reference import ReferenceIndisponible
     from .visage import VisageIndisponible
     from .diffusion import EnvoiImpossible
     from .generation import GenerateurIndisponible
@@ -899,7 +902,7 @@ def main(argv=None):
     except PorteFermee:
         return 4
     except (ErreurMedia, CleManquante, ErreurTranscription, GenerateurIndisponible, EnvoiImpossible,
-            VisageIndisponible) as erreur:
+            ReferenceIndisponible, VisageIndisponible) as erreur:
         print(f"yi : {erreur}", file=sys.stderr)
         return 5
     except (ContratInvalide, DejaRepondue, VerrouIndisponible, ReglagesInvalides, FileNotFoundError,

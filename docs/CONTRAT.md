@@ -537,9 +537,11 @@ skills/monter/bibliotheque/<id>/
   fiche.md      résumé lisible
 ```
 
-`<id>` est stable (par exemple `download-2-remotion`). Le montage le cite : chaque passage d'atelier `motion` porte
-`reference` (texte ou `{"id": …}`), lu par `yi/montage/realisation.py` (`reference_id`) ; `yi/montage/equilibre.py` refuse un
-passage motion sans référence.
+`<id>` est stable (par exemple `download-2`). Ces fiches décrivent les vidéos de référence du pack. Elles ne remplacent
+pas la bibliothèque de moments du créateur (`[montage] references`, `yi/montage/references.py`) que cite `reference` dans
+`realisation.json` (lu par `yi/montage/realisation.py`, `reference_id` ; `yi/montage/equilibre.py` refuse un passage motion
+sans référence). La fiche de style est lue par l'agent (`yi reference montrer <id>`) au moment d'écrire les modules de
+motion.
 
 `fiche.json` (version 1) :
 
@@ -551,7 +553,7 @@ passage motion sans référence.
 | `production` | `[{type, secondes, part}]` : `code_render`, `screen_capture`, `cg_3d`, `ai_video`, `footage` |
 | `rythme` | `plans`, `coupes_par_minute`, `duree_mediane_s`, `plus_court_s`, `plus_long_s` |
 | `plans` | `[{n, debut_s, fin_s, duree_s, transition}]` |
-| `textes` | `lignes_sous_titre`, `mots_par_ligne_median`, `entrees` (hard in, type-on, fade, pop), `mots_cles_colores` |
+| `textes` | `lignes_sous_titre`, `mots_par_ligne_median` (lignes de 2 mots et plus), `lignes_d_un_mot`, `entrees` (hard in, type-on, fade, pop), `couleurs` |
 | `son` | `bpm`, `coupes_sur_beat`, `effets`, `familles` (whoosh, clic, pop…), `effets_sur_texte` |
 | `regles` | phrases courtes réutilisables par le monteur |
 
