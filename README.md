@@ -126,8 +126,8 @@ Node passent exclusivement par les outils `short` et `page`.
 python -m unittest discover -s tests
 ```
 
-**83 tests passent** (contrat, cartes, timeline, transcription, gabarits de texte, régie, pont orchestrateur et
-optimisations), plus les 11 parcours Playwright de la régie (`node --test tests/test_regie_navigateur.cjs`).
+**105 tests passent** (contrat, cartes, timeline, transcription, gabarits de texte, régie, références de style, pont
+orchestrateur et optimisations), plus les 11 parcours Playwright de la régie (`node --test tests/test_regie_navigateur.cjs`).
 
 Une vraie prise de 2 min 02 (360×640) est versionnée dans `cycle_reel/` avec l'accord du créateur. Le cycle a été mené au
 bout et validé le 01/12/2026 :
@@ -136,8 +136,10 @@ bout et validé le 01/12/2026 :
 - **Montage v1** : aperçu 9:16 validé, puis **v2** avec les 19 sous-titres du studio, validé aussi.
 - Résultat 9:16 : `cycle_reel/etapes/monter/v2/apercu.mp4`, 404×720@30, 97,74 s, −13,9 LUFS.
 - **Montage v3 en 16:9** : `scenes.json` en 1920×1080, caméra `prise-large.mp4` (image verticale entière sur fond flou),
-  aperçu 1280×720 et master 1920×1080@30, 97,744 s. Les deux portes sont ouvertes (synchro 0,01 s, −13,9 LUFS, aucun
-  noir/gel/flash) ; **la revue humaine du master reste à faire**.
+  aperçu 1280×720 et master 1920×1080@30, 97,744 s. Revue répondue : deux retouches (sous-titres plus courts et plus haut).
+- **Montage v4 en 16:9** : sous-titres **2–3 mots par ligne**, position plus haute, entrée franche, `st-s09` corrigé.
+  Aperçu et master 1920×1080@30 rendus, porte ouverte (97,744 s, synchro 0,01 s, −13,9 LUFS, aucun noir/gel/flash) ;
+  **la revue humaine de v4 reste à faire**.
 - Whisper est transcrit par `ggml-small` à 16 threads : 97,7 s d'audio en 33,6 s sur le PC de développement.
 
 Une limite connue, à ne pas présenter comme résolue : la prise d'origine contient déjà des textes incrustés. Le karaoké
@@ -154,7 +156,7 @@ Seul `.env` contient des secrets et reste hors du dépôt.
 Yi-studio/
 ├─ AGENTS.md / CLAUDE.md       consignes pour les agents
 ├─ README.md / INSTALLATION.md
-├─ docs/CONTRAT.md             contrat reconstitué depuis le code
+├─ docs/                        CONTRAT.md, ARCHITECTURE.md, OUTILS.md, REFERENCES.md
 ├─ THIRD_PARTY.md              origine des briques tierces
 ├─ yi_agent.py                 orchestrateur API
 ├─ bin/yi                      point d'entrée de la commande yi
@@ -168,9 +170,11 @@ Yi-studio/
 
 ## Prochaine étape
 
-1. Faire la revue humaine du master 16:9 (`cycle_reel/etapes/monter/v3/final.mp4`) et appliquer les retours éventuels.
-2. Construire les adaptateurs d'images et la veille YouTube.
-3. Passer à la vidéo longue, puis à la voix off, aux preuves et à la publication.
+1. Faire la revue humaine de v4 (`cycle_reel/etapes/monter/v4/final.mp4`) et appliquer les retours éventuels.
+2. Brancher les fiches de style (`skills/monter/bibliotheque/`) sur les gabarits et recettes ; intégrer `rea-video` à
+   `yi installer`.
+3. Construire les adaptateurs d'images et la veille YouTube.
+4. Passer à la vidéo longue, puis à la voix off, aux preuves et à la publication.
 
 ## Garde-fous
 
