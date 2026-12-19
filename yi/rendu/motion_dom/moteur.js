@@ -128,7 +128,9 @@
     return k => { p.style.strokeDashoffset = L * (1 - k); };
   };
 
-  // groupe de mots centré : mots posés à leur place finale, montée de 20 px en 0,4 s, mot d'accent dans la police et la couleur d'accent du thème
+  // groupe de mots centré : mots posés à leur place finale, mot d'accent dans la police et la couleur d'accent du thème
+  // opts.entree : 'monte' (montée de 20 px en 0,4 s, défaut), 'franche' (hard in : le mot paraît à son instant, sans
+  // fondu ni glissement) ou 'machine' (type-on : le mot s'écrit de gauche à droite en ~0,045 s par lettre)
   E.groupe = (parent, mots, opts = {}) => {
     const g = E.el('div', 'coop abs', parent);
     E.css(g, { left: '0', width: E.W + 'px', textAlign: 'center', top: (opts.y ?? Math.round(E.H * 0.833)) + 'px', fontSize: (opts.size ?? 66) + 'px' });
@@ -139,17 +141,29 @@
       if (i < mots.length - 1) g.appendChild(document.createTextNode(' '));
       return s;
     });
-    return { g, spans };
+    return { g, spans, entree: opts.entree || 'monte' };
   };
   // mots posés au fil de la voix ; la ligne reste centrée sur les mots déjà dits (glissement doux, pas de saut)
   E.montrerMots = (grp, temps, t, fin, centrer = true) => {
     if (!grp.mes) grp.mes = grp.spans.map(s => [s.offsetLeft, s.offsetWidth]);
+    const entree = grp.entree || 'monte';
     let cx = null;
     grp.spans.forEach((s, i) => {
-      const k = E.eo(E.prog(t, temps[i] - 0.12, temps[i] + 0.28));
       const out = fin != null ? 1 - E.eo(E.prog(t, fin, fin + 0.22)) : 1;
-      s.style.opacity = k * out;
-      s.style.transform = `translateY(${(1 - k) * 20 - (1 - out) * 10}px)`;
+      if (entree === 'franche') {
+        s.style.opacity = (t >= temps[i] ? 1 : 0) * out;
+        s.style.transform = `translateY(${-(1 - out) * 10}px)`;
+      } else if (entree === 'machine') {
+        const duree = Math.max(0.12, 0.045 * (s.textContent || '').length);
+        const k = E.prog(t, temps[i], temps[i] + duree);
+        s.style.opacity = (t >= temps[i] ? 1 : 0) * out;
+        s.style.clipPath = k >= 1 ? 'none' : `inset(0 ${(1 - k) * 100}% 0 0)`;
+        s.style.transform = `translateY(${-(1 - out) * 10}px)`;
+      } else {
+        const k = E.eo(E.prog(t, temps[i] - 0.12, temps[i] + 0.28));
+        s.style.opacity = k * out;
+        s.style.transform = `translateY(${(1 - k) * 20 - (1 - out) * 10}px)`;
+      }
     });
     if (centrer) {
       const m = grp.mes, L = m[0][0];

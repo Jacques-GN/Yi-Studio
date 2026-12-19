@@ -138,13 +138,19 @@ test("la régie est fonctionnelle dans Chromium", { timeout: 90000 }, async (t) 
       }
     });
 
-    await t.test("SSE : réponse extérieure et lecture seule", async () => {
-      const reponse = await contexte.request.post(`${url}api/repondre`, {
-        data: { carte: "monter-v1-revue", valeur: "valider", texte: "", retours: [] },
-      });
-      assert.equal(reponse.status(), 200);
-      await page.waitForFunction(() => document.querySelector("#validateBtn").disabled, { timeout: 10000 });
+    await t.test("double confirmation et notification de réception", async () => {
+      await page.locator("#reviseBtn").click();
+      assert.equal(await page.locator("#confirmOverlay").isVisible(), true);
+      await page.locator("#confirmCancelBtn").click();
+      assert.equal(await page.locator("#confirmOverlay").isVisible(), false);
+      assert.equal(await page.locator("#reviseBtn").isDisabled(), false);
+
+      await page.locator("#reviseBtn").click();
+      await page.locator("#confirmSendBtn").click();
+      await page.waitForFunction(() => document.querySelector("#sendNotice").classList.contains("flex"));
+      assert.ok((await page.locator("#sendNoticeText").textContent()).includes("bien reçues"));
       assert.equal(await page.locator("#validateBtn").isDisabled(), true);
+      assert.equal(await page.locator("#reviseBtn").isDisabled(), true);
     });
 
     assert.deepEqual(erreurs, []);

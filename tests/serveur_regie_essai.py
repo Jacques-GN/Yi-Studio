@@ -41,6 +41,7 @@ def main():
     mots_json_de_test([(0.0, 4.0, " ".join(f"mot{i}" for i in range(160)))], derush / "mots.json")
     regie.carte_revue(projet)
     serveur = regie.creer_serveur(projet)
+    serveur.notifier = lambda projet, carte_id, reponse: {"envoye": True, "session": "test"}
     thread = threading.Thread(target=serveur.serve_forever, daemon=True)
     thread.start()
     print(regie.adresse(serveur), flush=True)

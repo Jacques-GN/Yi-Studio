@@ -86,8 +86,12 @@ Le front est découpé en modules ES (`regie_statique/js/`), Tailwind et polices
 de Feedback est en français et cliquable ; une aide dynamique explique Comment, Cut et Sous-titre sous les boutons.
 `?version=v1` rouvre une version en lecture seule si répondue ; les versions affichent
 Validée / À retoucher / Ouverte. La réponse part par `cartes.repondre` (`source: "regie"`), une seule fois ;
-« Retoucher » sans retour reste bloqué. Brouillon `localStorage`.
-**Tests** : `tests/test_regie.py` (15 tests HTTP, dont dessin, upload et SSE) et `tests/test_regie_navigateur.cjs`
+« Retoucher » sans retour reste bloqué. Brouillon `localStorage`. **Depuis le 04/12/2026, l'envoi exige une deuxième
+confirmation** dans une boîte dédiée (annulation sans écriture), puis `avertir_assistant` poste immédiatement le détail
+des retours à la session OpenCode (`OPENCODE_SESSION_ID` ou `YI_OPENCODE_SESSION`, CLI local auto-détecté). La page
+affiche « L'assistant les a bien reçues » seulement si le service a répondu ; sinon elle dit que la réponse est
+enregistrée mais que la notification a échoué, sans jamais perdre la réponse.
+**Tests** : `tests/test_regie.py` (16 tests HTTP, dont dessin, upload, notification et SSE) et `tests/test_regie_navigateur.cjs`
 (**11 parcours Playwright**, node:test + Playwright déjà présent dans `~/.local/share/yi-runtime`, aucune dépendance
 ajoutée) : chargement hors ligne, scroll du transcript, aide Feedback, onde, sous-titre, dessin, Options, drop PNG,
 zoom/responsive et réponse SSE.
@@ -137,13 +141,28 @@ n'est pas le goulot, inutile d'optimiser le code pour la vitesse ; les rendus so
   ouvertes : 97,744 s, synchro 0,01 s, −13,9 LUFS, aucun noir/gel/flash. La revue humaine du master reste à faire.
 - Le runtime whisper et les modèles de `references/` restent hors git ; `prise-large.mp4` est régénérable et ignoré.
 
+### Sous-titres v4 et briques de style (17/12/2026)
+- `scenes.json` (`docs/CONTRAT.md` §6.2) accepte pour `texte`/`carton` : `entree` (`monte`, `franche`, `machine`), `mots_par_groupe`
+  (1 à 6), `son_entree` (souffle court, rôle `transition` de la palette, au départ de chaque ligne, vérifié sur les
+  poses : écart 0 image).
+- `yi/rendu/motion_dom/gabarits.py` : un sous-titre prend par défaut **3 mots par ligne au plus** (répartition 3+1 →
+  2+2 via `grouper(..., repartir=True)`, jamais de ligne seule), la position `POSITION_SOUS_TITRE_PART = 0,76` (au lieu
+  de 0,833), l'entrée **franche** (`hard in`, mot visible dès son instant) ; `entree="machine"` fait un type-on lettre à
+  lettre ; `moteur.js` (`E.groupe`/`E.montrerMots`) gère les trois entrées. Dernière ligne : la fin ne passe jamais avant
+  son début (défaut corrigé à `l'IA.` en fin de `st-s09`).
+- **v4** : `yi monter suivante cycle_reel` depuis v3 (motion propre `v4/motion`), `st-s09` reçoit le texte corrigé de la
+  note 35,61 s (identique mot à mot à la transcription). Aperçu et master 16:9 rendus, **porte ouverte** (97,744 s,
+  synchro 0,01 s, −13,9 LUFS, aucun noir/gel/flash) ; images contrôlées (« tu le délègues » sur 3 mots, plus haut).
+  Suite complète : 105 tests OK. Reste la revue humaine de v4.
+
 ## 9. Ordre de travail
 0. Hygiène **faite** (CONTRAT.md, docs, nettoyage identité en cours).
 1. Étudier le zip `kit-short-viral.zip` dans `references/` (optionnel, pour s'inspirer).
 2. Whisper.cpp Windows installé et mesuré ; transcription rapide **résolue le 04/12/2026** (small, 16 threads, timeout).
 3. Pont orchestrateur (`yi_agent.py` → commandes `short`/`page` fermées) **fait et vérifié**.
 4. **Premier cycle : un Short monté depuis une prise brute** validé le 01/12/2026 ; **export 16:9 v3 rendu et contrôlé
-   le 04/12/2026**. Reste seulement la revue humaine du master 16:9.
+   le 04/12/2026**, puis **v4** (retouches de revue : sous-titres 2–3 mots, plus haut, entrée franche, `st-s09` corrigé)
+   rendue et porte ouverte le 17/12/2026. Reste la revue humaine de v4.
 5. Écran de revue : **terminé et vérifié le 04/12/2026**, tests HTTP + 11 parcours Playwright.
 6. Adaptateurs images (Flow-compatible) et veille (YouTube API / yt-dlp).
 7. Vidéo longue (moteur de référence : pack `yi monter assembler` vs module Shorts `short.mjs`), puis voix off, preuves, publication.
@@ -159,7 +178,27 @@ seule source de vérité par information : propose un alignement (règles de sty
 - Aucune publication sans validation du créateur ; chaque information publiée a une source ; jamais de visage réel généré ou modifié par IA ; une
   voix n'est clonée qu'avec autorisation écrite consignée ; mentionner les contenus IA quand la plateforme l'exige.
 
-## 13. Façon de travailler avec le créateur
+## 13. Outils et portabilité (décidé le 17/12/2026)
+Le projet doit être repris sur un autre PC (Windows 11, **8 Go de RAM minimum**) par un agent qui n'a pas l'historique de la
+conversation. Pour tout dépôt extérieur (rea-video, HyperFrames, kit-short-viral…) :
+- **Petite brique** (quelques fonctions, un fichier, aucune dépendance lourde) : copiée dans `yi/`, avec l'attribution et la
+  licence notées dans `THIRD_PARTY.md`.
+- **Outil clé** : jamais copié, jamais approximé. Il est installé et **imposé** : `yi installer` l'installe, `yi verifier`
+  refuse de lancer un travail s'il manque (code 5, commande exacte affichée). **Pas de repli dégradé** : on installe, on ne
+  produit pas une version au rabais.
+- **Outil hors cœur** (Blender, 3D lourde) : la fonction est indisponible, jamais approximée ; il s'installe quand une vidéo
+  le déclare.
+Deux niveaux :
+- **Socle** (toujours, imposé) : Python du kit, ffmpeg/ffprobe, Playwright + Chromium, Whisper `small`, OCR RapidOCR,
+  `rea-video` et ses modèles, moteur `motion_dom`. Il doit produire une vidéo du genre de `Download 2` (motion code),
+  `Download 3` (face caméra + UI) et `Download 5` (habillage texte/son ; le rendu 3D lui-même demande Blender).
+- **Extensions déclarées par la vidéo** : `blender`, `three`, etc., listées dans le projet de la vidéo ; `yi verifier` exige
+  le socle plus ces extensions, rien de plus.
+Une vidéo validée **épingle les versions** des outils utilisés (même principe que `yi methodes verifier`) ; reproduire cette
+vidéo exige les mêmes versions, sinon le projet le dit. Manifeste et installation : `docs/OUTILS.md`. Références :
+`docs/REFERENCES.md`. Carte du dépôt : `docs/ARCHITECTURE.md`.
+
+## 14. Façon de travailler avec le créateur
 Il écrit en français et veut des réponses courtes, **une seule question à la fois**. En mode plans : un résumé court dans le chat, puis attends son feu
 vert. Ne dis jamais qu'une commande ou un test a marché sans l'avoir lancé. Ne rouvre pas la question des licences. Pas de longs rapports en fichiers.
 **Commits fréquents (demande du 03/12/2026)** : chaque modification importante ou étape clé est commitée **et poussée** sur

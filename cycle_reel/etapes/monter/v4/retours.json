@@ -1,0 +1,27 @@
+{
+ "depuis": "etapes/monter/v3",
+ "choix": {},
+ "retours": [
+  {
+   "revue": "retoucher",
+   "texte": ""
+  },
+  {
+   "id": "r1796396299740-1",
+   "type": "sous_titre",
+   "t_s": 35.61,
+   "note": "L'IA va être super puissante si jamais tu l'utilises comme outil. C'est-à-dire, toi, t'as la connaissance et tu l'utilises pour pouvoir, ce que toi, tu dois faire en fait manuellement, tu le délègues à l'IA.",
+   "portee": "video",
+   "fin_s": 46.06,
+   "citation": "L'IA va être super puissante si jamais tu l'utilises comme outil. C'est-à-dire, toi, t'as la connaissance et tu l'utilises pour pouvoir, ce que toi, tu dois faire en fait manuellement, tu le délègues à l'IA."
+  },
+  {
+   "id": "r1796396244892-0",
+   "type": "commentaire",
+   "t_s": 37.96,
+   "note": "affisons a la video seulement deux  a troi mots par soustitre a lecrant, et fait le monter plus haut, les sous titre",
+   "portee": "video"
+  }
+ ],
+ "style": []
+}

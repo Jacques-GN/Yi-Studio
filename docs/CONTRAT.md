@@ -174,7 +174,10 @@ La revue est servie par **`yi regie <dossier>`** (`yi/regie.py`, page `yi/regie_
 contrôle de `Host` (boucle locale + port) et d'`Origin`, aucun en-tête CORS, médias servis par chemin relatif validé
 avec plages HTTP (`Range`), types limités à la vidéo, l'image et le son. `GET /api/revue` donne la carte, les mots du
 transcript (`t`, `fin`, `texte`), `ouverture_s` (décalage aperçu/voix) et la réponse éventuelle ; `POST /api/repondre`
-appelle `cartes.repondre` avec `source: "regie"`, donc une seule réponse possible (409 ensuite). Le brouillon de la
+appelle `cartes.repondre` avec `source: "regie"`, donc une seule réponse possible (409 ensuite). Après une deuxième
+confirmation dans la page, la route transmet aussi le détail à la session OpenCode (`OPENCODE_SESSION_ID` ou
+`YI_OPENCODE_SESSION`) et renvoie `notification: {envoye, raison?}` à côté de `reponse` ; un échec de notification
+n'annule jamais la réponse écrite. Le brouillon de la
 revue reste dans le navigateur (`localStorage`) ; seules les images de référence déposées sont écrites avant la
 décision, comme médias de travail sous `medias/revue/<carte>/`. `POST /api/image?carte=…` accepte PNG/JPEG/WebP de
 10 Mo au plus, vérifie la signature des octets et choisit le nom. `GET /api/onde?version=…` renvoie les niveaux RMS
@@ -376,7 +379,7 @@ Un **nombre** (secondes sur l'horloge de la sortie du dérush) **ou** un **mot d
 | `insert` | média opaque plein cadre (vidéo/image) | `fichier`, `entree`, `vitesse`, `zoom`, `marge`, `surligne` |
 | `calque` | média transparent posé sur l'image | `fichier`, `entree`, `vitesse`, `zoom` |
 | `motion` | module du moteur DOM (`modules/<module>.js`) | `module` |
-| `texte` | phrase centrée en bas, mot à mot sur la voix | `texte`, `accent` (liste de mots), `mots`, `sous_titre` |
+| `texte` | phrase centrée en bas, mot à mot sur la voix | `texte`, `accent` (liste de mots), `mots`, `sous_titre`, `entree`, `mots_par_groupe`, `son_entree` |
 | `carton` | phrase centrée seule sur noir | `texte`, `accent` |
 | `vignette` | angle caméra en vignette (haut-droite) | `angle` |
 | `plan` | angle caméra plein cadre (multicaméra) | `angle` |
@@ -386,7 +389,15 @@ Champs d'un élément `texte` (sous-titres) :
   resserrer l'élément sur ses mots. À utiliser quand `debut`/`fin` sont déjà des bornes exactes (sous-titres calés sur
   les scènes) : deux éléments qui se suivent ne se chevauchent alors jamais, donc pas de doublon à la frontière.
 - `sous_titre: true` : police de **texte** de l'identité (sans empattement, lisible en petit) au lieu de la police de
-  titre. Un sous-titre se lit, un titre se regarde.
+  titre. Un sous-titre se lit, un titre se regarde. Suit les fiches de style (`download-2`, `download-5`) : 3 mots par
+  ligne au plus (2 à 3 après répartition), placé plus haut (`POSITION_SOUS_TITRE_PART = 0,76` contre 0,833 pour un
+  texte), entrée franche (`hard in`) par défaut.
+- `entree` (texte, carton) : `"monte"` (défaut hors sous-titre), `"franche"` (hard in), `"machine"` (type-on, lettre à
+  lettre). Un sous-titre prend `"franche"` par défaut.
+- `mots_par_groupe` (texte, carton) : mots par ligne, de 1 à 6 (défaut : 3 pour un sous-titre ou un carton, 4 sur la
+  caméra).
+- `son_entree: true` (texte, carton) : un souffle court (rôle `transition` de la palette, secondaire) au départ de
+  chaque ligne.
 - Sans `texte`, les mots affichés sont ceux de la voix sur l'intervalle ; avec `texte`, c'est le texte écrit qui prime.
 
 ### 6.3 Raccords (champ facultatif `raccord`)
@@ -524,4 +535,40 @@ Un lecteur v1 ignore les champs qu'il ne connaît pas ; un fichier v1 reste lisi
 
 ---
 
-*Document reconstitué depuis `yi/contrat.py`, `yi/projet.py`, `yi/cartes.py`, `yi/montage/scenes.py`, `yi/montage/realisation.py`, `yi/transcription.py`, `yi/idees.py`, `yi/reglages.py` — 27/11/2026.*
+## 13. Fiche de style d'une référence (`skills/monter/bibliotheque/`)
+
+Une vidéo de référence analysée donne une fiche versionnée avec le pack :
+
+```
+skills/monter/bibliotheque/<id>/
+  fiche.json    données structurées
+  fiche.md      résumé lisible
+```
+
+`<id>` est stable (par exemple `download-2`). Ces fiches décrivent les vidéos de référence du pack. Elles ne remplacent
+pas la bibliothèque de moments du créateur (`[montage] references`, `yi/montage/references.py`) que cite `reference` dans
+`realisation.json` (lu par `yi/montage/realisation.py`, `reference_id` ; `yi/montage/equilibre.py` refuse un passage motion
+sans référence). La fiche de style est lue par l'agent (`yi reference montrer <id>`) au moment d'écrire les modules de
+motion.
+
+`fiche.json` (version 1) :
+
+| Champ | Contenu |
+|---|---|
+| `version` | `1` |
+| `id` | identifiant stable de la référence |
+| `source` | `fichier`, `sha256`, `duree_s`, `largeur`, `hauteur`, `ips`, `ratio` |
+| `production` | `[{type, secondes, part}]` : `code_render`, `screen_capture`, `cg_3d`, `ai_video`, `footage` |
+| `rythme` | `plans`, `coupes_par_minute`, `duree_mediane_s`, `plus_court_s`, `plus_long_s` |
+| `plans` | `[{n, debut_s, fin_s, duree_s, transition}]` |
+| `textes` | `lignes_sous_titre`, `mots_par_ligne_median` (lignes de 2 mots et plus), `lignes_d_un_mot`, `entrees` (hard in, type-on, fade, pop), `couleurs` |
+| `son` | `bpm`, `coupes_sur_beat`, `effets`, `familles` (whoosh, clic, pop…), `effets_sur_texte` |
+| `regles` | phrases courtes réutilisables par le monteur |
+
+La fiche ne remplace pas `scenes.json` : elle **guide** le motion (gabarits de sous-titres, palette de sons, rythme) et ne
+décrit jamais le contenu d'une vidéo du créateur. Une fiche se régénère à partir du `breakdown.json` de rea-video ; les
+médias lourds restent dans le runtime local, jamais dans git.
+
+---
+
+*Document reconstitué depuis `yi/contrat.py`, `yi/projet.py`, `yi/cartes.py`, `yi/montage/scenes.py`, `yi/montage/realisation.py`, `yi/transcription.py`, `yi/idees.py`, `yi/reglages.py` — 27/11/2026 ; section 13 ajoutée le 17/12/2026.*

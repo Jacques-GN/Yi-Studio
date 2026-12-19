@@ -16,6 +16,8 @@ qu'exige la lecture vidéo. Une carte n'a qu'une réponse : la seconde tentative
 """
 import json
 import os
+import shutil
+import subprocess
 import time
 import uuid
 import webbrowser
@@ -138,6 +140,59 @@ def repondre(projet, carte_id, donnees):
     if not isinstance(retours, list):
         raise ContratInvalide("réponse : `retours` doit être une liste")
     return cartes.repondre(projet, carte_id, valeur, texte, source="regie", complements={"retours": retours})
+
+
+def _cli_opencode():
+    """Le CLI qui sait parler au service OpenCode local, sans dépendre du raccourci npm parfois cassé sous Windows."""
+    configure = os.environ.get("OPENCODE_CLI")
+    if configure and Path(configure).expanduser().is_file():
+        return str(Path(configure).expanduser())
+    trouve = shutil.which("opencode-cli")
+    if trouve:
+        return trouve
+    appdata = os.environ.get("APPDATA")
+    if appdata:   # le CLI Desktop sait retrouver le service et son auth ; le raccourci npm peut être cassé
+        candidats = list((Path(appdata) / "ai.opencode.desktop" / "cli").glob("*/opencode-cli.exe"))
+        candidats.sort(key=lambda p: p.stat().st_mtime, reverse=True)
+        if candidats:
+            return str(candidats[0])
+    return shutil.which("opencode")
+
+
+def _texte_notification(carte_id, reponse):
+    retours = reponse.get("retours") or []
+    lignes = []
+    for retour in retours:
+        debut, fin = retour.get("t_s"), retour.get("fin_s")
+        timecode = f"{debut:.2f} s" if isinstance(debut, (int, float)) else "?"
+        if isinstance(fin, (int, float)):
+            timecode += f" → {fin:.2f} s"
+        detail = retour.get("note") or retour.get("citation") or retour.get("type", "retour")
+        lignes.append(f"- [{retour.get('type', 'commentaire')} · {timecode}] {detail}")
+    return (f"La revue {carte_id} vient d'être répondue : {reponse.get('valeur')}. "
+            f"{len(retours)} retour(s) sont enregistrés dans le dossier vidéo.\n" + "\n".join(lignes) +
+            "\nLis ces retouches et applique-les à la version suivante du montage, puis rends-la à revoir.")
+
+
+def avertir_assistant(projet, carte_id, reponse):
+    """Prévient la session OpenCode associée à la régie. L'échec ne remet jamais la réponse en cause."""
+    session = os.environ.get("YI_OPENCODE_SESSION") or os.environ.get("OPENCODE_SESSION_ID")
+    if not session:
+        return {"envoye": False, "raison": "aucune session OpenCode associée à la régie"}
+    cli = _cli_opencode()
+    if not cli:
+        return {"envoye": False, "raison": "CLI OpenCode introuvable"}
+    message = _texte_notification(carte_id, reponse) + f"\nDossier vidéo : {projet.racine}"
+    corps = json.dumps({"text": message, "resume": True}, ensure_ascii=False)
+    try:
+        resultat = subprocess.run([cli, "api", "post", f"/api/session/{session}/synthetic", "--data", corps],
+                                  stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8",
+                                  errors="replace", timeout=10)
+    except (OSError, subprocess.TimeoutExpired) as erreur:
+        return {"envoye": False, "raison": str(erreur)}
+    if resultat.returncode != 0:
+        return {"envoye": False, "raison": (resultat.stderr or resultat.stdout).strip()[-300:]}
+    return {"envoye": True, "session": session}
 
 
 def _hote_sans_port(hote):
@@ -273,7 +328,11 @@ def creer_serveur(projet, port=0):
             except (ContratInvalide, FileNotFoundError) as erreur:
                 self._json(400, {"erreur": str(erreur)})
             else:
-                self._json(200, {"ok": True, "reponse": reponse})
+                try:
+                    notification = self.server.notifier(self.server.projet, donnees.get("carte"), reponse)
+                except Exception as erreur:   # la réponse est déjà écrite : une notification ne doit jamais la perdre
+                    notification = {"envoye": False, "raison": str(erreur)}
+                self._json(200, {"ok": True, "reponse": reponse, "notification": notification})
 
         # ---------- médias, avec plages pour la lecture vidéo ----------
 
@@ -432,6 +491,7 @@ def creer_serveur(projet, port=0):
     serveur = ThreadingHTTPServer(("127.0.0.1", port), Regie)
     serveur.projet = projet
     serveur.ondes = {}
+    serveur.notifier = avertir_assistant
     serveur.daemon_threads = True
     return serveur
 

@@ -37,7 +37,11 @@ Schéma (version 1) :
         "module": "p01-a",                        // motion : modules/<module>.js du projet de motion
         "texte": "Trois étapes suffisent", "accent": ["étapes"],              // texte, carton
         "mots": "exacts",                         // texte : ne prendre que les mots commencés dans l'intervalle (sous-titres)
-        "sous_titre": true,                       // texte : police de texte (sans empattement), plus lisible en petit
+        "sous_titre": true,                       // texte : police de texte (sans empattement), plus lisible en petit ;
+                                                  //   défaut : 3 mots par ligne, placé plus haut, entrée franche
+        "entree": "franche",                      // texte, carton : "monte" (défaut), "franche" (hard in), "machine" (type-on)
+        "mots_par_groupe": 3,                     // texte, carton : mots par ligne (défaut 4, 3 pour un sous-titre et un carton)
+        "son_entree": true,                       // texte, carton : un souffle (rôle transition) à l'entrée de chaque ligne
         "angle": "invite"                         // plan, vignette
       }],
       "son": [{"id": "m1", "type": "musique" | "bruitage", "fichier": "…", "debut": 0, "fin": 42.0,
@@ -61,7 +65,8 @@ droite, pour les rires et les réactions), `plan` (angle de caméra plein cadre,
 d'un passage n'entre pas dans le film : elle sert à la revue A/B/C.
 
 Textes et cartons : ils commencent 0,15 s avant leur premier mot et finissent 0,45 s après le dernier quand le plan leur
-laisse plus de 0,5 s de vide autour (la résolution des temps les resserre, le plan n'est pas réécrit). Ils sont muets.
+laisse plus de 0,5 s de vide autour (la résolution des temps les resserre, le plan n'est pas réécrit). Ils sont muets,
+sauf `son_entree: true` qui pose un souffle court (rôle `transition` de la palette) à l'entrée de chaque ligne.
 
 Captures et médias d'un autre format : un insert image avec `marge` est posé à l'échelle 1 − 2·marge, entier, sur un fond
 plein (`[montage] fond_plein`) ; un insert dont le format n'est pas celui du cadre (un Short 9:16) est posé entier sur ce
@@ -100,6 +105,7 @@ TEXTE_TRAINE_S = 0.45              # … et finit tant après le dernier…
 TEXTE_VIDE_S = 0.5                 # … quand le plan lui laisse plus de tant de vide
 DISPOSITIONS = {"plein", "duo"}    # plein : un angle plein cadre à la fois ; duo : les deux côte à côte, celui qui parle en grand
 TYPES_SON = {"musique", "bruitage"}
+ENTREES_TEXTE = ("monte", "franche", "machine")   # entrée des mots d'un texte : montée douce, hard in, type-on
 ECART_COUVERTURE_S = 0.05          # trou ou chevauchement toléré entre deux scènes (arrondi à l'image)
 MOTS_DITS_MIN = 0.8                # part des mots d'un texte qui doivent être prononcés pendant l'élément
 
@@ -217,6 +223,13 @@ def valider_structure(doc):
         if e["type"] in ("texte", "carton"):
             _exiger(e.get("texte") is None or isinstance(e["texte"], str), f"élément {e['id']} : texte")
             _exiger(isinstance(e.get("accent", []), list), f"élément {e['id']} : accent est une liste de mots")
+            if "entree" in e:
+                _exiger(e["entree"] in ENTREES_TEXTE, f"élément {e['id']} : entree parmi {list(ENTREES_TEXTE)}")
+            if "mots_par_groupe" in e:
+                _exiger(isinstance(e["mots_par_groupe"], int) and not isinstance(e["mots_par_groupe"], bool)
+                        and 1 <= e["mots_par_groupe"] <= 6, f"élément {e['id']} : mots_par_groupe de 1 à 6")
+            if "son_entree" in e:
+                _exiger(isinstance(e["son_entree"], bool), f"élément {e['id']} : son_entree est un booléen")
         if e["type"] in ("plan", "vignette"):
             _exiger(e.get("angle") in camera.get("angles", {}), f"élément {e['id']} : angle inconnu")
         if "zoom" in e:

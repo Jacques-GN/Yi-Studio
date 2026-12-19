@@ -202,7 +202,8 @@ class Assemblage:
             # textes muets dans le montage long : aucun son de mot
             code = gabarits.phrase(module, e["debut"], e["fin"] - e["debut"], mots, fond, int(round(self.ips)),
                                    self.largeur, self.hauteur, titre=e.get("texte") or "", clic=False,
-                                   sous_titre=bool(e.get("sous_titre")))
+                                   sous_titre=bool(e.get("sous_titre")), entree=e.get("entree"),
+                                   par_groupe=e.get("mots_par_groupe"), son_entree=bool(e.get("son_entree")))
             M.ecrire_module(self.racine_motion, module, code)
             journal = M.rendre(self.racine_motion, module, reglages=self.r)
             clip = self._clip_motion(e, journal, piste="V3" if fond == "noir" else "V4", sorte=e["type"])

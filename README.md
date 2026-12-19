@@ -24,12 +24,16 @@ le montage, les textes et les rendus, puis demande une validation avant les déc
   est découpé en modules ES (`yi/regie_statique/js/`), avec chargement, erreur et lecture seule après réponse. La page
   est responsive : les zones s'empilent sur mobile et tablette, les trois colonnes reviennent sur grand écran. Les
   retours portent un timecode et une portée « Cette vidéo » / « Le style », avec Valider/Retoucher ; chaque version
-  affiche sa réponse (Validée / À retoucher). La réponse passe par le contrat des cartes, donc la version suivante et
-  l'apprentissage du style fonctionnent sans adaptation ; `?version=v1` rouvre une version déjà revue en lecture
-  seule. Les tests Playwright (`tests/test_regie_navigateur.cjs`) couvrent les parcours principaux.
+  affiche sa réponse (Validée / À retoucher). L'envoi demande une **deuxième confirmation**, puis les retours sont
+  transmis immédiatement à la session OpenCode avec un accusé de réception dans la page. La réponse passe par le
+  contrat des cartes, donc la version suivante et l'apprentissage du style fonctionnent sans adaptation ;
+  `?version=v1` rouvre une version déjà revue en lecture seule. Les tests Playwright
+  (`tests/test_regie_navigateur.cjs`) couvrent les parcours principaux.
 - Les sous-titres du studio : éléments `texte` calés sur les scènes (`mots: "exacts"`, `sous_titre: true`), mot à mot sur la
-  voix, en police de texte de l'identité. Le 9:16 se règle par `largeur`/`hauteur` du document `scenes.json`
-  (voir `docs/CONTRAT.md`, §6.2).
+  voix, en police de texte de l'identité, **2 à 3 mots par ligne**, placés plus haut, entrée franche (`hard in`) par défaut
+  d'après les fiches de style `download-2`/`download-5`. Options par élément : `entree` (`monte`, `franche`, `machine`),
+  `mots_par_groupe` (1 à 6), `son_entree: true` (souffle court à chaque ligne). Le 9:16 se règle par `largeur`/`hauteur`
+  du document `scenes.json` (voir `docs/CONTRAT.md`, §6.2).
 
 Le dossier `references/kit-short-viral/` est une **référence locale ignorée par git**, pas une copie intégrée au pack.
 L'écran de revue web existe (voir `yi regie` ci-dessus) ; les adaptateurs d'images et la veille restent à construire.

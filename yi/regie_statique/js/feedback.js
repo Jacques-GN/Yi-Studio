@@ -321,7 +321,37 @@ export function verrouiller() {
   afficher();
 }
 
-export async function decider(role) {
+let decisionEnAttente = null;
+let minuterieNotification = null;
+
+function fermerConfirmation() {
+  $("confirmOverlay").classList.add("hidden");
+  $("confirmOverlay").classList.remove("flex");
+}
+
+export function annulerDecision() {
+  decisionEnAttente = null;
+  fermerConfirmation();
+}
+
+function notificationEnvoi(donnees, valeur) {
+  const notification = donnees.notification || {};
+  const valider = valeur === (etat.revue.valider || "valider");
+  $("sendNoticeTitle").textContent = valider ? "Montage validé" : `${etat.retours.length} retouche(s) envoyée(s)`;
+  $("sendNoticeText").textContent = notification.envoye
+    ? "L'assistant les a bien reçues et peut les traiter maintenant."
+    : `Elles sont enregistrées dans le projet, mais l'assistant n'a pas pu être prévenu : ${notification.raison || "canal indisponible"}.`;
+  const panneau = $("sendNotice");
+  panneau.classList.remove("hidden");
+  panneau.classList.add("flex");
+  clearTimeout(minuterieNotification);
+  minuterieNotification = setTimeout(() => {
+    panneau.classList.add("hidden");
+    panneau.classList.remove("flex");
+  }, 10000);
+}
+
+export function decider(role) {
   if (etat.reponse || !etat.carte) return;
   const valider = etat.revue.valider || "valider";
   const valeur = role === "valider" ? valider : (etat.revue.envoyer || "retoucher");
@@ -337,9 +367,22 @@ export async function decider(role) {
     showToast(`${vides.length} retour(s) sans texte : écris-les ou supprime-les avant d'envoyer.`);
     return;
   }
-  const verbe = valeur === valider ? "Valider ce montage" : "Envoyer ces retours pour retoucher le montage";
-  if (!window.confirm(`${verbe} (${etat.retours.length} retour(s)) ?`)) return;
+  decisionEnAttente = { valeur };
+  $("confirmTitle").textContent = valeur === valider ? "Valider ce montage ?" : "Envoyer les retouches ?";
+  $("confirmText").textContent = valeur === valider
+    ? "Le montage sera marqué comme validé et l'assistant sera prévenu. Cette action est définitive pour cette version."
+    : `${etat.retours.length} retour(s) seront enregistrés et transmis immédiatement à l'assistant. Vérifie-les avant de confirmer.`;
+  $("confirmSendBtn").textContent = valeur === valider ? "Valider le montage" : "Confirmer l'envoi";
+  $("confirmOverlay").classList.remove("hidden");
+  $("confirmOverlay").classList.add("flex");
+  $("confirmCancelBtn").focus();
+}
 
+export async function confirmerDecision() {
+  if (!decisionEnAttente || etat.reponse) { fermerConfirmation(); return; }
+  const { valeur } = decisionEnAttente;
+  decisionEnAttente = null;
+  fermerConfirmation();
   boutons().forEach(bouton => { bouton.disabled = true; });
   etat.envoiEnCours = true;
   showToast("Envoi…");
@@ -350,11 +393,13 @@ export async function decider(role) {
       texte: "",
       retours: retoursPourLeContrat(),
     });
+    const nombre = etat.retours.length;
     viderBrouillon();
     etat.reponse = donnees.reponse || { valeur, retours: retoursPourLeContrat() };
     verrouiller();
     emettre("decision", { valeur });
-    showToast("Réponse enregistrée. Tu peux fermer cette page et reprendre la conversation avec l'assistant.");
+    notificationEnvoi(donnees, valeur);
+    showToast(`${nombre} retour(s) enregistré(s).`);
   } catch (erreur) {
     boutons().forEach(bouton => { bouton.disabled = false; });
     showToast(`Rien n'a été enregistré : ${erreur.message}`);
