@@ -122,23 +122,23 @@ Node passent exclusivement par les outils `short` et `page`.
 python -m unittest discover -s tests
 ```
 
-**75 tests passent** (contrat, cartes, timeline, transcription, gabarits de texte, régie, pont orchestrateur et
-optimisations).
+**83 tests passent** (contrat, cartes, timeline, transcription, gabarits de texte, régie, pont orchestrateur et
+optimisations), plus les 11 parcours Playwright de la régie (`node --test tests/test_regie_navigateur.cjs`).
 
 Une vraie prise de 2 min 02 (360×640) est versionnée dans `cycle_reel/` avec l'accord du créateur. Le cycle a été mené au
 bout et validé le 01/12/2026 :
 
 - **Dérush v3** : 121,94 s → 97,74 s, 47 morceaux, 17 jointures, porte passée avec les compteurs explicitement acceptés.
 - **Montage v1** : aperçu 9:16 validé, puis **v2** avec les 19 sous-titres du studio, validé aussi.
-- Résultat : `cycle_reel/etapes/monter/v2/apercu.mp4`, 404×720@30, 97,74 s, −13,9 LUFS.
+- Résultat 9:16 : `cycle_reel/etapes/monter/v2/apercu.mp4`, 404×720@30, 97,74 s, −13,9 LUFS.
+- **Montage v3 en 16:9** : `scenes.json` en 1920×1080, caméra `prise-large.mp4` (image verticale entière sur fond flou),
+  aperçu 1280×720 et master 1920×1080@30, 97,744 s. Les deux portes sont ouvertes (synchro 0,01 s, −13,9 LUFS, aucun
+  noir/gel/flash) ; **la revue humaine du master reste à faire**.
+- Whisper est transcrit par `ggml-small` à 16 threads : 97,7 s d'audio en 33,6 s sur le PC de développement.
 
-Deux limites connues, à ne pas présenter comme résolues :
-
-- **Whisper reste lent** sur la machine de développement : la transcription d'une prise de cette durée prend très
-  longtemps. La performance et la terminaison du processus restent à traiter.
-- La prise d'origine contient déjà des textes incrustés. Le karaoké du bas est sorti du cadre par un recadrage de la
-  caméra ; la bulle de l'auteur en haut (0–2,5 s) n'est pas effaçable proprement (delogo et resserrement essayés), donc
-  les sous-titres du studio ne commencent qu'à 2,5 s.
+Une limite connue, à ne pas présenter comme résolue : la prise d'origine contient déjà des textes incrustés. Le karaoké
+du bas est sorti du cadre par un recadrage de la caméra ; la bulle de l'auteur en haut (0–2,5 s) n'est pas effaçable
+proprement (delogo et resserrement essayés), donc les sous-titres du studio ne commencent qu'à 2,5 s.
 
 Seuls les livrables et les journaux sont versionnés : les artefacts régénérables (`travail/`, `renders/`, `cache/`,
 `apercu.mp4`, caméra recadrée…) sont ignorés par git, soit environ 450 Mo qui ne doivent pas entrer dans l'historique.

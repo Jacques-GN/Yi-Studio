@@ -21,6 +21,7 @@
 // --affichage N : images d'affichage attendues après renderAt(t) avant la capture (2 par défaut, vérifié par --determinisme).
 // --encodeur : videotoolbox (matériel, défaut sur macOS) ou x264 (défaut ailleurs).
 // --sous-images N : flou de mouvement par N sous-images moyennées (obturateur 180°), N fois plus long.
+// YI_RENDU_CHARGEMENT_MS : délai de chargement de hote.html (120 s par défaut, au lieu des 30 s de Playwright).
 // Playwright, dans cet ordre : PLAYWRIGHT_PATH (chemin du paquet), require('playwright') ou 'playwright-core',
 // puis <YI_RUNTIME_RENDU>/node_modules/playwright (dossier réglé dans yi.toml, [montage] runtime_rendu).
 const fs = require('fs'), path = require('path'), http = require('http'), crypto = require('crypto');
@@ -131,6 +132,9 @@ return (async () => {
   try { b = await chromium.launch({ headless: true, args: LANCEMENT }); }
   catch (e) { srv.close(); console.error(`Chromium de Playwright ne démarre pas (paquet : ${PW}) : ${String(e.message || e).split('\n')[0]}\n  ${INSTALLER}`); process.exit(5); }
   const p = await b.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
+  // chargement de hote.html : le défaut de Playwright (30 s) est trop court sur un PC lent (modules ES, mots.js) ;
+  // YI_RENDU_CHARGEMENT_MS l'allonge encore, jamais en dessous de 5 s
+  p.setDefaultNavigationTimeout(Math.max(5000, Number(process.env.YI_RENDU_CHARGEMENT_MS) || 120000));
   const errs = [];
   p.on('pageerror', e => errs.push(e.message));
   p.on('response', r => { const u = r.url(); if (r.status() >= 400 && !/favicon|\/theme\.css|\/mots\.js|\/commun\.js/.test(u)) errs.push('HTTP ' + r.status() + ' ' + u); });
