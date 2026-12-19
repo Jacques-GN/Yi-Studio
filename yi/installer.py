@@ -91,11 +91,18 @@ def installer_rea_video(runtime, reglages=None):
             shutil.rmtree(src)
         _lancer([git, "clone", "--depth", "1", REA_VIDEO_URL, src])
     python = python_de(venv)
+    uv = shutil.which("uv")
     if not python.is_file():
-        _lancer([python_runtime(reglages) or sys.executable, "-m", "venv", venv])
-    pip = [python, "-m", "pip", "install", "--quiet", "--disable-pip-version-check"]
+        if uv:
+            _lancer([uv, "venv", "--quiet", "--python", PYTHON_VOULU, venv])
+        else:
+            _lancer([python_runtime(reglages) or sys.executable, "-m", "venv", venv])
+    pip = ([uv, "pip", "install", "--quiet", "--python", python] if uv
+           else [python, "-m", "pip", "install", "--quiet", "--disable-pip-version-check"])
     _lancer(pip + [f"{src}[ocr]"])
-    _lancer([python, "-m", "pip", "uninstall", "-y", "opencv-python"])
+    desinstaller = ([uv, "pip", "uninstall", "--python", python, "opencv-python"] if uv
+                    else [python, "-m", "pip", "uninstall", "-y", "opencv-python"])
+    _lancer(desinstaller)
     _lancer(pip + ["--force-reinstall", "--no-deps", REA_VIDEO_HEADLESS])
     exe = reference.executable(reglages)
     if exe is None:
