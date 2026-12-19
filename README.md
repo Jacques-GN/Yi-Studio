@@ -40,7 +40,7 @@ L'écran de revue web existe (voir `yi regie` ci-dessus) ; les adaptateurs d'ima
 
 ## Installation (Windows 11, PowerShell)
 
-Prérequis : Python 3.11 ou plus (testé avec 3.14), Node.js, ffmpeg et ffprobe dans le PATH.
+Prérequis : Python 3.11 ou plus (testé avec 3.14), Node.js, Git, ffmpeg et ffprobe dans le PATH.
 
 ```powershell
 cd C:\TD\Python\Yi-studio
@@ -48,8 +48,8 @@ python bin\yi installer
 python bin\yi installer --verifier
 ```
 
-L'installateur prépare le runtime Python, Playwright/Chromium et les modèles nécessaires. Il peut être long au premier
-lancement sur une machine peu puissante.
+L'installateur prépare le runtime Python, Playwright/Chromium, rea-video (analyse des vidéos de référence) et les
+modèles nécessaires. Il peut être long au premier lancement sur une machine peu puissante.
 
 ### Transcription whisper.cpp
 
@@ -171,10 +171,8 @@ Yi-studio/
 ## Prochaine étape
 
 1. Faire la revue humaine de v4 (`cycle_reel/etapes/monter/v4/final.mp4`) et appliquer les retours éventuels.
-2. Brancher les fiches de style (`skills/monter/bibliotheque/`) sur les gabarits et recettes ; intégrer `rea-video` à
-   `yi installer`.
-3. Construire les adaptateurs d'images et la veille YouTube.
-4. Passer à la vidéo longue, puis à la voix off, aux preuves et à la publication.
+2. Construire les adaptateurs d'images et la veille YouTube.
+3. Passer à la vidéo longue, puis à la voix off, aux preuves et à la publication.
 
 ## Garde-fous
 

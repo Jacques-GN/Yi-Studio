@@ -34,15 +34,21 @@ class ReferenceIndisponible(RuntimeError):
 
 # ------------------------------------------------------------------ outil externe ------------------------------------
 
-def executable():
-    """Le `rea-video` du runtime local (ou YI_REA_VIDEO, ou le PATH), ou None."""
+def executable(reglages=None):
+    """Le `rea-video` du runtime local (ou YI_REA_VIDEO, ou le PATH), ou None.
+
+    `reglages` : les réglages du studio, pour lire `[montage] runtime_rendu` ; sans eux, le dossier par défaut."""
     configure = os.environ.get("YI_REA_VIDEO")
     if configure:
         chemin = Path(configure)
         if chemin.is_file():
             return chemin
-    for candidat in (RUNTIME / "rea-video" / "venv" / "Scripts" / "rea-video.exe",
-                     RUNTIME / "rea-video" / "venv" / "bin" / "rea-video"):
+    runtime = RUNTIME
+    if reglages is not None:
+        from .reglages import chemin
+        runtime = chemin(reglages["montage"]["runtime_rendu"])
+    for candidat in (runtime / "rea-video" / "venv" / "Scripts" / "rea-video.exe",
+                     runtime / "rea-video" / "venv" / "bin" / "rea-video"):
         if candidat.is_file():
             return candidat
     trouve = shutil.which("rea-video")
@@ -51,7 +57,8 @@ def executable():
 
 def conseil_installation():
     return ("rea-video est requis pour analyser une référence (outil du socle).\n"
-            "Installe-le d'après docs/OUTILS.md, ou pointe YI_REA_VIDEO vers rea-video.exe.")
+            "Installe-le avec `yi installer` (Git et Python 3.12 requis ; voir docs/OUTILS.md), "
+            "ou pointe YI_REA_VIDEO vers rea-video.exe.")
 
 
 def verifier():
@@ -304,6 +311,32 @@ def lister(racine=None):
             except ValueError:
                 continue
     return fiches
+
+
+# entrees de rea-video qui ont un équivalent dans le gabarit ; les autres (fade in, slide in, scale pop) restent hors calcul
+_ENTREES_FICHE = {"hard in": "franche", "type-on": "machine"}
+
+
+def style_sous_titre(racine=None):
+    """Les réglages de sous-titres déduits des fiches de style de la bibliothèque (lues par le gabarit `phrase`).
+
+    - `mots_par_ligne` : médiane des « mots par ligne » de chaque fiche, arrondie à l'entier le plus proche (2,5 -> 3),
+      bornée de 2 à 4 ; 3 sans fiche.
+    - `entree` : entrée dominante des sous-titres de toutes les fiches (`hard in` -> `franche`, `type-on` -> `machine`) ;
+      `franche` sans fiche. Les autres noms d'entrée ne changent pas le défaut du gabarit.
+    """
+    fiches = lister(racine)
+    par_ligne = [int((f.get("textes") or {}).get("mots_par_ligne_median") or 0) for f in fiches]
+    par_ligne = [n for n in par_ligne if n > 0]
+    mots = max(2, min(4, int(_median(par_ligne) + 0.5))) if par_ligne else 3
+    entrees = Counter()
+    for f in fiches:
+        for nom, n in ((f.get("textes") or {}).get("entrees") or {}).items():
+            if nom in _ENTREES_FICHE and isinstance(n, (int, float)) and n > 0:
+                entrees[_ENTREES_FICHE[nom]] += n
+    ordre = list(dict.fromkeys(_ENTREES_FICHE.values()))
+    entree = max(entrees, key=lambda e: (entrees[e], -ordre.index(e))) if entrees else "franche"
+    return {"mots_par_ligne": mots, "entree": entree}
 
 
 # ------------------------------------------------------------------ analyse -----------------------------------------

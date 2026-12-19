@@ -3,7 +3,8 @@
 Tout va dans un seul dossier, `[montage] runtime_rendu` des réglages (`~/.local/share/yi-runtime` par défaut) :
 - `python/` : un Python avec numpy et onnxruntime (dérush, intro de podcast). `bin/yi` l'utilise dès qu'il existe ;
 - `modeles/` : le modèle de ressemblance des visages (SFace, 39 Mo), téléchargé et vérifié par SHA-256 ;
-- `node_modules/` : Playwright et son Chromium, pour le moteur de motion.
+- `node_modules/` : Playwright et son Chromium, pour le moteur de motion ;
+- `rea-video/` : le dépôt rea-video et son Python dédié (analyse des vidéos de référence, outil du socle).
 
 Rien n'est installé ailleurs, rien n'est écrit dans le dépôt, et une installation déjà faite n'est pas refaite.
 """
@@ -66,6 +67,42 @@ def installer_motion(runtime):
     _lancer([npx, "playwright", "install", "chromium"], cwd=runtime)
 
 
+REA_VIDEO_URL = "https://github.com/JuneYaooo/rea-video.git"
+REA_VIDEO_HEADLESS = "opencv-python-headless>=4.8,<5"
+
+
+def installer_rea_video(runtime, reglages=None):
+    """Installe rea-video (outil du socle) dans `<runtime>/rea-video` : dépôt cloné, venv dédié, extrait `[ocr]`.
+
+    Recette manuelle de docs/OUTILS.md : pip install `[ocr]` pose opencv-python (GUI), que l'on remplace par la version
+    headless. Ne refait rien si l'exécutable est déjà là. Renvoie le chemin de l'exécutable."""
+    from . import reference
+    exe = reference.executable(reglages)
+    if exe is not None:
+        return exe
+    git = shutil.which("git")
+    if git is None:
+        raise RuntimeError("Git est introuvable : installe-le (git-scm.com), puis relance `yi installer`")
+    racine = runtime / "rea-video"
+    src, venv = racine / "src", racine / "venv"
+    racine.mkdir(parents=True, exist_ok=True)
+    if not (src / ".git").exists():
+        if src.exists():
+            shutil.rmtree(src)
+        _lancer([git, "clone", "--depth", "1", REA_VIDEO_URL, src])
+    python = python_de(venv)
+    if not python.is_file():
+        _lancer([python_runtime(reglages) or sys.executable, "-m", "venv", venv])
+    pip = [python, "-m", "pip", "install", "--quiet", "--disable-pip-version-check"]
+    _lancer(pip + [f"{src}[ocr]"])
+    _lancer([python, "-m", "pip", "uninstall", "-y", "opencv-python"])
+    _lancer(pip + ["--force-reinstall", "--no-deps", REA_VIDEO_HEADLESS])
+    exe = reference.executable(reglages)
+    if exe is None:
+        raise RuntimeError(f"rea-video installé dans {racine} mais son exécutable est introuvable")
+    return exe
+
+
 def etat(reglages=None, essayer=False):
     """Ce qui est prêt et ce qui manque, sans rien installer ; `essayer` lance whisper.cpp une fois pour de vrai."""
     r = reglages if reglages is not None else charger()
@@ -82,9 +119,10 @@ def etat(reglages=None, essayer=False):
         motion = True
     except MotionIndisponible:
         motion = False
+    from . import reference
     from .visage import modeles
     return {"runtime": str(runtime), "python": str(python) if python else None, "modules": modules,
-            "visage": modeles.sface_pret(r),
+            "visage": modeles.sface_pret(r), "reference": reference.executable(r) is not None,
             "ffmpeg": shutil.which("ffmpeg") is not None, "filtres_manquants": filtres_manquants(), "node": shutil.which("node") is not None, "motion": motion,
             **etat_transcription(r, essayer), "generation": generation.etat(r)}
 
@@ -119,7 +157,8 @@ def complet(e):
     """Tout ce que le kit demande est-il prêt ?"""
     g = e.get("generation") or {"pret": True}
     return bool(e["ffmpeg"] and not e.get("filtres_manquants") and e["python"] and all(e["modules"].values())
-                and e["motion"] and e["transcription"] and g["pret"] and e.get("visage", True))
+                and e["motion"] and e["transcription"] and g["pret"] and e.get("visage", True)
+                and e.get("reference", False))
 
 
 def ranger_cle(service):
@@ -147,6 +186,8 @@ def resume(e):
               f"  ressemblance des visages ...... {oui(e.get('visage', True))}"
               + ("" if e.get("visage", True) else " (le modèle SFace se télécharge en relançant `yi installer`)"),
               f"  motion (Node, Playwright) ..... {oui(e['motion'])}",
+              f"  rea-video (références) ........ {oui(e.get('reference'))}"
+              + ("" if e.get("reference") else " (relance `yi installer`)"),
               f"  transcription du dérush ....... {oui(e['transcription'])}" + _detail_transcription(e)]
     g = e.get("generation")
     if g:
@@ -181,4 +222,6 @@ def installer(sans_motion=False, reglages=None):
     if not sans_motion:
         print("Moteur de motion (Playwright et Chromium)…", flush=True)
         installer_motion(runtime)
+    print("rea-video (analyse des vidéos de référence)…", flush=True)
+    installer_rea_video(runtime, reglages)
     return etat(reglages)

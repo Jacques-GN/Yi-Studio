@@ -109,6 +109,19 @@ class TestSousTitre(unittest.TestCase):
         groupes = json.loads(re.search(r"const GROUPES = (\[.*?\]);", code, re.S).group(1))
         self.assertEqual([len(g["mots"]) for g in groupes], [2, 2, 2])
 
+    def test_sous_titre_suit_les_fiches_de_style(self):
+        from unittest import mock
+        with mock.patch("yi.reference.style_sous_titre", return_value={"mots_par_ligne": 2, "entree": "machine"}):
+            code = gabarits.phrase("st", 0.0, 3.0, self._mots(6), "transparent", 30, 1080, 1920, sous_titre=True)
+            groupes = json.loads(re.search(r"const GROUPES = (\[.*?\]);", code, re.S).group(1))
+            self.assertEqual([len(g["mots"]) for g in groupes], [2, 2, 2])
+            self.assertIn('entree: "machine"', code)
+            # un réglage explicite de scenes.json passe avant la fiche
+            choisi = gabarits.phrase("st", 0.0, 3.0, self._mots(6), "transparent", 30, 1080, 1920, sous_titre=True,
+                                     entree="franche", par_groupe=3)
+            self.assertIn('entree: "franche"', choisi)
+            self.assertNotIn('entree: "machine"', choisi)
+
     def test_scenes_valide_les_options_de_texte(self):
         base = {"contrat_scenes": 1, "format": "face-camera-demos", "derush": "etapes/derush/v1",
                 "scenes": [{"id": "s01", "debut": 0, "fin": 6, "fonction": "autre", "intention": "test", "passages": []}],

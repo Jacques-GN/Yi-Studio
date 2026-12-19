@@ -59,23 +59,16 @@ yi-runtime/
 ## Installation sur un nouveau PC
 
 ```powershell
-# 1. le kit (Python, Playwright, Chromium, OCR)
+# 1. le kit (Python, Playwright, Chromium, OCR) et rea-video (références, Git requis)
 python bin\yi installer
 
 # 2. whisper.cpp : télécharger la release Windows et ggml-small.bin
 #    (voir AGENTS.md §2 pour le chemin attendu, references/whisper/)
-
-# 3. rea-video (outil requis pour l'analyse de références) — commande manuelle pour l'instant
-$root="$HOME\.local\share\yi-runtime\rea-video"
-git clone --depth 1 https://github.com/JuneYaooo/rea-video.git "$root\src"
-& "C:\...\Python312\python.exe" -m venv "$root\venv"
-& "$root\venv\Scripts\python.exe" -m pip install "$root\src[ocr]"
-& "$root\venv\Scripts\python.exe" -m pip uninstall -y opencv-python
-& "$root\venv\Scripts\python.exe" -m pip install --force-reinstall --no-deps "opencv-python-headless>=4.8,<5"
 ```
 
-`yi installer` ne prend pas encore rea-video en charge : c'est la prochaine étape (profil `socle`). En attendant, la commande
-ci-dessus est la référence.
+`yi installer` installe aussi rea-video dans le runtime (`rea-video/src` cloné, `rea-video/venv` dédié, extrait `[ocr]`,
+`opencv-python` remplacé par `opencv-python-headless`). `yi reference verifier` et `yi installer --verifier` le
+contrôlent ; sans lui, `yi reference analyser` s'arrête avec le code 5 et affiche la commande exacte.
 
 ## Versions épinglées
 

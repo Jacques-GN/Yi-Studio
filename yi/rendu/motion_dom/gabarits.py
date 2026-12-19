@@ -76,8 +76,8 @@ def phrase(id_, t0, duree, mots, fond="transparent", ips=30, largeur=1920, haute
     """Le code JavaScript du module. `mots` : [{texte, t, fin, accent}] avec `t` et `fin` sur l'horloge du film.
 
     `sous_titre` : les mots prennent la police de texte de l'identité (sans empattement, lisible en petit), pas la police
-    de titre : un sous-titre se lit, un titre se regarde. Un sous-titre suit les fiches de style (download-2,
-    download-5) : deux à trois mots par ligne, un peu plus haut dans le cadre, entrée franche (hard in) par défaut.
+    de titre : un sous-titre se lit, un titre se regarde. Un sous-titre suit les fiches de style de la bibliothèque
+    (`reference.style_sous_titre` : mots par ligne et entrée dominants) et monte dans le cadre (`POSITION_SOUS_TITRE_PART`).
     `entree` : "monte" (défaut hors sous-titre), "franche" (hard in, défaut du sous-titre) ou "machine" (type-on).
     `par_groupe` : mots par ligne (défaut : 3 pour un sous-titre ou un carton, 4 sur la caméra).
     `son_entree` : un souffle court (rôle `transition` de la palette) au départ de la première lettre de chaque ligne."""
@@ -85,6 +85,13 @@ def phrase(id_, t0, duree, mots, fond="transparent", ips=30, largeur=1920, haute
         raise ValueError("fond : transparent ou noir")
     if not mots:
         raise ValueError(f"{id_} : aucun mot à afficher")
+    if sous_titre and (entree is None or par_groupe is None):
+        # les fiches de style de la bibliothèque (skills/monter/bibliotheque, lues par yi/reference.py) donnent les
+        # défauts du sous-titre ; `par_groupe` et `entree` explicites (scenes.json) passent toujours avant
+        from ...reference import style_sous_titre
+        style = style_sous_titre()
+        entree = entree or style["entree"]
+        par_groupe = par_groupe or style["mots_par_ligne"]
     entree = entree or ("franche" if sous_titre else "monte")
     if entree not in ENTREES:
         raise ValueError(f"{id_} : entree parmi {list(ENTREES)}")

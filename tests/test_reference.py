@@ -223,7 +223,54 @@ class TestAnalyser(unittest.TestCase):
             self.assertIn("boom", str(ctx.exception))
 
 
+def _ecrire_fiche_biblio(racine, ident, median, entrees):
+    dossier = Path(racine) / ident
+    dossier.mkdir(parents=True)
+    fiche = {"id": ident, "textes": {"mots_par_ligne_median": median, "entrees": entrees}}
+    (dossier / "fiche.json").write_text(json.dumps(fiche), encoding="utf-8")
+
+
+class TestStyleSousTitre(unittest.TestCase):
+    """Les défauts du gabarit de sous-titres sont lus dans les fiches de style, pas codés en dur."""
+
+    def test_sans_fiche_valeurs_par_defaut(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(reference.style_sous_titre(tmp), {"mots_par_ligne": 3, "entree": "franche"})
+
+    def test_medianes_des_fiches_et_entree_dominante(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            _ecrire_fiche_biblio(tmp, "download-2", 3, {"hard in": 18, "type-on": 2, "fade in": 1})
+            _ecrire_fiche_biblio(tmp, "download-5", 2, {"hard in": 26, "type-on": 4, "slide in": 4})
+            self.assertEqual(reference.style_sous_titre(tmp), {"mots_par_ligne": 3, "entree": "franche"})
+
+    def test_entree_type_on_dominante(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            _ecrire_fiche_biblio(tmp, "a", 4, {"type-on": 9, "hard in": 2})
+            self.assertEqual(reference.style_sous_titre(tmp), {"mots_par_ligne": 4, "entree": "machine"})
+
+    def test_mots_par_ligne_borne(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            _ecrire_fiche_biblio(tmp, "a", 1, {"hard in": 1})
+            _ecrire_fiche_biblio(tmp, "b", 9, {"hard in": 1})
+            self.assertEqual(reference.style_sous_titre(tmp)["mots_par_ligne"], 4)
+
+    def test_bibliotheque_du_pack(self):
+        """Les deux fiches versionnées donnent bien le défaut de la v4 : 3 mots au plus, entrée franche."""
+        self.assertEqual(reference.style_sous_titre(), {"mots_par_ligne": 3, "entree": "franche"})
+
+
 class TestOutilRequis(unittest.TestCase):
+    def test_executable_dans_le_runtime_des_reglages(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            exe = Path(tmp) / "rea-video" / "venv" / ("Scripts" if reference.os.name == "nt" else "bin") / \
+                ("rea-video.exe" if reference.os.name == "nt" else "rea-video")
+            exe.parent.mkdir(parents=True)
+            exe.write_bytes(b"")
+            without = {k: v for k, v in reference.os.environ.items() if k != "YI_REA_VIDEO"}
+            with mock.patch.dict(reference.os.environ, without, clear=True), \
+                 mock.patch.object(reference.shutil, "which", return_value=None):
+                self.assertEqual(reference.executable({"montage": {"runtime_rendu": tmp}}), exe)
+
     def test_verifier_leve_si_absent(self):
         with tempfile.TemporaryDirectory() as tmp:
             with mock.patch.object(reference, "RUNTIME", Path(tmp)), \
