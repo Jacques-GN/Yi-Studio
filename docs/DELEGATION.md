@@ -19,6 +19,43 @@ Règles complètes dans `AGENTS.md` §7.
 Rapport standard : voir `docs/POSTE_DE_TRAVAIL.md` §4 et §5. Le rapport brut reste local (`reports/`, non versionné) et anonymisé ; le
 résumé partageable va dans ce fichier ou `docs/ETAT_ET_ROADMAP.md`.
 
+## Ressources hors dépôt (important)
+
+Le dépôt Git ne contient que ce qui doit être partagé et versionné : code, contrats, fiches de style, documentation, tests et petits
+fichiers utiles. Les **médias lourds, les secrets et les outils installés** restent hors dépôt. Ce n'est pas un oubli : c'est une règle.
+
+### Pourquoi les vidéos ne sont pas sur GitHub
+
+1. **Droits** : les vidéos `Download 2` à `Download 6` sont des vidéos d'autres créateurs, téléchargées comme références. On n'a pas le
+   droit de les rediffuser dans un dépôt, même privé. On versionne seulement **nos fiches d'analyse** (`download-2`, `download-5`), pas
+   les vidéos sources.
+2. **Poids et limites Git** : Git n'est pas fait pour les médias lourds. Les y mettre alourdit l'historique, ralentit les clones et peut
+   dépasser les limites de GitHub.
+3. **Séparation dépôt / médias** : le dépôt garde les recettes reproductibles ; les médias circulent par disque local ou partage privé.
+4. **Confidentialité** : médias personnels, clients ou sous droits ne doivent jamais partir dans un dépôt ou vers un service externe sans
+   autorisation explicite.
+
+### Ce qui est hors dépôt et comment se le procurer
+
+| Ressource | Emplacement local | Pourquoi hors Git | Comment l'obtenir sur un autre PC |
+|---|---|---|---|
+| Vidéos de référence `Download 2` à `Download 6` | `references/Reference/` (ignoré) | Droits d'auteur, poids | Transmission privée par le créateur (disque, partage privé) ; jamais de lien public |
+| Runtime whisper.cpp + modèles | `references/whisper/` ou `%LOCALAPPDATA%\whisper-cpp\` | Binaires et modèles lourds | `yi installer` ou release officielle `ggml-org/whisper.cpp` + modèle Hugging Face |
+| `rea-video` + venv + modèles | `%USERPROFILE%\.local\share\yi-runtime\rea-video\` | Dépendance installée, poids | `python bin\yi installer` puis `python bin\yi reference verifier` |
+| Playwright + Chromium, `node_modules` | `%USERPROFILE%\.local\share\yi-runtime\` | Dépendance installée, poids | `python bin\yi installer` |
+| `kit-short-viral.zip` et son contenu | `references/kit-short-viral/` (ignoré) | Référence locale, poids | Le créateur fournit le zip si nécessaire ; ne pas le versionner |
+| `.env` (clés API, mode gratuit/payant) | racine, ignoré | **Secrets** | Créer depuis `.env.example`, renseigner ses propres clés ; ne jamais partager |
+| Rapports bruts de poste | `reports/` (local, non versionné) | Chemins, noms de machine, données sensibles | Anonymiser avant tout partage ; le résumé va dans ce fichier |
+| Aperçus, masters, caméras dérivées, caches | `cycle_reel/etapes/...` (ignorés) | Régénérables, poids | Relancer les commandes (`yi monter assembler`, etc.) |
+| Prise d'essai `cycle_reel/rushes/prise.mp4` | versionnée avec accord | Exception assumée : contenu du créateur, taille maîtrisée | Déjà dans Git |
+
+**Pour D1 (Download 3)** : la vidéo doit être transmise séparément par le créateur (fichier local ou partage privé), jamais via GitHub.
+L'agent qui exécute note son empreinte SHA-256 (`Get-FileHash`) pour que la fiche soit rattachée au bon fichier, puis ne versionne que la
+fiche produite.
+
+**Règle de sécurité** : ne jamais envoyer une vidéo de référence à un service externe, ne jamais committer un média sans accord écrit du
+créateur, ne jamais exposer une clé ou un chemin personnel dans un rapport partagé.
+
 ---
 
 ## Tâche active — D1 : analyser Download 3 avec REA-Video
