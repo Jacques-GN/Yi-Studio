@@ -5,13 +5,15 @@
 - Licence : MIT (fichier LICENSE à la racine à décider au déploiement).
 - Le matériel de tiers qu'il contient (polices, images, bibliothèques, modèles téléchargés) garde sa propre licence.
 
-## Dépôts d'inspiration (à compléter quand du code est repris)
-| Dépôt | URL | Commit | Fichiers repris | Modifications |
-|---|---|---|---|---|
-| rea-video | https://github.com/JuneYaooo/rea-video | | | |
-| reverse-engineer-marketing | https://github.com/dansugc/reverse-engineer-marketing | | | |
-| VoiceStudio (programme séparé appelé par API ou CLI, aucun code repris) | https://github.com/debpalash/VoiceStudio | | | |
-| remotion (dépendance npm) | https://github.com/remotion-dev/remotion | | | |
+## Dépôts d'inspiration et dépendances (à compléter quand du code est repris)
+| Dépôt | URL | Commit / version | Licence | Fichiers repris / usage | Modifications |
+|---|---|---|---|---|---|
+| rea-video (dépendance installée par `yi installer`, aucun code dans le dépôt) | https://github.com/JuneYaooo/rea-video | 0.1.0 | Apache-2.0 | Outil d'analyse des références ; adaptateur `yi/reference.py` (lecture de `breakdown.json` et calcul de fiche) | — |
+| reverse-engineer-marketing | https://github.com/dansugc/reverse-engineer-marketing | | non vérifiée | | |
+| VoiceStudio (programme séparé appelé par API ou CLI, aucun code repris) | https://github.com/debpalash/VoiceStudio | | | | |
+| Remotion (candidat, non installé) | https://github.com/remotion-dev/remotion | 4.0.551 (npm observé le 21/12/2026) | Licence commerciale Remotion (gratuite pour un individu ou une société de 3 salariés au plus, payante au-delà) | Aucun | Évalué comme runtime candidat (`docs/REGISTRE_CAPACITES.md`) |
+| HyperFrames (candidat, non installé) | https://github.com/heygen-com/hyperframes | npm `hyperframes` 0.10.58 (observé le 21/12/2026) | Apache-2.0 | Aucun | Évalué comme runtime candidat (`docs/REGISTRE_CAPACITES.md`) |
+| OpenMontage (inspiration, aucun code repris) | https://github.com/OpenMontageInc/OpenMontage | `4daa0566053be270ee6109dee0b0c940bcce7301` | AGPL-3.0 | Aucun fichier copié ; idées (sélecteur de runtime, extension de capacités, manifeste/checkpoint) réimplémentées dans `yi/runtimes.py` et les contrats | `reference_only` |
 
 ## Zip de référence — `kit-short-viral.zip` (analysé le 30/11/2026)
 **Contenu** : 204 fichiers dans `references/kit-short-viral/`

@@ -1,12 +1,12 @@
 # Outils, dépendances et portabilité
 
 Ce fichier est le **manifeste** : ce qui doit être installé, en quelle version, où, et comment le vérifier. Il permet de
-reprendre le projet sur un autre PC sans l'historique de la conversation. Règle complète dans `AGENTS.md` §13.
+reprendre le projet sur un autre PC sans l'historique de la conversation. Règle complète dans `AGENTS.md` §5 et §10.
 
 ## La règle
 
-- **Petite brique** (quelques fonctions, un fichier, aucune dépendance lourde) : copiée dans `yi/`, attribution et licence
-  dans `THIRD_PARTY.md`.
+- **Petite brique** (quelques fonctions, un fichier, aucune dépendance lourde) : réimplémentée ou copiée dans `yi/`, attribution
+  et licence dans `THIRD_PARTY.md`. Exemple : les idées du sélecteur de runtime (OpenMontage) réimplémentées dans `yi/runtimes.py`.
 - **Outil clé** : installé et **imposé**. S'il manque, le projet s'arrête (code 5) avec la commande exacte à lancer. Pas de
   repli dégradé.
 - **Outil hors cœur** (Blender, 3D lourde) : la fonction est indisponible, jamais approximée ; il s'installe quand une vidéo
@@ -28,6 +28,22 @@ Versions constatées le 17/12/2026 sur le PC de développement (Windows 11, Core
 
 Le socle doit produire une vidéo du genre de `Download 2` (motion code), `Download 3` (face caméra + UI) et `Download 5`
 (habillage texte, sous-titres, son ; le rendu 3D lui-même demande Blender).
+
+## Runtimes de composition (candidats, non installés)
+
+Le registre `yi/runtimes.py` (`python bin\yi runtime etat`) déclare les moteurs et leurs capacités. Il ne sonde que ce qui est
+déjà présent, sans rien installer.
+
+| Runtime | État au 21/12/2026 | Licence | Rôle |
+|---|---|---|---|
+| Motion DOM (studio) | disponible, testé | MIT (code du studio) | compositions HTML/CSS/JS, sous-titres, textes, sons calés |
+| FFmpeg | disponible, testé | GPL/LGPL selon le build | traitement média (découpe, transcodage, muxage, audio, sous-titres) |
+| Remotion | absent, non testé | licence commerciale Remotion : gratuite pour un individu ou une société de 3 salariés au plus, payante au-delà | compositions React structurées, UI, avatar |
+| HyperFrames | absent, non testé | Apache-2.0 (paquet npm `hyperframes`, dépôt `heygen-com/hyperframes`) | HTML/CSS/GSAP, typographie cinétique, motion web |
+
+Installer Remotion ou HyperFrames exige l'accord du créateur et un test comparatif sur un même brief avant adoption
+(`docs/REGISTRE_CAPACITES.md` §6). Aucun repli silencieux : `yi runtime choisir --besoins …` bloque (code 5) avec le conseil
+d'installation si aucun moteur disponible ne couvre les besoins.
 
 ## Extensions (déclarées par la vidéo)
 
@@ -61,6 +77,7 @@ yi-runtime/
 ```powershell
 # 1. le kit (Python, Playwright, Chromium, OCR) et rea-video (références, Git requis)
 python bin\yi installer
+python bin\yi runtime etat
 
 # 2. whisper.cpp : télécharger la release Windows et ggml-small.bin
 #    (voir AGENTS.md §2 pour le chemin attendu, references/whisper/)

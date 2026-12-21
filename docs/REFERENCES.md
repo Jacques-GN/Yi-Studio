@@ -56,8 +56,8 @@ Dossier `references/Reference/` (hors git), six vidéos 720×1280.
 | Fichier | Durée | Contenu | Analyse |
 |---|---|---|---|
 | Download 2 | 40,7 s | tutoriel Remotion, motion par code | **faite** (`download-2`) : 12 plans, 74 % code, 28 sous-titres, médiane 3 mots, 142 BPM |
-| Download 3 | 75,2 s | face caméra + sous-titres + maquettes UI | à faire |
-| Download 4 | 44,2 s | animation d'interface (grille, cartes) | à faire |
+| Download 3 | 75,2 s | face caméra + sous-titres + maquettes UI | **déléguée** (`docs/DELEGATION.md`) — référence prioritaire V1 |
+| Download 4 | 44,2 s | animation d'interface (grille, cartes) | à faire (délégation D2 après Download 3) |
 | Download 5 | 51,2 s | « 10 outils », surtout 3D + IA | **faite** (`download-5`) : 15 plans, 43 sous-titres, médiane 2 mots, 22 effets sur texte |
 | Download 6 | 55,4 s | automatisations n8n | à faire (peu utile) |
 | Download | 55,1 s | scène 3D « livres de marketing » | à faire (3D) |
@@ -85,3 +85,9 @@ Ces règles vont dans le gabarit de sous-titres et la palette de sons du moteur 
 - **externe** : le moteur d'analyse lui-même (OpenCV, onnxruntime, modèles) — voir `docs/OUTILS.md`.
 
 Tests : `tests/test_reference.py` (fiche, bibliothèque, outil requis, commande simulée).
+
+## Délégation en cours
+
+L'analyse de **Download 3** (et éventuellement Download 4) est trop lente sur le PC de développement ; elle est confiée à un
+collaborateur/PC plus performant via `docs/DELEGATION.md` (tâche D1). Le compte rendu, les mesures réelles et les limites seront
+consignés dans ce fichier et dans `docs/ETAT_ET_ROADMAP.md` après reprise.

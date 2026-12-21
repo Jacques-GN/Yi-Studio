@@ -3,8 +3,10 @@
 Studio local de production vidéo pour **Windows 11**. Le créateur importe une prise brute ; le studio prépare le dérush,
 le montage, les textes et les rendus, puis demande une validation avant les décisions importantes et toute publication.
 
-> **Statut : développement actif, projet privé.** Le cycle sur la vraie prise est rendu en **9:16 et 16:9** ; la revue
-> locale est complète. Whisper transcrit la prise de 97 s en environ 34 s sur la machine de développement (04/12/2026).
+> **Statut : développement actif, projet privé.** Priorité V1 : Shorts 9:16 commercialisables (cible « Download 3 », face caméra +
+> animation). Le cycle sur la vraie prise est rendu en **9:16 et 16:9** ; la revue locale est complète ; le sélecteur de runtime est
+> implémenté. Whisper transcrit la prise de 97 s en environ 34 s sur la machine de développement (04/12/2026). Le motion design avancé
+> reste à démontrer dans un cycle réel (v4 ne contient que des sous-titres `texte`).
 
 ## Ce qui existe réellement
 
@@ -34,9 +36,25 @@ le montage, les textes et les rendus, puis demande une validation avant les déc
   d'après les fiches de style `download-2`/`download-5`. Options par élément : `entree` (`monte`, `franche`, `machine`),
   `mots_par_groupe` (1 à 6), `son_entree: true` (souffle court à chaque ligne). Le 9:16 se règle par `largeur`/`hauteur`
   du document `scenes.json` (voir `docs/CONTRAT.md`, §6.2).
+- **Le sélecteur de runtime** (`yi/runtimes.py`, `python bin\yi runtime etat|choisir`) : registre unique motion DOM (studio), Remotion,
+  HyperFrames et FFmpeg ; choix déterministe et traçable par scène, repli explicite seulement si un autre moteur couvre tous les
+  besoins, sinon blocage (code 5) avec le conseil d'installation. Motion DOM et FFmpeg sont disponibles et testés ; Remotion et
+  HyperFrames sont candidats, non installés ni testés.
 
 Le dossier `references/kit-short-viral/` est une **référence locale ignorée par git**, pas une copie intégrée au pack.
 L'écran de revue web existe (voir `yi regie` ci-dessus) ; les adaptateurs d'images et la veille restent à construire.
+
+## Documentation de référence
+
+- `AGENTS.md` : consignes universelles pour tout agent IA (OpenCode, Codex, Antigravity, Claude Code), registre des capacités,
+  rôles génériques et workflow de délégation entre PCs.
+- `docs/VISION.md` : vision, priorité V1 Shorts, local d'abord, hybride en cible.
+- `docs/ETAT_ET_ROADMAP.md` : état réel, limites, priorités P0–P3.
+- `docs/REGISTRE_CAPACITES.md` : capacités, candidats (REA-Video, Remotion, HyperFrames, OpenMontage…), statuts et protocole de comparaison.
+- `docs/POSTE_DE_TRAVAIL.md` : diagnostic d'un poste et rapport normalisé.
+- `docs/ARCHITECTURE_CIBLE_V1.md` et `docs/PLAN_ADOPTION_OPENMONTAGE.md` : architecture cible et idées retenues d'OpenMontage.
+- `docs/DELEGATION.md` : tâches déléguées à un autre PC, dont l'analyse REA-Video de **Download 3** (D1).
+- `docs/CONTRAT.md`, `docs/ARCHITECTURE.md`, `docs/OUTILS.md`, `docs/REFERENCES.md` : contrats, carte du dépôt, outils, références.
 
 ## Installation (Windows 11, PowerShell)
 
@@ -79,6 +97,8 @@ python bin\yi etat <dossier-video>
 python bin\yi derush analyser <dossier-video> rushes/prise.mp4
 python bin\yi monter formats
 python bin\yi installer --verifier
+python bin\yi runtime etat
+python bin\yi runtime choisir --besoins module_dom,sous_titres_mots
 ```
 
 Le dérush produit un transcript et des repères. Les retraits éditoriaux sont relus par le créateur avant application ;
@@ -126,8 +146,10 @@ Node passent exclusivement par les outils `short` et `page`.
 python -m unittest discover -s tests
 ```
 
-**105 tests passent** (contrat, cartes, timeline, transcription, gabarits de texte, régie, références de style, pont
-orchestrateur et optimisations), plus les 11 parcours Playwright de la régie (`node --test tests/test_regie_navigateur.cjs`).
+**129 tests Python passent** le 21/12/2026 (contrat, cartes, timeline, transcription, gabarits de texte, régie, références de
+style, sélecteur de runtime, pont orchestrateur et optimisations). Les 11 parcours Playwright de la régie
+(`node --test tests/test_regie_navigateur.cjs`) avaient été vérifiés le 04/12/2026 ; lors de la passe du 21/12/2026 sur le PC de
+développement, ils ont produit des timeouts intermittents (lecture vidéo/attente Chromium), à relancer sur un poste stable.
 
 Une vraie prise de 2 min 02 (360×640) est versionnée dans `cycle_reel/` avec l'accord du créateur. Le cycle a été mené au
 bout et validé le 01/12/2026 :
@@ -156,7 +178,9 @@ Seul `.env` contient des secrets et reste hors du dépôt.
 Yi-studio/
 ├─ AGENTS.md / CLAUDE.md       consignes pour les agents
 ├─ README.md / INSTALLATION.md
-├─ docs/                        CONTRAT.md, ARCHITECTURE.md, OUTILS.md, REFERENCES.md
+├─ docs/                        CONTRAT.md, ARCHITECTURE.md, ARCHITECTURE_CIBLE_V1.md, OUTILS.md, REFERENCES.md,
+│                               VISION.md, ETAT_ET_ROADMAP.md, REGISTRE_CAPACITES.md, POSTE_DE_TRAVAIL.md,
+│                               PLAN_ADOPTION_OPENMONTAGE.md, DELEGATION.md
 ├─ THIRD_PARTY.md              origine des briques tierces
 ├─ yi_agent.py                 orchestrateur API
 ├─ bin/yi                      point d'entrée de la commande yi
@@ -168,11 +192,14 @@ Yi-studio/
 └─ cycle_reel/                 essai de la vraie prise (vidéo, journaux, transcript)
 ```
 
-## Prochaine étape
+## Prochaine étape (V1 Shorts)
 
 1. Faire la revue humaine de v4 (`cycle_reel/etapes/monter/v4/final.mp4`) et appliquer les retours éventuels.
-2. Construire les adaptateurs d'images et la veille YouTube.
-3. Passer à la vidéo longue, puis à la voix off, aux preuves et à la publication.
+2. Reprendre la tâche déléguée **D1** (`docs/DELEGATION.md`) : analyser Download 3 avec REA-Video sur un PC plus performant,
+   produire `skills/monter/bibliotheque/download-3/` et mettre à jour `docs/REFERENCES.md` et `docs/ETAT_ET_ROADMAP.md`.
+3. Convertir les observations en éléments structurés, brancher au moins un vrai gabarit motion/UI/insert/son dans `scenes.json`,
+   produire et faire valider un cycle réel avec ces éléments.
+4. Ensuite seulement : adaptateurs d'images et veille YouTube, vidéo longue, voix off, preuves, publication.
 
 ## Garde-fous
 
