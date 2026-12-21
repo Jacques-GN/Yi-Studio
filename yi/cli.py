@@ -877,6 +877,8 @@ def analyseur():
     ajouter_idees(sous)
     from .reference import ajouter_cli as ajouter_reference
     ajouter_reference(sous)
+    from .runtimes import ajouter_cli as ajouter_runtime
+    ajouter_runtime(sous)
     return p
 
 
@@ -891,6 +893,7 @@ def main(argv=None):
     from .media import ErreurMedia
     from .transcription import CleManquante, ErreurTranscription
     from .reference import ReferenceIndisponible
+    from .runtimes import RuntimeIndisponible
     from .visage import VisageIndisponible
     from .diffusion import EnvoiImpossible
     from .generation import GenerateurIndisponible
@@ -902,7 +905,7 @@ def main(argv=None):
     except PorteFermee:
         return 4
     except (ErreurMedia, CleManquante, ErreurTranscription, GenerateurIndisponible, EnvoiImpossible,
-            ReferenceIndisponible, VisageIndisponible) as erreur:
+            ReferenceIndisponible, RuntimeIndisponible, VisageIndisponible) as erreur:
         print(f"yi : {erreur}", file=sys.stderr)
         return 5
     except (ContratInvalide, DejaRepondue, VerrouIndisponible, ReglagesInvalides, FileNotFoundError,
