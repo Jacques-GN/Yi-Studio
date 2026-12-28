@@ -1,0 +1,458 @@
+# Extraction rea-video — download-2
+
+- fichier : Download 2.mp4 — 720x1280, 30.0 fps, 40.667 s, h264, ratio 9:16
+- encoder/container : AVC Coding / mov,mp4,m4a,3gp,3g2,mj2
+- verdict rea : Mixed production: code / template render 74% + screen recording / screenshot 17% + 3D render 9%; overlays: text labels, subtitles, title (composited in code / an editor); real material used: screen recording (11.9s), UI screenshot (2.8s); audio: voice + music 141.6BPM (to confirm, leaning stock library music) + 35 sound effects; packaging: 27 subtitle lines, text labels ×13, 12 sound effects land on text / sticker pops
+- confiance : 0.611 ; plan moyen 3.39 s ; 12 plans
+- production : code_render 74% (30.03 s) ; screen_capture 17% (6.93 s) ; cg_3d 9% (3.7 s)
+- overlays : label, subtitle, title
+- transitions : {"cut": 4, "flash": 1, "jump": 4, "start": 1, "wipe": 2}
+
+## Résumé packaging (rea)
+- 27 subtitle lines (middle/top, up to 1 rows): grey text, line height 3.7%; entrance: hard in×18, type-on×2, fade in×1; keywords change colour as they are spoken
+- text label ×13: "Claude", "un vrai motion", "gratuits", "GitHi", "repc", "cinetic" …
+- SFX hits on: subtitle in ×12, cut ×3
+
+## Plans
+| # | début | fin | durée | transition | type rea | événements motion |
+|---|---|---|---|---|---|---|
+| 1 | 0.0 | 1.933 | 1.933 | start | screen_capture | 9 |
+| 2 | 1.933 | 3.733 | 1.8 | flash | cg_3d | 0 |
+| 3 | 3.733 | 8.733 | 5.0 | cut | code_render | 5 |
+| 4 | 8.733 | 8.867 | 0.133 | jump | code_render | 0 |
+| 5 | 8.867 | 11.1 | 2.233 | jump | code_render | 5 |
+| 6 | 11.1 | 27.267 | 16.167 | wipe | code_render | 4 |
+| 7 | 27.267 | 29.067 | 1.8 | jump | code_render | 3 |
+| 8 | 29.067 | 34.067 | 5.0 | wipe | screen_capture | 4 |
+| 9 | 34.067 | 34.933 | 0.867 | cut | code_render | 0 |
+| 10 | 34.933 | 36.0 | 1.067 | jump | code_render | 2 |
+| 11 | 36.0 | 37.9 | 1.9 | cut | cg_3d | 7 |
+| 12 | 37.9 | 40.667 | 2.767 | cut | code_render | 2 |
+
+## Textes OCR par plan (dédupliqués, horodatés)
+- plan 1 (0.0–1.933) : Cinq repos [0.5] | Make a launch video [0.5] | for our app [0.5] | 0031 [0.5] | Leonxlnx/ [0.5] | cinetic [0.5] | NiazMorshed2007 [0.5] | #1,8kMIT [0.5] | 3,8kMIT [0.5] | 11 f [0.5] | snapSettle [0.5] | 4288mouvements mesures [0.5] | Cinq repos GitHub [1.0] | 0861 [1.0] | 1,8kMIT [1.0] | NiazMorshed2007/ [1.0] | reanimate [1.0] | #3,8kMIT [1.0] | gratuits [1.0] | m-bain/ [1.0] | 207k  BSD-2-CLaUse [1.0] | 288'mouVements mesures' [1.0] | Tejashmakwana/ [1.0] | motionmaxxing [1.0] | beat_track [1.0] | 136BPH [1.0] | 2,1k  Apache-2.0 [1.0] | librosa/ [1.0] | librosa [1.0] | 10kISC [1.0] | LeonxLnx/ [1.5] | 0891 [1.5] | *1,8kMIT [1.5] | *3,8kMIT [1.5] | qui font [1.5] | de Claude [1.5] | whisperx [1.5] | 26,7k BSD-2-CLause [1.5] | 1368PM [1.5] | *2,1kApache-2.0 [1.5] | glibrosa/ [1.5]
+- plan 2 (1.933–3.733) : Claude [2.0] | un vral [2.5] | Make a lounch video [2.5] | for our app [2.5] | un vraj [2.5] | motion designer. [2.5] | un vrai motion [3.0] | designer. [3.5] | film [3.5] | ref/ copie [3.5] | courbes [3.5] | beats [3.5] | mots [3.5] | repc [3.5] | GitHi [3.5] | gratuits [3.5]
+- plan 3 (3.733–8.733) : Numero [4.0] | Numero un : [4.5] | film [4.5] | ref / copie [4.5] | courbes [4.5] | beats [4.5] | mots [4.5] | Numero un :Cinetic. [5.0] | cinetic [5.0] | LeonxLnx/cinetic [5.0] | * 1,8k MIT [5.0] | Films de lancement et motion design en code, [5.0] | diriges par ton agent. [5.0] | 1,8K [5.0] | Tu demandes [5.5] | CI cinetic [5.5] | Leonxlnx/cinetic [5.5] | *1,8kMIT [5.5] | *film de lancement [5.5] | Claude Code [5.5] | ~/mon-app [5.5] | Fa [5.5] | ? for shortcuts [5.5] | Tu demandes une [6.0] | video [6.0] | Fais-moi une vide. [6.0] | ?for shortcuts [6.0] | video de [6.5] | ancement [6.5] | Fais-moi une video de lancement [6.5] | et Claude [7.0] | > Fais-moi une video de Lancement [7.0] | Write (BEATS.md) [7.0] | BEATS.md [7.0] | Frames [7.0] | What the viewer sees [7.0] | Moves [7.0] | 0pieces [7.0] | 0-14 [7.0] | la demande se tape [7.0] | 14-40 [7.0] | I'histoire s'ecrit [7.0] | 40-90 [7.0] | la scene se pose [7.0] | et Claude I'anime [7.5] | direct [7.5]
+- plan 4 (8.733–8.867) : dans lestyle [8.733] | que [8.733] | cinetic 2 film de lancement [8.733] | 0:41/1:02 [8.733] | film [8.733] | *1,8k [8.733] | ref / copie [8.733] | courbes [8.733] | beats [8.733] | mots [8.733]
+- plan 5 (8.867–11.1) : dans lestyle [9.0] | que tuveux. [9.0] | Press play now [9.0] | Now playing [9.0] | Morning Light [9.0] | Ana Ruiz [9.0] | 1:24 [9.0] | 3:58 [9.0] | cinetic 2film de Lancement [9.0] | 0:43/1:02 [9.0] | 10:50190 [9.0] | film [9.0] | *1,8k [9.0] | Launs [9.0] | Cl cinetic 2 [9.0] | ref/ copie [9.0] | courbes [9.0] | beats [9.0] | mots [9.0] | Numero [9.5] | 00 [9.5] | cl cinetic 2 [9.5] | *1,8K [9.5] | Numero deux : [10.0] | Morning Light. [10.0] | 1,8k [10.0] | C cinetic 2 [10.0] | Numero deux: [10.5] | Reanimate. [10.5] | LaunsTA [10.5] | ref/ [10.5] | copie [10.5] | NiazMorshed2007/reanimate [10.5] | *3,8K [10.5] | Tu [11.0] | Mons [11.0] | Cicinetic 2 [11.0]
+- plan 6 (11.1–27.267) : Tu lui montres [11.5] | une [11.5] | >/reanimat [11.5] | film [11.5] | LaunsTA [11.5] | Clcinetic 2 [11.5] | *1,8k [11.5] | ref/copie [11.5] | *3,8k [11.5] | NiazMorshed2007/reanimate [11.5] | courbes [11.5] | beats [11.5] | mots [11.5] | trouvee [12.0] | > /reanimate le cube de re [12.0] | cube [12.0] | 8 [12.0] | trouvee en ligne,. [12.5] | >/reanimate le cube de resend.com [12.5] | resend.com [12.5] | caunsTA [12.5] | 8T [12.5] | et il Ia [13.0] | recopie [13.5] | > /reanimate Le cube de resend.com [13.5] | 00:02.54 [13.5] | LocaLhost:3000 [13.5] | 00:01.50 [13.5] | .cube rotatey [13.5] | .slice rotatex [13.5] | ref [13.5] | 8824 [13.5] | diff [13.5] | copie [13.5] | ref/ copie [13.5] | NiazMorshed2e07/reanimate [13.5] | image par [14.0] | 00:03.05 [14.0] | 00:02.83 [14.0] | .cube rotateY [14.0]
+- plan 7 (27.267–29.067) : Numero [27.5] | dans [27.5] | 00:00.25 [27.5] | film [27.5] | motion [27.5] | cinetic [27.5] | ref / copie [27.5] | reanimate [27.5] | courbes [27.5] | motionmaxxing [27.5] | snapSettLe [27.5] | glide [27.5] | softLand [27.5] | beats [27.5] | librosa [27.5] | mots [27.5] | whisperX [27.5] | Numero cinq : [28.0] | ton [28.0] | 00:00.75 [28.0] | style [28.0] | Numero cing [28.5] | WhisperX. [28.5] | 00:01.25 [28.5] | Lyie [28.5] | snapsettLe [28.5] | m-bain/whisperX * 25,1k [28.5] | Numero cinq [29.0] | 00:01.75 [29.0]
+- plan 8 (29.067–34.067) : II ajoute [29.5] | 00:02.25 [29.5] | |film [29.5] | ref/copie [29.5] | Icourbes [29.5] | I beats [29.5] | mots [29.5] | whisperX [29.5] | VAD [29.5] | Whisper [29.5] | Phonemes [29.5] | ALignement [29.5] | trouve la voix [29.5] | ecrit le texte [29.5] | ecoute les sons [29.5] | mot par mot [29.5] | II ajoute les [30.0] | sous-titres, [30.0] | 00:02.75 [30.0] | Ifilm [30.0] | II ajoute les sous-titres, [30.0] | cales a la milliseconde pres. [30.0] | voix [30.0] | colonnes de 20 msde 30,16 s a 30,69 s [30.0] | cales a [30.5] | 00:03.25 [30.5] | ref/ copie [30.5] | I courbes [30.5] | | beats [30.5] | 30,223 s [30.5] | 240 ms [30.5] | 30,456s [30.5] | colonnes de 20 msde 30,16 s a 30,60 s [30.5] | cales a la [31.0] | milliseconde [31.0] | Voici ta video de lancement, faite en code. [31.0] | 00:03.75 [31.0] | Iref/copie [31.0]
+- plan 9 (34.067–34.933) : et [34.5] | Claude te sort [34.5] | video complete, [34.5] | une [34.5] | motion [34.5] | Voici ta video de lancement, faite en code. [34.5] | 00:03.63 [34.5] | film [34.5] | dans [34.5] | cinetic [34.5] | style [34.5] | ref / copie [34.5] | reanimate [34.5] | courbes [34.5] | motionmaxxing [34.5] | snapSettLe [34.5] | glide [34.5] | softLand [34.5] | beats [34.5] | librosa [34.5] | mots [34.5] | whisperX [34.5]
+- plan 10 (34.933–36.0) : du [35.0] | motion [35.0] | Voici ta video de lancement, faite en code. [35.0] | 00:05.68 [35.0] | film [35.0] | dans [35.0] | mmnoo [35.0] | cinetic [35.0] | style [35.0] | ref / copie [35.0] | reanimate [35.0] | courbes [35.0] | motionmaxxing [35.0] | snapSettLe [35.0] | glide [35.0] | softLand [35.0] | beats [35.0] | librosa [35.0] | mots [35.0] | whisperX [35.0] | du debut [35.5] | a Ia [35.5] | cinetic reanimate motionmaxxing librosa whisperx [35.5] | 00:07.08 [35.5] | mmnoon [35.5]
+- plan 11 (36.0–37.9) : motion [36.0] | Voici ta video de lancement, faite en code. [36.0] | 00:03.70 [36.0] | film [36.0] | dans [36.0] | cinetic [36.0] | style [36.0] | ref / copie [36.0] | reanimate [36.0] | courbes [36.0] | motionmaxxing [36.0] | snapSettLe [36.0] | glide [36.0] | softLand [36.0] | beats [36.0] | librosa [36.0] | mots [36.0] | whisperX [36.0] | Lequel tu [36.5] | 00:00.43 [36.5] | Lequel tu installes [37.0] | en premier? [37.0] | ton [37.0] | 00:00.93 [37.0] | npx skills add LeonxLnx/ [37.0] | napSettLe [37.0] | 00:01.43 [37.5] | S [37.5] | npx skills add Leonxlnx/cinetic [37.5] | ref/ [37.5]
+- plan 12 (37.9–40.667) : Moi c'est [38.0] | Barthelomew, [38.0] | Voici ta video de lancement, faite en code. [38.0] | 00:01.93 [38.0] | film [38.0] | cinetic [38.0] | npx skills add Leonxlnx/cinetic [38.0] | ref/ [38.0] | copie [38.0] | reanimate [38.0] | courbes [38.0] | motionmaxxing [38.0] | snapSettLe [38.0] | glide [38.0] | softLand [38.0] | beats [38.0] | librosa [38.0] | mots [38.0] | whisperX [38.0] | 00:02.43 [38.5] | ref / copie [38.5] | abonne-toi [39.0] | pour [39.0] | 00:02.93 [39.0] | pour des astuces [39.5] | 00:03.43 [39.5] | npx skills add LeonxLnx/cinetic [39.5] | ref/ copie [39.5] | pour desastuces IA. [40.0] | motion [40.0] | 00:03.93 [40.0]
+
+## Pistes de texte (packaging.text_cues) — indices par bande
+- ('label', 'middle', 11) : 27 cues ; 0.8–40.6667 ; ex. « Tejashmakwana/ » (fill #6f7780, anim_in pop, anim_out cut_out, reveal False)
+- ('scene', 'middle', 6) : 26 cues ; 0.5–36.6 ; ex. « 4288mouvements mesures » (fill #616e72, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'top', 0) : 23 cues ; 0.4–40.6 ; ex. « Cinq repos GitHub » (fill #f3fafa, anim_in reveal, anim_out cut_out, reveal True)
+- ('label', 'middle', 12) : 20 cues ; 0.8–40.6667 ; ex. « motionmaxxing » (fill #e4eaf1, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 5) : 18 cues ; 0.5–40.6 ; ex. « 11 f » (fill #787d85, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 22) : 16 cues ; 3.5–40.6 ; ex. « courbes » (fill #6a727b, anim_in pop, anim_out cut_out, reveal False)
+- ('scene', 'middle', 10) : 14 cues ; 0.5–40.6667 ; ex. « snapSettle » (fill #e6edf3, anim_in pop, anim_out cut_out, reveal False)
+- ('label', 'middle', 0) : 13 cues ; 6.3–38.5 ; ex. « ancement » (fill #f5fbf9, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 2) : 12 cues ; 0.5–31.6 ; ex. « Leonxlnx/ » (fill #dce3e9, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 4) : 12 cues ; 0.5–40.6 ; ex. « 1,8kMIT » (fill #dee6ef, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 27) : 11 cues ; 7.8–39.6 ; ex. « {/* typing at a human pace */} » (fill #918f95, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 15) : 10 cues ; 1.0–36.6 ; ex. « m-bain/ » (fill #a7afb7, anim_in fade, anim_out cut_out, reveal False)
+- ('label', 'bottom', 12) : 9 cues ; 8.0–38.1 ; ex. « {/* solid » (fill #8c8f9d, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 13) : 9 cues ; 0.9–32.3 ; ex. « Cinq repos GitHub/gratuits » (fill #edf2f5, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 23) : 9 cues ; 8.0–40.6667 ; ex. « It writes the story/We shipped our app » (fill #ebedf1, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 17) : 9 cues ; 3.5–40.6667 ; ex. « beats » (fill #545d63, anim_in pop, anim_out cut_out, reveal False)
+- ('scene', 'middle', 25) : 9 cues ; 7.0–40.2 ; ex. « la scene se pose » (fill #e9eef8, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 16) : 8 cues ; 1.0–40.6 ; ex. « whisperx/26,7k BSD-2-CLause » (fill #dbe2e8, anim_in fade, anim_out cut_out, reveal False)
+- ('label', 'middle', 28) : 7 cues ; 8.5–37.9 ; ex. « any » (fill #e16f3c, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 18) : 7 cues ; 20.0–40.6 ; ex. « glide » (fill #54a964, anim_in cut, anim_out None, reveal False)
+- ('scene', 'middle', 3) : 7 cues ; 0.5–31.1 ; ex. « cinetic » (fill #e5ecf2, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 29) : 6 cues ; 9.0–14.1 ; ex. « C cinetic 2 » (fill #494d50, anim_in pop, anim_out cut_out, reveal False)
+- ('label', 'middle', 36) : 6 cues ; 13.5–32.5 ; ex. « 8824 » (fill #727579, anim_in cut, anim_out None, reveal False)
+- ('scene', 'middle', 9) : 6 cues ; 0.5–31.6 ; ex. « 3,8kMIT » (fill #e1e5ed, anim_in pop, anim_out cut_out, reveal False)
+- ('scene', 'middle', 24) : 5 cues ; 6.7–37.1 ; ex. « Moves » (fill #e4eaf1, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 32) : 5 cues ; 12.0–39.6 ; ex. « ref/copie » (fill #d8dde6, anim_in cut, anim_out cut_out, reveal False)
+- ('subtitle', 'middle', 1) : 5 cues ; 17.5–31.4 ; ex. « looksmaxxing for motion graphics » (fill #dce1ea, anim_in cut, anim_out None, reveal False)
+- ('subtitle', 'top', 41) : 5 cues ; 20.0–34.8 ; ex. « et ton animation. » (fill #f5fafd, anim_in None, anim_out cut_out, reveal True)
+- ('label', 'middle', 39) : 4 cues ; 14.5–32.5 ; ex. « 8788 » (fill #929497, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'bottom', 18) : 4 cues ; 1.0–20.1 ; ex. « librosa » (fill #e6edf3, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'bottom', 19) : 4 cues ; 1.0–26.6 ; ex. « 10kISC » (fill #d6dde6, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'bottom', 62) : 4 cues ; 28.0–40.6 ; ex. « whisperX » (fill #e5ecf2, anim_in pop, anim_out cut_out, reveal False)
+- ('scene', 'middle', 14) : 4 cues ; 1.0–26.6 ; ex. « for our app » (fill #494b53, anim_in fade, anim_out slide_out, reveal False)
+- ('scene', 'middle', 43) : 4 cues ; 17.8–31.1 ; ex. « ease 0.0 » (fill #484f56, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 48) : 4 cues ; 23.4–38.6 ; ex. « Librosa/Librosa *10k » (fill #e4edf3, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 57) : 4 cues ; 27.4–37.1 ; ex. « cinetic » (fill #7d878e, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 7) : 4 cues ; 0.5–31.1 ; ex. « 0861 » (fill #8d8f92, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 8) : 4 cues ; 0.5–31.1 ; ex. « NiazMorshed2007//reanimate » (fill #dce1ea, anim_in cut, anim_out cut_out, reveal False)
+- ('subtitle', 'middle', 20) : 4 cues ; 3.1–12.0 ; ex. « designer. » (fill #f4f9fc, anim_in cut, anim_out cut_out, reveal False)
+- ('subtitle', 'middle', 40) : 4 cues ; 14.6–20.6 ; ex. « Your launch video » (fill #eff5f9, anim_in cut, anim_out None, reveal False)
+- ('subtitle', 'middle', 63) : 4 cues ; 28.3–40.6 ; ex. « WhisperX. » (fill #f2faf8, anim_in cut, anim_out cut_out, reveal False)
+- ('subtitle', 'top', 63) : 4 cues ; 32.0–38.5 ; ex. « Tu mets les cinq » (fill #6e747d, anim_in reveal, anim_out None, reveal True)
+- ('label', 'bottom', 21) : 3 cues ; 3.4–3.7 ; ex. « gratuits » (fill #8aac9b, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'bottom', 46) : 3 cues ; 19.5–40.1 ; ex. « 12f4288 » (fill #e4eaf1, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 38) : 3 cues ; 13.8–36.1 ; ex. « 0848 » (fill #8d8f92, anim_in cut, anim_out slide_out, reveal False)
+- ('scene', 'bottom', 48) : 3 cues ; 25.3–40.2 ; ex. « array[0.070.4880.929,1.37 » (fill #e0edf0, anim_in pop, anim_out cut_out, reveal False)
+- ('scene', 'middle', 1) : 3 cues ; 0.5–22.3 ; ex. « Make a launch video » (fill #222329, anim_in cut, anim_out fade_out, reveal False)
+- ('scene', 'middle', 49) : 3 cues ; 23.4–29.1 ; ex. « Plibrosa » (fill #a17b6f, anim_in fade, anim_out cut_out, reveal False)
+- ('counter', 'middle', 51) : 2 cues ; 24.5–26.6 ; ex. « 120 » (fill #dde8f0, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'bottom', 11) : 2 cues ; 19.7–20.1 ; ex. « 13 f » (fill #8c949b, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'bottom', 71) : 2 cues ; 36.0–39.6 ; ex. « whisperX » (fill #121a23, anim_in None, anim_out cut_out, reveal False)
+- ('label', 'middle', 31) : 2 cues ; 11.5–14.6 ; ex. « LaunsTA » (fill #c8d2d7, anim_in cut, anim_out pop_out, reveal False)
+- ('label', 'middle', 34) : 2 cues ; 13.5–14.6 ; ex. « 00:01.50 » (fill #c3c8d1, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 44) : 2 cues ; 18.0–36.0 ; ex. « slop » (fill #70767f, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 45) : 2 cues ; 19.0–39.1 ; ex. « softLand » (fill #50b166, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 47) : 2 cues ; 21.6–31.4 ; ex. « softLand » (fill #56a469, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 60) : 2 cues ; 27.5–31.4 ; ex. « motion » (fill #1f2228, anim_in None, anim_out cut_out, reveal False)
+- ('scene', 'middle', 11) : 2 cues ; 10.5–38.1 ; ex. « NiazMorshed2007/reanimate » (fill #398075, anim_in pop, anim_out cut_out, reveal False)
+- ('scene', 'middle', 13) : 2 cues ; 14.0–37.1 ; ex. « diff » (fill #a2585d, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 19) : 2 cues ; 27.5–40.6 ; ex. « librosa » (fill #7c848e, anim_in None, anim_out cut_out, reveal False)
+- ('scene', 'top', 0) : 2 cues ; 13.0–22.4 ; ex. « et il Ia » (fill #f5fbf9, anim_in fade, anim_out cut_out, reveal False)
+- ('huazi', 'middle', 42) : 1 cues ; 16.5–18.1 ; ex. « 2,1K » (fill #abaf55, anim_in cut, anim_out cut_out, reveal False)
+- ('huazi', 'middle', 54) : 1 cues ; 25.0–26.6 ; ex. « Os » (fill #7c848e, anim_in None, anim_out cut_out, reveal False)
+- ('huazi', 'middle', 58) : 1 cues ; 27.5–29.1 ; ex. « dans » (fill #100a0b, anim_in pop, anim_out cut_out, reveal False)
+- ('huazi', 'middle', 61) : 1 cues ; 28.0–29.1 ; ex. « ton » (fill #f7671c, anim_in fade, anim_out cut_out, reveal False)
+- ('label', 'bottom', 70) : 1 cues ; 34.0–35.6 ; ex. « librosa » (fill #b2b9c1, anim_in cut, anim_out None, reveal False)
+- ('label', 'middle', 26) : 1 cues ; 7.0–7.9 ; ex. « 3 » (fill #6b717a, anim_in cut, anim_out None, reveal False)
+- ('label', 'middle', 30) : 1 cues ; 9.0–11.1 ; ex. « Morning Light » (fill #0a0f10, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 33) : 1 cues ; 13.5–14.6 ; ex. « 00:03.05 » (fill #bcc1ca, anim_in reveal, anim_out cut_out, reveal False)
+- ('label', 'middle', 35) : 1 cues ; 13.5–14.6 ; ex. « .slice rotatex » (fill #b9bec7, anim_in fade, anim_out cut_out, reveal False)
+- ('label', 'middle', 37) : 1 cues ; 13.5–14.6 ; ex. « cube » (fill #538761, anim_in None, anim_out cut_out, reveal False)
+- ('label', 'middle', 52) : 1 cues ; 25.0–26.6 ; ex. « onset » (fill #7b8c8c, anim_in None, anim_out cut_out, reveal False)
+- ('label', 'middle', 53) : 1 cues ; 25.0–26.6 ; ex. « 5s » (fill #818993, anim_in None, anim_out cut_out, reveal False)
+- ('label', 'middle', 55) : 1 cues ; 25.0–26.6 ; ex. « 1s » (fill #808892, anim_in None, anim_out cut_out, reveal False)
+- ('label', 'middle', 56) : 1 cues ; 25.0–26.6 ; ex. « 4s » (fill #828a94, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 59) : 1 cues ; 27.5–29.1 ; ex. « motion » (fill #d2d4d7, anim_in None, anim_out cut_out, reveal False)
+- ('label', 'middle', 64) : 1 cues ; 29.5–31.1 ; ex. « ecrit le texte » (fill #848991, anim_in cut, anim_out pop_out, reveal False)
+- ('label', 'middle', 65) : 1 cues ; 29.5–31.1 ; ex. « mot par mot » (fill #677b7c, anim_in cut, anim_out pop_out, reveal False)
+- ('label', 'middle', 67) : 1 cues ; 30.5–31.4 ; ex. « 240 ms » (fill #e1ecef, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 68) : 1 cues ; 30.5–31.1 ; ex. « 30,220s » (fill #5aa56d, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 69) : 1 cues ; 33.8–34.1 ; ex. « style » (fill #170e0c, anim_in fade, anim_out cut_out, reveal False)
+- ('label', 'middle', 72) : 1 cues ; 36.9–37.5 ; ex. « en premier? » (fill #f4f9fc, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'bottom', 17) : 1 cues ; 1.0–1.7 ; ex. « librosa/ » (fill #dce3e9, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 12) : 1 cues ; 5.0–6.1 ; ex. « Fais-moi une vide. » (fill #d2d6dd, anim_in None, anim_out None, reveal True)
+- ('scene', 'middle', 23) : 1 cues ; 5.0–7.6 ; ex. « CI cinetic » (fill #a0a6ac, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'middle', 36) : 1 cues ; 14.0–14.6 ; ex. « 8848 » (fill #828487, anim_in None, anim_out cut_out, reveal False)
+- ('scene', 'middle', 40) : 1 cues ; 21.5–22.1 ; ex. « motic » (fill #dae0e7, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'middle', 50) : 1 cues ; 24.4–26.6 ; ex. « y=y, sr=sr, units="time") » (fill #edf2f5, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'middle', 66) : 1 cues ; 29.5–31.1 ; ex. « II ajoute les sous-titres, » (fill #dde4ea, anim_in reveal, anim_out slide_out, reveal True)
+- ('scene', 'middle', 73) : 1 cues ; 37.0–40.6 ; ex. « npx skills add Leonxlnx/cinetic » (fill #e5ecf2, anim_in None, anim_out pop_out, reveal True)
+- ('subtitle', 'middle', 41) : 1 cues ; 15.6–16.4 ; ex. « mon prefere : » (fill #f5fafd, anim_in fade, anim_out cut_out, reveal False)
+
+### Cues « subtitle / scene / huazi » (texte, t0–t1, anim_in, anim_out, style)
+- 0.5–2.6 « Make a launch video » [scene/middle in:cut out:fade_out fill:#222329]
+- 0.5–1.3 « Leonxlnx/ » [scene/middle in:cut out:cut_out fill:#dce3e9]
+- 0.5–1.3 « cinetic » [scene/middle in:cut out:cut_out fill:#e5ecf2]
+- 0.5–1.2 « 1,8kMIT » [scene/middle in:cut out:cut_out fill:#dee6ef]
+- 0.5–1.6 « 11 f » [scene/middle in:cut out:cut_out fill:#787d85]
+- 0.5–1.9 « 4288mouvements mesures » [scene/middle in:cut out:cut_out fill:#616e72]
+- 0.5–1.6 « 0861 » [scene/middle in:cut out:cut_out fill:#8d8f92]
+- 0.5–1.7 « NiazMorshed2007//reanimate » [scene/middle in:cut out:cut_out fill:#dce1ea]
+- 0.5–1.7 « 3,8kMIT » [scene/middle in:pop out:cut_out fill:#e1e5ed]
+- 0.5–1.9 « snapSettle » [scene/middle in:pop out:cut_out fill:#e6edf3]
+- 1.0–2.6 « for our app » [scene/middle in:fade out:slide_out fill:#494b53]
+- 1.0–1.9 « whisperx/26,7k BSD-2-CLause » [scene/middle in:fade out:cut_out fill:#dbe2e8]
+- 1.0–1.7 « librosa/ » [scene/bottom in:cut out:cut_out fill:#dce3e9]
+- 1.0–1.7 « librosa » [scene/bottom in:cut out:cut_out fill:#e6edf3]
+- 1.0–1.7 « 10kISC » [scene/bottom in:cut out:cut_out fill:#d6dde6]
+- 1.4–1.7 « LeonxLnx//cinetic/*1,8kMIT » [scene/middle in:cut out:cut_out fill:#dee5ec]
+- 1.5–1.6 « qui font » [scene/middle in:cut out:cut_out fill:#e1e7ec]
+- 1.5–1.6 « de Claude » [scene/middle in:cut out:cut_out fill:#e5eaef]
+- 2.5–2.6 « un vraj » [scene/middle in:cut out:cut_out fill:#74837c]
+- 2.5–2.6 « motion designer. » [scene/middle in:cut out:cut_out fill:#777f7f]
+- 3.1–3.9 « designer. » [subtitle/middle in:cut out:cut_out fill:#f4f9fc]
+- 3.5–5.1 « courbes » [scene/middle in:pop out:cut_out fill:#6a727b]
+- 3.5–5.2 « beats » [scene/middle in:pop out:cut_out fill:#545d63]
+- 3.5–5.2 « mots » [scene/bottom in:pop out:cut_out fill:#6b727a]
+- 5.0–7.6 « CI cinetic » [scene/middle in:fade out:cut_out fill:#a0a6ac]
+- 5.0–6.1 « Leonxlnx/cinetic » [scene/middle in:fade out:cut_out fill:#9aa0a6]
+- 5.0–7.6 « *1,8kMIT/Films de lancement et motion design en code,/diriges par ton agent. » [scene/middle in:reveal out:pop_out fill:#5e6160]
+- 4.7–5.2 « Films de lancement et motion design en code,/diriges par ton agent. » [scene/middle in:cut out:cut_out fill:#6e737b]
+- 5.0–6.1 « Fais-moi une vide. » [scene/middle in:None out:None fill:#d2d6dd]
+- 5.2–7.1 « *film de lancement/> Fais-moi une video de Lancement » [scene/middle in:cut out:None fill:#839687]
+- 5.2–6.7 « Claude Code/~/mon-app » [scene/middle in:cut out:None fill:#e4eaf1]
+- 5.2–6.6 « ? for shortcuts » [scene/middle in:None out:cut_out fill:#42474e]
+- 5.9–6.6 « video de » [subtitle/middle in:None out:cut_out fill:#f4f9fc]
+- 6.0–7.6 « *1,8kMIT » [scene/middle in:cut out:cut_out fill:#897546]
+- 6.5–7.6 « Leonxlnx/cinetic » [scene/middle in:pop out:cut_out fill:#979ea6]
+- 6.7–7.5 « BEATS.md/Frames » [scene/middle in:cut out:None fill:#e3ecf2]
+- 6.7–7.6 « Moves » [scene/middle in:cut out:cut_out fill:#e4eaf1]
+- 7.0–7.6 « 192 pieces » [scene/middle in:cut out:cut_out fill:#6a9e7b]
+- 7.0–7.1 « la scene se pose » [scene/middle in:cut out:cut_out fill:#e9eef8]
+- 7.5–8.1 « *film de lancement » [scene/middle in:None out:None fill:#8d929a]
+- 7.5–7.6 « BEATS.md » [scene/middle in:cut out:cut_out fill:#d3dbe3]
+- 7.5–7.6 « Frames » [scene/middle in:None out:cut_out fill:#cfa482]
+- 7.5–7.6 « What the viewer sees » [scene/middle in:cut out:cut_out fill:#c3b6d7]
+- 7.1–8.0 « 90-130 » [scene/bottom in:cut out:cut_out fill:#58a76b]
+- 7.7–8.5 « Film.tsx » [scene/middle in:cut out:cut_out fill:#e3e9f0]
+- 7.8–8.5 « import {Sequence } from "remotion;/<Sequence from={0} durationInFrames={14}>/<Sequence from={14} durationInFrames={26}>/{/* words that swap */}/<Sequence from={40} durationInFrames={50}> » [scene/middle in:fade out:cut_out fill:#dddcee]
+- 7.8–8.5 « {/* typing at a human pace */} » [scene/middle in:cut out:cut_out fill:#918f95]
+- 8.5–11.1 « courbes » [scene/middle in:cut out:cut_out fill:#575f68]
+- 8.5–8.6 « be » [scene/middle in:cut out:cut_out fill:#555c63]
+- 9.0–11.1 « Now playing » [scene/middle in:cut out:cut_out fill:#0c0d0f]
+- 9.0–11.1 « Ana Ruiz » [scene/middle in:cut out:cut_out fill:#7a7a7c]
+- 9.0–11.1 « 1:24 » [scene/middle in:cut out:cut_out fill:#7f7f7f]
+- 9.0–11.1 « 3:58 » [scene/middle in:cut out:cut_out fill:#838588]
+- 8.6–9.3 « 10:50190 » [scene/middle in:cut out:cut_out fill:#282c33]
+- 9.0–11.1 « film » [scene/middle in:None out:cut_out fill:#d1d5d8]
+- 9.0–11.1 « beats » [scene/middle in:pop out:cut_out fill:#6b717a]
+- 10.2–10.9 « Reanimate. » [subtitle/middle in:cut out:cut_out fill:#f3fbf9]
+- 10.5–13.6 « NiazMorshed2007/reanimate » [scene/middle in:pop out:cut_out fill:#398075]
+- 10.5–11.1 « *3,8K » [scene/middle in:cut out:cut_out fill:#d3ae5f]
+- 11.5–12.0 « une » [subtitle/middle in:cut out:slide_out fill:#6c737b]
+- 11.5–14.6 « >/reanimate le cube de resend.com » [scene/middle in:reveal out:cut_out fill:#e0e7ee]
+- 11.4–13.1 « Clcinetic 2 » [scene/middle in:cut out:None fill:#62676b]
+- 11.5–12.1 « courbes/beats » [scene/middle in:cut out:cut_out fill:#c4c7cc]
+- 11.5–14.1 « *3,8k » [scene/middle in:cut out:None fill:#d5d9e0]
+- 11.5–13.1 « film/ref/copie » [scene/middle in:cut out:None fill:#cbced3]
+- 11.7–13.1 « cube » [scene/middle in:fade out:slide_out fill:#5c8c68]
+- 12.0–13.6 « ref/copie » [scene/middle in:cut out:cut_out fill:#d8dde6]
+- 12.5–14.6 «  resend.com » [scene/middle in:pop out:cut_out fill:#c1c7ce]
+- 12.5–13.6 « film » [scene/middle in:None out:cut_out fill:#cacccf]
+- 12.5–14.6 « courbes » [scene/middle in:cut out:cut_out fill:#9ab78c]
+- 12.5–18.1 « beats » [scene/bottom in:pop out:cut_out fill:#6d737c]
+- 13.0–13.6 « et il Ia » [scene/top in:fade out:cut_out fill:#f5fbf9]
+- 13.5–14.6 « .cube rotatey » [scene/middle in:cut out:cut_out fill:#497855]
+- 13.5–14.6 « copie » [scene/middle in:pop out:cut_out fill:#7d828a]
+- 14.0–14.6 « tour 3 » [scene/middle in:cut out:cut_out fill:#7a8285]
+- 14.0–14.1 « 2,63 % » [scene/middle in:cut out:cut_out fill:#e3575e]
+- 14.0–14.6 « 8848 » [scene/middle in:None out:cut_out fill:#828487]
+- 13.7–14.6 « des pixels/different » [scene/middle in:cut out:cut_out fill:#80858d]
+- 14.0–14.6 « diff » [scene/middle in:cut out:cut_out fill:#a2585d]
+- 14.5–14.6 « 00:03.33 » [scene/middle in:cut out:cut_out fill:#c3c8d1]
+- 14.5–14.6 « 0,11 % » [scene/middle in:None out:cut_out fill:#4dac57]
+- 14.5–16.6 « Cinetic 2film de lancement » [scene/middle in:None out:fade_out fill:#575c63]
+- 14.5–15.6 « #3,8k » [scene/middle in:None out:cut_out fill:#c1af57]
+- 14.5–18.1 « courbes » [scene/middle in:None out:pop_out fill:#e7ebf2]
+- 14.6–16.6 « Your launch video » [subtitle/middle in:cut out:None fill:#eff5f9]
+- 14.6–18.2 « film » [scene/middle in:None out:cut_out fill:#e7ebee]
+- 14.6–18.2 « 1,8k » [scene/middle in:cut out:cut_out fill:#d5b153]
+- 15.0–15.6 « ref / copie » [scene/middle in:None out:cut_out fill:#e5eaef]
+- 15.6–16.4 « mon prefere : » [subtitle/middle in:fade out:cut_out fill:#f5fafd]
+- 16.0–18.1 « ref / copie » [scene/middle in:cut out:cut_out fill:#e6e9ee]
+- 16.0–18.1 « #3,8k » [scene/middle in:cut out:None fill:#c0ae54]
+- 16.5–18.2 « Tejashmakwana/motionmaxxing » [scene/middle in:reveal out:cut_out fill:#edf2f7]
+- 16.5–18.1 « 2,1K » [huazi/middle in:cut out:cut_out fill:#abaf55]
+- 16.6–18.2 « motion » [subtitle/middle in:cut out:cut_out fill:#939ba3]
+- 17.5–19.1 « looksmaxxing for motion graphics » [subtitle/middle in:cut out:None fill:#dce1ea]
+- 18.0–20.1 « 4px » [scene/middle in:pop out:cut_out fill:#4a4f56]
+- 17.7–18.2 « linear 45.0 » [scene/middle in:cut out:cut_out fill:#dfe6ed]
+- 17.8–20.2 « default serif tracking 0.0 » [scene/middle in:None out:pop_out fill:#474b52]
+- 17.8–20.2 « ease 0.0 » [scene/middle in:cut out:cut_out fill:#484f56]
+- 17.7–22.1 « maxxed » [scene/middle in:cut out:pop_out fill:#727881]
+- 18.4–18.6 « motic » [subtitle/middle in:cut out:cut_out fill:#696e76]
+- 18.4–20.3 « 2,1k » [scene/middle in:cut out:cut_out fill:#d8b558]
+- 18.5–20.3 « 1.0 » [scene/middle in:cut out:cut_out fill:#8c949b]
+- 18.4–19.1 « linear/linear » [scene/middle in:cut out:cut_out fill:#d45b5f]
+- 18.5–20.1 « 12 f/11f » [scene/middle in:cut out:pop_out fill:#86919a]
+- 18.4–20.3 « titre » [scene/middle in:cut out:cut_out fill:#879099]
+- 18.5–18.6 « logo » [scene/middle in:cut out:cut_out fill:#8d929a]
+- 18.5–20.1 « softLand 65.0 » [scene/bottom in:cut out:None fill:#e0e7ee]
+- 19.0–19.1 « 060| » [scene/middle in:cut out:None fill:#8e939b]
+- 19.5–22.3 « looksmaxxing for motion graphics » [scene/middle in:cut out:cut_out fill:#dde4ea]
+- 19.2–20.6 « motion » [subtitle/middle in:cut out:None fill:#949ba1]
+- 19.5–20.1 « snapSettle » [scene/middle in:cut out:cut_out fill:#55a865]
+- 19.5–19.6 « 11 » [scene/middle in:cut out:None fill:#8b949d]
+- 19.5–19.6 « whipar » [scene/middle in:cut out:cut_out fill:#53a363]
+- 19.5–20.1 « camera » [scene/middle in:cut out:cut_out fill:#858f96]
+- 19.2–20.4 « mouvements mesures » [scene/bottom in:cut out:fade_out fill:#8d959c]
+- 20.0–21.1 « et ton animation. » [subtitle/top in:None out:cut_out fill:#f5fafd]
+- 20.0–20.1 « logo » [scene/middle in:cut out:None fill:#8a909a]
+- 20.0–20.1 « glide » [scene/middle in:cut out:None fill:#54a964]
+- 20.5–22.3 « softLand 65.0 » [scene/middle in:cut out:cut_out fill:#51a365]
+- 20.5–24.1 « film » [scene/middle in:cut out:cut_out fill:#d3dae0]
+- 20.5–24.1 « ref / copie » [scene/middle in:cut out:cut_out fill:#e0e7ee]
+- 20.5–22.3 « 3,8k » [scene/middle in:cut out:cut_out fill:#d2af53]
+- 20.5–22.3 « courbes » [scene/middle in:cut out:cut_out fill:#eaedf3]
+- 20.5–22.3 « *2,1k » [scene/middle in:cut out:cut_out fill:#d2b152]
+- 21.5–22.4 « par un vrai » [scene/top in:pop out:cut_out fill:#f2faf8]
+- 21.5–22.1 « motic » [scene/middle in:fade out:cut_out fill:#dae0e7]
+- 21.1–22.3 « 1.0 » [scene/middle in:fade out:cut_out fill:#e0e6eb]
+- 21.2–22.3 « 2.4 » [scene/middle in:cut out:cut_out fill:#e7ebf2]
+- 21.3–22.3 « 1.0 » [scene/middle in:cut out:cut_out fill:#f0f3f8]
+- 21.5–22.3 « -0.045 em » [scene/middle in:cut out:cut_out fill:#eff3f6]
+- 21.4–22.3 « weight 600 » [scene/middle in:cut out:cut_out fill:#e8eef3]
+- 21.5–22.1 « mid » [scene/middle in:pop out:cut_out fill:#7c7276]
+- 22.3–24.1 « 000.64 » [subtitle/middle in:cut out:cut_out fill:#848991]
+- 22.3–24.1 « courbes » [scene/middle in:cut out:cut_out fill:#e8eff6]
+- 23.4–24.1 « Librosa/Librosa *10k » [scene/middle in:cut out:cut_out fill:#e4edf3]
+- 23.4–24.1 « Plibrosa » [scene/middle in:fade out:cut_out fill:#a17b6f]
+- 24.3–26.6 « Librosa/Librosa *10k » [subtitle/middle in:cut out:cut_out fill:#e9eff4]
+- 24.4–26.6 « Rlibrosa » [scene/middle in:cut out:cut_out fill:#a57c73]
+- 24.3–26.6 « tempo, beats = Librosa.beat.beat_track( » [scene/middle in:cut out:cut_out fill:#edf2f7]
+- 24.4–26.6 « y=y, sr=sr, units="time") » [scene/middle in:fade out:cut_out fill:#edf2f5]
+- 24.4–26.6 « film » [scene/middle in:cut out:cut_out fill:#e3e9f0]
+- 24.4–26.6 « ref/ copie » [scene/middle in:cut out:cut_out fill:#e0e7ee]
+- 24.4–26.6 « courbes » [scene/middle in:cut out:cut_out fill:#e6edf3]
+- 24.5–26.6 « tempo » [scene/middle in:cut out:cut_out fill:#7c8790]
+- 24.5–26.6 « BPM » [scene/middle in:cut out:cut_out fill:#858f96]
+- 24.5–26.6 « start_bpm=120 » [scene/middle in:fade out:cut_out fill:#768189]
+- 24.5–26.6 « 7s » [scene/middle in:None out:cut_out fill:#7e8690]
+- 24.5–26.6 « beats » [scene/middle in:cut out:cut_out fill:#eaf1f8]
+- 24.5–26.6 « 2s » [scene/middle in:None out:cut_out fill:#79858c]
+- 24.5–25.6 « 8s » [scene/middle in:None out:cut_out fill:#7c848e]
+- 24.8–26.6 « strength » [scene/middle in:reveal out:cut_out fill:#748684]
+- 25.0–26.6 « 3s » [scene/middle in:cut out:cut_out fill:#676f77]
+- 25.0–26.6 « 6s » [scene/middle in:None out:cut_out fill:#7d858f]
+- 25.0–26.6 « Os » [huazi/middle in:None out:cut_out fill:#7c848e]
+- 25.5–26.6 « 1.811,2.229,2.694 » [scene/bottom in:reveal out:cut_out fill:#dcedef]
+- 25.3–26.6 « array[0.070.4880.929,1.37 » [scene/bottom in:pop out:cut_out fill:#e0edf0]
+- 25.7–26.1 « et Claude » [subtitle/top in:cut out:cut_out fill:#f4f9fc]
+- 26.4–27.4 « les animations » [subtitle/top in:cut out:cut_out fill:#70767f]
+- 26.9–27.3 « 0:05.44 » [subtitle/middle in:None out:cut_out fill:#80898b]
+- 26.8–27.3 « film » [scene/middle in:cut out:cut_out fill:#d3dae0]
+- 26.8–27.6 « ref / copie » [scene/middle in:cut out:None fill:#e0e7ee]
+- 27.0–29.1 « courbes » [scene/middle in:pop out:cut_out fill:#e2e9f2]
+- 27.0–29.1 « beats/librosa » [scene/middle in:reveal out:cut_out fill:#d9e1e9]
+- 27.5–29.1 « dans » [huazi/middle in:pop out:cut_out fill:#100a0b]
+- 27.4–29.1 « 00:01.25 » [scene/middle in:cut out:cut_out fill:#60a973]
+- 27.4–29.1 « film » [scene/middle in:cut out:cut_out fill:#e7f0f4]
+- 27.4–29.1 « cinetic » [scene/middle in:cut out:cut_out fill:#7d878e]
+- 27.5–29.1 « snapSettLe » [scene/middle in:pop out:cut_out fill:#577869]
+- 27.3–29.2 « softLand » [scene/middle in:cut out:cut_out fill:#686e74]
+- 27.3–29.2 « softLand » [scene/middle in:cut out:cut_out fill:#6f757b]
+- 27.5–28.6 « librosa » [scene/middle in:None out:cut_out fill:#7c848e]
+- 27.5–29.1 « ref / copie » [scene/middle in:None out:cut_out fill:#e8eff6]
+- 27.5–29.1 « motionmaxxing » [scene/middle in:None out:cut_out fill:#747e85]
+- 28.0–29.1 « ton » [huazi/middle in:fade out:cut_out fill:#f7671c]
+- 28.0–29.1 « whisperX » [scene/bottom in:pop out:cut_out fill:#e5ecf2]
+- 28.3–29.1 « WhisperX. » [subtitle/middle in:cut out:cut_out fill:#f2faf8]
+- 28.5–29.1 « motion » [scene/middle in:cut out:cut_out fill:#dddfe2]
+- 29.5–31.1 « 00:02.75 » [scene/middle in:cut out:pop_out fill:#65a274]
+- 29.5–31.1 « Ifilm/ref/ copie/I courbes/| beats » [scene/middle in:cut out:pop_out fill:#d7dce4]
+- 29.5–29.9 « I beats » [scene/middle in:cut out:cut_out fill:#d1d6df]
+- 29.5–29.6 « mots/whisperX » [scene/middle in:cut out:None fill:#dae0e7]
+- 29.5–30.7 « Whisper » [scene/middle in:cut out:fade_out fill:#e8eff6]
+- 29.5–31.1 « Phonemes » [scene/middle in:cut out:slide_out fill:#ecf2f9]
+- 29.5–30.6 « VAD » [scene/middle in:cut out:fade_out fill:#e7eef5]
+- 29.5–31.1 « ecoute les sons » [scene/middle in:cut out:pop_out fill:#eff5f9]
+- 29.5–31.1 « II ajoute les sous-titres, » [scene/middle in:reveal out:slide_out fill:#dde4ea]
+- 29.9–31.4 « cales a la milliseconde pres. » [scene/middle in:fade out:cut_out fill:#e5ecf2]
+- 30.0–31.1 « voix » [scene/middle in:pop out:None fill:#697078]
+- 30.0–31.1 « colonnes de 20 msde 30,16 s a 30,60 s » [scene/middle in:cut out:None fill:#6e787f]
+- 30.0–31.1 « mots » [scene/middle in:slide out:cut_out fill:#d7dce4]
+- 30.0–31.1 « whisperX/VAD » [scene/middle in:reveal out:cut_out fill:#d9dfe6]
+- 30.5–31.8 « cales a la » [subtitle/top in:None out:cut_out fill:#6d747f]
+- 30.5–31.1 « trouve la voix » [scene/middle in:cut out:cut_out fill:#7f848c]
+- 30.7–31.4 « Voici ta video de lancement, faite en code. » [subtitle/middle in:cut out:cut_out fill:#f5f7fb]
+- 30.6–31.4 « S » [scene/middle in:fade out:cut_out fill:#56a169]
+- 31.0–31.4 « {"word":"cales","start": 30.22, » [scene/middle in:cut out:cut_out fill:#e5e8ed]
+- 31.5–31.6 « Voici ta video de lancement, faite en code. » [scene/middle in:cut out:cut_out fill:#382117]
+- 31.5–31.6 « 00:01.30 » [scene/middle in:cut out:cut_out fill:#021e0d]
+- 31.5–31.6 « film » [scene/middle in:cut out:cut_out fill:#606f6d]
+- 31.5–32.5 « motion » [scene/middle in:fade out:cut_out fill:#b1b4bb]
+- 31.5–32.5 « motion » [scene/middle in:fade out:cut_out fill:#d3d2d6]
+- 31.5–31.6 « motion » [scene/middle in:cut out:cut_out fill:#a8acaf]
+- 31.5–31.6 « ref / copie » [scene/middle in:cut out:cut_out fill:#eef1f6]
+- 31.5–31.6 « courbes » [scene/middle in:cut out:cut_out fill:#e4e8ef]
+- 31.5–31.6 « glide » [scene/middle in:cut out:cut_out fill:#37373f]
+- 31.5–31.6 « softLand » [scene/middle in:cut out:cut_out fill:#53575f]
+- 31.5–31.6 « ttle » [scene/middle in:cut out:cut_out fill:#1f282a]
+- 31.5–31.6 « Shaps » [scene/middle in:cut out:cut_out fill:#182021]
+- 31.5–31.6 « softLand » [scene/middle in:cut out:cut_out fill:#030911]
+- 32.0–32.6 « Tu mets les cinq » [subtitle/top in:reveal out:None fill:#6e747d]
+- 31.9–32.5 « 00:00.00 » [scene/middle in:cut out:cut_out fill:#2a4136]
+- 31.8–32.6 « motion » [scene/middle in:cut out:None fill:#e2e5eb]
+- 31.9–32.6 « motion » [scene/middle in:cut out:None fill:#aab0b4]
+- 31.9–32.5 « style » [scene/middle in:cut out:cut_out fill:#541102]
+- 32.0–32.3 « cinetic » [scene/middle in:cut out:cut_out fill:#4d535b]
+- 32.0–40.6 « softLand » [scene/middle in:fade out:slide_out fill:#020b12]
+- 32.0–40.6 « snapSettLe » [scene/middle in:fade out:pop_out fill:#030b10]
+- 32.0–40.6 « glide » [scene/middle in:fade out:pop_out fill:#030b10]
+- 32.0–40.6 « softLand » [scene/middle in:fade out:slide_out fill:#070c13]
+- 32.0–32.1 « mots » [scene/bottom in:cut out:cut_out fill:#8b929a]
+- 32.5–33.1 « dans » [scene/middle in:cut out:cut_out fill:#ae6845]
+- 32.5–36.6 « motion » [scene/middle in:None out:cut_out fill:#a6b1b0]
+- 32.5–36.6 « motion » [scene/middle in:None out:cut_out fill:#f0f3f8]
+- 32.5–33.6 « 00:00.00 » [scene/middle in:None out:pop_out fill:#71927e]
+- 32.5–39.1 « film » [scene/middle in:None out:fade_out fill:#e3e8ed]
+- 32.5–36.6 « style » [scene/middle in:None out:slide_out fill:#50170a]
+- 32.5–38.1 « ref / copie » [scene/middle in:None out:fade_out fill:#e4eaf1]
+- 32.5–33.6 « mots/whisperX » [scene/bottom in:None out:cut_out fill:#e2e8ef]
+- 33.0–37.1 « motion » [scene/middle in:cut out:cut_out fill:#0b0e13]
+- 33.0–37.1 « motion » [scene/middle in:cut out:cut_out fill:#c9d1cf]
+- 33.5–36.1 « courbes » [scene/middle in:cut out:pop_out fill:#dfe6ed]
+- 33.7–40.6 « Voici ta video de lancement, faite en code. » [scene/middle in:cut out:fade_out fill:#060e12]
+- 34.0–35.6 « beats » [scene/middle in:cut out:None fill:#e9f2f6]
+- 34.0–40.6 « whisperX » [scene/bottom in:cut out:pop_out fill:#a1a8b0]
+- 33.8–34.8 « et » [subtitle/top in:cut out:cut_out fill:#575d66]
+- 34.5–34.6 « video complete, » [subtitle/middle in:cut out:cut_out fill:#f4fbfb]
+- 34.5–39.6 « reanimate » [scene/middle in:pop out:fade_out fill:#121920]
+- 35.0–36.0 « du debut » [subtitle/top in:reveal out:cut_out fill:#6f757e]
+- 35.4–35.7 « a Ia » [subtitle/middle in:cut out:slide_out fill:#70767f]
+- 35.5–37.1 « 00:07.08 » [scene/middle in:pop out:None fill:#092110]
+- 36.5–37.5 « Lequel tu installes » [subtitle/top in:None out:cut_out fill:#b8bdc6]
+- 37.0–40.6 « npx skills add Leonxlnx/cinetic » [scene/middle in:None out:pop_out fill:#e5ecf2]
+- 37.0–39.1 « ref / copie » [scene/middle in:reveal out:cut_out fill:#e2e8ef]
+- 37.0–38.6 « beats » [scene/middle in:pop out:cut_out fill:#7d828a]
+- 37.5–40.6 « 00:02.43 » [scene/middle in:slide out:None fill:#629b75]
+- 37.5–38.5 « S » [scene/middle in:None out:slide_out fill:#8f949c]
+- 37.5–39.6 « courbes » [scene/middle in:pop out:None fill:#dbe2e8]
+- 37.9–38.5 « Moi c'est » [subtitle/top in:cut out:cut_out fill:#6b7479]
+- 38.5–39.1 « librosa » [scene/bottom in:cut out:cut_out fill:#e5ecf2]
+- 39.5–40.6 « pour desastuces IA. » [subtitle/middle in:None out:cut_out fill:#6d737c]
+- 39.5–40.6 « film » [scene/middle in:cut out:cut_out fill:#ebf8f3]
+- 39.5–40.6667 « cinetic » [scene/middle in:cut out:None fill:#7a9182]
+- 39.8–40.1 « reanimate » [scene/middle in:None out:cut_out fill:#798088]
+- 39.8–40.2 « courbes » [scene/middle in:fade out:fade_out fill:#e7eef5]
+- 40.0–40.2 « beats » [scene/bottom in:cut out:fade_out fill:#e8eef3]
+- 40.1–40.6667 « reanimate » [scene/middle in:cut out:None fill:#788186]
+
+## Audio
+- rms -16.3 dBFS ; peak -0.6 dBFS ; silence 0.004 ; tempo 141.6 ; cut_sur_beat 0.182 (hasard 0.127) ; beat_synced_edit False
+- voix : present True ; part 0.688 ; f0 298.0 Hz ; genre suggéré female ; style speech ; sung False ; détecté par None
+- musique : present True ; part 0.38 ; BPM 141.6 (alt. [70.8, 283.2]) ; tonalité {'tonic': 'F', 'mode': 'major', 'confidence': 0.678} ; beat_strength 0.101 ; segments 7.49–39.44 ; section_changes [14.5, 27.5]
+- SFX : 35 événements ; types {'other': 6, 'whoosh': 21, 'click': 4, 'pop': 3, 'ding': 1} ; groupes 15
+  - t=0.05 type=other dur=0.21 niveau=-29.3 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=1.03 type=other dur=0.23 niveau=-37.3 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=1.59 type=whoosh dur=0.66 niveau=-22.5 dB groupe=F3 conf=medium clip=sfx/sfx_03.wav
+  - t=2.74 type=whoosh dur=0.37 niveau=-25.9 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=3.67 type=whoosh dur=0.35 niveau=-25.0 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=4.32 type=click dur=0.02 niveau=-36.4 dB groupe=F4 conf=medium clip=sfx/sfx_04.wav
+  - t=4.85 type=click dur=0.01 niveau=-57.4 dB groupe=F5 conf=medium clip=sfx/sfx_05.wav
+  - t=5.89 type=whoosh dur=0.43 niveau=-45.7 dB groupe=F6 conf=medium clip=sfx/sfx_06.wav
+  - t=6.69 type=whoosh dur=0.82 niveau=-34.4 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=7.83 type=whoosh dur=0.88 niveau=-31.6 dB groupe=F7 conf=medium clip=sfx/sfx_07.wav
+  - t=9.27 type=whoosh dur=0.29 niveau=-31.6 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=11.05 type=whoosh dur=0.32 niveau=-32.6 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=12.99 type=whoosh dur=0.7 niveau=-28.6 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=14.14 type=other dur=0.15 niveau=-39.2 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=14.61 type=whoosh dur=0.29 niveau=-30.8 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=15.35 type=whoosh dur=0.36 niveau=-38.8 dB groupe=F7 conf=medium clip=sfx/sfx_07.wav
+  - t=16.46 type=click dur=0.02 niveau=-45.0 dB groupe=F8 conf=medium clip=sfx/sfx_08.wav
+  - t=17.63 type=click dur=0.03 niveau=-34.0 dB groupe=F9 conf=medium clip=sfx/sfx_09.wav
+  - t=18.25 type=other dur=0.06 niveau=-34.6 dB groupe=F9 conf=medium clip=sfx/sfx_09.wav
+  - t=18.79 type=pop dur=0.11 niveau=-29.9 dB groupe=F10 conf=medium clip=sfx/sfx_10.wav
+  - t=19.26 type=pop dur=0.4 niveau=-38.1 dB groupe=F11 conf=medium clip=sfx/sfx_11.wav
+  - t=20.05 type=whoosh dur=0.3 niveau=-28.1 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=22.26 type=whoosh dur=0.36 niveau=-30.8 dB groupe=F12 conf=medium clip=sfx/sfx_12.wav
+  - t=23.63 type=pop dur=0.07 niveau=-43.6 dB groupe=F9 conf=medium clip=sfx/sfx_09.wav
+  - t=24.09 type=whoosh dur=0.38 niveau=-27.5 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=25.01 type=whoosh dur=0.57 niveau=-33.9 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=26.1 type=whoosh dur=0.43 niveau=-32.0 dB groupe=F7 conf=medium clip=sfx/sfx_07.wav
+  - t=27.0 type=whoosh dur=0.57 niveau=-29.7 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=28.32 type=other dur=0.09 niveau=-40.6 dB groupe=F13 conf=medium clip=sfx/sfx_13.wav
+  - t=29.14 type=whoosh dur=0.33 niveau=-32.2 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=31.38 type=whoosh dur=0.57 niveau=-31.4 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=32.42 type=whoosh dur=0.78 niveau=-28.7 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=35.42 type=whoosh dur=0.71 niveau=-30.5 dB groupe=F7 conf=medium clip=sfx/sfx_07.wav
+  - t=36.54 type=other dur=0.18 niveau=-35.7 dB groupe=F14 conf=medium clip=sfx/sfx_14.wav
+  - t=38.54 type=ding dur=0.58 niveau=-25.2 dB groupe=F15 conf=medium clip=sfx/sfx_15.wav
+- alignement SFX : {"sfx_on": {"cut": 3, "subtitle_in": 12}, "sfx_on_possible": {}, "events_with_sfx": {"label_in": {"with_sfx": 2, "total": 13}, "subtitle_in": {"with_sfx": 12, "total": 27}}}
+- sfx_anchored (extrait) : [{"t": 1.057, "type": "whoosh", "dur": 1.509, "centroid_hz": 2588, "hf_ratio": 0.282, "strength": 2.6, "source": "deterministic_anchored", "confidence": "medium", "anchor": "text label \"m-bain/\" appears"}, {"t": 1.614, "type": "whoosh", "dur": 1.509, "centroid_hz": 3115, "hf_ratio": 0.388, "strength": 2.0, "source": "deterministic_anchored", "confidence": "medium", "anchor": "text label \"*2,1kApache-2.0\" appears"}, {"t": 3.448, "type": "pop", "dur": 1.509, "centroid_hz": 2202, "hf_ratio": 0.193, "strength": 2.3, "source": "deterministic_anchored", "confidence": "medium", "anchor": "text label \"film\" appears"}, {"t": 4.133, "type": "ding", "dur": 1.509, "centroid_hz": 2690, "hf_ratio": 0.245, "strength": 2.1, "source": "deterministic_anchored", "confidence": "medium", "anchor": "text label \"Numero un :Cinet\" appears"}, {"t": 4.969, "type": "whoosh", "dur": 1.509, "centroid_hz": 3458, "hf_ratio": 0.449, "strength": 1.9, "source": "deterministic_anchored", "confidence": "medium", "anchor": "text label \"1,8K\" appears"}, {"t": 6.745, "type": "whoosh", "dur": 1.509, "centroid_hz": 2787, "hf_ratio": 0.252, "strength": 2.6, "source": "deterministic_anchored", "confidence": "mediu
+- sound_sources : {"format_context": {"format": null, "music_mv": false, "vocal_style": "speech", "music_mv_maybe": false, "ai_picture_share": 0.0, "live_picture_share": 0.0, "video_type": "narrated", "video_type_zh": "voice-over / talking head + music"}, "music": {"source": "unknown", "source_zh": "to confirm", "leaning": "existing_library", "probs": {"ai_generated": 0.304, "existing_library": 0.522, "popular_song": 0.174}, "ending": "ends_with_video", "evidence": ["The music is a bed under the picture: in a regular video the bed usually comes from a stock library (prior)", "The voice is speech / narration, not singing (sustained-pitch ratio 0.07): a regular \"voice-over + music bed\" video", "Music and video end together: edited to length or custom-made (either source possible, weak evidence)", "Nothing about this track beyond the format prior and weak cues like the ending (no source heard, no platform music tag): source to confirm; an AI-generated bed cannot be told from a library bed here"], "how_to_confirm": ["Check the music tag on the original Douyin / Xiaohongshu / TikTok post: a song title → existing track; \"original sound - @creator\" → uploaded by the creator (for music videos, usually an AI song)", "Run it through Shazam / ACRCloud or another song-ID service: a hit means an existing song", "Listen: AI songs tend to have mushy diction, a thin metallic top end and lyrics that track the picture; library beds are mostly instrumental, standard in structure, and truncated or faded at the end"]}, "voice": {"source": "tts", "source_zh": "TTS voice-over", "leaning": "tts", "probs": {"tts": 0.636, "ai_video_native": 0.091, "human_recording": 0.273}, "evidence": ["Voice and background sound run across cuts: the voice-over was laid on separately in post (TTS or a human voice-over)"]}, "
+- speech rea : ok=True engine=sensevoice-small-int8 (sherpa-onnx) lang=en lignes=1
+
+## Couleurs (palettes par plan, motion.palette / features.palette95)
+- plan 1 : palette={'background': '#0b0f18', 'colours': [{'hex': '#0b0f18', 'share': 0.81}, {'hex': '#151a21', 'share': 0.11}, {'hex': '#262f33', 'share': 0.03}, {'hex': '#eaeaf0', 'share': 0.02}, {'hex': '#74797d', 'share': 0.02}, {'hex': '#484b51', 'share': 0.01}]} palette95=10
+- plan 2 : palette={'background': '#0d1019', 'colours': [{'hex': '#0d1019', 'share': 0.69}, {'hex': '#19191f', 'share': 0.2}, {'hex': '#302426', 'share': 0.04}, {'hex': '#443f3d', 'share': 0.02}, {'hex': '#d67358', 'share': 0.02}]} palette95=15
+- plan 3 : palette={'background': '#0b0f18', 'colours': [{'hex': '#0b0f18', 'share': 0.77}, {'hex': '#141a20', 'share': 0.11}, {'hex': '#28272e', 'share': 0.03}, {'hex': '#3c3b3d', 'share': 0.03}, {'hex': '#f4f6fa', 'share': 0.03}, {'hex': '#595257', 'share': 0.02}]} palette95=5
+- plan 4 : palette={'background': '#0b0f18', 'colours': [{'hex': '#0b0f18', 'share': 0.68}, {'hex': '#020106', 'share': 0.19}, {'hex': '#171b23', 'share': 0.08}, {'hex': '#333c3c', 'share': 0.02}, {'hex': '#f38f56', 'share': 0.01}]} palette95=6
+- plan 5 : palette={'background': '#0b0f18', 'colours': [{'hex': '#0b0f18', 'share': 0.67}, {'hex': '#fbfcfd', 'share': 0.15}, {'hex': '#151e26', 'share': 0.08}, {'hex': '#303b40', 'share': 0.03}, {'hex': '#d3d3d5', 'share': 0.03}, {'hex': '#4a5463', 'share': 0.03}]} palette95=15
+- plan 6 : palette={'background': '#0a0f19', 'colours': [{'hex': '#0a0f19', 'share': 0.58}, {'hex': '#182129', 'share': 0.18}, {'hex': '#141a23', 'share': 0.09}, {'hex': '#273938', 'share': 0.08}, {'hex': '#404f4f', 'share': 0.04}, {'hex': '#5d6766', 'share': 0.02}]} palette95=8
+- plan 7 : palette={'background': '#0b0f18', 'colours': [{'hex': '#0b0f18', 'share': 0.77}, {'hex': '#f5661a', 'share': 0.1}, {'hex': '#1e2022', 'share': 0.06}, {'hex': '#30423e', 'share': 0.03}, {'hex': '#ad4c1d', 'share': 0.02}]} palette95=16
+- plan 8 : palette={'background': '#0b0f18', 'colours': [{'hex': '#0b0f18', 'share': 0.64}, {'hex': '#fb651a', 'share': 0.16}, {'hex': '#17181c', 'share': 0.1}, {'hex': '#e35c18', 'share': 0.04}, {'hex': '#2b2e2b', 'share': 0.03}, {'hex': '#4e575a', 'share': 0.01}, {'hex': '#95431b', 'share': 0.01}]} palette95=12
+- plan 9 : palette={'background': '#0a0e17', 'colours': [{'hex': '#0a0e17', 'share': 0.81}, {'hex': '#141a20', 'share': 0.09}, {'hex': '#25302f', 'share': 0.04}, {'hex': '#494f51', 'share': 0.03}, {'hex': '#d2d5da', 'share': 0.02}, {'hex': '#909398', 'share': 0.02}]} palette95=12
+- plan 10 : palette={'background': '#0a0f19', 'colours': [{'hex': '#0a0f19', 'share': 0.62}, {'hex': '#f1f3f6', 'share': 0.19}, {'hex': '#161d22', 'share': 0.1}, {'hex': '#35423f', 'share': 0.04}, {'hex': '#d1d3d6', 'share': 0.02}, {'hex': '#909096', 'share': 0.01}]} palette95=14
+- plan 11 : palette={'background': '#0b0f18', 'colours': [{'hex': '#0b0f18', 'share': 0.69}, {'hex': '#f8661c', 'share': 0.13}, {'hex': '#161e22', 'share': 0.08}, {'hex': '#4d2618', 'share': 0.03}, {'hex': '#253a32', 'share': 0.03}, {'hex': '#a1451b', 'share': 0.02}, {'hex': '#525952', 'share': 0.01}]} palette95=26
+- plan 12 : palette={'background': '#0a0f19', 'colours': [{'hex': '#0a0f19', 'share': 0.5}, {'hex': '#060e12', 'share': 0.3}, {'hex': '#161f24', 'share': 0.1}, {'hex': '#1c392a', 'share': 0.03}, {'hex': '#383e45', 'share': 0.02}, {'hex': '#4b6156', 'share': 0.02}, {'hex': '#ccd2d7', 'share': 0.01}, {'hex': '#7f8986', 'share': 0.01}]} palette95=12
+
+## Moments / narrative (rea)
+- genre  ; status pending ; hints [{"t": 4.0, "score": 0.15, "why": ["a fast move stops dead"]}, {"t": 9.5, "score": 0.44, "why": ["a fast move stops dead"]}, {"t": 15.25, "score": 0.1, "why": ["a fast move stops dead"]}, {"t": 23.0, "score": 0.13, "why": ["a fast move stops dead"]}, {"t": 28.0, "score": 0.15, "why": ["a fast move stops dead"]}]

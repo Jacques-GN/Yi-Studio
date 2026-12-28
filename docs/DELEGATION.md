@@ -26,9 +26,9 @@ fichiers utiles. Les **médias lourds, les secrets et les outils installés** re
 
 ### Pourquoi les vidéos ne sont pas sur GitHub
 
-1. **Droits** : les vidéos `Download 2` à `Download 6` sont des vidéos d'autres créateurs, téléchargées comme références. On n'a pas le
-   droit de les rediffuser dans un dépôt, même privé. On versionne seulement **nos fiches d'analyse** (`download-2`, `download-5`), pas
-   les vidéos sources.
+1. **Droits** : les vidéos `Download` à `Download 9` sont des vidéos d'autres créateurs, téléchargées comme références. On n'a pas le
+   droit de les rediffuser dans un dépôt, même privé. On versionne seulement **nos fiches d'analyse** (les neuf `download`, `download-2` …
+   `download-9`, plus le rapport `docs/RAPPORT_RETRO_INGENIERIE_REFERENCES.md` et ses annexes textuelles), pas les vidéos sources.
 2. **Poids et limites Git** : Git n'est pas fait pour les médias lourds. Les y mettre alourdit l'historique, ralentit les clones et peut
    dépasser les limites de GitHub.
 3. **Séparation dépôt / médias** : le dépôt garde les recettes reproductibles ; les médias circulent par disque local ou partage privé.
@@ -39,7 +39,7 @@ fichiers utiles. Les **médias lourds, les secrets et les outils installés** re
 
 | Ressource | Emplacement local | Pourquoi hors Git | Comment l'obtenir sur un autre PC |
 |---|---|---|---|
-| Vidéos de référence `Download 2` à `Download 6` | `references/Reference/` (ignoré) | Droits d'auteur, poids | Transmission privée par le créateur (disque, partage privé) ; jamais de lien public |
+| Vidéos de référence `Download` à `Download 9` | `references/Reference/` (ignoré) | Droits d'auteur, poids | Transmission privée par le créateur (disque, partage privé) ; jamais de lien public |
 | Runtime whisper.cpp + modèles | `references/whisper/` ou `%LOCALAPPDATA%\whisper-cpp\` | Binaires et modèles lourds | `yi installer` ou release officielle `ggml-org/whisper.cpp` + modèle Hugging Face |
 | `rea-video` + venv + modèles | `%USERPROFILE%\.local\share\yi-runtime\rea-video\` | Dépendance installée, poids | `python bin\yi installer` puis `python bin\yi reference verifier` |
 | Playwright + Chromium, `node_modules` | `%USERPROFILE%\.local\share\yi-runtime\` | Dépendance installée, poids | `python bin\yi installer` |
@@ -53,6 +53,10 @@ fichiers utiles. Les **médias lourds, les secrets et les outils installés** re
 L'agent qui exécute note son empreinte SHA-256 (`Get-FileHash`) pour que la fiche soit rattachée au bon fichier, puis ne versionne que la
 fiche produite.
 
+> **Mise à jour du 28/12/2026** : D1 et D2 sont **terminées** (voir les comptes rendus en fin de chaque tâche). Les 9 références ont été
+> analysées ; le rapport autonome `docs/RAPPORT_RETRO_INGENIERIE_REFERENCES.md` et les annexes `docs/rapport-references/` contiennent tout
+> le détail.
+
 **Règle de sécurité** : ne jamais envoyer une vidéo de référence à un service externe, ne jamais committer un média sans accord écrit du
 créateur, ne jamais exposer une clé ou un chemin personnel dans un rapport partagé.
 
@@ -60,7 +64,7 @@ créateur, ne jamais exposer une clé ou un chemin personnel dans un rapport par
 
 ## Tâche active — D1 : analyser Download 3 avec REA-Video
 
-- **Statut** : `en_attente` (à prendre par un collaborateur/PC plus performant)
+- **Statut** : `terminee` (analyse faite localement le 28/12/2026 — voir compte rendu ci-dessous)
 - **Créée le** : 21/12/2026
 - **Raison de la délégation** : REA-Video est trop lent sur le PC de développement (pas de GPU NVIDIA, Core Ultra 7 155H) ; l'analyse de
   Download 2 et Download 5 a déjà été faite sur ce PC. Download 3 est la référence prioritaire de la V1 (face caméra + animation).
@@ -122,14 +126,34 @@ inventer de fiche ni approximer.
 
 Le noter honnêtement (outil absent, licence, matériel, vidéo introuvable), indiquer ce qui a été tenté, et passer à la tâche suivante ci-dessous.
 
+### Compte rendu (28/12/2026) — terminée
+- **Poste** : PC de développement (Windows 11, PowerShell), rea-video lancé avec `--lang en`.
+- **Sortie brute** : `%USERPROFILE%\.local\share\yi-runtime\rea-video\out\download-3\` (`breakdown.json`, `report.md`).
+- **Fiche** : `skills/monter/bibliotheque/download-3/` (`fiche.json`, `fiche.md`), lisible par `yi reference`.
+- **Compléments** : transcription française par whisper.cpp local (`ggml-small.bin`, `-l fr`) ; revue visuelle image par image
+  (`docs/rapport-references/notes/download-3.md`) ; données structurées `docs/rapport-references/data/download-3.json`.
+- **Résultat** : 75,13 s réelles (ffprobe), 28 plans rea, 37 SFX, voix masculine grave (f0 113,7 Hz). Le verdict rea « 60 % 3D + 36 % IA »
+  est faux : la vidéo est un facecam + maquettes UI animées + sous-titres (corrigé dans `lecture_critique`).
+- **Limites** : musique non détectée par rea ; quelques mots du transcript corrigés à la main (« l'avenir du travail » à réécouter).
+- **Détail** : `docs/RAPPORT_RETRO_INGENIERIE_REFERENCES.md` §4.3.
+
 ---
 
 ## Tâche suivante possible — D2 : analyser Download 4
 
-- **Statut** : `en_attente` (optionnelle, après D1)
+- **Statut** : `terminee` (analyse faite localement le 28/12/2026 — voir compte rendu ci-dessous)
 - **Objectif** : même procédure que D1 avec `--id download-4` et la vidéo Download 4, mise à jour de `docs/REFERENCES.md`, de ce fichier et
   de `docs/ETAT_ET_ROADMAP.md`.
 - **Priorité** : P1, après D1. Download 6 est moins prioritaire (3D probable).
+
+### Compte rendu (28/12/2026) — terminée
+- **Sortie brute** : `%USERPROFILE%\.local\share\yi-runtime\rea-video\out\download-4\`.
+- **Fiche** : `skills/monter/bibliotheque/download-4/`. **Données** : `docs/rapport-references/data/download-4.json`.
+- **Résultat** : 44,10 s, 3 plans rea, 6 SFX, musique 129,2 BPM Fa M, verdict « code 100 % » confirmé par la revue visuelle.
+- **Exemple complet livré** (en plus de la fiche) : kit Remotion `docs/rapport-references/remotion/src/scenes/Download4.tsx` et
+  composition HyperFrames `docs/rapport-references/hyperframes/` (non exécutés dans cette mission).
+- **Limites** : whisper a écrit « Versel » (→ Vercel) et « 96 000 » (l'écran affiche 96 280) ; le SRT n'existe qu'en `.srt`.
+- **Détail** : `docs/RAPPORT_RETRO_INGENIERIE_REFERENCES.md` §4.4, §5 et §6.
 
 ---
 

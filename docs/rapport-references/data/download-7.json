@@ -1,0 +1,5538 @@
+{
+ "id": "download-7",
+ "lecture_critique": {
+  "famille": "V5 — éditorial crème/noir/jaune fluo (16:9 letterboxé)",
+  "production_reelle": "assemblage 16:9 de cartes typographiques, photos N&B, captures UI, 1 plan 3D (bureau/écran) et logos ; « 5 % AI » non confirmé (probablement photo/matière).",
+  "note_plans": "14 plans rea ; bande utile 720×405 centrée."
+ },
+ "source": {
+  "filename": "Download 7.mp4",
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 53.167,
+  "vcodec": "h264",
+  "aspect_ratio": "9:16"
+ },
+ "summary": {
+  "verdict_rea": "Mixed production: code / template render 85% + still image + pan/zoom 8% + AI-generated video 5% + 3D render 2%; overlays: styled text, text labels, subtitles, title (composited in code / an editor); real material used: screen recording (33.2s); audio: music 83.4BPM (to confirm, leaning stock library music) + 11 sound effects; packaging: 15 subtitle lines, styled text ×2, text labels ×39, 3 sound effects land on text / sticker pops",
+  "confidence_rea": 0.693,
+  "avg_shot_s": 3.8,
+  "transitions": {
+   "blur": 1,
+   "cut": 4,
+   "fade": 2,
+   "jump": 1,
+   "slide": 5,
+   "start": 1
+  },
+  "production_mix": [
+   {
+    "label": "code_render",
+    "label_zh": "code / template render",
+    "seconds": 45.07,
+    "ratio": 0.8477
+   },
+   {
+    "label": "still_motion",
+    "label_zh": "still image + pan/zoom",
+    "seconds": 4.17,
+    "ratio": 0.0784
+   },
+   {
+    "label": "ai_video",
+    "label_zh": "AI-generated video",
+    "seconds": 2.9,
+    "ratio": 0.0545,
+    "unconfirmed": 0.0545
+   },
+   {
+    "label": "cg_3d",
+    "label_zh": "3D render",
+    "seconds": 1.03,
+    "ratio": 0.0194
+   }
+  ],
+  "overlays": [
+   "huazi",
+   "label",
+   "subtitle",
+   "title"
+  ],
+  "packaging_summary": [
+   "15 subtitle lines (middle, up to 2 rows): black text, line height 3.4%; entrance: hard in×9, type-on×2, fade in×2, slide in×1, scale pop×1",
+   "styled text ×2 (large size, multi-colour / gradient, pop-in entrance): \"on a dejaChatG\", \"c'est la votre\"",
+   "text label ×39 (1 of them follow an object): \"On n'a pas bes\", \"FIGHT CLUB 199\", \"MER\", \"JEU\", \"VEN\", \"Devis\" …",
+   "SFX hits on: text label in ×2, cut ×1, subtitle in ×1"
+  ],
+  "note": "Données rea-video brutes ; la classification de production (3D/IA/code) est peu fiable sans VLM (voir notes d'analyse humaines)."
+ },
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "end": 2.9,
+   "duration": 2.9,
+   "transition_in": "start",
+   "type_rea": "ai_video",
+   "palette": null,
+   "motion_events": 0
+  },
+  {
+   "index": 2,
+   "start": 2.9,
+   "end": 10.067,
+   "duration": 7.167,
+   "transition_in": "cut",
+   "type_rea": "code_render",
+   "palette": {
+    "background": "#000002",
+    "colours": [
+     {
+      "hex": "#000002",
+      "share": 0.68
+     },
+     {
+      "hex": "#edeaeb",
+      "share": 0.1
+     },
+     {
+      "hex": "#807d8a",
+      "share": 0.07
+     },
+     {
+      "hex": "#d0d0d4",
+      "share": 0.06
+     },
+     {
+      "hex": "#dedddf",
+      "share": 0.06
+     },
+     {
+      "hex": "#bdbcc0",
+      "share": 0.01
+     }
+    ]
+   },
+   "motion_events": 3
+  },
+  {
+   "index": 3,
+   "start": 10.067,
+   "end": 11.167,
+   "duration": 1.1,
+   "transition_in": "cut",
+   "type_rea": "code_render",
+   "palette": {
+    "background": "#000002",
+    "colours": [
+     {
+      "hex": "#000002",
+      "share": 0.75
+     },
+     {
+      "hex": "#232226",
+      "share": 0.07
+     },
+     {
+      "hex": "#443922",
+      "share": 0.05
+     },
+     {
+      "hex": "#645936",
+      "share": 0.04
+     },
+     {
+      "hex": "#ded62b",
+      "share": 0.03
+     },
+     {
+      "hex": "#8e8154",
+      "share": 0.03
+     },
+     {
+      "hex": "#c6bc93",
+      "share": 0.02
+     },
+     {
+      "hex": "#a9971f",
+      "share": 0.02
+     }
+    ]
+   },
+   "motion_events": 0
+  },
+  {
+   "index": 4,
+   "start": 11.167,
+   "end": 13.633,
+   "duration": 2.467,
+   "transition_in": "cut",
+   "type_rea": "code_render",
+   "palette": {
+    "background": "#000002",
+    "colours": [
+     {
+      "hex": "#000002",
+      "share": 0.7
+     },
+     {
+      "hex": "#e1ddd6",
+      "share": 0.12
+     },
+     {
+      "hex": "#c6c3bc",
+      "share": 0.08
+     },
+     {
+      "hex": "#f7f7f7",
+      "share": 0.03
+     },
+     {
+      "hex": "#807d77",
+      "share": 0.02
+     },
+     {
+      "hex": "#201f22",
+      "share": 0.02
+     },
+     {
+      "hex": "#474545",
+      "share": 0.02
+     }
+    ]
+   },
+   "motion_events": 3
+  },
+  {
+   "index": 5,
+   "start": 13.633,
+   "end": 14.667,
+   "duration": 1.033,
+   "transition_in": "slide",
+   "type_rea": "cg_3d",
+   "palette": {
+    "background": "#000102",
+    "colours": [
+     {
+      "hex": "#000102",
+      "share": 0.71
+     },
+     {
+      "hex": "#2d3733",
+      "share": 0.08
+     },
+     {
+      "hex": "#1a2220",
+      "share": 0.06
+     },
+     {
+      "hex": "#454f49",
+      "share": 0.05
+     },
+     {
+      "hex": "#eaeaea",
+      "share": 0.04
+     },
+     {
+      "hex": "#727974",
+      "share": 0.04
+     },
+     {
+      "hex": "#a9aaa6",
+      "share": 0.02
+     }
+    ]
+   },
+   "motion_events": 0
+  },
+  {
+   "index": 6,
+   "start": 14.667,
+   "end": 20.467,
+   "duration": 5.8,
+   "transition_in": "slide",
+   "type_rea": "code_render",
+   "palette": {
+    "background": "#000002",
+    "colours": [
+     {
+      "hex": "#000002",
+      "share": 0.7
+     },
+     {
+      "hex": "#f0f2ef",
+      "share": 0.17
+     },
+     {
+      "hex": "#dbdbdb",
+      "share": 0.06
+     },
+     {
+      "hex": "#b3b4b6",
+      "share": 0.02
+     },
+     {
+      "hex": "#87868a",
+      "share": 0.02
+     },
+     {
+      "hex": "#262629",
+      "share": 0.01
+     },
+     {
+      "hex": "#5a595b",
+      "share": 0.01
+     }
+    ]
+   },
+   "motion_events": 3
+  },
+  {
+   "index": 7,
+   "start": 20.467,
+   "end": 21.233,
+   "duration": 0.767,
+   "transition_in": "fade",
+   "type_rea": "code_render",
+   "palette": {
+    "background": "#000002",
+    "colours": [
+     {
+      "hex": "#000002",
+      "share": 0.68
+     },
+     {
+      "hex": "#0d0d13",
+      "share": 0.27
+     },
+     {
+      "hex": "#faf9fb",
+      "share": 0.02
+     }
+    ]
+   },
+   "motion_events": 4
+  },
+  {
+   "index": 8,
+   "start": 21.233,
+   "end": 23.1,
+   "duration": 1.867,
+   "transition_in": "slide",
+   "type_rea": "code_render",
+   "palette": {
+    "background": "#000002",
+    "colours": [
+     {
+      "hex": "#000002",
+      "share": 0.69
+     },
+     {
+      "hex": "#e3dfd8",
+      "share": 0.14
+     },
+     {
+      "hex": "#c8c5c0",
+      "share": 0.08
+     },
+     {
+      "hex": "#98979b",
+      "share": 0.03
+     },
+     {
+      "hex": "#6d6a6e",
+      "share": 0.02
+     },
+     {
+      "hex": "#e0d935",
+      "share": 0.02
+     },
+     {
+      "hex": "#39363a",
+      "share": 0.02
+     }
+    ]
+   },
+   "motion_events": 4
+  },
+  {
+   "index": 9,
+   "start": 23.1,
+   "end": 23.967,
+   "duration": 0.867,
+   "transition_in": "blur",
+   "type_rea": "code_render",
+   "palette": {
+    "background": "#000002",
+    "colours": [
+     {
+      "hex": "#000002",
+      "share": 0.68
+     },
+     {
+      "hex": "#0d0d13",
+      "share": 0.25
+     },
+     {
+      "hex": "#e3dc26",
+      "share": 0.03
+     },
+     {
+      "hex": "#8f8d8d",
+      "share": 0.01
+     }
+    ]
+   },
+   "motion_events": 0
+  },
+  {
+   "index": 10,
+   "start": 23.967,
+   "end": 36.467,
+   "duration": 12.5,
+   "transition_in": "slide",
+   "type_rea": "code_render",
+   "palette": {
+    "background": "#000002",
+    "colours": [
+     {
+      "hex": "#000002",
+      "share": 0.68
+     },
+     {
+      "hex": "#efeeec",
+      "share": 0.17
+     },
+     {
+      "hex": "#e1e1e1",
+      "share": 0.11
+     },
+     {
+      "hex": "#c7c6c8",
+      "share": 0.01
+     }
+    ]
+   },
+   "motion_events": 3
+  },
+  {
+   "index": 11,
+   "start": 36.467,
+   "end": 40.133,
+   "duration": 3.667,
+   "transition_in": "fade",
+   "type_rea": "code_render",
+   "palette": {
+    "background": "#000002",
+    "colours": [
+     {
+      "hex": "#000002",
+      "share": 0.68
+     },
+     {
+      "hex": "#0d0d13",
+      "share": 0.17
+     },
+     {
+      "hex": "#e0e1e3",
+      "share": 0.03
+     },
+     {
+      "hex": "#827f78",
+      "share": 0.03
+     },
+     {
+      "hex": "#b3b3b7",
+      "share": 0.03
+     },
+     {
+      "hex": "#595752",
+      "share": 0.03
+     },
+     {
+      "hex": "#2e2c2c",
+      "share": 0.02
+     },
+     {
+      "hex": "#d1cc2f",
+      "share": 0.02
+     }
+    ]
+   },
+   "motion_events": 0
+  },
+  {
+   "index": 12,
+   "start": 40.133,
+   "end": 44.533,
+   "duration": 4.4,
+   "transition_in": "slide",
+   "type_rea": "code_render",
+   "palette": {
+    "background": "#000002",
+    "colours": [
+     {
+      "hex": "#000002",
+      "share": 0.74
+     },
+     {
+      "hex": "#dfdbd2",
+      "share": 0.1
+     },
+     {
+      "hex": "#c9c5be",
+      "share": 0.09
+     },
+     {
+      "hex": "#939393",
+      "share": 0.02
+     },
+     {
+      "hex": "#5e5d5c",
+      "share": 0.02
+     },
+     {
+      "hex": "#2d2c2e",
+      "share": 0.02
+     }
+    ]
+   },
+   "motion_events": 6
+  },
+  {
+   "index": 13,
+   "start": 44.533,
+   "end": 48.7,
+   "duration": 4.167,
+   "transition_in": "cut",
+   "type_rea": "still_motion",
+   "palette": {
+    "background": "#000002",
+    "colours": [
+     {
+      "hex": "#000002",
+      "share": 0.68
+     },
+     {
+      "hex": "#e4e0df",
+      "share": 0.09
+     },
+     {
+      "hex": "#2c1e18",
+      "share": 0.05
+     },
+     {
+      "hex": "#806c5c",
+      "share": 0.05
+     },
+     {
+      "hex": "#a1907f",
+      "share": 0.04
+     },
+     {
+      "hex": "#c4b39f",
+      "share": 0.03
+     },
+     {
+      "hex": "#483125",
+      "share": 0.03
+     },
+     {
+      "hex": "#6a4f3f",
+      "share": 0.03
+     }
+    ]
+   },
+   "motion_events": 3
+  },
+  {
+   "index": 14,
+   "start": 48.7,
+   "end": 53.167,
+   "duration": 4.467,
+   "transition_in": "jump",
+   "type_rea": "code_render",
+   "palette": {
+    "background": "#000002",
+    "colours": [
+     {
+      "hex": "#000002",
+      "share": 0.69
+     },
+     {
+      "hex": "#f3f3f3",
+      "share": 0.19
+     },
+     {
+      "hex": "#e8e9ea",
+      "share": 0.09
+     },
+     {
+      "hex": "#d4d2d2",
+      "share": 0.02
+     }
+    ]
+   },
+   "motion_events": 1
+  }
+ ],
+ "audio": {
+  "rms_dbfs": -17.3,
+  "peak_dbfs": -1.3,
+  "silence_ratio": 0.002,
+  "tempo_bpm": 83.4,
+  "cuts_on_beat_ratio": 0.077,
+  "cuts_on_beat_chance": 0.058,
+  "voice": {
+   "present": false,
+   "ratio": 0.0,
+   "f0_median_hz": null,
+   "gender_hint": null,
+   "style": null,
+   "sung": null,
+   "detected_by": null
+  },
+  "music": {
+   "present": true,
+   "ratio": 0.291,
+   "tempo_bpm": 83.4,
+   "tempo_alternatives": [
+    41.7,
+    166.7
+   ],
+   "key": {
+    "tonic": "F",
+    "mode": "major",
+    "confidence": 0.788
+   },
+   "beat_strength": 0.325,
+   "start": 0.0,
+   "end": 52.42,
+   "section_changes": [
+    4.0,
+    12.5
+   ]
+  },
+  "sfx_count": 12,
+  "sfx_events": [
+   {
+    "t": 2.85,
+    "type": "click",
+    "dur": 0.03,
+    "level_db": -57.7,
+    "group": "F1",
+    "confidence": "medium",
+    "clip": null
+   },
+   {
+    "t": 9.5,
+    "type": "pop",
+    "dur": 0.06,
+    "level_db": -30.4,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   },
+   {
+    "t": 9.93,
+    "type": "pop",
+    "dur": 0.1,
+    "level_db": -37.2,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   },
+   {
+    "t": 11.59,
+    "type": "other",
+    "dur": 0.14,
+    "level_db": -52.4,
+    "group": "F3",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 16.57,
+    "type": "pop",
+    "dur": 1.21,
+    "level_db": -45.9,
+    "group": "F4",
+    "confidence": "medium",
+    "clip": "sfx/sfx_03.wav"
+   },
+   {
+    "t": 28.1,
+    "type": "pop",
+    "dur": 0.22,
+    "level_db": -38.4,
+    "group": "F5",
+    "confidence": "medium",
+    "clip": "sfx/sfx_04.wav"
+   },
+   {
+    "t": 37.8,
+    "type": "pop",
+    "dur": 0.06,
+    "level_db": -31.9,
+    "group": "F6",
+    "confidence": "medium",
+    "clip": "sfx/sfx_05.wav"
+   },
+   {
+    "t": 38.52,
+    "type": "pop",
+    "dur": 0.09,
+    "level_db": -34.8,
+    "group": "F7",
+    "confidence": "medium",
+    "clip": "sfx/sfx_06.wav"
+   },
+   {
+    "t": 46.86,
+    "type": "whoosh",
+    "dur": 0.54,
+    "level_db": -35.6,
+    "group": "F8",
+    "confidence": "medium",
+    "clip": "sfx/sfx_07.wav"
+   },
+   {
+    "t": 48.01,
+    "type": "pop",
+    "dur": 0.09,
+    "level_db": -29.0,
+    "group": "F5",
+    "confidence": "medium",
+    "clip": "sfx/sfx_04.wav"
+   },
+   {
+    "t": 51.12,
+    "type": "pop",
+    "dur": 0.46,
+    "level_db": -21.3,
+    "group": "F9",
+    "confidence": "medium",
+    "clip": "sfx/sfx_08.wav"
+   },
+   {
+    "t": 52.02,
+    "type": "click",
+    "dur": 0.04,
+    "level_db": -26.3,
+    "group": "F10",
+    "confidence": "medium",
+    "clip": "sfx/sfx_09.wav"
+   }
+  ]
+ },
+ "packaging": {
+  "counts": {
+   "text": {
+    "label": 166,
+    "huazi": 2,
+    "subtitle": 15,
+    "scene": 19,
+    "counter": 3
+   },
+   "stickers": 0
+  },
+  "sfx_alignment": {
+   "sfx_on": {
+    "cut": 1,
+    "label_in": 2,
+    "subtitle_in": 1
+   },
+   "sfx_on_possible": {},
+   "events_with_sfx": {
+    "label_in": {
+     "with_sfx": 3,
+     "total": 39
+    },
+    "huazi_in": {
+     "with_sfx": 0,
+     "total": 2
+    },
+    "subtitle_in": {
+     "with_sfx": 1,
+     "total": 15
+    }
+   }
+  },
+  "text_cues": [
+   {
+    "id": "text_001",
+    "t0": 0.0,
+    "t1": 2.9,
+    "text": "On n'a pas besoin/d'une agence IA,",
+    "kind": "label",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fbfaf8",
+     "stroke_name": "grey",
+     "stroke": "#6d6151",
+     "stroke_ratio": 0.017,
+     "weight": 0.11
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_002",
+    "t0": 0.0,
+    "t1": 2.9,
+    "text": "on a dejaChatGPT.",
+    "kind": "huazi",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#030217",
+     "stroke_name": "yellow",
+     "stroke": "#eaf231",
+     "stroke_ratio": 0.043,
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.108
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_003",
+    "t0": 3.0,
+    "t1": 3.1,
+    "text": "OK,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#020117",
+     "fill_name": "black",
+     "weight": 0.072
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_004",
+    "t0": 3.5,
+    "t1": 3.7,
+    "text": "snoo",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#06020f",
+     "fill_name": "black",
+     "weight": 0.122
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_005",
+    "t0": 3.9,
+    "t1": 4.2,
+    "text": "utiliser",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#020117",
+     "fill_name": "black",
+     "weight": 0.115
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_006",
+    "t0": 4.4,
+    "t1": 5.0,
+    "text": "ChatGPT",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#040216",
+     "fill_name": "black",
+     "box": true,
+     "box_color": "#e7ed2b",
+     "box_name": "yellow",
+     "weight": 0.108
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_007",
+    "t0": 5.4,
+    "t1": 6.1,
+    "text": "Mais est-ce que",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#080410",
+     "fill_name": "black",
+     "weight": 0.056
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_009",
+    "t0": 6.0,
+    "t1": 6.2,
+    "text": "vra",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#030217",
+     "fill_name": "black",
+     "box": true,
+     "box_color": "#d8df29",
+     "box_name": "yellow",
+     "weight": 0.147
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_008",
+    "t0": 6.0,
+    "t1": 7.6,
+    "text": "tout ce que I'IA/peut faire",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#070517",
+     "fill_name": "black",
+     "weight": 0.051
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_010",
+    "t0": 6.5,
+    "t1": 6.6,
+    "text": "Planning ajuste",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4f505a",
+     "fill_name": "grey",
+     "weight": 0.166
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_011",
+    "t0": 6.5,
+    "t1": 7.1,
+    "text": "Reunionresumee",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#5d5a67",
+     "fill_name": "grey",
+     "weight": 0.124
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_012",
+    "t0": 6.5,
+    "t1": 6.6,
+    "text": "Prospectqualifie",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#2b2a37",
+     "fill_name": "grey",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_013",
+    "t0": 6.5,
+    "t1": 7.6,
+    "text": "Tournee planifiee",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#212029",
+     "fill_name": "black",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_014",
+    "t0": 7.0,
+    "t1": 7.1,
+    "text": "uste",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1b1a23",
+     "fill_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_015",
+    "t0": 7.0,
+    "t1": 7.1,
+    "text": "ga",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#464551",
+     "fill_name": "grey",
+     "weight": 0.318
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_016",
+    "t0": 7.0,
+    "t1": 7.1,
+    "text": "peut",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#040213",
+     "fill_name": "black",
+     "stroke": "#d0da38",
+     "stroke_name": "yellow",
+     "stroke_ratio": 0.021,
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_018",
+    "t0": 7.3,
+    "t1": 7.7,
+    "text": "aujourd'bui ?",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#080613",
+     "fill_name": "black",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_017",
+    "t0": 7.5,
+    "t1": 8.7,
+    "text": "Quel client relancer cette semaine?",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#101019",
+     "fill_name": "black",
+     "weight": 0.042
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_019",
+    "t0": 8.0,
+    "t1": 8.7,
+    "text": "Ellerepond.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0a0917",
+     "fill_name": "black",
+     "weight": 0.066
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_020",
+    "t0": 8.3,
+    "t1": 8.8,
+    "text": "Atelier Roux.Devis de4200, sans reponse depuis9jours.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0d0d16",
+     "fill_name": "black",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_021",
+    "t0": 8.4,
+    "t1": 8.7,
+    "text": "Lemessage de relance est pret.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#181702",
+     "fill_name": "black",
+     "stroke": "#dee63c",
+     "stroke_name": "yellow",
+     "stroke_ratio": 0.057,
+     "multicolor": true,
+     "highlight": "#dbdd81",
+     "highlight_name": "yellow",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_022",
+    "t0": 8.0,
+    "t1": 10.1,
+    "text": "CE OUELZA FAZTAUJOURDHUZ",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#8c8f94",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#dae58c",
+     "highlight_name": "green",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_023",
+    "t0": 8.9,
+    "t1": 10.1,
+    "text": "Elle agit!",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0e0d17",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#e1eb4f",
+     "highlight_name": "yellow",
+     "weight": 0.056
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_024",
+    "t0": 9.5,
+    "t1": 10.1,
+    "text": "Devisenvoye",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0c0a13",
+     "fill_name": "black",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_025",
+    "t0": 10.0,
+    "t1": 10.1,
+    "text": "09:01",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#a1a09e",
+     "multicolor": true,
+     "highlight_name": "white"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_026",
+    "t0": 9.7,
+    "t1": 10.1,
+    "text": "Relance programmee",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0c0a13",
+     "fill_name": "black",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_027",
+    "t0": 9.9,
+    "t1": 10.1,
+    "text": "Z0:60",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#adadab",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_028",
+    "t0": 9.8,
+    "t1": 10.1,
+    "text": "Compterenduredige",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0a0b13",
+     "fill_name": "black",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_029",
+    "t0": 9.9,
+    "t1": 10.1,
+    "text": "09:03",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a3a2a0",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_030",
+    "t0": 10.0,
+    "t1": 10.1,
+    "text": "Fiche client miseajour",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e8e4b4",
+     "fill_name": "yellow",
+     "weight": 0.318
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_031",
+    "t0": 10.0,
+    "t1": 10.1,
+    "text": "09:04",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#010308",
+     "fill_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_032",
+    "t0": 10.5,
+    "t1": 11.2,
+    "text": "Non.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#020019",
+     "fill_name": "black",
+     "stroke": "#e4ec2e",
+     "stroke_name": "yellow",
+     "stroke_ratio": 0.015,
+     "weight": 0.118
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_033",
+    "t0": 10.7,
+    "t1": 11.2,
+    "text": "=WHIPLASH2014",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#aeb844",
+     "fill_name": "yellow"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_034",
+    "t0": 11.5,
+    "t1": 12.1,
+    "text": "Non.",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill": "#050510",
+     "fill_name": "black",
+     "stroke": "#e3ec35",
+     "stroke_name": "yellow",
+     "stroke_ratio": 0.035,
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_035",
+    "t0": 11.9,
+    "t1": 12.4,
+    "text": "vous ne/zanps",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#060215",
+     "fill_name": "black",
+     "weight": 0.048
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_036",
+    "t0": 12.9,
+    "t1": 13.6,
+    "text": "parce que/vous etes",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#080410",
+     "fill_name": "black",
+     "stroke": "#e4e2dc",
+     "stroke_name": "white",
+     "stroke_ratio": 0.017,
+     "weight": 0.04
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_037",
+    "t0": 13.5,
+    "t1": 13.6,
+    "text": "Devis a finir",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#636466",
+     "fill_name": "grey",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_038",
+    "t0": 13.3,
+    "t1": 13.6,
+    "text": "concentre",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#060215",
+     "fill_name": "black",
+     "stroke": "#dde732",
+     "stroke_name": "yellow",
+     "stroke_ratio": 0.034,
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_039",
+    "t0": 13.4,
+    "t1": 13.6,
+    "text": "Clientarappeler",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0a0b11",
+     "fill_name": "black",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_040",
+    "t0": 13.9,
+    "t1": 14.6,
+    "text": "FIGHT CLUB 1999",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#afbab3",
+     "multicolor": true,
+     "highlight_name": "green",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_041",
+    "t0": 14.0,
+    "t1": 14.3,
+    "text": "MER",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#485253",
+     "multicolor": true,
+     "highlight_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_042",
+    "t0": 13.9,
+    "t1": 14.7,
+    "text": "JEU",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#5e6967",
+     "multicolor": true,
+     "highlight_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_043",
+    "t0": 14.0,
+    "t1": 14.1,
+    "text": "VEN",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#808d8c",
+     "multicolor": true,
+     "highlight_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_044",
+    "t0": 13.9,
+    "t1": 14.1,
+    "text": "Devis",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f6f9f8",
+     "stroke_name": "black",
+     "stroke": "#060d0f",
+     "stroke_ratio": 0.067
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_045",
+    "t0": 14.0,
+    "t1": 14.6,
+    "text": "Stocks",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "grey",
+     "fill": "#7f7f81",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_046",
+    "t0": 14.0,
+    "t1": 14.1,
+    "text": "Appels",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "yellow",
+     "fill": "#787133",
+     "box": true,
+     "box_name": "yellow",
+     "box_color": "#dad524",
+     "multicolor": true,
+     "highlight_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_047",
+    "t0": 14.0,
+    "t1": 14.6,
+    "text": "Relances",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "grey",
+     "fill": "#3e4342",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_048",
+    "t0": 14.0,
+    "t1": 14.1,
+    "text": "Reunion",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#404546",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_049",
+    "t0": 13.9,
+    "t1": 14.6,
+    "text": "Stocks",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8f8f8",
+     "multicolor": true,
+     "highlight_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_050",
+    "t0": 14.0,
+    "t1": 14.6,
+    "text": "Chantier",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#e6e6e6",
+     "weight": 0.162
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_051",
+    "t0": 14.0,
+    "t1": 14.6,
+    "text": "Paie",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "yellow",
+     "fill": "#746f23",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_052",
+    "t0": 14.0,
+    "t1": 14.6,
+    "text": "Factures",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8f8f8",
+     "stroke_name": "black",
+     "stroke": "#0c0e12",
+     "stroke_ratio": 0.06,
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_053",
+    "t0": 14.0,
+    "t1": 14.6,
+    "text": "Devis",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8f8f8",
+     "stroke_name": "grey",
+     "stroke": "#818588",
+     "stroke_ratio": 0.064,
+     "multicolor": true,
+     "highlight_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_055",
+    "t0": 13.9,
+    "t1": 14.6,
+    "text": "Mails",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "grey",
+     "fill": "#3a393d",
+     "multicolor": true,
+     "highlight_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_054",
+    "t0": 14.0,
+    "t1": 14.6,
+    "text": "Planning",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "grey",
+     "fill": "#3c3e43",
+     "box": true,
+     "box_name": "white",
+     "box_color": "#eeedeb",
+     "weight": 0.098
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_056",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "LUN",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#455350",
+     "multicolor": true,
+     "highlight_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_057",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "Devis",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8f8f8",
+     "stroke_name": "black",
+     "stroke": "#17181c",
+     "stroke_ratio": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_059",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "Mails",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#3b3e3c"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_060",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "Soorr ine",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#eaf3f3",
+     "box": true,
+     "box_name": "black",
+     "box_color": "#000604",
+     "weight": 0.113
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_061",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "Appels",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#bfbdc0",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_062",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "Devis",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "yellow",
+     "fill": "#b6ae2c",
+     "multicolor": true,
+     "highlight_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_063",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "Factures",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#c6c3c8",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_064",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "travail",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f0f3f4",
+     "weight": 0.124
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_065",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "Reunion",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#a0a0a4",
+     "multicolor": true,
+     "highlight_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_066",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "Relances",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#2e2d33",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_067",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "Planning",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#c0bfc4",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_068",
+    "t0": 14.3,
+    "t1": 14.6,
+    "text": "Mails",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#c3c4c6",
+     "multicolor": true,
+     "highlight_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_069",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "Appels",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#4c4b52",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_070",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "Stocks",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8f8f8",
+     "multicolor": true,
+     "highlight_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_071",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "Chantier",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "yellow",
+     "fill": "#cec775",
+     "box": true,
+     "box_name": "yellow",
+     "box_color": "#d6d320",
+     "multicolor": true,
+     "highlight_name": "yellow",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_072",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "Relances",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#8c8b8f",
+     "multicolor": true,
+     "highlight_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_073",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "Reunion",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#ebecee",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_074",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "Paie",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#2f2e30"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_058",
+    "t0": 14.5,
+    "t1": 16.1,
+    "text": "Reunion",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#060412",
+     "fill_name": "black",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_075",
+    "t0": 15.0,
+    "t1": 15.3,
+    "text": "navez",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#060412",
+     "fill_name": "black",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_076",
+    "t0": 15.4,
+    "t1": 16.4,
+    "text": "navez/pasletemps.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#111014",
+     "fill_name": "black",
+     "weight": 0.034
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_077",
+    "t0": 16.6,
+    "t1": 17.2,
+    "text": "Nous...",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#222019",
+     "fill_name": "black",
+     "weight": 0.052
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_078",
+    "t0": 17.5,
+    "t1": 20.5,
+    "text": "blink",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0b0a1a",
+     "fill_name": "black",
+     "weight": 0.049
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_079",
+    "t0": 17.5,
+    "t1": 20.5,
+    "text": "fr-blink.com",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0b0d19",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#e9f268",
+     "highlight_name": "yellow",
+     "weight": 0.026
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_080",
+    "t0": 18.5,
+    "t1": 19.5,
+    "text": "Et c'est exactement",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#050510",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#c1ce47",
+     "highlight_name": "yellow",
+     "weight": 0.071
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_081",
+    "t0": 19.5,
+    "t1": 19.6,
+    "text": "Juonb",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#060613",
+     "fill_name": "black",
+     "weight": 0.086
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_082",
+    "t0": 19.8,
+    "t1": 20.5,
+    "text": "qu'on vous accompagne.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#060613",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#c5cf3b",
+     "highlight_name": "yellow",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_083",
+    "t0": 20.7,
+    "t1": 21.2,
+    "text": "On integre",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f0f2f3",
+     "fill_name": "white",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_084",
+    "t0": 21.4,
+    "t1": 23.1,
+    "text": "dans votre",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0a0713",
+     "fill_name": "black",
+     "stroke": "#6f6a74",
+     "stroke_name": "grey",
+     "stroke_ratio": 0.02,
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_085",
+    "t0": 21.6,
+    "t1": 23.1,
+    "text": "entreprise",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#060317",
+     "fill_name": "black",
+     "weight": 0.034
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_086",
+    "t0": 23.3,
+    "t1": 23.9,
+    "text": "snon u",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#edeef0",
+     "fill_name": "white",
+     "weight": 0.111
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_087",
+    "t0": 23.4,
+    "t1": 23.9,
+    "text": "eco",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#02001b",
+     "fill_name": "black",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_088",
+    "t0": 24.5,
+    "t1": 26.7,
+    "text": "Agent devis",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#060816",
+     "fill_name": "black",
+     "box": true,
+     "box_color": "#f4f4f4",
+     "box_name": "white",
+     "weight": 0.045
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_089",
+    "t0": 24.5,
+    "t1": 24.6,
+    "text": "Mails",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#060612",
+     "fill_name": "black",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_090",
+    "t0": 24.3,
+    "t1": 24.8,
+    "text": "On/cartographie.",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#050510",
+     "fill_name": "black",
+     "stroke": "#dfe73d",
+     "stroke_name": "yellow",
+     "stroke_ratio": 0.014,
+     "weight": 0.04
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_091",
+    "t0": 24.5,
+    "t1": 24.6,
+    "text": "Planning",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#080610",
+     "fill_name": "black",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_092",
+    "t0": 24.4,
+    "t1": 24.6,
+    "text": "Clients",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#03060f",
+     "fill_name": "black",
+     "box": true,
+     "box_color": "#fdfbfe",
+     "box_name": "white",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_093",
+    "t0": 24.5,
+    "t1": 24.6,
+    "text": "Factures",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f8f8fe",
+     "fill_name": "white",
+     "box": true,
+     "box_color": "#02001b",
+     "box_name": "black",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_094",
+    "t0": 24.5,
+    "t1": 24.6,
+    "text": "Stocks",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0f0f19",
+     "fill_name": "black",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_095",
+    "t0": 24.5,
+    "t1": 24.6,
+    "text": "Relances",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0b0c17",
+     "fill_name": "black",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_096",
+    "t0": 25.0,
+    "t1": 26.6,
+    "text": "On developpe",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#eeeff1",
+     "fill_name": "white",
+     "weight": 0.052
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_097",
+    "t0": 25.5,
+    "t1": 26.8,
+    "text": "Agent relances",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#030215",
+     "fill_name": "black",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_098",
+    "t0": 25.6,
+    "t1": 26.8,
+    "text": "vos premiers",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eff0f2",
+     "fill_name": "white",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_099",
+    "t0": 26.0,
+    "t1": 26.6,
+    "text": "agent",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e4ec31",
+     "fill_name": "yellow",
+     "weight": 0.11
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_100",
+    "t0": 25.9,
+    "t1": 26.8,
+    "text": "Agent planning",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#040213",
+     "fill_name": "black",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_101",
+    "t0": 26.4,
+    "t1": 26.7,
+    "text": "Agent rapports",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#020311",
+     "fill_name": "black",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_102",
+    "t0": 26.2,
+    "t1": 26.8,
+    "text": "sur mesure",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eeeff1",
+     "fill_name": "white",
+     "weight": 0.155
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_103",
+    "t0": 27.0,
+    "t1": 27.1,
+    "text": "G",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4aa164",
+     "fill_name": "green",
+     "multicolor": true,
+     "highlight": "#d45143",
+     "highlight_name": "red",
+     "weight": 0.174
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_104",
+    "t0": 26.9,
+    "t1": 27.9,
+    "text": "branches sur vos",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#06050f",
+     "fill_name": "black",
+     "weight": 0.083
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_105",
+    "t0": 27.5,
+    "t1": 27.6,
+    "text": "N",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#000405",
+     "fill_name": "black",
+     "weight": 0.153
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_106",
+    "t0": 27.5,
+    "t1": 27.6,
+    "text": "Trello",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#333a4a",
+     "fill_name": "grey",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_107",
+    "t0": 27.5,
+    "t1": 27.6,
+    "text": "T",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f0f5fe",
+     "fill_name": "white",
+     "stroke": "#3b35b6",
+     "stroke_name": "blue",
+     "stroke_ratio": 0.138,
+     "multicolor": true,
+     "highlight": "#6260a7",
+     "highlight_name": "blue",
+     "box": true,
+     "box_color": "#6551e4",
+     "box_name": "blue"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_108",
+    "t0": 27.5,
+    "t1": 27.6,
+    "text": "Brevo",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#417568",
+     "fill_name": "green",
+     "stroke": "#c9f2e9",
+     "stroke_name": "cyan",
+     "stroke_ratio": 0.04,
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_109",
+    "t0": 27.5,
+    "t1": 27.6,
+    "text": "C",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f4faff",
+     "fill_name": "white",
+     "multicolor": true,
+     "highlight": "#30a4c7",
+     "highlight_name": "cyan"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_110",
+    "t0": 27.5,
+    "t1": 27.6,
+    "text": "zendesk",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#445052",
+     "fill_name": "grey",
+     "weight": 0.147
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_111",
+    "t0": 28.5,
+    "t1": 28.7,
+    "text": "Agent planning",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#0a0914",
+     "fill_name": "black",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_112",
+    "t0": 28.5,
+    "t1": 28.8,
+    "text": "Agent devis",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#080915",
+     "fill_name": "black",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_113",
+    "t0": 28.5,
+    "t1": 28.8,
+    "text": "Agent relances",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#080915",
+     "fill_name": "black",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_114",
+    "t0": 28.5,
+    "t1": 28.7,
+    "text": "Agent rapports",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#040512",
+     "fill_name": "black",
+     "box": true,
+     "box_color": "#e1dfe1",
+     "box_name": "white",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_115",
+    "t0": 28.5,
+    "t1": 28.7,
+    "text": "Agent support",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#060612",
+     "fill_name": "black",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_116",
+    "t0": 28.5,
+    "t1": 28.6,
+    "text": "Agentachats",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#080918",
+     "fill_name": "black",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_117",
+    "t0": 28.4,
+    "t1": 28.6,
+    "text": "Agent factures",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#060615",
+     "fill_name": "black",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_118",
+    "t0": 28.4,
+    "t1": 28.8,
+    "text": "Agent stocks",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#080610",
+     "fill_name": "black",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_119",
+    "t0": 28.3,
+    "t1": 28.8,
+    "text": "puis les",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#edeef0",
+     "fill_name": "white",
+     "weight": 0.07
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_120",
+    "t0": 28.5,
+    "t1": 28.7,
+    "text": "suivan",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#05001e",
+     "fill_name": "black",
+     "weight": 0.096
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_121",
+    "t0": 28.5,
+    "t1": 28.6,
+    "text": "Agent appels",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0a0917",
+     "fill_name": "black",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_122",
+    "t0": 28.5,
+    "t1": 28.6,
+    "text": "AgentRH",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#070717",
+     "fill_name": "black",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_123",
+    "t0": 29.0,
+    "t1": 29.2,
+    "text": "Etan",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#060212",
+     "fill_name": "black",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_124",
+    "t0": 29.2,
+    "t1": 31.3,
+    "text": "Et on centralise",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#060212",
+     "fill_name": "black",
+     "weight": 0.081
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_125",
+    "t0": 29.5,
+    "t1": 31.4,
+    "text": "blink",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill": "#0d0a1a",
+     "fill_name": "black",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_126",
+    "t0": 29.5,
+    "t1": 31.1,
+    "text": "fr-blink.com",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#0f0f19",
+     "fill_name": "black",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_127",
+    "t0": 30.2,
+    "t1": 31.4,
+    "text": "Et on centralise/tout dans/une seule",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#060412",
+     "fill_name": "black",
+     "weight": 0.022
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_128",
+    "t0": 30.7,
+    "t1": 31.4,
+    "text": "une seuleet meme",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0b070d",
+     "fill_name": "black",
+     "stroke": "#dde732",
+     "stroke_name": "yellow",
+     "stroke_ratio": 0.042,
+     "weight": 0.103
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_129",
+    "t0": 30.8,
+    "t1": 31.4,
+    "text": "application.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#060215",
+     "fill_name": "black",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_130",
+    "t0": 31.5,
+    "t1": 31.6,
+    "text": "bink",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e9ebeb",
+     "fill_name": "white",
+     "weight": 0.074
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_132",
+    "t0": 32.4,
+    "t1": 32.7,
+    "text": "bink",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0d0c10",
+     "fill_name": "black",
+     "weight": 0.147
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_133",
+    "t0": 32.3,
+    "t1": 32.7,
+    "text": "BonjourElodie",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#18171d",
+     "fill_name": "black",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_134",
+    "t0": 32.4,
+    "t1": 32.7,
+    "text": "94.",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1b1b1b",
+     "fill_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_135",
+    "t0": 32.4,
+    "t1": 32.7,
+    "text": "212",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1e1f22",
+     "fill_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_136",
+    "t0": 32.4,
+    "t1": 32.7,
+    "text": "23",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#898a8b",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_137",
+    "t0": 32.4,
+    "t1": 32.7,
+    "text": "@bink",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#030303",
+     "fill_name": "black",
+     "stroke": "#f8f8f8",
+     "stroke_name": "white",
+     "stroke_ratio": 0.038,
+     "weight": 0.127
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_131",
+    "t0": 32.5,
+    "t1": 34.6,
+    "text": "Votre application Blink",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#160f0a",
+     "fill_name": "black",
+     "stroke": "#dbe637",
+     "stroke_name": "yellow",
+     "stroke_ratio": 0.03,
+     "weight": 0.046
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_138",
+    "t0": 33.7,
+    "t1": 34.6,
+    "text": "surmesure",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f3f7ff",
+     "fill_name": "white",
+     "box": true,
+     "box_color": "#0b0924",
+     "box_name": "black",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_139",
+    "t0": 34.8,
+    "t1": 35.2,
+    "text": "Un message de relance est pret.II ne partira qu'apres",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#302d31",
+     "fill_name": "black",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_140",
+    "t0": 34.8,
+    "t1": 35.2,
+    "text": "votre accord.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#515052",
+     "fill_name": "grey",
+     "weight": 0.136
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_141",
+    "t0": 34.7,
+    "t1": 35.2,
+    "text": "L'IA prepare./Vous",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#100d18",
+     "fill_name": "black",
+     "weight": 0.029
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_142",
+    "t0": 34.8,
+    "t1": 35.2,
+    "text": "alider Fenvoi",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#9697a6",
+     "fill_name": "grey",
+     "box": true,
+     "box_color": "#120c23",
+     "box_name": "black",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_143",
+    "t0": 34.8,
+    "t1": 35.2,
+    "text": "Corriger",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#565656",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_144",
+    "t0": 34.8,
+    "t1": 36.5,
+    "text": "L'IA prepare,votreequipevalide.",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0b0a17",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#deeb63",
+     "highlight_name": "yellow",
+     "weight": 0.078
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_145",
+    "t0": 35.5,
+    "t1": 35.6,
+    "text": "ae",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#17161e",
+     "fill_name": "black",
+     "weight": 0.093
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_146",
+    "t0": 35.8,
+    "t1": 36.1,
+    "text": "votre-entreprise.fr-blink.com",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#999896",
+     "fill_name": "grey",
+     "weight": 0.127
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_147",
+    "t0": 35.8,
+    "t1": 36.1,
+    "text": "A VALIDERRELANCES CLIENTS",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#c1c1c1",
+     "fill_name": "grey",
+     "weight": 0.127
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_148",
+    "t0": 35.7,
+    "t1": 36.1,
+    "text": "Un message de relance est pret.ll ne partira qu'apres",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1f1e22",
+     "fill_name": "black",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_149",
+    "t0": 35.8,
+    "t1": 36.3,
+    "text": "votreaccord.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1f1f22",
+     "fill_name": "black",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_150",
+    "t0": 35.8,
+    "t1": 36.1,
+    "text": "FACTURE N",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#babbb7",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_151",
+    "t0": 35.8,
+    "t1": 36.1,
+    "text": "204",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#c2c2be",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_152",
+    "t0": 35.8,
+    "t1": 36.1,
+    "text": "Bonjour,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#6b6a66",
+     "fill_name": "grey",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_153",
+    "t0": 35.8,
+    "t1": 36.2,
+    "text": "la trouverez en piece jointe.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#848484",
+     "fill_name": "grey",
+     "weight": 0.147
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_154",
+    "t0": 35.9,
+    "t1": 36.1,
+    "text": "Validerl'envoi",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#b5b5c8",
+     "fill_name": "grey",
+     "box": true,
+     "box_color": "#0d0a27",
+     "box_name": "black",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_155",
+    "t0": 35.8,
+    "t1": 36.2,
+    "text": "Corriger",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#545351",
+     "fill_name": "grey",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_156",
+    "t0": 36.8,
+    "t1": 37.2,
+    "text": "Ensuite,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f1f1f1",
+     "fill_name": "white",
+     "weight": 0.077
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_157",
+    "t0": 37.5,
+    "t1": 38.5,
+    "text": "Votreformation",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#03060f",
+     "fill_name": "black",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_158",
+    "t0": 37.5,
+    "t1": 37.7,
+    "text": "on vous",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#060412",
+     "fill_name": "black",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_159",
+    "t0": 37.4,
+    "t1": 38.4,
+    "text": "Votre application",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#050510",
+     "fill_name": "black",
+     "weight": 0.05
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_160",
+    "t0": 37.4,
+    "t1": 38.2,
+    "text": "Vos agents",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#01020d",
+     "fill_name": "black",
+     "weight": 0.053
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_161",
+    "t0": 37.5,
+    "t1": 38.4,
+    "text": "L'IA au quotidien",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#060612",
+     "fill_name": "black",
+     "weight": 0.053
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_162",
+    "t0": 37.9,
+    "t1": 38.4,
+    "text": "snon uo",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#060412",
+     "fill_name": "black",
+     "stroke": "#e1ded9",
+     "stroke_name": "white",
+     "stroke_ratio": 0.051,
+     "weight": 0.111
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_163",
+    "t0": 37.9,
+    "t1": 38.3,
+    "text": "forme",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#020219",
+     "fill_name": "black",
+     "box": true,
+     "box_color": "#d1d62a",
+     "box_name": "yellow",
+     "weight": 0.129
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_164",
+    "t0": 38.0,
+    "t1": 38.1,
+    "text": "al'lA",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#070315",
+     "fill_name": "black",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_165",
+    "t0": 38.8,
+    "t1": 40.2,
+    "text": "SoO 1a snon",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#ecedef",
+     "fill_name": "white",
+     "weight": 0.097
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_166",
+    "t0": 39.2,
+    "t1": 40.1,
+    "text": "equipes.",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e1ea2e",
+     "fill_name": "yellow",
+     "weight": 0.133
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_167",
+    "t0": 39.5,
+    "t1": 40.1,
+    "text": "Direction",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0d0d13",
+     "fill_name": "black",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_168",
+    "t0": 40.0,
+    "t1": 40.1,
+    "text": "Commerce",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#9a9a96",
+     "fill_name": "grey",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_169",
+    "t0": 40.0,
+    "t1": 40.1,
+    "text": "Compta",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#5e5f61",
+     "fill_name": "grey",
+     "stroke": "#303032",
+     "stroke_name": "black",
+     "stroke_ratio": 0.058
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_170",
+    "t0": 40.0,
+    "t1": 40.1,
+    "text": "Atelier",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#42443f",
+     "fill_name": "grey",
+     "weight": 0.201
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_172",
+    "t0": 40.5,
+    "t1": 42.4,
+    "text": "On suit/chacun",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#040216",
+     "fill_name": "black",
+     "box": true,
+     "box_color": "#cac6bd",
+     "box_name": "white",
+     "weight": 0.058
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_171",
+    "t0": 40.5,
+    "t1": 42.1,
+    "text": "FRANCE",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#542e59",
+     "fill_name": "purple",
+     "stroke": "#fdfbfe",
+     "stroke_name": "white",
+     "stroke_ratio": 0.055,
+     "gradient": true,
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_173",
+    "t0": 41.0,
+    "t1": 41.6,
+    "text": "EVI",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#522c5b",
+     "fill_name": "purple",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_174",
+    "t0": 41.0,
+    "t1": 42.2,
+    "text": "CROIX-ROUGE",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#18191a",
+     "fill_name": "black",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_175",
+    "t0": 41.0,
+    "t1": 42.1,
+    "text": "FRANCAISE",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#191919",
+     "fill_name": "black",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_176",
+    "t0": 40.9,
+    "t1": 42.2,
+    "text": "Juncastudio",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#171819",
+     "fill_name": "black",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_177",
+    "t0": 41.0,
+    "t1": 42.1,
+    "text": "Business",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#5a585a",
+     "fill_name": "grey",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_178",
+    "t0": 40.9,
+    "t1": 42.3,
+    "text": "Services",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#717273",
+     "fill_name": "grey",
+     "weight": 0.191
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_179",
+    "t0": 41.5,
+    "t1": 42.1,
+    "text": "POZZO",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#282726",
+     "fill_name": "black",
+     "weight": 0.141
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_180",
+    "t0": 41.4,
+    "t1": 42.4,
+    "text": "denosclients.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#060212",
+     "fill_name": "black",
+     "weight": 0.111
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_181",
+    "t0": 42.0,
+    "t1": 42.1,
+    "text": "Osezlimmobilier",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#dd8d5d",
+     "fill_name": "orange",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_182",
+    "t0": 42.0,
+    "t1": 42.1,
+    "text": "AV",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#2b4258",
+     "fill_name": "blue",
+     "multicolor": true,
+     "highlight": "#9dbcd5",
+     "highlight_name": "blue"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_183",
+    "t0": 43.0,
+    "t1": 44.6,
+    "text": "Blink cestPaul et Bastien.",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#16130f",
+     "fill_name": "black",
+     "stroke": "#dde732",
+     "stroke_name": "yellow",
+     "stroke_ratio": 0.025,
+     "weight": 0.041
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_184",
+    "t0": 44.3,
+    "t1": 44.6,
+    "text": "BASTIENCOFONDATEUR",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#6d6963",
+     "fill_name": "grey",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_185",
+    "t0": 44.4,
+    "t1": 44.6,
+    "text": "PAULE",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#6f6d64",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_186",
+    "t0": 44.9,
+    "t1": 45.1,
+    "text": "23",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#d5d4d8",
+     "stroke_name": "grey",
+     "stroke": "#5a636d",
+     "stroke_ratio": 0.065
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_187",
+    "t0": 44.7,
+    "t1": 45.7,
+    "text": "Une vingtaine",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill_name": "orange",
+     "fill": "#aea193",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_188",
+    "t0": 45.3,
+    "t1": 45.8,
+    "text": "d'applications",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "brown",
+     "fill": "#38261e",
+     "weight": 0.056
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_189",
+    "t0": 46.0,
+    "t1": 46.6,
+    "text": "20j",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#b7bdd2",
+     "multicolor": true,
+     "highlight_name": "grey"
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_190",
+    "t0": 45.9,
+    "t1": 46.6,
+    "text": "construites.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#9a9286",
+     "stroke_name": "white",
+     "stroke": "#ede5db",
+     "stroke_ratio": 0.062,
+     "weight": 0.189
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_191",
+    "t0": 46.5,
+    "t1": 48.7,
+    "text": "blink",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#e5e5e5",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_192",
+    "t0": 47.0,
+    "t1": 48.6,
+    "text": "Votreentreprise/-E",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#e5e6e8",
+     "stroke_name": "black",
+     "stroke": "#191922",
+     "stroke_ratio": 0.084,
+     "multicolor": true,
+     "highlight_name": "yellow",
+     "weight": 0.126
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_193",
+    "t0": 47.0,
+    "t1": 48.7,
+    "text": "La prochaine,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#9d9286",
+     "stroke_name": "white",
+     "stroke": "#eee6dc",
+     "stroke_ratio": 0.043,
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.17
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_194",
+    "t0": 47.6,
+    "t1": 48.7,
+    "text": "c'est",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f4eee9",
+     "weight": 0.078
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_196",
+    "t0": 48.0,
+    "t1": 48.1,
+    "text": "E",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#d1d1d1",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_195",
+    "t0": 47.6,
+    "t1": 48.7,
+    "text": "c'est/la votre.",
+    "kind": "huazi",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#1f150f",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_197",
+    "t0": 49.3,
+    "t1": 50.2,
+    "text": "Prenez del'avance!",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f3f6fc",
+     "fill_name": "white",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_198",
+    "t0": 51.0,
+    "t1": 53.1667,
+    "text": "blink",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#0a091e",
+     "fill_name": "black",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_199",
+    "t0": 51.5,
+    "t1": 53.1667,
+    "text": "fr-blink.com|",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#06060e",
+     "fill_name": "black",
+     "weight": 0.06
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_200",
+    "t0": 51.5,
+    "t1": 52.6,
+    "text": "FRANCE",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#59435f",
+     "fill_name": "grey",
+     "weight": 0.201
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_201",
+    "t0": 51.5,
+    "t1": 53.1,
+    "text": "CROIX-ROUGE",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#676465",
+     "fill_name": "grey",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_202",
+    "t0": 51.5,
+    "t1": 53.1,
+    "text": "Junca studio",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#50524f",
+     "fill_name": "grey",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_203",
+    "t0": 52.5,
+    "t1": 53.1,
+    "text": "POZZI",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#2f302f",
+     "fill_name": "black",
+     "weight": 0.098
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_204",
+    "t0": 52.5,
+    "t1": 53.1,
+    "text": "FRANCAISE",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#2e2e2e",
+     "fill_name": "black",
+     "weight": 0.136
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_205",
+    "t0": 52.5,
+    "t1": 52.6,
+    "text": "AVI",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f0f7fa",
+     "fill_name": "white",
+     "multicolor": true,
+     "highlight": "#7491a7",
+     "highlight_name": "blue"
+    },
+    "reveal": false
+   }
+  ]
+ },
+ "captions_ocr_brutes": [
+  {
+   "t0": 0.0,
+   "t1": 2.9,
+   "text": "on a dejaChatGPT.",
+   "band": "middle",
+   "anim_in": null,
+   "fill": "#030217"
+  },
+  {
+   "t0": 3.5,
+   "t1": 3.7,
+   "text": "snoo",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#06020f"
+  },
+  {
+   "t0": 11.9,
+   "t1": 12.4,
+   "text": "vous ne/zanps",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#060215"
+  },
+  {
+   "t0": 12.9,
+   "t1": 13.6,
+   "text": "parce que/vous etes",
+   "band": "middle",
+   "anim_in": "reveal",
+   "fill": "#080410"
+  },
+  {
+   "t0": 14.5,
+   "t1": 14.6,
+   "text": "Soorr ine",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#eaf3f3"
+  },
+  {
+   "t0": 24.3,
+   "t1": 24.8,
+   "text": "On/cartographie.",
+   "band": "middle",
+   "anim_in": "fade",
+   "fill": "#050510"
+  },
+  {
+   "t0": 25.6,
+   "t1": 26.8,
+   "text": "vos premiers",
+   "band": "middle",
+   "anim_in": "fade",
+   "fill": "#eff0f2"
+  },
+  {
+   "t0": 29.0,
+   "t1": 29.2,
+   "text": "Etan",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#060212"
+  },
+  {
+   "t0": 29.2,
+   "t1": 31.3,
+   "text": "Et on centralise",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#060212"
+  },
+  {
+   "t0": 32.5,
+   "t1": 34.6,
+   "text": "Votre application Blink",
+   "band": "middle",
+   "anim_in": "slide",
+   "fill": "#160f0a"
+  },
+  {
+   "t0": 39.2,
+   "t1": 40.1,
+   "text": "equipes.",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#e1ea2e"
+  },
+  {
+   "t0": 44.7,
+   "t1": 45.7,
+   "text": "Une vingtaine",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#aea193"
+  },
+  {
+   "t0": 45.3,
+   "t1": 45.8,
+   "text": "d'applications",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#38261e"
+  },
+  {
+   "t0": 47.6,
+   "t1": 48.7,
+   "text": "c'est",
+   "band": "middle",
+   "anim_in": "pop",
+   "fill": "#f4eee9"
+  },
+  {
+   "t0": 47.6,
+   "t1": 48.7,
+   "text": "c'est/la votre.",
+   "band": "middle",
+   "anim_in": "pop",
+   "fill": "#1f150f"
+  },
+  {
+   "t0": 51.0,
+   "t1": 53.1667,
+   "text": "blink",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#0a091e"
+  },
+  {
+   "t0": 51.5,
+   "t1": 53.1667,
+   "text": "fr-blink.com|",
+   "band": "middle",
+   "anim_in": "reveal",
+   "fill": "#06060e"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+1
+00:00:00,000 --> 00:00:03,800
+ Cinq repos github gratuits qui font de Claude un vrai motion designer.
+
+2
+00:00:03,800 --> 00:00:05,300
+ Numéro 1, cinétique.
+
+3
+00:00:05,300 --> 00:00:09,500
+ Tu demandes une vidéo de lancement et Claude l'anime direct en code dans le style que tu veux.
+
+4
+00:00:09,500 --> 00:00:11,000
+ Numéro 2, réanimate.
+
+5
+00:00:11,000 --> 00:00:14,800
+ Tu lui montres une animation trouvée en ligne et il la recopie image par image.
+
+6
+00:00:14,800 --> 00:00:17,400
+ Numéro 3, mon préféré motion maxing.
+
+7
+00:00:17,400 --> 00:00:18,200
+ Le nom dit tout.
+
+8
+00:00:18,200 --> 00:00:22,500
+ Il ajuste le timing de chaque mouvement et ton animation a l'air faite par un vrai designer.
+
+9
+00:00:22,500 --> 00:00:24,100
+ Numéro 4, Librosa.
+
+10
+00:00:24,100 --> 00:00:27,400
+ Il trouve les bits de ta chanson et Claude calme les animations dessus.
+
+11
+00:00:27,400 --> 00:00:29,100
+ Numéro 5, Whisperix.
+
+12
+00:00:29,100 --> 00:00:31,900
+ Il ajoute les sous-titres calés à la millisecondes près.
+
+13
+00:00:31,900 --> 00:00:36,100
+ Tu mets les cinq ensembles et Claude te sort une vidéo complète du début à la fin.
+
+14
+00:00:36,100 --> 00:00:37,600
+ Lequel tu installes en premier ?
+
+15
+00:00:37,600 --> 00:00:38,600
+ Moi c'est Bartelomiu.
+
+16
+00:00:38,600 --> 00:00:40,100
+ Abonne-toi pour des astucia.
+

@@ -1,0 +1,15 @@
+À 2h du matin, mon agent de recherche scanne tous les concurrents de ma ville,
+il y leur site, leurs avis Google et leurs fishmaps.
+Ensuite, il les compare à mon site page par page.
+Il trouve 6 recherches sur lesquelles ils apparaissent et pour lesquelles je n'ai aucune page.
+Mon agent stratégie regarde combien de personnes font chacune de ces recherches et choisit la meilleure.
+Mon agent rédacteur écrit 7 pages avec les vrais infos de mon entreprise et le ton de ma marque.
+Il ajoute les villes où je travaille et les réponses aux questions que mes clients me posent.
+Ensuite, mon agent correcteur la vérifie par rapport aux bonnes pratiques de Google et chat GPT.
+Il trouve deux choses à corriger, donc il renvoie la page au rédacteur.
+Le rédacteur les corrige et cette fois, elle passe.
+Mon agent de publication met la page en ligne sur mon site.
+Ensuite, il revient sur une ancienne page et la met à jour avec de nouvelles infos.
+Du coup, quand quelqu'un à côté demande à Google ou à chat GPT qui appelait, mon entreprise est dans la réponse.
+À 7h, tout est fait et ce soir, à 2h, ça recommence.
+Si tu veux tester cette automatisation toi-même, commente le mot SEO et je te l'envoie.

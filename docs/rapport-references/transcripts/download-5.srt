@@ -1,0 +1,60 @@
+1
+00:00:00,000 --> 00:00:04,600
+ Voici les 10 dépaux github gratuits pour monter tes vidéos avec Cloudcode, du rush brut jusqu'à la 3D.
+
+2
+00:00:04,600 --> 00:00:08,600
+ Tu peux tous les installer aujourd'hui et le plus utile ce n'est pas celui qui fait le montage de ta vidéo.
+
+3
+00:00:08,600 --> 00:00:12,600
+ D'abord il faut couper ton rush, FFM PEG enlève les blancs et il recolle tes reprises.
+
+4
+00:00:12,600 --> 00:00:15,400
+ Mais pour caler les sous-titres, Cloud doit savoir quand tu dis chaque mot.
+
+5
+00:00:15,400 --> 00:00:18,700
+ Donc il y a Whisper qui va venir transcrire ta voix, mot pour mot, sur ton ordinateur.
+
+6
+00:00:18,700 --> 00:00:21,300
+ Ensuite, il y a le moteur HyperFrames qui permet de faire le montage.
+
+7
+00:00:21,300 --> 00:00:24,600
+ Cloud écrit ta vidéo comme une page web, HyperFrame la transforme en vidéo.
+
+8
+00:00:24,600 --> 00:00:29,400
+ Ensuite, des JZAP anime, chaque test au rythme de ta voix et Raw.js dessine tes schémas à la main.
+
+9
+00:00:29,400 --> 00:00:32,800
+ D'ailleurs tu peux commenter montage et je t'envoie la liste des 10 dépaux github avec le guide.
+
+10
+00:00:32,800 --> 00:00:35,200
+ Sauf que Cloud ne voit pas ce qu'il monte, Cloud vidéo lui donne des yeux.
+
+11
+00:00:35,200 --> 00:00:39,400
+ Il regarde une vidéo image par image et c'est le plus utile des 10 et Airshot lui donne des oreilles.
+
+12
+00:00:39,400 --> 00:00:41,900
+ Il vérifie que chaque bruitage tombe pile sur l'image.
+
+13
+00:00:41,900 --> 00:00:46,600
+ RMBG te détour pour passer un titre derrière toi et pour la 3D, 3JS et Blender et piloter par Cloudcode.
+
+14
+00:00:46,600 --> 00:00:48,500
+ 10 outils gratuits et un seul moteur, Cloud.
+
+15
+00:00:48,500 --> 00:00:51,100
+ Donc n'oublie pas de commenter montage et je t'envoie la liste avec le guide.
+

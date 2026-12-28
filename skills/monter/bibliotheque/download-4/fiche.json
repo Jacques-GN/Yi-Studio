@@ -1,0 +1,89 @@
+{
+ "version": 1,
+ "id": "download-4",
+ "source": {
+  "fichier": "Download 4.mp4",
+  "sha256": "e9102d6474611429ff3d135c8ff1ca9d42d54e6239ed42e46d5aa3b52ce3bc43",
+  "duree_s": 44.1,
+  "largeur": 720,
+  "hauteur": 1280,
+  "ips": 30.0,
+  "ratio": "9:16"
+ },
+ "verdict": "code / template render 100%; real material used: screen recording (35.8s); audio: voice + music 129.2BPM (to confirm, leaning stock library music) + 6 sound effects; packaging: 20 subtitle lines, 1 sound effects land on text / sticker pops",
+ "production": [
+  {
+   "type": "code_render",
+   "secondes": 44.1,
+   "part": 1.0
+  }
+ ],
+ "rythme": {
+  "plans": 3,
+  "coupes_par_minute": 2.7,
+  "duree_mediane_s": 5.0,
+  "plus_court_s": 3.267,
+  "plus_long_s": 35.833
+ },
+ "plans": [
+  {
+   "n": 1,
+   "debut_s": 0.0,
+   "fin_s": 3.267,
+   "duree_s": 3.267,
+   "transition": "start"
+  },
+  {
+   "n": 2,
+   "debut_s": 3.267,
+   "fin_s": 8.267,
+   "duree_s": 5.0,
+   "transition": "dissolve"
+  },
+  {
+   "n": 3,
+   "debut_s": 8.267,
+   "fin_s": 44.1,
+   "duree_s": 35.833,
+   "transition": "dissolve"
+  }
+ ],
+ "transitions": {
+  "dissolve": 2
+ },
+ "textes": {
+  "lignes_sous_titre": 20,
+  "mots_par_ligne_median": 2.5,
+  "lignes_d_un_mot": 10,
+  "entrees": {
+   "hard in": 12,
+   "scale pop": 3,
+   "type-on": 2
+  },
+  "couleurs": {
+   "black": 13,
+   "grey": 4,
+   "white": 3
+  }
+ },
+ "son": {
+  "bpm": 129.2,
+  "coupes_sur_beat": 0.0,
+  "effets": 6,
+  "familles": {
+   "click": 5,
+   "pop": 1
+  },
+  "effets_sur_texte": 1,
+  "effets_sur_coupe": 0
+ },
+ "regles": [
+  "Sous-titres : 20 lignes, médiane 2.5 mots sur les lignes de 2 mots et plus (10 d'un seul mot), entrée dominante « hard in ».",
+  "1 effets sur 6 tombent sur l'apparition d'un texte.",
+  "Familles d'effets dominantes : click ×5, pop ×1.",
+  "Musique à 129.2 BPM, 0 % des coupes sur un beat.",
+  "Transitions : dissolve ×2.",
+  "Rythme : 3 plans, 2.7 coupes/min, plan le plus long 35.833 s.",
+  "Production : code_render 100 %."
+ ]
+}

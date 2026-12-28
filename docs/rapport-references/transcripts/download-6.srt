@@ -1,0 +1,60 @@
+1
+00:00:00,000 --> 00:00:03,480
+ À 2h du matin, mon agent de recherche scanne tous les concurrents de ma ville,
+
+2
+00:00:03,480 --> 00:00:06,080
+ il y leur site, leurs avis Google et leurs fishmaps.
+
+3
+00:00:06,080 --> 00:00:08,400
+ Ensuite, il les compare à mon site page par page.
+
+4
+00:00:08,400 --> 00:00:12,360
+ Il trouve 6 recherches sur lesquelles ils apparaissent et pour lesquelles je n'ai aucune page.
+
+5
+00:00:12,360 --> 00:00:16,800
+ Mon agent stratégie regarde combien de personnes font chacune de ces recherches et choisit la meilleure.
+
+6
+00:00:16,800 --> 00:00:21,440
+ Mon agent rédacteur écrit 7 pages avec les vrais infos de mon entreprise et le ton de ma marque.
+
+7
+00:00:21,440 --> 00:00:25,000
+ Il ajoute les villes où je travaille et les réponses aux questions que mes clients me posent.
+
+8
+00:00:25,000 --> 00:00:29,480
+ Ensuite, mon agent correcteur la vérifie par rapport aux bonnes pratiques de Google et chat GPT.
+
+9
+00:00:29,480 --> 00:00:32,680
+ Il trouve deux choses à corriger, donc il renvoie la page au rédacteur.
+
+10
+00:00:32,680 --> 00:00:35,080
+ Le rédacteur les corrige et cette fois, elle passe.
+
+11
+00:00:35,080 --> 00:00:37,880
+ Mon agent de publication met la page en ligne sur mon site.
+
+12
+00:00:37,880 --> 00:00:41,480
+ Ensuite, il revient sur une ancienne page et la met à jour avec de nouvelles infos.
+
+13
+00:00:41,480 --> 00:00:46,680
+ Du coup, quand quelqu'un à côté demande à Google ou à chat GPT qui appelait, mon entreprise est dans la réponse.
+
+14
+00:00:46,680 --> 00:00:49,920
+ À 7h, tout est fait et ce soir, à 2h, ça recommence.
+
+15
+00:00:49,920 --> 00:00:53,920
+ Si tu veux tester cette automatisation toi-même, commente le mot SEO et je te l'envoie.
+

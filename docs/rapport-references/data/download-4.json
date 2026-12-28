@@ -1,0 +1,3349 @@
+{
+ "id": "download-4",
+ "lecture_critique": {
+  "famille": "V2 — papier quadrillé + cartes UI + mascotte line-art",
+  "production_reelle": "code 100 % cohérent (rea 100 % code, confiance 0,90).",
+  "note_plans": "3 plans (dissolves 0,3 s)."
+ },
+ "source": {
+  "filename": "Download 4.mp4",
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 44.1,
+  "vcodec": "h264",
+  "aspect_ratio": "9:16"
+ },
+ "summary": {
+  "verdict_rea": "code / template render 100%; real material used: screen recording (35.8s); audio: voice + music 129.2BPM (to confirm, leaning stock library music) + 6 sound effects; packaging: 20 subtitle lines, 1 sound effects land on text / sticker pops",
+  "confidence_rea": 0.898,
+  "avg_shot_s": 14.7,
+  "transitions": {
+   "dissolve": 2,
+   "start": 1
+  },
+  "production_mix": [
+   {
+    "label": "code_render",
+    "label_zh": "code / template render",
+    "seconds": 44.1,
+    "ratio": 1.0
+   }
+  ],
+  "overlays": [],
+  "packaging_summary": [
+   "20 subtitle lines (middle, up to 1 rows): black text, line height 2.4%; entrance: hard in×12, scale pop×3, type-on×2; keywords change colour as they are spoken",
+   "SFX hits on: subtitle in ×1"
+  ],
+  "note": "Données rea-video brutes ; la classification de production (3D/IA/code) est peu fiable sans VLM (voir notes d'analyse humaines)."
+ },
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "end": 3.267,
+   "duration": 3.267,
+   "transition_in": "start",
+   "type_rea": "code_render",
+   "palette": {
+    "background": "#f5f7fb",
+    "colours": [
+     {
+      "hex": "#fcfdff",
+      "share": 0.63
+     },
+     {
+      "hex": "#f5f7fb",
+      "share": 0.32
+     },
+     {
+      "hex": "#050608",
+      "share": 0.01
+     },
+     {
+      "hex": "#d4d8df",
+      "share": 0.01
+     },
+     {
+      "hex": "#adacb0",
+      "share": 0.01
+     }
+    ]
+   },
+   "motion_events": 0
+  },
+  {
+   "index": 2,
+   "start": 3.267,
+   "end": 8.267,
+   "duration": 5.0,
+   "transition_in": "dissolve",
+   "type_rea": "code_render",
+   "palette": {
+    "background": "#0c0f14",
+    "colours": [
+     {
+      "hex": "#0c0f14",
+      "share": 0.73
+     },
+     {
+      "hex": "#fbfdff",
+      "share": 0.18
+     },
+     {
+      "hex": "#a5a8ad",
+      "share": 0.02
+     },
+     {
+      "hex": "#74777b",
+      "share": 0.02
+     },
+     {
+      "hex": "#292f3b",
+      "share": 0.01
+     },
+     {
+      "hex": "#d1d5dc",
+      "share": 0.01
+     }
+    ]
+   },
+   "motion_events": 4
+  },
+  {
+   "index": 3,
+   "start": 8.267,
+   "end": 44.1,
+   "duration": 35.833,
+   "transition_in": "dissolve",
+   "type_rea": "code_render",
+   "palette": {
+    "background": "#f3f6fc",
+    "colours": [
+     {
+      "hex": "#fbfdff",
+      "share": 0.37
+     },
+     {
+      "hex": "#e7edfc",
+      "share": 0.3
+     },
+     {
+      "hex": "#f3f6fc",
+      "share": 0.29
+     }
+    ]
+   },
+   "motion_events": 8
+  }
+ ],
+ "audio": {
+  "rms_dbfs": -16.9,
+  "peak_dbfs": -2.3,
+  "silence_ratio": 0.0,
+  "tempo_bpm": 129.2,
+  "cuts_on_beat_ratio": 0.0,
+  "cuts_on_beat_chance": 0.298,
+  "voice": {
+   "present": true,
+   "ratio": 0.419,
+   "f0_median_hz": 175.0,
+   "gender_hint": "uncertain",
+   "style": "speech",
+   "sung": false,
+   "detected_by": null
+  },
+  "music": {
+   "present": true,
+   "ratio": 0.984,
+   "tempo_bpm": 129.2,
+   "tempo_alternatives": [
+    64.6,
+    258.4
+   ],
+   "key": {
+    "tonic": "F",
+    "mode": "major",
+    "confidence": 0.777
+   },
+   "beat_strength": 0.08,
+   "start": 0.0,
+   "end": 43.43,
+   "section_changes": []
+  },
+  "sfx_count": 6,
+  "sfx_events": [
+   {
+    "t": 3.92,
+    "type": "click",
+    "dur": 0.03,
+    "level_db": -51.5,
+    "group": "F1",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   },
+   {
+    "t": 4.61,
+    "type": "click",
+    "dur": 0.01,
+    "level_db": -48.5,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 5.03,
+    "type": "click",
+    "dur": 0.03,
+    "level_db": -55.7,
+    "group": "F1",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   },
+   {
+    "t": 8.55,
+    "type": "pop",
+    "dur": 0.07,
+    "level_db": -54.1,
+    "group": "F3",
+    "confidence": "medium",
+    "clip": "sfx/sfx_03.wav"
+   },
+   {
+    "t": 41.58,
+    "type": "click",
+    "dur": 0.02,
+    "level_db": -57.8,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 42.02,
+    "type": "click",
+    "dur": 0.02,
+    "level_db": -57.4,
+    "group": "F4",
+    "confidence": "medium",
+    "clip": "sfx/sfx_04.wav"
+   }
+  ]
+ },
+ "packaging": {
+  "counts": {
+   "text": {
+    "label": 91,
+    "scene": 19,
+    "subtitle": 20,
+    "huazi": 2
+   },
+   "stickers": 1
+  },
+  "sfx_alignment": {
+   "sfx_on": {
+    "subtitle_in": 1
+   },
+   "sfx_on_possible": {},
+   "events_with_sfx": {
+    "subtitle_in": {
+     "with_sfx": 2,
+     "total": 20
+    }
+   }
+  },
+  "text_cues": [
+   {
+    "id": "text_001",
+    "t0": 0.0,
+    "t1": 0.1,
+    "text": "IS",
+    "kind": "label",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#98989e",
+     "fill_name": "grey",
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_002",
+    "t0": 0.3,
+    "t1": 0.7,
+    "text": "Si t'as mis ton site",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#484a4d",
+     "fill_name": "grey",
+     "stroke": "#dcdddf",
+     "stroke_name": "white",
+     "stroke_ratio": 0.021,
+     "weight": 0.098
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_003",
+    "t0": 0.9,
+    "t1": 1.1,
+    "text": "Vercel",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#161d25",
+     "fill_name": "black",
+     "stroke": "#e6eff9",
+     "stroke_name": "white",
+     "stroke_ratio": 0.052,
+     "weight": 0.089
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_004",
+    "t0": 0.8,
+    "t1": 1.1,
+    "text": "sur",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#9a999d",
+     "fill_name": "grey",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_005",
+    "t0": 0.9,
+    "t1": 3.2,
+    "text": "Vercel",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#000204",
+     "fill_name": "black",
+     "weight": 0.138
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_006",
+    "t0": 1.4,
+    "t1": 1.6,
+    "text": "fais gaffe.",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4d80db",
+     "fill_name": "blue",
+     "multicolor": true,
+     "highlight": "#9b9da0",
+     "highlight_name": "grey",
+     "weight": 0.032
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_007",
+    "t0": 1.8,
+    "t1": 2.3,
+    "text": "Le jour ou",
+    "kind": "label",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#969798",
+     "fill_name": "grey",
+     "weight": 0.044
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_008",
+    "t0": 2.4,
+    "t1": 2.8,
+    "text": "ca peut te couter",
+    "kind": "label",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#202122",
+     "fill_name": "black",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_009",
+    "t0": 2.5,
+    "t1": 3.4,
+    "text": "Facture",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1b1b1b",
+     "fill_name": "black",
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_010",
+    "t0": 2.5,
+    "t1": 2.6,
+    "text": "55$",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#222222",
+     "fill_name": "black",
+     "stroke": "#eaebed",
+     "stroke_name": "white",
+     "stroke_ratio": 0.012,
+     "weight": 0.088
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_011",
+    "t0": 2.9,
+    "t1": 4.1,
+    "text": "fortune.",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#f2fbff",
+     "fill_name": "white",
+     "stroke": "#1a2841",
+     "stroke_name": "blue",
+     "stroke_ratio": 0.062,
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_012",
+    "t0": 2.6,
+    "t1": 3.3,
+    "text": "8518$",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#191a1b",
+     "fill_name": "black",
+     "weight": 0.094
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_013",
+    "t0": 3.4,
+    "t1": 4.0,
+    "text": "En 2024",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f6fafb",
+     "fill_name": "white",
+     "weight": 0.122
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_014",
+    "t0": 3.4,
+    "t1": 8.4,
+    "text": "2024",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#131417",
+     "fill_name": "black",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_015",
+    "t0": 4.5,
+    "t1": 5.6,
+    "text": "Cara",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f5fafd",
+     "fill_name": "white",
+     "stroke": "#1a2841",
+     "stroke_name": "blue",
+     "stroke_ratio": 0.058,
+     "weight": 0.061
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_016",
+    "t0": 4.5,
+    "t1": 8.4,
+    "text": "Cara",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#141414",
+     "fill_name": "black",
+     "weight": 0.039
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_017",
+    "t0": 4.5,
+    "t1": 8.4,
+    "text": "Utilisateurs",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "highlight_timing": "spoken",
+     "fill": "#808082",
+     "fill_name": "grey",
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_018",
+    "t0": 4.5,
+    "t1": 8.4,
+    "text": "650000",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1c1c1c",
+     "fill_name": "black",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_019",
+    "t0": 4.8,
+    "t1": 5.6,
+    "text": "devient virale en une",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f4f5f7",
+     "fill_name": "white",
+     "weight": 0.058
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_020",
+    "t0": 5.6,
+    "t1": 6.4,
+    "text": "semaine.Resultat",
+    "kind": "label",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#6b6e73",
+     "fill_name": "grey",
+     "weight": 0.098
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_021",
+    "t0": 5.6,
+    "t1": 8.4,
+    "text": "En 1 semaine",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f1fdfc",
+     "fill_name": "white",
+     "multicolor": true,
+     "highlight": "#517cbe",
+     "highlight_name": "blue",
+     "box": true,
+     "box_color": "#3084f8",
+     "box_name": "blue",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_022",
+    "t0": 6.5,
+    "t1": 8.3,
+    "text": "facture",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f2fbff",
+     "fill_name": "white",
+     "stroke": "#1b2840",
+     "stroke_name": "blue",
+     "stroke_ratio": 0.062,
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_023",
+    "t0": 6.4,
+    "t1": 8.3,
+    "text": "une",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#696e73",
+     "fill_name": "grey",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_024",
+    "t0": 6.5,
+    "t1": 8.4,
+    "text": " Facture Vercel",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#181818",
+     "fill_name": "black",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_025",
+    "t0": 6.5,
+    "t1": 6.6,
+    "text": "0$",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1e1f20",
+     "fill_name": "black",
+     "weight": 0.069
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_026",
+    "t0": 6.7,
+    "t1": 8.3,
+    "text": "Vercel a 96000$.",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f9fd",
+     "fill_name": "white",
+     "weight": 0.101
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_027",
+    "t0": 6.6,
+    "t1": 8.4,
+    "text": "96280$",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1b1b1b",
+     "fill_name": "black",
+     "weight": 0.121
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_028",
+    "t0": 8.4,
+    "t1": 8.8,
+    "text": "Pourquoi?",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4283ee",
+     "fill_name": "blue",
+     "multicolor": true,
+     "highlight": "#cfe1ef",
+     "highlight_name": "white",
+     "weight": 0.042
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_029",
+    "t0": 8.4,
+    "t1": 8.6,
+    "text": "Pourquoi?",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1e1e1e",
+     "fill_name": "black",
+     "weight": 0.081
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_030",
+    "t0": 8.9,
+    "t1": 9.3,
+    "text": "Pourguoi?ChezVercel",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1d1e1f",
+     "fill_name": "black",
+     "weight": 0.085
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_031",
+    "t0": 9.4,
+    "t1": 9.8,
+    "text": "gratuit",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#141b26",
+     "fill_name": "black",
+     "stroke": "#e6eff9",
+     "stroke_name": "white",
+     "stroke_ratio": 0.051,
+     "weight": 0.081
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_032",
+    "t0": 9.3,
+    "t1": 9.8,
+    "text": "le",
+    "kind": "label",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#9a9b9d",
+     "fill_name": "grey",
+     "weight": 0.094
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_033",
+    "t0": 9.4,
+    "t1": 15.8,
+    "text": "Gratuit",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#181818",
+     "fill_name": "black",
+     "weight": 0.055
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_034",
+    "t0": 10.0,
+    "t1": 10.4,
+    "text": "c'est que pour",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#97999c",
+     "fill_name": "grey",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_035",
+    "t0": 10.4,
+    "t1": 11.3,
+    "text": "persosDes",
+    "kind": "label",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#58595a",
+     "fill_name": "grey",
+     "weight": 0.062
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_036",
+    "t0": 10.3,
+    "t1": 15.8,
+    "text": " Perso",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0f0f0f",
+     "fill_name": "black",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_037",
+    "t0": 11.5,
+    "t1": 11.8,
+    "text": "quelque chose",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1d1d1d",
+     "fill_name": "black",
+     "weight": 0.089
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_038",
+    "t0": 11.3,
+    "t1": 15.8,
+    "text": "Pro",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#151515",
+     "fill_name": "black",
+     "weight": 0.056
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_039",
+    "t0": 11.9,
+    "t1": 12.8,
+    "text": "tu passes a",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#999b9e",
+     "fill_name": "grey",
+     "weight": 0.081
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_040",
+    "t0": 11.9,
+    "t1": 15.9,
+    "text": "20$",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1c1c1c",
+     "fill_name": "black",
+     "weight": 0.11
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_041",
+    "t0": 11.9,
+    "t1": 15.8,
+    "text": "I mois",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#878787",
+     "fill_name": "grey",
+     "weight": 0.055
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_042",
+    "t0": 12.2,
+    "t1": 12.7,
+    "text": "20$",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#161b24",
+     "fill_name": "black",
+     "stroke": "#e6eff9",
+     "stroke_name": "white",
+     "stroke_ratio": 0.064,
+     "weight": 0.062
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_043",
+    "t0": 12.3,
+    "t1": 12.7,
+    "text": "par",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#151719",
+     "fill_name": "black",
+     "weight": 0.049
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_044",
+    "t0": 13.0,
+    "t1": 13.1,
+    "text": "mois.Et",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#969798",
+     "fill_name": "grey",
+     "weight": 0.052
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_045",
+    "t0": 13.1,
+    "t1": 13.6,
+    "text": "mois. Et au-dela",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#191b1c",
+     "fill_name": "black",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_046",
+    "t0": 13.2,
+    "t1": 15.8,
+    "text": "Ta facture",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#88888a",
+     "fill_name": "grey",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_047",
+    "t0": 13.6,
+    "t1": 14.5,
+    "text": "chaque",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#111822",
+     "fill_name": "black",
+     "stroke": "#e4eefa",
+     "stroke_name": "white",
+     "stroke_ratio": 0.052,
+     "weight": 0.061
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_048",
+    "t0": 13.8,
+    "t1": 14.5,
+    "text": "visite",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#95979a",
+     "fill_name": "grey",
+     "weight": 0.055
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_049",
+    "t0": 13.6,
+    "t1": 15.0,
+    "text": "00000",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#0e0f10",
+     "fill_name": "black",
+     "weight": 0.031
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_050",
+    "t0": 14.9,
+    "t1": 15.2,
+    "text": "Plus t'as de monde",
+    "kind": "label",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1c1c1c",
+     "fill_name": "black",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_051",
+    "t0": 15.4,
+    "t1": 15.8,
+    "text": "plus ca grimpe.",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#457fde",
+     "fill_name": "blue",
+     "multicolor": true,
+     "highlight": "#9a9c9f",
+     "highlight_name": "grey",
+     "weight": 0.042
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_052",
+    "t0": 15.5,
+    "t1": 15.8,
+    "text": "ca grimpe",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#fafafa",
+     "fill_name": "white",
+     "box": true,
+     "box_color": "#1b1b1b",
+     "box_name": "black",
+     "weight": 0.062
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_053",
+    "t0": 15.8,
+    "t1": 16.4,
+    "text": "Moi",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#98999a",
+     "fill_name": "grey",
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_054",
+    "t0": 16.4,
+    "t1": 17.5,
+    "text": "Cloudflare.",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#151b24",
+     "fill_name": "black",
+     "stroke": "#e5effb",
+     "stroke_name": "white",
+     "stroke_ratio": 0.056,
+     "weight": 0.089
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_055",
+    "t0": 16.5,
+    "t1": 33.6,
+    "text": "Cloudflare",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#191919",
+     "fill_name": "black",
+     "weight": 0.067
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_056",
+    "t0": 16.5,
+    "t1": 17.5,
+    "text": "C'est aussi",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#999b9e",
+     "fill_name": "grey",
+     "weight": 0.07
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_057",
+    "t0": 17.8,
+    "t1": 18.4,
+    "text": "sauf que c'est gratuit",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#1a1b1c",
+     "fill_name": "black",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_058",
+    "t0": 18.0,
+    "t1": 23.4,
+    "text": "Gratuit bien plus longtemps",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f3fcfc",
+     "fill_name": "white",
+     "multicolor": true,
+     "highlight": "#4980cd",
+     "highlight_name": "blue",
+     "box": true,
+     "box_color": "#3385fb",
+     "box_name": "blue",
+     "weight": 0.056
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_059",
+    "t0": 18.5,
+    "t1": 19.1,
+    "text": "beaucoup plus longtemps.",
+    "kind": "label",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4d80da",
+     "fill_name": "blue",
+     "multicolor": true,
+     "highlight": "#989a9d",
+     "highlight_name": "grey",
+     "weight": 0.041
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_061",
+    "t0": 19.2,
+    "t1": 20.2,
+    "text": "visites par jour et",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#989a9d",
+     "fill_name": "grey",
+     "weight": 0.065
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_060",
+    "t0": 19.2,
+    "t1": 20.2,
+    "text": "100000",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#141b26",
+     "fill_name": "black",
+     "stroke": "#e5effb",
+     "stroke_name": "white",
+     "stroke_ratio": 0.064,
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_063",
+    "t0": 19.2,
+    "t1": 23.4,
+    "text": "visites par jour, gratuites",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#848486",
+     "fill_name": "grey",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_062",
+    "t0": 19.2,
+    "t1": 23.4,
+    "text": "100000",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#191919",
+     "fill_name": "black",
+     "weight": 0.093
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_064",
+    "t0": 20.3,
+    "t1": 21.4,
+    "text": "tes images",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#3f4041",
+     "fill_name": "grey",
+     "stroke": "#eff0f2",
+     "stroke_name": "white",
+     "stroke_ratio": 0.016,
+     "weight": 0.085
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_065",
+    "t0": 20.3,
+    "t1": 23.4,
+    "text": "Tes images",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0e0f10",
+     "fill_name": "black",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_066",
+    "t0": 20.8,
+    "t1": 23.4,
+    "text": " Tes pages fixes",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#191a1b",
+     "fill_name": "black",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_067",
+    "t0": 21.5,
+    "t1": 22.1,
+    "text": "Et",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#989a9d",
+     "fill_name": "grey",
+     "weight": 0.07
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_068",
+    "t0": 21.5,
+    "t1": 23.4,
+    "text": " Illimite",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f0fdfe",
+     "fill_name": "white",
+     "multicolor": true,
+     "highlight": "#4e7fc8",
+     "highlight_name": "blue",
+     "box": true,
+     "box_color": "#3783fa",
+     "box_name": "blue",
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_069",
+    "t0": 22.3,
+    "t1": 22.7,
+    "text": "Et en gratuit.",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#161616",
+     "fill_name": "black",
+     "weight": 0.045
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_070",
+    "t0": 22.2,
+    "t1": 23.4,
+    "text": " Facture",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#161819",
+     "fill_name": "black",
+     "weight": 0.047
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_071",
+    "t0": 22.3,
+    "t1": 23.5,
+    "text": "0$",
+    "kind": "huazi",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#3583f7",
+     "fill_name": "blue",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_072",
+    "t0": 22.8,
+    "t1": 23.4,
+    "text": "pas de facture.",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#97999c",
+     "fill_name": "grey",
+     "weight": 0.07
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_073",
+    "t0": 23.5,
+    "t1": 24.2,
+    "text": "Et surtout",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#141414",
+     "fill_name": "black",
+     "weight": 0.047
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_074",
+    "t0": 24.3,
+    "t1": 25.0,
+    "text": "tout est au",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#96989b",
+     "fill_name": "grey",
+     "weight": 0.078
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_075",
+    "t0": 25.0,
+    "t1": 25.1,
+    "text": "Ton",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1a1b1e",
+     "fill_name": "black",
+     "weight": 0.047
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_076",
+    "t0": 25.0,
+    "t1": 28.9,
+    "text": " Ton site",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#161616",
+     "fill_name": "black",
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_077",
+    "t0": 25.5,
+    "t1": 28.9,
+    "text": " Ta base de donnees",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#101010",
+     "fill_name": "black",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_078",
+    "t0": 25.9,
+    "t1": 26.3,
+    "text": "ta base de donnees",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1a1b1c",
+     "fill_name": "black",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_079",
+    "t0": 26.4,
+    "t1": 26.9,
+    "text": "tesfichiers",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4780e1",
+     "fill_name": "blue",
+     "multicolor": true,
+     "highlight": "#999ca1",
+     "highlight_name": "grey",
+     "weight": 0.042
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_080",
+    "t0": 26.3,
+    "t1": 28.9,
+    "text": " Tes fichiers",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0f0f0f",
+     "fill_name": "black",
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_081",
+    "t0": 27.0,
+    "t1": 27.6,
+    "text": "seule",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#101721",
+     "fill_name": "black",
+     "weight": 0.05
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_082",
+    "t0": 27.0,
+    "t1": 27.6,
+    "text": "une",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#999a9c",
+     "fill_name": "grey",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_083",
+    "t0": 27.0,
+    "t1": 28.8,
+    "text": "1 SEULE PLATEFORME",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#3b81ee",
+     "fill_name": "blue",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_084",
+    "t0": 27.2,
+    "t1": 27.6,
+    "text": "plateforme",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#141516",
+     "fill_name": "black",
+     "weight": 0.053
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_085",
+    "t0": 28.0,
+    "t1": 28.4,
+    "text": "comptes",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#151617",
+     "fill_name": "black",
+     "weight": 0.044
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_086",
+    "t0": 27.8,
+    "t1": 28.8,
+    "text": "pas",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#999b9e",
+     "fill_name": "grey",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_087",
+    "t0": 27.9,
+    "t1": 28.8,
+    "text": "Ailleurs:5 comptes",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#868686",
+     "fill_name": "grey",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_088",
+    "t0": 27.9,
+    "t1": 28.1,
+    "text": "o",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#97999c",
+     "fill_name": "grey",
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_089",
+    "t0": 28.4,
+    "t1": 28.8,
+    "text": "comptes a relier.",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1c1d1e",
+     "fill_name": "black",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_090",
+    "t0": 28.9,
+    "t1": 29.4,
+    "text": "Et le mieux",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4f82dc",
+     "fill_name": "blue",
+     "multicolor": true,
+     "highlight": "#9a9c9f",
+     "highlight_name": "grey",
+     "weight": 0.044
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_091",
+    "t0": 29.4,
+    "t1": 30.4,
+    "text": "Cloudflare a sorti",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill": "#1e1e1e",
+     "fill_name": "black",
+     "weight": 0.095
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_092",
+    "t0": 30.4,
+    "t1": 30.7,
+    "text": "pour",
+    "kind": "label",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill": "#121616",
+     "fill_name": "black",
+     "weight": 0.062
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_093",
+    "t0": 30.2,
+    "t1": 36.7,
+    "text": "Skills Cloudflare",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#111111",
+     "fill_name": "black",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_094",
+    "t0": 31.3,
+    "t1": 31.7,
+    "text": "tu les installes",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1a1b1c",
+     "fill_name": "black",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_095",
+    "t0": 31.5,
+    "t1": 36.6,
+    "text": "Installes",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#101010",
+     "fill_name": "black",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_096",
+    "t0": 31.9,
+    "t1": 33.3,
+    "text": "projet en ligne",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#171717",
+     "fill_name": "black",
+     "weight": 0.037
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_097",
+    "t0": 32.4,
+    "t1": 33.1,
+    "text": "Mets mon projet en ligne,",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#171717",
+     "fill_name": "black",
+     "weight": 0.056
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_099",
+    "t0": 33.4,
+    "t1": 36.7,
+    "text": "Mets mon projet en ligne, avec une base",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#151515",
+     "fill_name": "black",
+     "weight": 0.062
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_100",
+    "t0": 33.5,
+    "t1": 36.6,
+    "text": "de donnees.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#171717",
+     "fill_name": "black",
+     "weight": 0.073
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_098",
+    "t0": 33.5,
+    "t1": 34.9,
+    "text": "Claude cree",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#9a9b9d",
+     "fill_name": "grey",
+     "weight": 0.06
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_101",
+    "t0": 34.0,
+    "t1": 36.6,
+    "text": "Claude",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#181818",
+     "fill_name": "black",
+     "weight": 0.074
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_102",
+    "t0": 34.0,
+    "t1": 36.6,
+    "text": "Claude cree tout",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#868688",
+     "fill_name": "grey",
+     "weight": 0.058
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_103",
+    "t0": 34.5,
+    "t1": 34.9,
+    "text": "tout",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#151b24",
+     "fill_name": "black",
+     "weight": 0.103
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_104",
+    "t0": 34.5,
+    "t1": 36.6,
+    "text": "Ton site",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#181818",
+     "fill_name": "black",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_105",
+    "t0": 34.4,
+    "t1": 36.7,
+    "text": "Ta base de donnees",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#171717",
+     "fill_name": "black",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_106",
+    "t0": 35.0,
+    "t1": 35.1,
+    "text": "site",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#97999c",
+     "fill_name": "grey",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_107",
+    "t0": 35.4,
+    "t1": 36.6,
+    "text": "site est sur Internet",
+    "kind": "label",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#92979f",
+     "fill_name": "grey",
+     "weight": 0.065
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_108",
+    "t0": 35.3,
+    "t1": 36.7,
+    "text": "En ligne",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#171717",
+     "fill_name": "black",
+     "weight": 0.053
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_109",
+    "t0": 35.5,
+    "t1": 36.7,
+    "text": " ton-site.workers.dev",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0f0f0f",
+     "fill_name": "black",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_110",
+    "t0": 35.7,
+    "t1": 36.6,
+    "text": "gratuitement.",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#151b24",
+     "fill_name": "black",
+     "stroke": "#e5effb",
+     "stroke_name": "white",
+     "stroke_ratio": 0.053,
+     "weight": 0.085
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_111",
+    "t0": 35.7,
+    "t1": 36.6,
+    "text": "0$",
+    "kind": "huazi",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f0fcfb",
+     "fill_name": "white",
+     "box": true,
+     "box_color": "#3985f9",
+     "box_name": "blue",
+     "weight": 0.081
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_112",
+    "t0": 36.8,
+    "t1": 37.7,
+    "text": "Vercel c'est tres bien fait",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#9b9c9e",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#8aafef",
+     "highlight_name": "blue",
+     "weight": 0.093
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_113",
+    "t0": 37.0,
+    "t1": 40.6,
+    "text": "Vercel",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#181818",
+     "fill_name": "black",
+     "weight": 0.07
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_114",
+    "t0": 37.5,
+    "t1": 40.6,
+    "text": "Tres bien fait",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#848484",
+     "fill_name": "grey",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_115",
+    "t0": 37.9,
+    "t1": 38.7,
+    "text": "mais pour",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#96989b",
+     "fill_name": "grey",
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_116",
+    "t0": 38.0,
+    "t1": 40.6,
+    "text": "Cloudflare",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#151515",
+     "fill_name": "black",
+     "weight": 0.043
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_117",
+    "t0": 38.1,
+    "t1": 38.7,
+    "text": "mais pour lancer ton projet",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#97999c",
+     "fill_name": "grey",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_118",
+    "t0": 38.8,
+    "t1": 39.3,
+    "text": "sans stresser",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4b83dc",
+     "fill_name": "blue",
+     "multicolor": true,
+     "highlight": "#999ca1",
+     "highlight_name": "grey",
+     "weight": 0.049
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_119",
+    "t0": 39.0,
+    "t1": 40.6,
+    "text": "Sans stresser",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4b78c3",
+     "fill_name": "blue",
+     "multicolor": true,
+     "highlight": "#d3edf9",
+     "highlight_name": "white",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_120",
+    "t0": 39.5,
+    "t1": 40.1,
+    "text": "Cloudflare.",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#141618",
+     "fill_name": "black",
+     "weight": 0.045
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_121",
+    "t0": 39.4,
+    "t1": 40.1,
+    "text": "prends",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#151d26",
+     "fill_name": "black",
+     "stroke": "#e5effb",
+     "stroke_name": "white",
+     "stroke_ratio": 0.053,
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_122",
+    "t0": 39.5,
+    "t1": 40.9,
+    "text": "Prends Cloudflare",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#ebfbfe",
+     "fill_name": "white",
+     "box": true,
+     "box_color": "#3985f9",
+     "box_name": "blue",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_123",
+    "t0": 40.3,
+    "t1": 40.9,
+    "text": "Fais-moi confiance.",
+    "kind": "label",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4780e1",
+     "fill_name": "blue",
+     "multicolor": true,
+     "highlight": "#9a9c9f",
+     "highlight_name": "grey",
+     "weight": 0.052
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_124",
+    "t0": 40.9,
+    "t1": 41.5,
+    "text": "Commente",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#999a9c",
+     "fill_name": "grey",
+     "weight": 0.078
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_125",
+    "t0": 41.0,
+    "t1": 44.1,
+    "text": "Commente",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#1f1f1f",
+     "fill_name": "black",
+     "weight": 0.082
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_126",
+    "t0": 41.5,
+    "t1": 42.4,
+    "text": "et je t'envoie.",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#1e1e1f",
+     "fill_name": "black",
+     "weight": 0.098
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_127",
+    "t0": 41.2,
+    "t1": 44.1,
+    "text": "CLOUDFLARE",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#3783fa",
+     "fill_name": "blue",
+     "weight": 0.104
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_128",
+    "t0": 42.5,
+    "t1": 42.6,
+    "text": "pour mettre",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1e1d1d",
+     "fill_name": "black",
+     "weight": 0.085
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_129",
+    "t0": 42.2,
+    "t1": 44.1,
+    "text": "Le prompt",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#141414",
+     "fill_name": "black",
+     "weight": 0.055
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_130",
+    "t0": 42.2,
+    "t1": 44.1,
+    "text": "Mettre en ligne ton premier projet",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#1b1b1b",
+     "fill_name": "black",
+     "weight": 0.061
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_131",
+    "t0": 42.7,
+    "t1": 43.6,
+    "text": "premier projet.",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#cccdcf",
+     "fill_name": "white",
+     "weight": 0.175
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_132",
+    "t0": 43.8,
+    "t1": 44.1,
+    "text": "A bientot!",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#4c82e6",
+     "fill_name": "blue",
+     "multicolor": true,
+     "highlight": "#959ea9",
+     "highlight_name": "grey",
+     "weight": 0.045
+    },
+    "reveal": false
+   }
+  ]
+ },
+ "captions_ocr_brutes": [
+  {
+   "t0": 2.5,
+   "t1": 2.6,
+   "text": "55$",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#222222"
+  },
+  {
+   "t0": 2.6,
+   "t1": 3.3,
+   "text": "8518$",
+   "band": "middle",
+   "anim_in": null,
+   "fill": "#191a1b"
+  },
+  {
+   "t0": 4.5,
+   "t1": 8.4,
+   "text": "Utilisateurs",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#808082"
+  },
+  {
+   "t0": 4.5,
+   "t1": 8.4,
+   "text": "650000",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#1c1c1c"
+  },
+  {
+   "t0": 5.6,
+   "t1": 8.4,
+   "text": "En 1 semaine",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#f1fdfc"
+  },
+  {
+   "t0": 6.5,
+   "t1": 6.6,
+   "text": "0$",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#1e1f20"
+  },
+  {
+   "t0": 6.6,
+   "t1": 8.4,
+   "text": "96280$",
+   "band": "middle",
+   "anim_in": null,
+   "fill": "#1b1b1b"
+  },
+  {
+   "t0": 10.3,
+   "t1": 15.8,
+   "text": " Perso",
+   "band": "middle",
+   "anim_in": "pop",
+   "fill": "#0f0f0f"
+  },
+  {
+   "t0": 11.9,
+   "t1": 15.8,
+   "text": "I mois",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#878787"
+  },
+  {
+   "t0": 13.2,
+   "t1": 15.8,
+   "text": "Ta facture",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#88888a"
+  },
+  {
+   "t0": 13.6,
+   "t1": 15.0,
+   "text": "00000",
+   "band": "middle",
+   "anim_in": "reveal",
+   "fill": "#0e0f10"
+  },
+  {
+   "t0": 15.5,
+   "t1": 15.8,
+   "text": "ca grimpe",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#fafafa"
+  },
+  {
+   "t0": 18.0,
+   "t1": 23.4,
+   "text": "Gratuit bien plus longtemps",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#f3fcfc"
+  },
+  {
+   "t0": 19.2,
+   "t1": 23.4,
+   "text": "visites par jour, gratuites",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#848486"
+  },
+  {
+   "t0": 22.3,
+   "t1": 23.5,
+   "text": "0$",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#3583f7"
+  },
+  {
+   "t0": 25.0,
+   "t1": 28.9,
+   "text": " Ton site",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#161616"
+  },
+  {
+   "t0": 26.3,
+   "t1": 28.9,
+   "text": " Tes fichiers",
+   "band": "middle",
+   "anim_in": "pop",
+   "fill": "#0f0f0f"
+  },
+  {
+   "t0": 31.5,
+   "t1": 36.6,
+   "text": "Installes",
+   "band": "middle",
+   "anim_in": null,
+   "fill": "#101010"
+  },
+  {
+   "t0": 32.4,
+   "t1": 33.1,
+   "text": "Mets mon projet en ligne,",
+   "band": "middle",
+   "anim_in": "reveal",
+   "fill": "#171717"
+  },
+  {
+   "t0": 33.4,
+   "t1": 36.7,
+   "text": "Mets mon projet en ligne, avec une base",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#151515"
+  },
+  {
+   "t0": 35.7,
+   "t1": 36.6,
+   "text": "0$",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#f0fcfb"
+  },
+  {
+   "t0": 37.0,
+   "t1": 40.6,
+   "text": "Vercel",
+   "band": "middle",
+   "anim_in": "pop",
+   "fill": "#181818"
+  }
+ ]
+}

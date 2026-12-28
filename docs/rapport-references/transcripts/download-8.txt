@@ -1,0 +1,15 @@
+Nvidia vient de tuer Cloud Code et Codex.
+Ils ont lancé Nemotron 3 Ultra.
+Une IA 100% open source et gratuite.
+Tu as une fenêtre de contexte géante d'un million de tokens.
+Et il est 5 fois plus rapide que les autres outils open source.
+Donne lui un seul prompt.
+Il gère le code, le plan, les tests et le débeugage tout seul.
+Et il te livre une superbe landing page en 3D.
+L'installation est super simple.
+Ouvre ton terminal et installe Open Code avec cette seule commande.
+Connecte ton API gratuite.
+Choisis Nemotron 3 Ultra dans la liste et c'est tout.
+Si tu veux le guide complet, étape par étape pour l'API gratuite.
+Abonne-toi et commande guide.
+Je te l'envoie.

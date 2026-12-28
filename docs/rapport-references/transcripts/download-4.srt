@@ -1,0 +1,60 @@
+1
+00:00:00,000 --> 00:00:03,340
+ Si t'as mis ton site sur Versel, fais gaffe, le jour et le marche ça peut te coûter une fortune.
+
+2
+00:00:03,340 --> 00:00:08,400
+ En 2024, une appli Cara deviendra dans une semaine un résultat une facture Versel à $96 000.
+
+3
+00:00:08,400 --> 00:00:10,880
+ Pourquoi chez Versel, le gratuit c'est que pour les projets perso.
+
+4
+00:00:10,880 --> 00:00:13,000
+ Dès que tu vends quelque chose, tu passes à $20 par mois.
+
+5
+00:00:13,000 --> 00:00:15,820
+ Et au-delà, chaque visite se paye, plus t'admande, plus s'agrande.
+
+6
+00:00:15,820 --> 00:00:19,080
+ Moi je mets tout sur Cloudflare, c'est aussi simple que c'est gratuit pour beaucoup plus longtemps.
+
+7
+00:00:19,080 --> 00:00:22,000
+ 100 000 visites par jour et tes images, tes pages fixes, c'est illimité.
+
+8
+00:00:22,000 --> 00:00:23,680
+ Et en gratuit, pas de facture surprise.
+
+9
+00:00:23,680 --> 00:00:25,040
+ Et surtout, tout est au même endroit.
+
+10
+00:00:25,040 --> 00:00:28,780
+ Ton site, ta base de données, tes fichiers, une seule plateforme basse 5 comptes à relier.
+
+11
+00:00:28,780 --> 00:00:32,280
+ Et le mieux, Cloudflare a sorti des skills pour Cloud, tu les installes et tu dis juste.
+
+12
+00:00:32,280 --> 00:00:36,600
+ Mets mon projet en ligne avec une base de données, Cloudcreate et tout et ton site est sur Internet gratuitement.
+
+13
+00:00:36,600 --> 00:00:40,840
+ Versel c'est très bien fait, mais pour lancer ton projet sans stresser, prends Cloudflare, fais-moi confiance.
+
+14
+00:00:40,840 --> 00:00:43,640
+ Commente Cloudflare et je t'envoie le prompt pour mettre en ligne ton premier projet.
+
+15
+00:00:43,640 --> 00:00:44,110
+ A bientôt !
+

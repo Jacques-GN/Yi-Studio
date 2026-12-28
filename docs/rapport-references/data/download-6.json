@@ -1,0 +1,8240 @@
+{
+ "id": "download-6",
+ "lecture_critique": {
+  "famille": "V6 — canvas de workflow n8n animé",
+  "production_reelle": "code/maquette d'écran 100 % ; 46,3 % de sous-titres sur étiquette blanche.",
+  "note_plans": "2 plans rea (le canvas est un plan continu avec zoom/pan) ; 78 lignes de sous-titres OCR."
+ },
+ "source": {
+  "filename": "Download 6.mp4",
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 55.233,
+  "vcodec": "h264",
+  "aspect_ratio": "9:16"
+ },
+ "summary": {
+  "verdict_rea": "code / template render 100%; audio: voice + 32 sound effects; packaging: 78 subtitle lines, 15 sound effects land on text / sticker pops",
+  "confidence_rea": 0.652,
+  "avg_shot_s": 27.62,
+  "transitions": {
+   "dissolve": 1,
+   "start": 1
+  },
+  "production_mix": [
+   {
+    "label": "code_render",
+    "label_zh": "code / template render",
+    "seconds": 55.23,
+    "ratio": 1.0
+   }
+  ],
+  "overlays": [],
+  "packaging_summary": [
+   "78 subtitle lines (bottom/middle, up to 1 rows): grey text, white box, keywords highlighted in red, line height 3.0%; entrance: hard in×72, scale pop×1, slide in×1; keywords change colour as they are spoken",
+   "SFX hits on: subtitle in ×15"
+  ],
+  "note": "Données rea-video brutes ; la classification de production (3D/IA/code) est peu fiable sans VLM (voir notes d'analyse humaines)."
+ },
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "end": 49.867,
+   "duration": 49.867,
+   "transition_in": "start",
+   "type_rea": "code_render",
+   "palette": {
+    "background": "#160f13",
+    "colours": [
+     {
+      "hex": "#160f13",
+      "share": 0.55
+     },
+     {
+      "hex": "#221a17",
+      "share": 0.37
+     },
+     {
+      "hex": "#3b4640",
+      "share": 0.03
+     },
+     {
+      "hex": "#bbafb4",
+      "share": 0.02
+     },
+     {
+      "hex": "#f7f5f8",
+      "share": 0.01
+     },
+     {
+      "hex": "#89756f",
+      "share": 0.01
+     }
+    ]
+   },
+   "motion_events": 5
+  },
+  {
+   "index": 2,
+   "start": 49.867,
+   "end": 55.233,
+   "duration": 5.367,
+   "transition_in": "dissolve",
+   "type_rea": "code_render",
+   "palette": {
+    "background": "#160d0f",
+    "colours": [
+     {
+      "hex": "#160d0f",
+      "share": 0.56
+     },
+     {
+      "hex": "#131417",
+      "share": 0.34
+     },
+     {
+      "hex": "#212228",
+      "share": 0.04
+     },
+     {
+      "hex": "#3f1820",
+      "share": 0.02
+     },
+     {
+      "hex": "#afa7a7",
+      "share": 0.02
+     },
+     {
+      "hex": "#f4f5f7",
+      "share": 0.01
+     },
+     {
+      "hex": "#5e5c62",
+      "share": 0.01
+     }
+    ]
+   },
+   "motion_events": 5
+  }
+ ],
+ "audio": {
+  "rms_dbfs": -17.0,
+  "peak_dbfs": -1.3,
+  "silence_ratio": 0.036,
+  "tempo_bpm": null,
+  "cuts_on_beat_ratio": null,
+  "cuts_on_beat_chance": null,
+  "voice": {
+   "present": true,
+   "ratio": 0.75,
+   "f0_median_hz": 146.0,
+   "gender_hint": "male",
+   "style": "speech",
+   "sung": false,
+   "detected_by": null
+  },
+  "music": {
+   "present": false,
+   "ratio": 0.054,
+   "tempo_bpm": null,
+   "tempo_alternatives": null,
+   "key": null,
+   "beat_strength": null,
+   "start": null,
+   "end": null,
+   "section_changes": null
+  },
+  "sfx_count": 32,
+  "sfx_events": [
+   {
+    "t": 2.24,
+    "type": "ding",
+    "dur": 0.36,
+    "level_db": -28.3,
+    "group": "F1",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   },
+   {
+    "t": 2.98,
+    "type": "click",
+    "dur": 0.05,
+    "level_db": -29.2,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 4.02,
+    "type": "pop",
+    "dur": 0.07,
+    "level_db": -28.4,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 4.51,
+    "type": "pop",
+    "dur": 0.06,
+    "level_db": -29.4,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 5.27,
+    "type": "ding",
+    "dur": 0.26,
+    "level_db": -28.4,
+    "group": "F1",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   },
+   {
+    "t": 7.08,
+    "type": "pop",
+    "dur": 0.06,
+    "level_db": -31.1,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 7.47,
+    "type": "pop",
+    "dur": 0.11,
+    "level_db": -29.3,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 7.89,
+    "type": "click",
+    "dur": 0.05,
+    "level_db": -30.6,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 9.01,
+    "type": "pop",
+    "dur": 0.07,
+    "level_db": -31.9,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 9.69,
+    "type": "click",
+    "dur": 0.03,
+    "level_db": -32.1,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 10.17,
+    "type": "click",
+    "dur": 0.04,
+    "level_db": -44.5,
+    "group": "F3",
+    "confidence": "medium",
+    "clip": "sfx/sfx_03.wav"
+   },
+   {
+    "t": 10.89,
+    "type": "pop",
+    "dur": 0.06,
+    "level_db": -32.5,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 11.3,
+    "type": "click",
+    "dur": 0.05,
+    "level_db": -34.4,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 11.91,
+    "type": "pop",
+    "dur": 0.07,
+    "level_db": -35.7,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 13.67,
+    "type": "click",
+    "dur": 0.03,
+    "level_db": -50.0,
+    "group": "F3",
+    "confidence": "medium",
+    "clip": "sfx/sfx_03.wav"
+   },
+   {
+    "t": 14.58,
+    "type": "click",
+    "dur": 0.02,
+    "level_db": -54.7,
+    "group": "F3",
+    "confidence": "medium",
+    "clip": "sfx/sfx_03.wav"
+   },
+   {
+    "t": 15.66,
+    "type": "click",
+    "dur": 0.03,
+    "level_db": -45.8,
+    "group": "F3",
+    "confidence": "medium",
+    "clip": "sfx/sfx_03.wav"
+   },
+   {
+    "t": 16.09,
+    "type": "click",
+    "dur": 0.05,
+    "level_db": -39.5,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 19.19,
+    "type": "click",
+    "dur": 0.04,
+    "level_db": -39.5,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 20.52,
+    "type": "click",
+    "dur": 0.04,
+    "level_db": -29.4,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 22.09,
+    "type": "click",
+    "dur": 0.04,
+    "level_db": -28.9,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 23.06,
+    "type": "click",
+    "dur": 0.05,
+    "level_db": -29.0,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 28.53,
+    "type": "click",
+    "dur": 0.05,
+    "level_db": -30.3,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 29.54,
+    "type": "click",
+    "dur": 0.05,
+    "level_db": -30.5,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 30.45,
+    "type": "click",
+    "dur": 0.04,
+    "level_db": -36.0,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 34.66,
+    "type": "click",
+    "dur": 0.02,
+    "level_db": -58.0,
+    "group": "F3",
+    "confidence": "medium",
+    "clip": "sfx/sfx_03.wav"
+   },
+   {
+    "t": 36.84,
+    "type": "click",
+    "dur": 0.03,
+    "level_db": -57.4,
+    "group": "F4",
+    "confidence": "medium",
+    "clip": "sfx/sfx_04.wav"
+   },
+   {
+    "t": 39.99,
+    "type": "click",
+    "dur": 0.05,
+    "level_db": -33.6,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 42.9,
+    "type": "ding",
+    "dur": 0.52,
+    "level_db": -36.6,
+    "group": "F5",
+    "confidence": "medium",
+    "clip": "sfx/sfx_05.wav"
+   },
+   {
+    "t": 43.78,
+    "type": "click",
+    "dur": 0.04,
+    "level_db": -34.2,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 45.51,
+    "type": "ding",
+    "dur": 0.47,
+    "level_db": -35.9,
+    "group": "F5",
+    "confidence": "medium",
+    "clip": "sfx/sfx_05.wav"
+   },
+   {
+    "t": 49.66,
+    "type": "pop",
+    "dur": 0.07,
+    "level_db": -32.6,
+    "group": "F6",
+    "confidence": "medium",
+    "clip": "sfx/sfx_06.wav"
+   }
+  ]
+ },
+ "packaging": {
+  "counts": {
+   "text": {
+    "scene": 84,
+    "title": 1,
+    "counter": 29,
+    "subtitle": 78,
+    "label": 118,
+    "huazi": 1
+   },
+   "stickers": 0
+  },
+  "sfx_alignment": {
+   "sfx_on": {
+    "subtitle_in": 15
+   },
+   "sfx_on_possible": {},
+   "events_with_sfx": {
+    "subtitle_in": {
+     "with_sfx": 20,
+     "total": 78
+    }
+   }
+  },
+  "text_cues": [
+   {
+    "id": "text_001",
+    "t0": 0.0,
+    "t1": 50.1,
+    "text": "VOLEMONEQUIPED'AGENTSIA SEO",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f8fbfa",
+     "fill_name": "white",
+     "weight": 0.129
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_002",
+    "t0": 0.0,
+    "t1": 50.1,
+    "text": "AGENTSIA SEO",
+    "kind": "title",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#fafafa",
+     "fill_name": "white",
+     "box": true,
+     "box_color": "#930317",
+     "box_name": "red",
+     "weight": 0.137
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_003",
+    "t0": 0.0,
+    "t1": 2.6,
+    "text": "02:00",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill": "#fafafa",
+     "fill_name": "white",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_004",
+    "t0": 0.1,
+    "t1": 0.6,
+    "text": "A 2 h du",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#170c11",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#8c0724",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.041
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_005",
+    "t0": 0.6,
+    "t1": 1.4,
+    "text": "matin, mon agent.",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a6a4ab",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#96182d",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.13
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_006",
+    "t0": 1.5,
+    "t1": 1.6,
+    "text": "Concurrent1",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#b3b9ca",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_007",
+    "t0": 1.5,
+    "t1": 1.6,
+    "text": "Agent derecherche",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#651427",
+     "fill_name": "brown",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_008",
+    "t0": 1.5,
+    "t1": 1.6,
+    "text": "Scanne mes concurcents",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e3edee",
+     "fill_name": "white"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_009",
+    "t0": 1.5,
+    "t1": 1.6,
+    "text": "2:00",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#251d2c",
+     "stroke_name": "white",
+     "stroke": "#e4e1ec",
+     "stroke_ratio": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_011",
+    "t0": 1.5,
+    "t1": 1.6,
+    "text": "Leurs donr",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#b2babe",
+     "fill_name": "grey",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_012",
+    "t0": 1.5,
+    "t1": 1.6,
+    "text": "aque nuit",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "blue",
+     "fill": "#2a2f41",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_013",
+    "t0": 1.5,
+    "t1": 1.6,
+    "text": "Sites",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#e3e9f4",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_014",
+    "t0": 1.5,
+    "t1": 1.6,
+    "text": "Avis Google FichesMaps",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#353d4b",
+     "fill_name": "grey",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_015",
+    "t0": 1.5,
+    "t1": 1.6,
+    "text": "Concurrent3",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#131e30",
+     "stroke_name": "white",
+     "stroke": "#e8eff9",
+     "stroke_ratio": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_016",
+    "t0": 1.4,
+    "t1": 2.2,
+    "text": "de recherche scanne",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a5a5ab",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#870b22",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_010",
+    "t0": 1.5,
+    "t1": 2.6,
+    "text": "Agent derecherche",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e9f2f6",
+     "fill_name": "white",
+     "weight": 0.069
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_017",
+    "t0": 2.0,
+    "t1": 2.6,
+    "text": "Scanne mes concurrents",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#89989e",
+     "fill_name": "grey",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_018",
+    "t0": 1.8,
+    "t1": 2.6,
+    "text": "02:00/Chaque nuit",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f0f4fb",
+     "fill_name": "white",
+     "weight": 0.045
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_019",
+    "t0": 2.5,
+    "t1": 2.6,
+    "text": "Avis Google",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#9c9da9",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_020",
+    "t0": 2.5,
+    "t1": 2.6,
+    "text": "Fiches Maps",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#131119",
+     "fill_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_021",
+    "t0": 2.5,
+    "t1": 2.6,
+    "text": "Sites",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#a09fad",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_022",
+    "t0": 2.2,
+    "t1": 2.9,
+    "text": "tous les concurrents",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#910a25",
+     "fill_name": "red",
+     "multicolor": true,
+     "highlight": "#1c1419",
+     "highlight_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_023",
+    "t0": 2.8,
+    "t1": 4.6,
+    "text": "02:16",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#fafbfc",
+     "fill_name": "white",
+     "stroke": "#03060a",
+     "stroke_name": "black",
+     "stroke_ratio": 0.021,
+     "weight": 0.109
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_024",
+    "t0": 3.0,
+    "t1": 3.6,
+    "text": "7concurrents pres de chez moi",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#b0b4bd",
+     "fill_name": "grey",
+     "weight": 0.136
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_025",
+    "t0": 3.0,
+    "t1": 3.6,
+    "text": "Concurrent1",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e7ecf5",
+     "fill_name": "white",
+     "weight": 0.127
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_026",
+    "t0": 2.9,
+    "t1": 3.6,
+    "text": "Agent de recherche",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f2f5fb",
+     "fill_name": "white",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_027",
+    "t0": 3.0,
+    "t1": 3.1,
+    "text": "20",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#d6ece3",
+     "fill_name": "white",
+     "weight": 0.304
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_028",
+    "t0": 2.9,
+    "t1": 3.6,
+    "text": "Scanne mes concurrents",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#747981",
+     "fill_name": "grey",
+     "weight": 0.147
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_029",
+    "t0": 2.8,
+    "t1": 3.6,
+    "text": "02:00",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e5ebf6",
+     "fill_name": "white",
+     "weight": 0.136
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_030",
+    "t0": 2.9,
+    "t1": 3.6,
+    "text": "Leurs donnees",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e7ecf9",
+     "fill_name": "white",
+     "weight": 0.147
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_031",
+    "t0": 2.9,
+    "t1": 3.6,
+    "text": "Concurrent2",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e2e3f1",
+     "fill_name": "white",
+     "weight": 0.127
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_033",
+    "t0": 2.9,
+    "t1": 3.7,
+    "text": "Avis Google",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e7ebf6",
+     "fill_name": "white",
+     "weight": 0.136
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_034",
+    "t0": 2.9,
+    "t1": 3.7,
+    "text": "Fiches Maps",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e3eaf7",
+     "fill_name": "white",
+     "weight": 0.136
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_032",
+    "t0": 3.0,
+    "t1": 6.6,
+    "text": "Sites",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f3f6fc",
+     "fill_name": "white",
+     "weight": 0.062
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_035",
+    "t0": 3.0,
+    "t1": 3.7,
+    "text": "Concurrent3",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e2dfee",
+     "fill_name": "white",
+     "weight": 0.127
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_036",
+    "t0": 2.9,
+    "t1": 3.5,
+    "text": "de ma ville.",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#191016",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#880825",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.111
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_037",
+    "t0": 3.0,
+    "t1": 3.6,
+    "text": "1.Anal",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#7585b9",
+     "fill_name": "blue",
+     "weight": 0.191
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_038",
+    "t0": 3.0,
+    "t1": 3.6,
+    "text": "ncurrents",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#7786b8",
+     "fill_name": "blue",
+     "weight": 0.212
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_039",
+    "t0": 3.5,
+    "t1": 4.3,
+    "text": "II lit leurs sites,",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "highlight_timing": "spoken",
+     "fill": "#aca5ad",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#871126",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#fdffff",
+     "box_name": "white",
+     "weight": 0.103
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_040",
+    "t0": 4.0,
+    "t1": 6.2,
+    "text": "Agent de recherche",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f2f4f7",
+     "fill_name": "white",
+     "weight": 0.051
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_041",
+    "t0": 4.0,
+    "t1": 7.1,
+    "text": "Scanne mes concurrents",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#779090",
+     "fill_name": "grey",
+     "weight": 0.038
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_043",
+    "t0": 4.0,
+    "t1": 4.1,
+    "text": "Cone",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#161e31",
+     "stroke_name": "white",
+     "stroke": "#e6eef6",
+     "stroke_ratio": 0.057,
+     "weight": 0.163
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_042",
+    "t0": 4.0,
+    "t1": 6.2,
+    "text": "2:00/que nuit",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eff2f7",
+     "fill_name": "white",
+     "weight": 0.033
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_045",
+    "t0": 4.0,
+    "t1": 6.6,
+    "text": "Avis Google",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f2f5fb",
+     "fill_name": "white",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_044",
+    "t0": 4.0,
+    "t1": 6.2,
+    "text": "Fiches Maps",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f9fd",
+     "fill_name": "white",
+     "weight": 0.056
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_046",
+    "t0": 4.0,
+    "t1": 4.1,
+    "text": "Conc",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7faff",
+     "fill_name": "white"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_047",
+    "t0": 4.5,
+    "t1": 6.1,
+    "text": "et leurs fiches Maps.",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#aaa3ab",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#880d23",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.125
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_048",
+    "t0": 5.0,
+    "t1": 5.6,
+    "text": "02:26",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f9fd",
+     "fill_name": "white",
+     "weight": 0.123
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_049",
+    "t0": 6.5,
+    "t1": 7.1,
+    "text": "02:33",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill": "#f7f8fa",
+     "fill_name": "white",
+     "weight": 0.098
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_050",
+    "t0": 6.5,
+    "t1": 6.6,
+    "text": "Concurrent1",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#667579",
+     "fill_name": "grey",
+     "stroke": "#b3bcbe",
+     "stroke_name": "grey",
+     "stroke_ratio": 0.097
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_051",
+    "t0": 6.5,
+    "t1": 6.6,
+    "text": "Agent derecherche/Scanne mes concurrents",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e8ebf0",
+     "fill_name": "white",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_052",
+    "t0": 6.5,
+    "t1": 6.6,
+    "text": "Leurs donnees",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#191d2e",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_053",
+    "t0": 6.5,
+    "t1": 6.6,
+    "text": "Concurrent2",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#264838",
+     "fill_name": "green",
+     "stroke": "#1c2828",
+     "stroke_name": "black",
+     "stroke_ratio": 0.237
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_054",
+    "t0": 6.5,
+    "t1": 6.6,
+    "text": "Fiches Maps",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e9edf8",
+     "fill_name": "white",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_055",
+    "t0": 6.5,
+    "t1": 6.6,
+    "text": "Concurrent3",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#bdc5d3",
+     "fill_name": "white",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_056",
+    "t0": 6.1,
+    "t1": 7.0,
+    "text": "Ensuite, il les compare",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a7a7ad",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#191318",
+     "highlight_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.137
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_057",
+    "t0": 7.0,
+    "t1": 7.1,
+    "text": "2Comparaisonavec monsite",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "blue",
+     "fill": "#0b1e45",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_058",
+    "t0": 7.0,
+    "t1": 7.1,
+    "text": "7 concurrents pres de chez moi",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#aaaeb8",
+     "fill_name": "grey",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_059",
+    "t0": 7.0,
+    "t1": 7.1,
+    "text": "Services",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e8ecf7",
+     "fill_name": "white"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_060",
+    "t0": 6.9,
+    "t1": 7.1,
+    "text": "Accuell",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#edf2fb",
+     "fill_name": "white",
+     "weight": 0.127
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_062",
+    "t0": 7.0,
+    "t1": 7.1,
+    "text": "ntderecherche",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#5fb37d",
+     "fill_name": "green",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_063",
+    "t0": 7.0,
+    "t1": 7.1,
+    "text": "mesconcurrents",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#5eb679",
+     "fill_name": "green"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_064",
+    "t0": 7.0,
+    "t1": 7.1,
+    "text": "Concurrent2",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#5d6372",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#103321",
+     "highlight_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_065",
+    "t0": 7.0,
+    "t1": 7.1,
+    "text": "Leurs donnees",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#66bb84",
+     "fill_name": "green",
+     "multicolor": true,
+     "highlight": "#0c271b",
+     "highlight_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_066",
+    "t0": 7.0,
+    "t1": 7.1,
+    "text": "198infos collect6es",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#64c187",
+     "fill_name": "green",
+     "multicolor": true,
+     "highlight": "#052b1a",
+     "highlight_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_067",
+    "t0": 7.0,
+    "t1": 7.1,
+    "text": "Jal une",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#343a47",
+     "multicolor": true,
+     "highlight_name": "white"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_068",
+    "t0": 7.0,
+    "t1": 7.1,
+    "text": "Avis Google",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e6ecf7",
+     "fill_name": "white"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_069",
+    "t0": 7.0,
+    "t1": 7.1,
+    "text": "Fiches Maps",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#7b8b93",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_070",
+    "t0": 7.0,
+    "t1": 7.1,
+    "text": "Concurrent3",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#c0c8d6",
+     "weight": 0.147
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_071",
+    "t0": 7.0,
+    "t1": 7.5,
+    "text": "a mon site",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1b1518",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#880d23",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.122
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_061",
+    "t0": 7.0,
+    "t1": 8.6,
+    "text": "Apropos",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e5ebf6",
+     "fill_name": "white",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_072",
+    "t0": 7.4,
+    "t1": 9.1,
+    "text": "02:49",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f5f7fb",
+     "fill_name": "white",
+     "weight": 0.116
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_073",
+    "t0": 7.3,
+    "t1": 8.6,
+    "text": "2 - Comparaison avec mon site",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "highlight_timing": "spoken",
+     "fill": "#7282b5",
+     "fill_name": "blue",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_074",
+    "t0": 7.5,
+    "t1": 8.6,
+    "text": "Services",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e6e5f0",
+     "fill_name": "white",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_075",
+    "t0": 7.5,
+    "t1": 8.6,
+    "text": "Contact",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#e3e9f4",
+     "fill_name": "white",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_076",
+    "t0": 7.5,
+    "t1": 8.6,
+    "text": "Accuell",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#ced5e2",
+     "fill_name": "white",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_077",
+    "t0": 7.4,
+    "t1": 8.6,
+    "text": "Monsite",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#dae0eb",
+     "fill_name": "white",
+     "multicolor": true,
+     "highlight": "#47a164",
+     "highlight_name": "green",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_078",
+    "t0": 7.4,
+    "t1": 8.6,
+    "text": "depannagejour meme",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eff4fd",
+     "fill_name": "white",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_079",
+    "t0": 7.4,
+    "t1": 8.6,
+    "text": "devis gratult .",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eef3fc",
+     "fill_name": "white",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_080",
+    "t0": 7.4,
+    "t1": 8.6,
+    "text": "Leursdonnees/198 infos collectees",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#d2d1d3",
+     "fill_name": "white",
+     "gradient": true,
+     "weight": 0.045
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_082",
+    "t0": 7.4,
+    "t1": 8.5,
+    "text": "bed aunge",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#e4e8f6",
+     "fill_name": "white",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_081",
+    "t0": 7.4,
+    "t1": 8.6,
+    "text": "Comparalson",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#ebe9f6",
+     "fill_name": "white",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_083",
+    "t0": 7.5,
+    "t1": 12.6,
+    "text": "reparationurgente",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f4f6fa",
+     "fill_name": "white",
+     "weight": 0.027
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_084",
+    "t0": 7.5,
+    "t1": 12.6,
+    "text": "le mieux note",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eff2f7",
+     "fill_name": "white",
+     "weight": 0.029
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_085",
+    "t0": 7.5,
+    "t1": 8.4,
+    "text": "pagepar page.",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "highlight_timing": "spoken",
+     "fill": "#1a1216",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#860a22",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.129
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_086",
+    "t0": 7.4,
+    "t1": 8.6,
+    "text": "ouvertle week-end",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#ecf1fa",
+     "fill_name": "white",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_087",
+    "t0": 8.5,
+    "t1": 8.6,
+    "text": " prix pres de chez mol",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e7edf8",
+     "fill_name": "white",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_088",
+    "t0": 8.5,
+    "t1": 8.6,
+    "text": "J'alune page?",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eceaf7",
+     "fill_name": "white",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_089",
+    "t0": 8.4,
+    "t1": 9.5,
+    "text": "II trouve six recherches",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "highlight_timing": "spoken",
+     "fill": "#a5a5ab",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#1d161b",
+     "highlight_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.156
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_090",
+    "t0": 9.0,
+    "t1": 12.6,
+    "text": "Services",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f6f8fc",
+     "fill_name": "white",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_091",
+    "t0": 9.0,
+    "t1": 12.6,
+    "text": "Accueil",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#ebeff7",
+     "fill_name": "white",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_092",
+    "t0": 9.0,
+    "t1": 12.1,
+    "text": "ontact",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#edf2f7",
+     "fill_name": "white",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_093",
+    "t0": 9.0,
+    "t1": 12.6,
+    "text": "Monsite",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f1f6f9",
+     "fill_name": "white",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_094",
+    "t0": 9.0,
+    "t1": 12.6,
+    "text": "depannagejour meme",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f0f4fb",
+     "fill_name": "white",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_095",
+    "t0": 9.0,
+    "t1": 12.6,
+    "text": "devis gratuit",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f9fd",
+     "fill_name": "white",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_096",
+    "t0": 9.0,
+    "t1": 12.6,
+    "text": "prix pres de chezmoi",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f3f6fc",
+     "fill_name": "white",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_097",
+    "t0": 9.0,
+    "t1": 12.6,
+    "text": "ouvertle week-end",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f0f3f8",
+     "fill_name": "white",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_098",
+    "t0": 9.0,
+    "t1": 12.6,
+    "text": "Comparaison",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f1f7fc",
+     "fill_name": "white",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_099",
+    "t0": 9.0,
+    "t1": 12.6,
+    "text": "J'ai une page ?",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f0f0f6",
+     "fill_name": "white",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_100",
+    "t0": 9.0,
+    "t1": 12.6,
+    "text": "#6recherches qui me manquent",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f5eae4",
+     "fill_name": "white",
+     "stroke": "#330b13",
+     "stroke_name": "black",
+     "stroke_ratio": 0.067,
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_101",
+    "t0": 9.5,
+    "t1": 10.2,
+    "text": "02:59",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f6f8fc",
+     "fill_name": "white",
+     "weight": 0.132
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_102",
+    "t0": 9.5,
+    "t1": 10.7,
+    "text": "sur lesquelles ils apparaissent",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "highlight_timing": "spoken",
+     "fill": "#a8a5ac",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#14151a",
+     "highlight_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.148
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_103",
+    "t0": 10.5,
+    "t1": 12.1,
+    "text": "03:02",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f8f9fb",
+     "fill_name": "white",
+     "weight": 0.132
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_104",
+    "t0": 10.7,
+    "t1": 11.2,
+    "text": "et pour lesquelles",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#840b24",
+     "fill_name": "red",
+     "multicolor": true,
+     "highlight": "#171316",
+     "highlight_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.113
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_105",
+    "t0": 11.2,
+    "t1": 12.4,
+    "text": "je n'ai aucune page..",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#aca4aa",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#850721",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.13
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_106",
+    "t0": 12.5,
+    "t1": 13.2,
+    "text": "03:15",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f8fa",
+     "fill_name": "white",
+     "weight": 0.116
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_107",
+    "t0": 12.4,
+    "t1": 13.4,
+    "text": "Mon agent strategie",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#181217",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#860a23",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#fefefe",
+     "box_name": "white",
+     "weight": 0.111
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_109",
+    "t0": 13.0,
+    "t1": 16.1,
+    "text": "Reservations",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f9f9ff",
+     "fill_name": "white",
+     "weight": 0.044
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_108",
+    "t0": 13.0,
+    "t1": 16.1,
+    "text": "Concurrence",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f1f6f9",
+     "fill_name": "white",
+     "weight": 0.037
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_110",
+    "t0": 13.0,
+    "t1": 16.1,
+    "text": "Recherches/mois",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#ebedf1",
+     "fill_name": "white",
+     "weight": 0.044
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_111",
+    "t0": 13.0,
+    "t1": 16.1,
+    "text": "ratuit",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "highlight_timing": "spoken",
+     "fill": "#eaf3f3",
+     "fill_name": "white",
+     "multicolor": true,
+     "highlight": "#48c66c",
+     "highlight_name": "green",
+     "weight": 0.04
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_113",
+    "t0": 13.0,
+    "t1": 15.9,
+    "text": "Agent strategie",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f5fafd",
+     "fill_name": "white",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_112",
+    "t0": 13.0,
+    "t1": 16.1,
+    "text": "Choisit la meilleure",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f0f2f5",
+     "fill_name": "white",
+     "stroke": "#20252d",
+     "stroke_name": "black",
+     "stroke_ratio": 0.035,
+     "weight": 0.052
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_114",
+    "t0": 13.0,
+    "t1": 16.1,
+    "text": "echezmol",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e5eaef",
+     "fill_name": "white",
+     "multicolor": true,
+     "highlight": "#0e0d12",
+     "highlight_name": "black",
+     "weight": 0.036
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_115",
+    "t0": 13.5,
+    "t1": 14.9,
+    "text": "03:25",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f8fa",
+     "fill_name": "white",
+     "weight": 0.116
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_116",
+    "t0": 13.4,
+    "t1": 14.4,
+    "text": "regarde combien de personnes",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a6a4ab",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#8a0a23",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.134
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_117",
+    "t0": 14.4,
+    "t1": 14.9,
+    "text": "font chacune",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#900723",
+     "fill_name": "red",
+     "multicolor": true,
+     "highlight": "#171014",
+     "highlight_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.093
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_118",
+    "t0": 15.0,
+    "t1": 16.3,
+    "text": "03:35",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill": "#f6f8fc",
+     "fill_name": "white",
+     "weight": 0.116
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_119",
+    "t0": 14.9,
+    "t1": 15.7,
+    "text": "de ces recherches",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#191316",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#890721",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.122
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_120",
+    "t0": 16.0,
+    "t1": 16.1,
+    "text": "Agent strategie",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafbfc",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_121",
+    "t0": 16.0,
+    "t1": 16.1,
+    "text": "Depannagelejourmeme",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1a1829",
+     "fill_name": "black",
+     "weight": 0.191
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_122",
+    "t0": 15.7,
+    "t1": 16.9,
+    "text": "et choisit la meilleure.",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1d1418",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#850d23",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#fdffff",
+     "box_name": "white",
+     "weight": 0.126
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_123",
+    "t0": 16.4,
+    "t1": 17.1,
+    "text": "Reseryations",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a1a5ab",
+     "fill_name": "grey",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_124",
+    "t0": 16.3,
+    "t1": 17.1,
+    "text": "Recherches/mois",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a8a8b1",
+     "fill_name": "grey",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_125",
+    "t0": 16.5,
+    "t1": 18.6,
+    "text": "03:51",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f8fa",
+     "fill_name": "white",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_126",
+    "t0": 16.3,
+    "t1": 17.1,
+    "text": "devis gratuit",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e9f2f6",
+     "fill_name": "white",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_127",
+    "t0": 16.3,
+    "t1": 17.1,
+    "text": "Agent strategie",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f6f7f9",
+     "fill_name": "white",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_128",
+    "t0": 16.3,
+    "t1": 17.1,
+    "text": "Choisit la meilleure",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#80848a",
+     "fill_name": "grey",
+     "stroke": "#22262c",
+     "stroke_name": "black",
+     "stroke_ratio": 0.088,
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_129",
+    "t0": 16.3,
+    "t1": 17.1,
+    "text": "res dechezmoi",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f0f7fa",
+     "fill_name": "white",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_130",
+    "t0": 16.4,
+    "t1": 16.9,
+    "text": "Depannagelejourmeme",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f4f3fb",
+     "fill_name": "white",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_131",
+    "t0": 16.5,
+    "t1": 16.9,
+    "text": "Choisie",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#817c8f",
+     "fill_name": "grey",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_132",
+    "t0": 16.3,
+    "t1": 17.1,
+    "text": "mieux note",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eff3fa",
+     "fill_name": "white",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_133",
+    "t0": 16.4,
+    "t1": 17.1,
+    "text": "480recherches/mois",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#78d097",
+     "fill_name": "green",
+     "stroke": "#14251a",
+     "stroke_name": "black",
+     "stroke_ratio": 0.061,
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_134",
+    "t0": 17.0,
+    "t1": 17.1,
+    "text": "Depannagelejourmeme",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f5fc",
+     "fill_name": "white",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_135",
+    "t0": 17.0,
+    "t1": 17.1,
+    "text": "Choisie",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#cac5d6",
+     "fill_name": "white"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_136",
+    "t0": 16.9,
+    "t1": 17.7,
+    "text": "Mon agent redacteur",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#8d0a23",
+     "fill_name": "red",
+     "multicolor": true,
+     "highlight": "#181115",
+     "highlight_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.093
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_137",
+    "t0": 17.5,
+    "t1": 18.6,
+    "text": "4.Redaction",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "highlight_timing": "spoken",
+     "fill": "#8e586c",
+     "fill_name": "pink",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_138",
+    "t0": 17.5,
+    "t1": 21.6,
+    "text": "FAQ",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f1ebf1",
+     "fill_name": "white",
+     "multicolor": true,
+     "highlight": "#b50212",
+     "highlight_name": "red",
+     "weight": 0.037
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_139",
+    "t0": 17.5,
+    "t1": 18.7,
+    "text": "Mesinfos",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f3edf3",
+     "fill_name": "white",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_140",
+    "t0": 17.5,
+    "t1": 18.7,
+    "text": "Mavolx",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f4ecf2",
+     "fill_name": "white",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_141",
+    "t0": 17.5,
+    "t1": 18.8,
+    "text": "Mesvilles",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f1eaf2",
+     "fill_name": "white",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_142",
+    "t0": 17.5,
+    "t1": 18.6,
+    "text": "Reseryations",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eaeaf4",
+     "fill_name": "white",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_143",
+    "t0": 17.5,
+    "t1": 18.1,
+    "text": "Concurrence",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#dfe3ea",
+     "fill_name": "white",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_144",
+    "t0": 17.5,
+    "t1": 18.7,
+    "text": "Agent redacteur",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f5f7fb",
+     "fill_name": "white",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_145",
+    "t0": 17.5,
+    "t1": 18.7,
+    "text": "Ecrit la page",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f6f8fc",
+     "fill_name": "white"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_146",
+    "t0": 17.5,
+    "t1": 18.7,
+    "text": "It strategie",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f3f5f9",
+     "fill_name": "white",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_147",
+    "t0": 17.5,
+    "t1": 18.6,
+    "text": "lameilleure",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#b1b3ba",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_148",
+    "t0": 17.5,
+    "t1": 18.7,
+    "text": "nagelejour meme",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eae5f3",
+     "fill_name": "white",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_149",
+    "t0": 18.0,
+    "t1": 18.6,
+    "text": "onct",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eef3f8",
+     "fill_name": "white",
+     "weight": 0.191
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_150",
+    "t0": 17.7,
+    "t1": 18.6,
+    "text": "ecrit cette page",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a9a5ac",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#860a22",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.117
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_151",
+    "t0": 18.5,
+    "t1": 18.6,
+    "text": "rence",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#edf2f7",
+     "fill_name": "white",
+     "weight": 0.147
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_152",
+    "t0": 18.2,
+    "t1": 18.7,
+    "text": "Depannagelejourmem",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f0f3f8",
+     "fill_name": "white",
+     "multicolor": true,
+     "highlight": "#11131a",
+     "highlight_name": "black",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_153",
+    "t0": 19.0,
+    "t1": 19.1,
+    "text": "03:58",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f7f9fd",
+     "fill_name": "white",
+     "weight": 0.123
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_154",
+    "t0": 19.0,
+    "t1": 21.6,
+    "text": "Mesinfos",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f4f7f6",
+     "fill_name": "white",
+     "weight": 0.052
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_155",
+    "t0": 19.0,
+    "t1": 21.6,
+    "text": "Mavoix",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#faf7fc",
+     "fill_name": "white",
+     "weight": 0.058
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_156",
+    "t0": 19.0,
+    "t1": 21.6,
+    "text": "Mesvilles",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f5f8",
+     "fill_name": "white",
+     "weight": 0.062
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_159",
+    "t0": 19.0,
+    "t1": 19.1,
+    "text": "Depannagele Jourmeme pres de chez",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1d1319",
+     "fill_name": "black",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_160",
+    "t0": 18.6,
+    "t1": 19.5,
+    "text": "avec les vraies infos",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#ada5ab",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#1e1619",
+     "highlight_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.148
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_157",
+    "t0": 19.0,
+    "t1": 21.6,
+    "text": "Agent redacteur",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f5f7fb",
+     "fill_name": "white",
+     "weight": 0.056
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_158",
+    "t0": 19.0,
+    "t1": 21.6,
+    "text": "Ecrit lapage",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f3f5f9",
+     "fill_name": "white",
+     "weight": 0.056
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_161",
+    "t0": 19.3,
+    "t1": 21.6,
+    "text": "04:04",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f7f8fa",
+     "fill_name": "white",
+     "weight": 0.123
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_162",
+    "t0": 19.5,
+    "t1": 20.2,
+    "text": "mon entreprise",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "highlight_timing": "spoken",
+     "fill": "#900723",
+     "fill_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_163",
+    "t0": 19.5,
+    "t1": 20.2,
+    "text": "de",
+    "kind": "label",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#150f14",
+     "fill_name": "black",
+     "box": true,
+     "box_color": "#fcfefe",
+     "box_name": "white",
+     "weight": 0.136
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_164",
+    "t0": 20.2,
+    "t1": 21.5,
+    "text": "et le ton de ma marque.",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a6a4ab",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#1a1519",
+     "highlight_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.148
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_165",
+    "t0": 21.5,
+    "t1": 22.2,
+    "text": "II ajoute les villes",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "highlight_timing": "spoken",
+     "fill": "#aba6ad",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#870b22",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.124
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_166",
+    "t0": 22.0,
+    "t1": 25.3,
+    "text": "Mesinfos",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e7e6e8",
+     "fill_name": "white",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_167",
+    "t0": 22.0,
+    "t1": 25.1,
+    "text": "es",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eae6eb",
+     "fill_name": "white",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_168",
+    "t0": 22.0,
+    "t1": 23.1,
+    "text": "FAQ",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f5eff4",
+     "fill_name": "white",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_169",
+    "t0": 22.0,
+    "t1": 23.6,
+    "text": "Mr",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#ece6eb",
+     "fill_name": "white",
+     "weight": 0.119
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_170",
+    "t0": 22.0,
+    "t1": 22.7,
+    "text": "04:21",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f8fa",
+     "fill_name": "white",
+     "weight": 0.116
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_171",
+    "t0": 22.0,
+    "t1": 25.2,
+    "text": "Agent redacteur",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#fafbfc",
+     "fill_name": "white",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_172",
+    "t0": 22.0,
+    "t1": 25.3,
+    "text": "Ecritlapage",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#838890",
+     "fill_name": "grey",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_173",
+    "t0": 22.0,
+    "t1": 25.1,
+    "text": "Depannagelejour meme pres de chez",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f6f8fc",
+     "fill_name": "white",
+     "weight": 0.056
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_174",
+    "t0": 22.5,
+    "t1": 23.1,
+    "text": "-Bron",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill": "#6780ae",
+     "fill_name": "blue",
+     "weight": 0.174
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_175",
+    "t0": 22.2,
+    "t1": 22.8,
+    "text": "ou je travaille",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#8a0a22",
+     "fill_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.108
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_176",
+    "t0": 23.0,
+    "t1": 25.1,
+    "text": "04:34",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f5f7fb",
+     "fill_name": "white",
+     "multicolor": true,
+     "highlight": "#e7d864",
+     "highlight_name": "yellow",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_177",
+    "t0": 23.0,
+    "t1": 24.6,
+    "text": "vous",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill": "#fafcff",
+     "fill_name": "white",
+     "weight": 0.127
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_178",
+    "t0": 22.8,
+    "t1": 23.5,
+    "text": "et lesreponses",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#930623",
+     "fill_name": "red",
+     "multicolor": true,
+     "highlight": "#181217",
+     "highlight_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_179",
+    "t0": 23.5,
+    "t1": 25.1,
+    "text": " Lyon-Villeurbanne  Bron",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill": "#7085b4",
+     "fill_name": "blue",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_180",
+    "t0": 23.5,
+    "t1": 23.6,
+    "text": "Encombi",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill": "#5d739c",
+     "fill_name": "blue",
+     "weight": 0.191
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_181",
+    "t0": 23.5,
+    "t1": 23.6,
+    "text": "en de temps intervet",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill": "#546794",
+     "fill_name": "blue",
+     "weight": 0.191
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_182",
+    "t0": 23.5,
+    "t1": 25.1,
+    "text": "que mes clients me posent.",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#aba6ad",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#870b22",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.131
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_183",
+    "t0": 25.0,
+    "t1": 25.1,
+    "text": "Encomt",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#5976a2",
+     "fill_name": "blue",
+     "multicolor": true,
+     "highlight": "#0a1d3d",
+     "highlight_name": "blue",
+     "weight": 0.191
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_184",
+    "t0": 25.0,
+    "t1": 25.1,
+    "text": "in de temps interve",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#4e6997",
+     "fill_name": "blue",
+     "weight": 0.191
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_185",
+    "t0": 25.5,
+    "t1": 27.1,
+    "text": "04:47",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f8fa",
+     "fill_name": "white",
+     "multicolor": true,
+     "highlight": "#ead863",
+     "highlight_name": "yellow",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_186",
+    "t0": 25.5,
+    "t1": 25.6,
+    "text": "Depannage le jour meme pres de chez",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#7480a9",
+     "fill_name": "blue",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_187",
+    "t0": 25.5,
+    "t1": 25.6,
+    "text": "vous",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#617293",
+     "fill_name": "grey",
+     "weight": 0.127
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_189",
+    "t0": 25.1,
+    "t1": 26.3,
+    "text": "Ensuite, mon agent correcteur",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a6a4ab",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#860f27",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.127
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_188",
+    "t0": 25.5,
+    "t1": 29.6,
+    "text": "Agent correcteur",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e8eef3",
+     "fill_name": "white",
+     "weight": 0.062
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_190",
+    "t0": 26.0,
+    "t1": 29.6,
+    "text": "Verifelapage",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#757b81",
+     "fill_name": "grey",
+     "stroke": "#21272d",
+     "stroke_name": "black",
+     "stroke_ratio": 0.042,
+     "weight": 0.032
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_191",
+    "t0": 26.0,
+    "t1": 29.7,
+    "text": "Bonnespratiques",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f6f4",
+     "fill_name": "white",
+     "weight": 0.032
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_192",
+    "t0": 26.0,
+    "t1": 29.6,
+    "text": "Google",
+    "kind": "huazi",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f8f8f8",
+     "fill_name": "white",
+     "weight": 0.032
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_193",
+    "t0": 26.0,
+    "t1": 29.6,
+    "text": "ChatGPT",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f9f9f9",
+     "fill_name": "white",
+     "weight": 0.034
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_194",
+    "t0": 26.3,
+    "t1": 27.3,
+    "text": "Ia verifie par rapport",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a9a5ac",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#8a0a22",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.129
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_195",
+    "t0": 26.2,
+    "t1": 29.6,
+    "text": "5",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f4f6fa",
+     "fill_name": "white",
+     "weight": 0.056
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_196",
+    "t0": 27.3,
+    "t1": 28.1,
+    "text": "04:53",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#f6f8fc",
+     "fill_name": "white",
+     "weight": 0.123
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_197",
+    "t0": 27.3,
+    "t1": 28.0,
+    "text": "aux bonnes pratiques",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#8a0f25",
+     "fill_name": "red",
+     "multicolor": true,
+     "highlight": "#1b161a",
+     "highlight_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.122
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_198",
+    "t0": 28.0,
+    "t1": 29.5,
+    "text": "de Google et ChatGPT.",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#181217",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#860a22",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.111
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_199",
+    "t0": 28.5,
+    "t1": 30.1,
+    "text": "05:00",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f7f9fd",
+     "fill_name": "white",
+     "weight": 0.123
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_200",
+    "t0": 29.5,
+    "t1": 30.3,
+    "text": "II trouve deux choses",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "highlight_timing": "spoken",
+     "fill": "#a8a5ac",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#8b0b24",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.144
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_201",
+    "t0": 30.0,
+    "t1": 31.1,
+    "text": "Age",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eff5f5",
+     "fill_name": "white",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_202",
+    "t0": 30.0,
+    "t1": 31.1,
+    "text": "oui",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#8e8888",
+     "fill_name": "grey",
+     "weight": 0.159
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_203",
+    "t0": 30.0,
+    "t1": 31.1,
+    "text": "Verin",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#8d929a",
+     "fill_name": "grey",
+     "box": true,
+     "box_color": "#08d209",
+     "box_name": "green",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_204",
+    "t0": 30.0,
+    "t1": 31.1,
+    "text": "Capasse?",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f4f1ec",
+     "fill_name": "white",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_206",
+    "t0": 30.0,
+    "t1": 31.1,
+    "text": "Google",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f5f2f3",
+     "fill_name": "white",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_205",
+    "t0": 30.0,
+    "t1": 31.2,
+    "text": "Corrigerle titre",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f8f5f6",
+     "fill_name": "white",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_207",
+    "t0": 30.0,
+    "t1": 31.1,
+    "text": "Ajouter une ville",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f8f8f8",
+     "fill_name": "white",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_208",
+    "t0": 30.2,
+    "t1": 32.1,
+    "text": "05:13",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f6f8fc",
+     "fill_name": "white",
+     "weight": 0.116
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_209",
+    "t0": 30.1,
+    "t1": 31.1,
+    "text": "2 choses a corriger",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#d3c577",
+     "fill_name": "yellow",
+     "stroke": "#292113",
+     "stroke_name": "black",
+     "stroke_ratio": 0.065,
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_210",
+    "t0": 30.3,
+    "t1": 30.9,
+    "text": "a corriger,",
+    "kind": "label",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#910a25",
+     "fill_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_211",
+    "t0": 30.9,
+    "t1": 31.8,
+    "text": "donc il renvoie la page",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a9a4a9",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#880d24",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_212",
+    "t0": 31.5,
+    "t1": 31.6,
+    "text": "Agent correcteur",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#60c97d",
+     "fill_name": "green",
+     "weight": 0.294
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_213",
+    "t0": 31.8,
+    "t1": 32.8,
+    "text": "au redacteur.",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#870b22",
+     "fill_name": "red",
+     "multicolor": true,
+     "highlight": "#1d1217",
+     "highlight_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.122
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_214",
+    "t0": 32.5,
+    "t1": 33.1,
+    "text": "05:26",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f7f8fa",
+     "fill_name": "white",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_216",
+    "t0": 33.0,
+    "t1": 33.1,
+    "text": "Agentstrategie",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#ecf1f4",
+     "fill_name": "white",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_217",
+    "t0": 32.8,
+    "t1": 33.9,
+    "text": "Le redacteur les corrige",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a5a3aa",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#870b22",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_215",
+    "t0": 33.0,
+    "t1": 34.6,
+    "text": "05:36",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill": "#f7f8fa",
+     "fill_name": "white",
+     "weight": 0.116
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_219",
+    "t0": 33.5,
+    "t1": 33.9,
+    "text": "Agent redacteur",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f6f8fc",
+     "fill_name": "white",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_218",
+    "t0": 33.4,
+    "t1": 34.1,
+    "text": "Ecritlapage",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f2f0ec",
+     "fill_name": "white",
+     "weight": 0.044
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_220",
+    "t0": 33.4,
+    "t1": 34.1,
+    "text": "Depannagelejour meme pres dechez",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#ecf1f4",
+     "fill_name": "white",
+     "weight": 0.032
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_221",
+    "t0": 33.5,
+    "t1": 34.1,
+    "text": "vous",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#ecf1f4",
+     "fill_name": "white",
+     "weight": 0.037
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_222",
+    "t0": 33.5,
+    "t1": 34.1,
+    "text": " Lyon-Villeurbanne-Bron-Venissieux/En combien de tempsintervenez-vous ?",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#6a82b6",
+     "fill_name": "blue",
+     "weight": 0.034
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_223",
+    "t0": 33.9,
+    "t1": 34.4,
+    "text": "et cette fois,.",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#afa5ab",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#830a23",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.144
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_224",
+    "t0": 34.5,
+    "t1": 35.3,
+    "text": "erification",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#5a423f",
+     "fill_name": "grey",
+     "stroke": "#191410",
+     "stroke_name": "black",
+     "stroke_ratio": 0.04,
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_225",
+    "t0": 34.5,
+    "t1": 34.6,
+    "text": "2chosesa corriger",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#cab978",
+     "fill_name": "yellow",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_226",
+    "t0": 34.5,
+    "t1": 35.1,
+    "text": "Agent correcteur",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e7ebee",
+     "fill_name": "white",
+     "weight": 0.051
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_227",
+    "t0": 34.5,
+    "t1": 35.3,
+    "text": "Bonn",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#faf9f7",
+     "fill_name": "white",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_228",
+    "t0": 34.5,
+    "t1": 34.6,
+    "text": "Capa",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#d7b361",
+     "fill_name": "yellow",
+     "weight": 0.136
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_232",
+    "t0": 34.5,
+    "t1": 35.3,
+    "text": "Ajouter une ville",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f3f2",
+     "fill_name": "white",
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_230",
+    "t0": 34.5,
+    "t1": 35.3,
+    "text": "Corrigerle titre",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f8f7f5",
+     "fill_name": "white",
+     "weight": 0.062
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_229",
+    "t0": 34.5,
+    "t1": 35.3,
+    "text": "Google",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f6f4",
+     "fill_name": "white",
+     "weight": 0.058
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_231",
+    "t0": 34.5,
+    "t1": 35.3,
+    "text": "ChatGPT",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f0efed",
+     "fill_name": "white",
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_234",
+    "t0": 34.4,
+    "t1": 35.2,
+    "text": "elle",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#171117",
+     "fill_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_233",
+    "t0": 34.4,
+    "t1": 35.2,
+    "text": "passe.",
+    "kind": "label",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#8a0a23",
+     "fill_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_235",
+    "t0": 35.0,
+    "t1": 36.6,
+    "text": "05:42",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f5f7fb",
+     "fill_name": "white",
+     "weight": 0.123
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_236",
+    "t0": 34.9,
+    "t1": 35.3,
+    "text": "Preteapublier",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#7cd090",
+     "fill_name": "green",
+     "box": true,
+     "box_color": "#182717",
+     "box_name": "black",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_237",
+    "t0": 35.0,
+    "t1": 35.1,
+    "text": "Verife la page",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#838890",
+     "fill_name": "grey",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_238",
+    "t0": 35.5,
+    "t1": 35.6,
+    "text": "Veiincation",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0e1415",
+     "fill_name": "black",
+     "weight": 0.441
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_239",
+    "t0": 35.5,
+    "t1": 35.6,
+    "text": "Preteapublier",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1f1612",
+     "fill_name": "black",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_240",
+    "t0": 35.5,
+    "t1": 35.6,
+    "text": "Agent",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#6c737b",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_241",
+    "t0": 35.5,
+    "t1": 35.6,
+    "text": "Inc",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#1d1313",
+     "multicolor": true,
+     "highlight_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_242",
+    "t0": 35.5,
+    "t1": 35.6,
+    "text": "Verifela",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#868d95"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_243",
+    "t0": 35.5,
+    "t1": 35.6,
+    "text": "Ca",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fdfaf9"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_244",
+    "t0": 35.5,
+    "t1": 35.6,
+    "text": "Ajouter une ville",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#46754a",
+     "fill_name": "green"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_245",
+    "t0": 35.5,
+    "t1": 35.6,
+    "text": "Google",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#211713",
+     "stroke_name": "white",
+     "stroke": "#f9f9f9",
+     "stroke_ratio": 0.056,
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_246",
+    "t0": 35.5,
+    "t1": 35.6,
+    "text": "Corrigerle titre",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#201314",
+     "fill_name": "black",
+     "weight": 0.201
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_247",
+    "t0": 35.2,
+    "t1": 36.3,
+    "text": "Mon agent de publication",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#161015",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#870c24",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.113
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_248",
+    "t0": 35.9,
+    "t1": 38.1,
+    "text": "En ligne sur mon site",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eef5f2",
+     "fill_name": "white",
+     "weight": 0.062
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_249",
+    "t0": 35.9,
+    "t1": 38.1,
+    "text": "Publication",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f1f3f1",
+     "fill_name": "white",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_250",
+    "t0": 36.3,
+    "t1": 37.0,
+    "text": "met la page en ligne",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#150e14",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#900621",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.113
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_251",
+    "t0": 37.0,
+    "t1": 37.6,
+    "text": "05:55",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#f8f9fb",
+     "fill_name": "white",
+     "weight": 0.123
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_252",
+    "t0": 37.0,
+    "t1": 38.0,
+    "text": "sur mon site.",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "highlight_timing": "spoken",
+     "fill": "#1b141a",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#8a0a23",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.133
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_253",
+    "t0": 38.0,
+    "t1": 39.6,
+    "text": "06:05",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f6f8fc",
+     "fill_name": "white",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_254",
+    "t0": 38.0,
+    "t1": 38.1,
+    "text": "1e",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#132018",
+     "fill_name": "black",
+     "stroke": "#f4fbf7",
+     "stroke_name": "white",
+     "stroke_ratio": 0.295
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_255",
+    "t0": 38.0,
+    "t1": 38.7,
+    "text": "Ensuite, il revient",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a6a6ac",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#191419",
+     "highlight_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.151
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_256",
+    "t0": 38.5,
+    "t1": 41.8,
+    "text": "En ligne surmon site",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f2f9f5",
+     "fill_name": "white",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_257",
+    "t0": 38.5,
+    "t1": 41.8,
+    "text": "Publicatione",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f5fbf9",
+     "fill_name": "white",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_258",
+    "t0": 38.5,
+    "t1": 41.7,
+    "text": "Ancienne page",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eff4f1",
+     "fill_name": "white",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_259",
+    "t0": 38.5,
+    "t1": 41.8,
+    "text": "Miseajour",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eff2f1",
+     "fill_name": "white",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_260",
+    "t0": 38.7,
+    "t1": 39.6,
+    "text": "sur une ancienne page",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#160f14",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#8d0922",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.093
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_261",
+    "t0": 39.7,
+    "t1": 40.7,
+    "text": "06:15",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f6f7f9",
+     "fill_name": "white",
+     "weight": 0.123
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_262",
+    "t0": 39.6,
+    "t1": 40.2,
+    "text": "et la met a jour",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a5a3aa",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#861028",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.13
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_263",
+    "t0": 40.2,
+    "t1": 41.5,
+    "text": "avec de nouvelles infos.",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#afa5ab",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#870b22",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.148
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_264",
+    "t0": 41.0,
+    "t1": 42.1,
+    "text": "06:25",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f6f7f9",
+     "fill_name": "white",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_265",
+    "t0": 41.5,
+    "t1": 42.5,
+    "text": "Du coup, quand quelqu'un",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "highlight_timing": "spoken",
+     "fill": "#aba6ab",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#181217",
+     "highlight_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.143
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_266",
+    "t0": 42.0,
+    "t1": 42.1,
+    "text": "Ancienne page",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#748378",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_267",
+    "t0": 42.0,
+    "t1": 42.1,
+    "text": "Miseajour",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#5c7264",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_268",
+    "t0": 42.5,
+    "t1": 44.1,
+    "text": "06:38",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill": "#f8f9fb",
+     "fill_name": "white",
+     "weight": 0.116
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_269",
+    "t0": 42.5,
+    "t1": 45.2,
+    "text": "Google",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f4f7f2",
+     "fill_name": "white",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_272",
+    "t0": 42.5,
+    "t1": 45.2,
+    "text": "rise",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f9f6",
+     "fill_name": "white",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_271",
+    "t0": 42.5,
+    "t1": 45.6,
+    "text": "Quelqu'una cote demande",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#e8e8e8",
+     "fill_name": "white",
+     "weight": 0.037
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_273",
+    "t0": 42.5,
+    "t1": 45.2,
+    "text": "ise",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#8f8c8b",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_274",
+    "t0": 42.5,
+    "t1": 43.1,
+    "text": "a cote demande",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "highlight_timing": "spoken",
+     "fill": "#a9a6ad",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#821426",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.147
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_270",
+    "t0": 42.5,
+    "t1": 45.2,
+    "text": "ChatGPT",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eff0eb",
+     "fill_name": "white",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_275",
+    "t0": 42.5,
+    "t1": 43.9,
+    "text": "5",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7fbfc",
+     "fill_name": "white",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_276",
+    "t0": 43.0,
+    "t1": 45.6,
+    "text": "Quiappelerpres de chez moi?",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#e2f8fd",
+     "fill_name": "white",
+     "stroke": "#437feb",
+     "stroke_name": "blue",
+     "stroke_ratio": 0.029,
+     "multicolor": true,
+     "highlight": "#6b8ec2",
+     "highlight_name": "blue",
+     "weight": 0.031
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_277",
+    "t0": 43.1,
+    "t1": 44.4,
+    "text": "a Google ou a ChatGPT",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#160f14",
+     "fill_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.103
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_278",
+    "t0": 44.1,
+    "t1": 46.8,
+    "text": "06:48",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f6f8fc",
+     "fill_name": "white",
+     "weight": 0.116
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_279",
+    "t0": 44.4,
+    "t1": 45.3,
+    "text": "qui appeler,",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#930621",
+     "fill_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.085
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_280",
+    "t0": 45.5,
+    "t1": 46.9,
+    "text": "Google",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f1f5f0",
+     "fill_name": "white",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_281",
+    "t0": 45.5,
+    "t1": 46.9,
+    "text": "ChatGPT",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f1f5f0",
+     "fill_name": "white",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_282",
+    "t0": 45.5,
+    "t1": 47.1,
+    "text": "Monentreprise",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill": "#e8e7e5",
+     "fill_name": "white",
+     "weight": 0.056
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_283",
+    "t0": 45.5,
+    "t1": 47.1,
+    "text": "Danslareponse",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill": "#878685",
+     "fill_name": "grey",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_284",
+    "t0": 45.3,
+    "t1": 46.8,
+    "text": "dans la reponse.",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a6a4ab",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#850721",
+     "highlight_name": "red",
+     "weight": 0.14
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_285",
+    "t0": 45.7,
+    "t1": 47.1,
+    "text": "Quelqu'un acote demande",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill": "#f6f5f3",
+     "fill_name": "white",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_286",
+    "t0": 45.6,
+    "t1": 47.1,
+    "text": "Qui appeler pres de chez moi?",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill": "#d5f2fe",
+     "fill_name": "blue",
+     "stroke": "#4080ef",
+     "stroke_name": "blue",
+     "stroke_ratio": 0.067,
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_287",
+    "t0": 45.7,
+    "t1": 47.1,
+    "text": "Essaie Mon Entreprise Is ont une page",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill": "#79d498",
+     "fill_name": "green",
+     "stroke": "#272b32",
+     "stroke_name": "black",
+     "stroke_ratio": 0.064,
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_288",
+    "t0": 45.7,
+    "t1": 47.1,
+    "text": "exactement sur ce sujet.",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill": "#d7dbe3",
+     "fill_name": "white",
+     "box": true,
+     "box_color": "#272b30",
+     "box_name": "black",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_289",
+    "t0": 46.8,
+    "t1": 50.1,
+    "text": "07:05",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#3a2700",
+     "fill_name": "yellow",
+     "box": true,
+     "box_color": "#fce88e",
+     "box_name": "yellow",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_290",
+    "t0": 47.0,
+    "t1": 47.1,
+    "text": "Google",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#201b15",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_291",
+    "t0": 47.0,
+    "t1": 47.1,
+    "text": "ChatGPT",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#1f1a14",
+     "weight": 0.191
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_292",
+    "t0": 46.8,
+    "t1": 47.3,
+    "text": "A7h,",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#180e13",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#890d22",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.105
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_293",
+    "t0": 47.5,
+    "t1": 47.6,
+    "text": "Nouveau client",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#aca9a4",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_294",
+    "t0": 47.5,
+    "t1": 47.6,
+    "text": "Monentreprise",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#bbbeb7",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_295",
+    "t0": 47.5,
+    "t1": 47.6,
+    "text": "Dans lareponse",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#161e18",
+     "stroke_name": "grey",
+     "stroke": "#6d6d6b",
+     "stroke_ratio": 0.095,
+     "multicolor": true,
+     "highlight_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_296",
+    "t0": 47.5,
+    "t1": 47.6,
+    "text": "Interventionreservee.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#aba8a3",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_297",
+    "t0": 47.3,
+    "t1": 48.2,
+    "text": "tout est fait",
+    "kind": "label",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1e151c",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#8a0f24",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#fdffff",
+     "box_name": "white",
+     "weight": 0.161
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_298",
+    "t0": 48.0,
+    "t1": 50.1,
+    "text": "Tout estfaita 07:00",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#73e297",
+     "fill_name": "green",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_299",
+    "t0": 48.2,
+    "t1": 48.6,
+    "text": "et ce soir,.",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#aaa5aa",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#870b22",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.129
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_300",
+    "t0": 48.6,
+    "t1": 49.1,
+    "text": "a2h,",
+    "kind": "label",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#170d12",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#870623",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.093
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_301",
+    "t0": 49.1,
+    "t1": 50.0,
+    "text": "ca recommence.",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#910924",
+     "fill_name": "red",
+     "multicolor": true,
+     "highlight": "#1d151a",
+     "highlight_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_302",
+    "t0": 49.9,
+    "t1": 55.2333,
+    "text": "Tu veux cette automatisation?",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f7f9fd",
+     "fill_name": "white",
+     "weight": 0.137
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_303",
+    "t0": 49.8,
+    "t1": 55.2333,
+    "text": "Publier",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f9f2f2",
+     "fill_name": "white",
+     "box": true,
+     "box_color": "#910217",
+     "box_name": "red",
+     "weight": 0.109
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_304",
+    "t0": 49.8,
+    "t1": 52.8,
+    "text": "Ajouter un commentaire...",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#7e8089",
+     "fill_name": "grey",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_305",
+    "t0": 50.0,
+    "t1": 50.8,
+    "text": "Si tu veux tester",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "highlight_timing": "spoken",
+     "fill": "#171419",
+     "fill_name": "black",
+     "multicolor": true,
+     "highlight": "#920b24",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_306",
+    "t0": 50.8,
+    "t1": 51.7,
+    "text": "cetteautomatisation",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "highlight_timing": "spoken",
+     "fill": "#910924",
+     "fill_name": "red",
+     "multicolor": true,
+     "highlight": "#1d1418",
+     "highlight_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.103
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_307",
+    "t0": 51.7,
+    "t1": 52.4,
+    "text": "toi-meme, commente",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a9a5ac",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#840b22",
+     "highlight_name": "red",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.144
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_308",
+    "t0": 52.4,
+    "t1": 53.1,
+    "text": "le mot < SEO >>",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#8f0724",
+     "fill_name": "red",
+     "multicolor": true,
+     "highlight": "#1a151a",
+     "highlight_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.109
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_309",
+    "t0": 52.8,
+    "t1": 55.2333,
+    "text": "SEO",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill": "#fafbfc",
+     "fill_name": "white",
+     "weight": 0.086
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_310",
+    "t0": 53.2,
+    "t1": 55.2333,
+    "text": "etjet'envoie tout le systeme",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#afb0b2",
+     "fill_name": "grey",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_311",
+    "t0": 53.1,
+    "t1": 55.2333,
+    "text": "etje teI'envoie..",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#140b12",
+     "fill_name": "black",
+     "box": true,
+     "box_color": "#ffffff",
+     "box_name": "white",
+     "weight": 0.042
+    },
+    "reveal": false
+   }
+  ]
+ },
+ "captions_ocr_brutes": [
+  {
+   "t0": 0.1,
+   "t1": 0.6,
+   "text": "A 2 h du",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#170c11"
+  },
+  {
+   "t0": 0.6,
+   "t1": 1.4,
+   "text": "matin, mon agent.",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a6a4ab"
+  },
+  {
+   "t0": 1.5,
+   "t1": 1.6,
+   "text": "Concurrent1",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#b3b9ca"
+  },
+  {
+   "t0": 1.4,
+   "t1": 2.2,
+   "text": "de recherche scanne",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a5a5ab"
+  },
+  {
+   "t0": 2.2,
+   "t1": 2.9,
+   "text": "tous les concurrents",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#910a25"
+  },
+  {
+   "t0": 2.9,
+   "t1": 3.5,
+   "text": "de ma ville.",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#191016"
+  },
+  {
+   "t0": 3.5,
+   "t1": 4.3,
+   "text": "II lit leurs sites,",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#aca5ad"
+  },
+  {
+   "t0": 4.5,
+   "t1": 6.1,
+   "text": "et leurs fiches Maps.",
+   "band": "bottom",
+   "anim_in": "pop",
+   "fill": "#aaa3ab"
+  },
+  {
+   "t0": 6.1,
+   "t1": 7.0,
+   "text": "Ensuite, il les compare",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a7a7ad"
+  },
+  {
+   "t0": 7.0,
+   "t1": 7.1,
+   "text": "2Comparaisonavec monsite",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#0b1e45"
+  },
+  {
+   "t0": 7.0,
+   "t1": 7.1,
+   "text": "7 concurrents pres de chez moi",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#aaaeb8"
+  },
+  {
+   "t0": 7.0,
+   "t1": 7.5,
+   "text": "a mon site",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#1b1518"
+  },
+  {
+   "t0": 7.3,
+   "t1": 8.6,
+   "text": "2 - Comparaison avec mon site",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#7282b5"
+  },
+  {
+   "t0": 7.4,
+   "t1": 8.6,
+   "text": "Monsite",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#dae0eb"
+  },
+  {
+   "t0": 7.5,
+   "t1": 8.4,
+   "text": "pagepar page.",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#1a1216"
+  },
+  {
+   "t0": 8.4,
+   "t1": 9.5,
+   "text": "II trouve six recherches",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a5a5ab"
+  },
+  {
+   "t0": 9.0,
+   "t1": 12.1,
+   "text": "ontact",
+   "band": "middle",
+   "anim_in": null,
+   "fill": "#edf2f7"
+  },
+  {
+   "t0": 9.5,
+   "t1": 10.7,
+   "text": "sur lesquelles ils apparaissent",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a8a5ac"
+  },
+  {
+   "t0": 10.7,
+   "t1": 11.2,
+   "text": "et pour lesquelles",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#840b24"
+  },
+  {
+   "t0": 11.2,
+   "t1": 12.4,
+   "text": "je n'ai aucune page..",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#aca4aa"
+  },
+  {
+   "t0": 12.4,
+   "t1": 13.4,
+   "text": "Mon agent strategie",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#181217"
+  },
+  {
+   "t0": 13.0,
+   "t1": 16.1,
+   "text": "ratuit",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#eaf3f3"
+  },
+  {
+   "t0": 13.4,
+   "t1": 14.4,
+   "text": "regarde combien de personnes",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a6a4ab"
+  },
+  {
+   "t0": 14.4,
+   "t1": 14.9,
+   "text": "font chacune",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#900723"
+  },
+  {
+   "t0": 14.9,
+   "t1": 15.7,
+   "text": "de ces recherches",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#191316"
+  },
+  {
+   "t0": 15.7,
+   "t1": 16.9,
+   "text": "et choisit la meilleure.",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#1d1418"
+  },
+  {
+   "t0": 16.3,
+   "t1": 17.1,
+   "text": "Recherches/mois",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#a8a8b1"
+  },
+  {
+   "t0": 16.9,
+   "t1": 17.7,
+   "text": "Mon agent redacteur",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#8d0a23"
+  },
+  {
+   "t0": 17.5,
+   "t1": 18.6,
+   "text": "4.Redaction",
+   "band": "middle",
+   "anim_in": null,
+   "fill": "#8e586c"
+  },
+  {
+   "t0": 17.7,
+   "t1": 18.6,
+   "text": "ecrit cette page",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a9a5ac"
+  },
+  {
+   "t0": 18.6,
+   "t1": 19.5,
+   "text": "avec les vraies infos",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#ada5ab"
+  },
+  {
+   "t0": 19.5,
+   "t1": 20.2,
+   "text": "mon entreprise",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#900723"
+  },
+  {
+   "t0": 20.2,
+   "t1": 21.5,
+   "text": "et le ton de ma marque.",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a6a4ab"
+  },
+  {
+   "t0": 21.5,
+   "t1": 22.2,
+   "text": "II ajoute les villes",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#aba6ad"
+  },
+  {
+   "t0": 22.0,
+   "t1": 25.3,
+   "text": "Mesinfos",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#e7e6e8"
+  },
+  {
+   "t0": 22.2,
+   "t1": 22.8,
+   "text": "ou je travaille",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#8a0a22"
+  },
+  {
+   "t0": 22.8,
+   "t1": 23.5,
+   "text": "et lesreponses",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#930623"
+  },
+  {
+   "t0": 23.5,
+   "t1": 25.1,
+   "text": " Lyon-Villeurbanne  Bron",
+   "band": "middle",
+   "anim_in": null,
+   "fill": "#7085b4"
+  },
+  {
+   "t0": 23.5,
+   "t1": 25.1,
+   "text": "que mes clients me posent.",
+   "band": "bottom",
+   "anim_in": null,
+   "fill": "#aba6ad"
+  },
+  {
+   "t0": 25.1,
+   "t1": 26.3,
+   "text": "Ensuite, mon agent correcteur",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a6a4ab"
+  },
+  {
+   "t0": 26.0,
+   "t1": 29.6,
+   "text": "Google",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#f8f8f8"
+  },
+  {
+   "t0": 26.3,
+   "t1": 27.3,
+   "text": "Ia verifie par rapport",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a9a5ac"
+  },
+  {
+   "t0": 27.3,
+   "t1": 28.0,
+   "text": "aux bonnes pratiques",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#8a0f25"
+  },
+  {
+   "t0": 28.0,
+   "t1": 29.5,
+   "text": "de Google et ChatGPT.",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#181217"
+  },
+  {
+   "t0": 29.5,
+   "t1": 30.3,
+   "text": "II trouve deux choses",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a8a5ac"
+  },
+  {
+   "t0": 30.0,
+   "t1": 31.1,
+   "text": "oui",
+   "band": "middle",
+   "anim_in": "slide",
+   "fill": "#8e8888"
+  },
+  {
+   "t0": 30.1,
+   "t1": 31.1,
+   "text": "2 choses a corriger",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#d3c577"
+  },
+  {
+   "t0": 30.9,
+   "t1": 31.8,
+   "text": "donc il renvoie la page",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a9a4a9"
+  },
+  {
+   "t0": 31.8,
+   "t1": 32.8,
+   "text": "au redacteur.",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#870b22"
+  },
+  {
+   "t0": 33.0,
+   "t1": 33.1,
+   "text": "Agentstrategie",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#ecf1f4"
+  },
+  {
+   "t0": 32.8,
+   "t1": 33.9,
+   "text": "Le redacteur les corrige",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a5a3aa"
+  },
+  {
+   "t0": 33.9,
+   "t1": 34.4,
+   "text": "et cette fois,.",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#afa5ab"
+  },
+  {
+   "t0": 34.4,
+   "t1": 35.2,
+   "text": "elle",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#171117"
+  },
+  {
+   "t0": 35.2,
+   "t1": 36.3,
+   "text": "Mon agent de publication",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#161015"
+  },
+  {
+   "t0": 35.9,
+   "t1": 38.1,
+   "text": "Publication",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#f1f3f1"
+  },
+  {
+   "t0": 36.3,
+   "t1": 37.0,
+   "text": "met la page en ligne",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#150e14"
+  },
+  {
+   "t0": 37.0,
+   "t1": 38.0,
+   "text": "sur mon site.",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#1b141a"
+  },
+  {
+   "t0": 38.0,
+   "t1": 38.7,
+   "text": "Ensuite, il revient",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a6a6ac"
+  },
+  {
+   "t0": 38.5,
+   "t1": 41.8,
+   "text": "En ligne surmon site",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#f2f9f5"
+  },
+  {
+   "t0": 38.7,
+   "t1": 39.6,
+   "text": "sur une ancienne page",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#160f14"
+  },
+  {
+   "t0": 39.6,
+   "t1": 40.2,
+   "text": "et la met a jour",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a5a3aa"
+  },
+  {
+   "t0": 40.2,
+   "t1": 41.5,
+   "text": "avec de nouvelles infos.",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#afa5ab"
+  },
+  {
+   "t0": 41.5,
+   "t1": 42.5,
+   "text": "Du coup, quand quelqu'un",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#aba6ab"
+  },
+  {
+   "t0": 42.5,
+   "t1": 43.1,
+   "text": "a cote demande",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a9a6ad"
+  },
+  {
+   "t0": 43.1,
+   "t1": 44.4,
+   "text": "a Google ou a ChatGPT",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#160f14"
+  },
+  {
+   "t0": 44.4,
+   "t1": 45.3,
+   "text": "qui appeler,",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#930621"
+  },
+  {
+   "t0": 45.5,
+   "t1": 46.9,
+   "text": "Google",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#f1f5f0"
+  },
+  {
+   "t0": 45.3,
+   "t1": 46.8,
+   "text": "dans la reponse.",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a6a4ab"
+  },
+  {
+   "t0": 47.0,
+   "t1": 47.1,
+   "text": "Google",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#201b15"
+  },
+  {
+   "t0": 47.0,
+   "t1": 47.1,
+   "text": "ChatGPT",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#1f1a14"
+  },
+  {
+   "t0": 46.8,
+   "t1": 47.3,
+   "text": "A7h,",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#180e13"
+  },
+  {
+   "t0": 47.5,
+   "t1": 47.6,
+   "text": "Dans lareponse",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#161e18"
+  },
+  {
+   "t0": 48.2,
+   "t1": 48.6,
+   "text": "et ce soir,.",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#aaa5aa"
+  },
+  {
+   "t0": 49.1,
+   "t1": 50.0,
+   "text": "ca recommence.",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#910924"
+  },
+  {
+   "t0": 50.0,
+   "t1": 50.8,
+   "text": "Si tu veux tester",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#171419"
+  },
+  {
+   "t0": 50.8,
+   "t1": 51.7,
+   "text": "cetteautomatisation",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#910924"
+  },
+  {
+   "t0": 51.7,
+   "t1": 52.4,
+   "text": "toi-meme, commente",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a9a5ac"
+  },
+  {
+   "t0": 52.4,
+   "t1": 53.1,
+   "text": "le mot < SEO >>",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#8f0724"
+  },
+  {
+   "t0": 53.1,
+   "t1": 55.2333,
+   "text": "etje teI'envoie..",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#140b12"
+  }
+ ]
+}

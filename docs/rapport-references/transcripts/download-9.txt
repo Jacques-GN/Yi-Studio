@@ -1,0 +1,29 @@
+Voici comment configurer Claude comme un pro en moins d'une heure.
+Si tu débutes sur Claude, tes réglages sont mille fois plus importants que les promes
+que tu vas coller.
+Et oui, on peut mal configurer Claude.
+Alors voici cinq étapes, les seules dont tu auras besoin pour avoir un Claude configuré
+comme un pro.
+Suis bien les étapes une à une parce que une a pas respecté et c'est toute la configuration
+qui tombe à l'eau.
+Étapes zéro, évidemment tu t'es les charges Claude pour qu'il ait accès à ton ordinateur.
+Étapes un, mets le prompt que je te mets juste au dessus, il va te poser des questions
+sur toi pour avoir les informations de base à ton sujet et que tu n'es plus jamais
+à te répéter.
+On va dans les paramètres, instructions et colle le texte final que tu as récupéré
+à l'étape une.
+Claude va le lire dans chaque instruction.
+Il sait qui tu es, ce que tu veux et comment te parler.
+Etapes trois, connecte tes outils à Claude.
+Attention, à ne pas trop en connecter ça pourrait allourdir le contexte de l'IA et
+la rendre complètement débile.
+Le but c'est de sélectionner quelques petits outils dont tu as une grande utilité et de
+les connecter.
+Exemple, moi j'utilise Treg qui est un outil qui nous donne accès à toutes les bases
+de données, TikTok, Instagram, YouTube, etc du monde.
+Etapes quatre, colle ce deuxième prompt que je te mets juste au dessus.
+Etapes cinq, demande à Claude de tout relire, il trouve la tâche qui va te faire gagner
+le plus de temps, puis il peut l'automatiser en créant un skill ou une tâche programmée.
+J'ai préparé un guide très rapide pour que tu puisses setup ton Claude à la perfection
+comme un pro, comme un guide et je te l'envoie.
+Pense bien à être abonné sinon je ne pourrai pas te l'envoyer.

@@ -2,7 +2,7 @@
  "version": 1,
  "id": "download-5",
  "source": {
-  "fichier": "@r07qxo  - RΓñôDownload 5.MP4",
+  "fichier": "Download 5.mp4",
   "sha256": "075a3bfd0d26c5fc0dd9c454bdc9fbfa3e765b4478a788e4547907ec3ace9e1a",
   "duree_s": 51.2,
   "largeur": 720,
@@ -10,7 +10,7 @@
   "ips": 30.0,
   "ratio": "9:16"
  },
- "verdict": "Mixed production: 3D render 68% + AI-generated video 32% (32% of the duration lacks evidence for live action vs AI, to confirm); overlays: styled text, text labels, static graphics, subtitles, title (composited in code / an editor); audio: voice + 26 sound effects; packaging: 43 subtitle lines, styled text ×10, text labels ×171, 22 sound effects land on text / sticker pops",
+ "verdict": "Mixed production: 3D render 68% + AI-generated video 32% (32% of the duration lacks evidence for live action vs AI, to confirm); overlays: styled text, text labels, static graphics, subtitles, title (composited in code / an editor); audio: 26 sound effects; packaging: 46 subtitle lines, styled text ×7, text labels ×166, 23 sound effects land on text / sticker pops",
  "production": [
   {
    "type": "cg_3d",
@@ -144,22 +144,22 @@
   "wipe": 1
  },
  "textes": {
-  "lignes_sous_titre": 43,
-  "mots_par_ligne_median": 2.0,
+  "lignes_sous_titre": 46,
+  "mots_par_ligne_median": 2,
   "lignes_d_un_mot": 23,
   "entrees": {
-   "hard in": 26,
+   "hard in": 29,
    "fade in": 4,
    "slide in": 4,
    "type-on": 4,
    "scale pop": 1
   },
   "couleurs": {
-   "white": 30,
-   "black": 6,
+   "white": 31,
+   "black": 7,
    "blue": 4,
-   "cyan": 2,
-   "grey": 1
+   "grey": 2,
+   "cyan": 2
   }
  },
  "son": {
@@ -173,12 +173,12 @@
    "ding": 2,
    "other": 2
   },
-  "effets_sur_texte": 22,
+  "effets_sur_texte": 23,
   "effets_sur_coupe": 0
  },
  "regles": [
-  "Sous-titres : 43 lignes, médiane 2 mots sur les lignes de 2 mots et plus (23 d'un seul mot), entrée dominante « hard in ».",
-  "22 effets sur 26 tombent sur l'apparition d'un texte.",
+  "Sous-titres : 46 lignes, médiane 2 mots sur les lignes de 2 mots et plus (23 d'un seul mot), entrée dominante « hard in ».",
+  "23 effets sur 26 tombent sur l'apparition d'un texte.",
   "Familles d'effets dominantes : click ×13, pop ×6, whoosh ×3.",
   "Transitions : blur ×3, cut ×6, jump ×4, wipe ×1.",
   "Rythme : 15 plans, 16.4 coupes/min, plan le plus long 10.3 s.",

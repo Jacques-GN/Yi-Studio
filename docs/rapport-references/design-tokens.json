@@ -1,0 +1,287 @@
+{
+  "meta": {
+    "nom": "Design tokens des 9 références Yi-Studio",
+    "version": "1.0.0",
+    "date": "2026-12-28",
+    "source": "Rétro-ingénierie visuelle et audio de references/Reference/Download*.mp4 (720x1280, 30 i/s)",
+    "unites": "px exprimés en 720x1280. Pour un rendu 1080x1920, multiplier par 1.5. Pour 2160x3840, multiplier par 3.",
+    "avertissement": "Les couleurs marquées 'mesure' proviennent d'échantillonnage PNG/JPEG après encodage H.264 (chroma sous-échantillonné) : les valeurs avant compression peuvent différer de quelques unités. Les valeurs 'reco' sont les valeurs à utiliser pour reproduire."
+  },
+  "canvas": {
+    "largeur_720": 720,
+    "hauteur_720": 1280,
+    "fps": 30,
+    "ratio": "9:16",
+    "echelle_1080": 1.5,
+    "echelle_3840": 3.0,
+    "safe_area_haute_px": 120,
+    "safe_area_basse_px": 120,
+    "note": "Toutes les références sont livrées en 720x1280 @ 30 i/s, H.264, AAC. Download 7 est un 16:9 letterboxé (bande utile 720x405 centrée)."
+  },
+  "familles_de_styles": {
+    "V1_facecam_overlay": {
+      "nom": "Face caméra + maquettes UI/schémas (PiP ou plein cadre)",
+      "references": ["download-3", "download-5", "download-9"],
+      "usage": "Tutoriel, revue d'outil, démo produit où le créateur incarne le propos.",
+      "variantes": {
+        "download-3": "PiP bas (x 88–596, y 848–1244, rayon 28, bord #D9D9D9) + maquette centre-haut + captions grasses intégrées, fonds par chapitre (crème, sombre, gris froid, bleu clair, bleu roi).",
+        "download-5": "Fond noir, PiP bas bord bleu néon + glow, label de chapitre en haut à gauche avec mot-clé en pilule bleue, icônes d'outils, maquettes téléphone/schémas.",
+        "download-9": "Fond beige #EFE9DF, mockups macOS blancs, PiP photo arrondi bas, captions noires sur surlignage orange à cheval sur le PiP."
+      }
+    },
+    "V2_papier_quadrille_ui": {
+      "nom": "Papier quadrillé + cartes UI + mascotte line-art",
+      "references": ["download-4"],
+      "usage": "Comparatif produit / démonstration de chiffres (petits prix, factures, croissance).",
+      "variantes": {}
+    },
+    "V3_ide_motion": {
+      "nom": "Fausse IDE de motion design (fond nuit, panneaux code, timeline 6 pistes)",
+      "references": ["download-2"],
+      "usage": "Liste de dépôts/outils pour développeurs, démos « fait en code ».",
+      "variantes": {}
+    },
+    "V4_dark_neon_mascotte": {
+      "nom": "Sombre + accent néon + mascotte cartoon en bas",
+      "references": ["download", "download-8"],
+      "usage": "Annonce d'outil/IA, liste de features, démo d'interface.",
+      "variantes": {
+        "download": "Fond charbon + néon rouge cramoisi, mascotte pull rouge, même en layout clair (download-1).",
+        "download-8": "Fond aubergine + violet électrique, mascotte à lunettes, bandeau marque + pilule GRATUIT, cartes data/chiffres géants."
+      }
+    },
+    "V5_editorial_jaune": {
+      "nom": "Éditorial papier crème / noir / jaune fluo (16:9)",
+      "references": ["download-7"],
+      "usage": "Spot de marque B2B, offre de service, discours posé.",
+      "variantes": {}
+    },
+    "V6_workflow_canvas": {
+      "nom": "Canvas de workflow n8n animé + horloge + étiquettes sous-titres",
+      "references": ["download-6"],
+      "usage": "Expliquer une automatisation, un pipeline d'agents, un process.",
+      "variantes": {}
+    }
+  },
+  "couleurs": {
+    "download-4": {
+      "fond_papier": { "reco": "#FFFFFF", "mesure": "#FFFFFF" },
+      "grille": { "reco": "#DDDDDD", "mesure": "#DCDCDC", "maille_px_720": 48, "epaisseur_px_720": 1.5 },
+      "fond_nuit": { "reco": "#0E0F12", "mesure": "#0E0F12" },
+      "grille_nuit": { "reco": "#1C1D20", "mesure": "#1C1D20" },
+      "degrade_cta": { "haut": "#FFFFFF", "bas": "#C7DAFC" },
+      "encre": { "reco": "#0A0B0C" },
+      "gris_texte": { "reco": "#8A8A8E", "mesure": "#9A9A9A" },
+      "bleu_accent": { "reco": "#3283FE", "mesure": "#3283FE" },
+      "bleu_boite_fond": { "reco": "#EEF5FF" },
+      "carte": { "reco": "#FFFFFF", "ombre": "0 12px 32px rgba(16,24,40,0.08)", "rayon_px_720": 20 },
+      "orange_cloudflare": { "reco": "#F48120", "degrade": ["#FAAE3C", "#F48120"] },
+      "terre_cuite_claude": { "reco": "#D97757" },
+      "noir_vercel": { "reco": "#000000" }
+    },
+    "download-3": {
+      "creme": { "reco": "#F5F3ED", "mesure": "#F5F3ED" },
+      "sombre": { "reco": "#131313", "mesure": "#121212" },
+      "gris_froid": { "reco": "#E9EAED", "mesure": "#E9EAED" },
+      "bleu_clair": { "reco": "#DCE8F7", "mesure": "#DCE8F7" },
+      "bleu_roi": { "reco": "#1838C3", "mesure": "#1939C4" },
+      "encre": { "reco": "#0F0F0F" },
+      "gris_atténué": { "reco": "#7C7C7C" },
+      "gris_atténué_sur_sombre": { "reco": "#B9B9B9" },
+      "orange_rouge": { "reco": "#C63A18", "mesure": "#BE3311" },
+      "rouge_surlignage": { "reco": "#E0391E" },
+      "peche_sur_bleu": { "reco": "#FFD3A8" },
+      "bord_pip": { "reco": "#D9D9D9" }
+    },
+    "download-5": {
+      "fond": { "reco": "#050608", "mesure": "#000000" },
+      "halo_bleu": { "reco": "#123C8C" },
+      "bleu_accent": { "reco": "#2E8BE6", "mesure": "#2B90DC" },
+      "bleu_clair_texte": { "reco": "#7FB6FF" },
+      "blanc": { "reco": "#FFFFFF" },
+      "gris": { "reco": "#8E97A6" },
+      "orange_claude": { "reco": "#D97757", "mesure": "#DB7345" },
+      "vert_ffmpeg": { "reco": "#3CB44A" },
+      "orange_blender": { "reco": "#F5792A" },
+      "bord_pip": { "reco": "#2E8BE6" }
+    },
+    "download-2": {
+      "fond_nuit": { "reco": "#0C0F18", "mesure": "#0C0F18" },
+      "grille": { "reco": "#161B26" },
+      "panneau": { "reco": "#131A24" },
+      "bord_panneau": { "reco": "#252D3A" },
+      "orange_claude": { "reco": "#D7775D", "mesure": "#D7775D" },
+      "orange_vif": { "reco": "#F6671D", "mesure": "#F6671D" },
+      "vert_accent": { "reco": "#4EAE66", "mesure": "#4EAA5E" },
+      "blanc": { "reco": "#F3FAFA" },
+      "gris_texte": { "reco": "#9BA1A6" },
+      "gris_caption": { "reco": "#70747C", "mesure": "#70747C" }
+    },
+    "download": {
+      "fond": { "reco": "#141414", "mesure": "#141414" },
+      "fond_humide_rouge": { "reco": "#1C0C0C" },
+      "rouge_accent": { "reco": "#C01824", "mesure": "#A21723" },
+      "rouge_vif": { "reco": "#F61206", "mesure": "#F61206" },
+      "bleu_accent": { "reco": "#4E7EF6", "mesure": "#4E7EF6" },
+      "bleu_clair": { "reco": "#38A0F0" },
+      "jaune_alerte": { "reco": "#FFC64E", "mesure": "#FFC64E" },
+      "carte": { "reco": "#232528" },
+      "bord_carte": { "reco": "#35383D" },
+      "texte": { "reco": "#F5F5F5" },
+      "texte_secondaire": { "reco": "#9CA3AF" },
+      "mascotte_peau": { "reco": "#F0D0BC", "mesure": "#ECCDBD" },
+      "mascotte_pull": { "reco": "#C01824", "mesure": "#9D111B" },
+      "mascotte_cheveux": { "reco": "#4A2E22" }
+    },
+    "download-6": {
+      "fond": { "reco": "#100F10", "mesure": "#101010" },
+      "halo_bordeaux": { "reco": "#2A0F10" },
+      "canvas": { "reco": "#141C30", "mesure": "#141C30" },
+      "noeud": { "reco": "#1E2748" },
+      "bord_noeud": { "reco": "#32407A" },
+      "rouge_actif": { "reco": "#E8395A", "mesure": "#C8203A" },
+      "rose_surlignage": { "reco": "#F7B3C0" },
+      "vert_lien": { "reco": "#3EB963", "mesure": "#3EB963" },
+      "jaune_badge": { "reco": "#F5C518" },
+      "bleu_tag": { "reco": "#3B82F6" },
+      "etiquette_sous_titre": { "reco": "#FFFFFF", "texte": "#0B0B0C" }
+    },
+    "download-7": {
+      "creme": { "reco": "#E5E1D8", "mesure": "#E5E1D8" },
+      "creme_clair": { "reco": "#F4F4F0" },
+      "noir": { "reco": "#111111" },
+      "bandes_letterbox": { "reco": "#000000" },
+      "jaune_fluo": { "reco": "#E6EE2A", "mesure": "#DFDA2B" },
+      "gris_texte": { "reco": "#8C8C8C" },
+      "noir_carte_logo": { "reco": "#0B0D14" }
+    },
+    "download-8": {
+      "fond": { "reco": "#0C0712", "mesure": "#160B14" },
+      "carte": { "reco": "#150F1E" },
+      "bord_carte": { "reco": "#3B2A5A" },
+      "violet": { "reco": "#8B5CF6", "mesure": "#894EF5" },
+      "violet_clair": { "reco": "#C084FC", "mesure": "#DC9BF9" },
+      "rose_violet": { "reco": "#F0ABFC" },
+      "blanc": { "reco": "#F8F5FF" },
+      "gris": { "reco": "#A79BB8" },
+      "gris_fonce": { "reco": "#6B5F7E" },
+      "jaune": { "reco": "#FBBF24" },
+      "vert": { "reco": "#4ADE80" }
+    },
+    "download-9": {
+      "beige": { "reco": "#EFE9DF", "mesure": "#F1EBE1" },
+      "carte_blanche": { "reco": "#FBF9F5", "mesure": "#FBF9F5" },
+      "orange": { "reco": "#F45C10", "mesure": "#F45C10" },
+      "orange_clair": { "reco": "#FC8434", "mesure": "#FC8434" },
+      "encre": { "reco": "#16130F" },
+      "gris_texte": { "reco": "#7A746C" },
+      "bord": { "reco": "#DCD6CC" },
+      "vert_ios": { "reco": "#34C759" },
+      "bleu_ios": { "reco": "#007AFF" },
+      "icone_claude": { "reco": "#D97757" }
+    }
+  },
+  "typographie": {
+    "familles_recommandees": {
+      "sans_geometrique": { "police": "Inter", "fallback": "Manrope, -apple-system, 'Segoe UI', Arial, sans-serif", "graisses": [400, 500, 600, 700, 800, 900] },
+      "sans_arrondie": { "police": "Nunito", "fallback": "Inter, sans-serif", "graisses": [700, 800, 900] },
+      "sans_condensee": { "police": "Anton", "fallback": "'Arial Narrow', Impact, sans-serif", "graisses": [400] },
+      "serif_editoriale": { "police": "Playfair Display", "fallback": "Georgia, 'Times New Roman', serif", "graisses": [400, 600, 700, 800, 900], "styles": ["normal", "italic"] },
+      "serif_italique": { "police": "Playfair Display Italic", "fallback": "Georgia, serif", "usage": "mots d'emphase (download-4), titres éditoriaux (download-7)" },
+      "mono": { "police": "'JetBrains Mono'", "fallback": "'Courier New', monospace" },
+      "ui_macos": { "police": "Inter", "fallback": "-apple-system, 'SF Pro Display', 'Segoe UI', sans-serif" }
+    },
+    "echelle_720": {
+      "micro_label": 12, "label": 16, "petit_texte": 22, "texte_ui": 26, "sous_titre_ui": 30,
+      "caption_standard": 36, "caption_grande": 40, "caption_tres_grande": 48, "titre_carte": 32,
+      "titre_display": 64, "chiffre_geometre": 60, "chiffre_geant": 96, "cta": 68
+    },
+    "captions_par_style": {
+      "download-4": { "taille": 44, "poids": 700, "police": "sans_geometrique", "couleur_mot_dit": "#9A9A9A", "couleur_mot_actif": "#0B0C0E", "emphase": "serif_italique #3283FE", "encadre_mot_cle": { "fond": "#EEF5FF", "bord": "#3283FE", "rayon": 10, "padding": "2px 8px" } },
+      "download-3": { "taille": 48, "poids": 800, "police": "sans_geometrique", "couleur_mot_actif": "#0F0F0F", "couleur_mot_atténué": "#7C7C7C", "mot_cle": "#C63A18", "contour": "0 2px 6px rgba(0,0,0,0.25)" },
+      "download-5": { "taille": 38, "poids": 800, "police": "sans_geometrique", "couleur": "#FFFFFF", "mot_cle_fond": "#2E8BE6" },
+      "download-2": { "taille": 44, "poids": 700, "police": "sans_geometrique", "couleur_mot_actif": "#FFFFFF", "couleur_mot_dit": "#9BA1A6", "encadre_mot_cle": { "bord": "#4EAE66", "rayon": 8, "points_coins": true } },
+      "download": { "taille": 36, "poids": 700, "police": "sans_geometrique", "surlignage": "#C01824", "texte_sur_surlignage": "#FFFFFF" },
+      "download-6": { "taille": 27, "poids": 800, "police": "sans_arrondie", "etiquette": "#FFFFFF", "texte": "#0B0B0C", "sur_lignage": "#F7B3C0" },
+      "download-7": { "serif_italique": 34, "sans_black": 30, "serif_italique_poids": 500, "sans_poids": 900, "surlignage": "#E6EE2A", "note": "tailles en 16:9 (bande 720x405)" },
+      "download-8": { "taille": 35, "poids": 650, "police": "sans_geometrique", "couleur_mot_actif": "#F8F5FF", "couleur_mot_dit": "#A79BB8", "mot_cle": "#C084FC", "souligne": "#8B5CF6" },
+      "download-9": { "taille": 40, "poids": 800, "police": "sans_geometrique", "texte": "#16130F", "surlignage": "#F45C10", "texte_surligne": "#FFFFFF" }
+    }
+  },
+  "grilles_et_composants": {
+    "download-4": {
+      "grille": { "maille_720": 48, "couleur": "#DDDDDD", "couleur_nuit": "#1C1D20" },
+      "mascotte": { "type": "line-art noir", "bug_px": [103, 121], "position_bug": [50, 868], "intro_px": [260, 310], "final_px": [270, 300], "couleur_sur_sombre": "#FFFFFF" },
+      "carte": { "rayon": 20, "padding": 28, "ombre": "0 12px 32px rgba(16,24,40,0.08)" },
+      "zones": { "caption_y": [181, 223], "zone_cartes_y": [320, 830], "x_utile": [84, 620] }
+    },
+    "download-2": {
+      "timeline": { "y": [855, 1095], "x": [36, 684], "pistes": ["FILE", "ref/copie", "courbes", "beats", "mots"], "couleur_piste": "#5A6068" },
+      "captions": { "y": [170, 235], "cadre_vert": "#4EAE66" },
+      "zones": { "zone_maquette_y": [260, 820] }
+    },
+    "download-5": {
+      "pip": { "x": [40, 670], "y": [925, 1240], "rayon": 24, "bord": "#2E8BE6" },
+      "label_chapitre": { "x": 40, "y": 60, "taille": 26 },
+      "zone_overlay_y": [210, 830],
+      "caption_y": 785
+    },
+    "download-9": {
+      "pip": { "x": [36, 690], "y": [660, 1160], "rayon": 22 },
+      "zone_mockups_y": [50, 650],
+      "captions_y": [640, 700]
+    },
+    "download-6": {
+      "entete_y": [50, 80],
+      "horloge_y": [120, 160],
+      "canvas_y": [170, 740],
+      "sous_titre_y": [770, 805]
+    }
+  },
+  "motion": {
+    "easing_doux": "power2.out",
+    "easing_ressort": "back.out(1.7)",
+    "easing_entree": "power3.out",
+    "durees_secondes": { "micro": 0.18, "rapide": 0.3, "standard": 0.45, "entree_carte": 0.55, "dissolve_style4": 0.3, "sortie_souvent": 0.25 },
+    "stagger_mots_s": 0.08,
+    "patterns": {
+      "entree_carte": "opacity 0→1 + y +24 px + scale 0.96→1 (power3.out, 0.5 s)",
+      "sortie_carte": "opacity→0 + blur(8px) + y -12 px (power2.in, 0.25 s)",
+      "compteur": "nombre qui grimpe par paliers (90–180 ms par palier) avec ease-out, chiffres tabulaires",
+      "tracé_courbe": "stroke-dasharray = longueur du path ; stroke-dashoffset → 0 (1,2 s)",
+      "barres": "scaleY 0→1 origine bas, stagger 0.06 s, ease back.out(1.4)",
+      "tampon": "scale 1.6→1 + rotation -8° + opacity 0→1 (0.25 s)",
+      "curseur": "cursor SVG qui glisse par courbe (motion path) puis clic : scale 1→0.85→1 + onde",
+      "caption_mot_a_mot": "chaque mot apparaît au timestamp du mot (hard in 60–90 ms), mot courant noir/blanc gras, mots précédents gris, événement spécial (boîte / serif italique / surlignage) déclenché sur le mot clé"
+    }
+  },
+  "audio": {
+    "voix": {
+      "note": "Voix-off française rapide (souvent TTS type ElevenLabs, ou voix du créateur pour download-3/5/9). Débit conseillé : 2,6–3,2 mots/s. F0 mesures rea peu fiables (estimation de genre contaminée par la musique) : ne pas s'y fier pour choisir une voix.",
+      "cible_loudness_dbfs": -16.5,
+      "cible_peak_dbfs": -1.5
+    },
+    "musique": {
+      "role": "Lit continu du début à la fin, coupé net à la fin ou fondu 0,3 s ; niveau sous la voix (~-24 à -20 dBFS).",
+      "pistes_observation": {
+        "download-4": "129,2 BPM, Fa majeur, beat_strength 0,08 (lit discret, coupé net à 43,43 s).",
+        "download-2": "141,6 BPM, Fa majeur (mesure rea), 18 % des coupes sur beat : musique stock type électronique corporate/tech.",
+        "download-3": "non détectée proprement (lit sonore discret ou absent).",
+        "download-5": "non détectée par rea (à confirmer ; beat discret attendu)."
+      },
+      "recherche_suggestion": "Musique sans paroles 120–145 BPM, énergie constante, montée légère au milieu ; bibliothèque libre (Pixabay Music, YouTube Audio Library, Uppbeat) ou Suno/Lyria avec prompt instrumental électronique tech."
+    },
+    "sfx": {
+      "familles": ["whoosh", "click", "pop", "ding", "type-on / clavier", "impact doux", "riser"],
+      "niveau_cible_relatif_voix_db": [-12, -6],
+      "placement": "Sur l'entrée des cartes/icônes/étiquettes (pop/click) et sur les transitions (whoosh). Dans download-5 : 22 des 26 effets tombent sur une apparition de texte. Dans download-2 : 11 événements sur 35 sont calés sur un texte, 3 sur une coupe.",
+      "download-4": "6 hits, 4 sons : click ×2 à 3,92 s et 5,00 s ; click ×1 à 4,60 s ; pop ×1 à 8,60 s ; click ×1 à 41,60 s ; click ×1 à 42,00 s."
+    }
+  },
+  "packaging": {
+    "sous_titres": "Toujours en français, mot-à-mot synchronisés sur la voix (whisper.cpp pour les timestamps mots), 1 ligne à l'écran (2 lignes max), 1 à 4 mots par groupe, jamais de phrase complète en bas.",
+    "cta": "Toujours un CTA commentaire explicite dans les 8 dernières secondes : « Commente <MOT> » + carte/mockup du DM ou du commentaire épinglé.",
+    "format_duree": { "short_recommande_s": [34, 55], "tutoriel_long_s": [70, 76] },
+    "structure": ["Hook 0–3 s (promesse + visuel fort)", "Contexte/preuve 3–8 s", "Corps 2 à 5 blocs numérotés avec un composant visuel par bloc", "CTA commentaire 5–8 s", "Signature/abonnement 1–3 s"]
+  }
+}

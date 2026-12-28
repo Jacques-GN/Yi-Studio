@@ -1,13 +1,13 @@
 # download-5
 
-Source : `@r07qxo  - RΓñôDownload 5.MP4` — 51.2 s, 720×1280, 30 i/s, 9:16.
+Source : `Download 5.mp4` — 51.2 s, 720×1280, 30 i/s, 9:16.
 
-Verdict rea-video : Mixed production: 3D render 68% + AI-generated video 32% (32% of the duration lacks evidence for live action vs AI, to confirm); overlays: styled text, text labels, static graphics, subtitles, title (composited in code / an editor); audio: voice + 26 sound effects; packaging: 43 subtitle lines, styled text ×10, text labels ×171, 22 sound effects land on text / sticker pops
+Verdict rea-video : Mixed production: 3D render 68% + AI-generated video 32% (32% of the duration lacks evidence for live action vs AI, to confirm); overlays: styled text, text labels, static graphics, subtitles, title (composited in code / an editor); audio: 26 sound effects; packaging: 46 subtitle lines, styled text ×7, text labels ×166, 23 sound effects land on text / sticker pops
 
 ## Règles retenues
 
-- Sous-titres : 43 lignes, médiane 2 mots sur les lignes de 2 mots et plus (23 d'un seul mot), entrée dominante « hard in ».
-- 22 effets sur 26 tombent sur l'apparition d'un texte.
+- Sous-titres : 46 lignes, médiane 2 mots sur les lignes de 2 mots et plus (23 d'un seul mot), entrée dominante « hard in ».
+- 23 effets sur 26 tombent sur l'apparition d'un texte.
 - Familles d'effets dominantes : click ×13, pop ×6, whoosh ×3.
 - Transitions : blur ×3, cut ×6, jump ×4, wipe ×1.
 - Rythme : 15 plans, 16.4 coupes/min, plan le plus long 10.3 s.
@@ -35,5 +35,5 @@ Verdict rea-video : Mixed production: 3D render 68% + AI-generated video 32% (32
 
 ## Textes et son
 
-- Sous-titres : 43 lignes (médiane 2 mots sur les lignes de 2 mots et plus, 23 lignes d'un seul mot), entrées : hard in ×26, fade in ×4, slide in ×4, type-on ×4, scale pop ×1.
-- Effets : 26 (click ×13, pop ×6, whoosh ×3, ding ×2, other ×2) ; 22 sur un texte, 0 sur une coupe.
+- Sous-titres : 46 lignes (médiane 2 mots sur les lignes de 2 mots et plus, 23 lignes d'un seul mot), entrées : hard in ×29, fade in ×4, slide in ×4, type-on ×4, scale pop ×1.
+- Effets : 26 (click ×13, pop ×6, whoosh ×3, ding ×2, other ×2) ; 23 sur un texte, 0 sur une coupe.

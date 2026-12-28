@@ -1,13 +1,13 @@
 # download-2
 
-Source : `@r07qxo  - RΓñôDownload 2.MP4` — 40.667 s, 720×1280, 30 i/s, 9:16.
+Source : `Download 2.mp4` — 40.667 s, 720×1280, 30 i/s, 9:16.
 
-Verdict rea-video : Mixed production: code / template render 74% + screen recording / screenshot 17% + 3D render 9%; overlays: styled text, text labels, subtitles, title (composited in code / an editor); real material used: screen recording (11.9s), UI screenshot (2.8s); audio: voice + music 141.6BPM (to confirm, leaning stock library music) + 35 sound effects; packaging: 28 subtitle lines, styled text ×1, text labels ×14, 11 sound effects land on text / sticker pops
+Verdict rea-video : Mixed production: code / template render 74% + screen recording / screenshot 17% + 3D render 9%; overlays: text labels, subtitles, title (composited in code / an editor); real material used: screen recording (11.9s), UI screenshot (2.8s); audio: voice + music 141.6BPM (to confirm, leaning stock library music) + 35 sound effects; packaging: 27 subtitle lines, text labels ×13, 12 sound effects land on text / sticker pops
 
 ## Règles retenues
 
-- Sous-titres : 28 lignes, médiane 3 mots sur les lignes de 2 mots et plus (16 d'un seul mot), entrée dominante « hard in ».
-- 11 effets sur 35 tombent sur l'apparition d'un texte.
+- Sous-titres : 27 lignes, médiane 3 mots sur les lignes de 2 mots et plus (10 d'un seul mot), entrée dominante « hard in ».
+- 12 effets sur 35 tombent sur l'apparition d'un texte.
 - 3 effets tombent sur une coupe.
 - Familles d'effets dominantes : whoosh ×21, other ×6, click ×4.
 - Musique à 141.6 BPM, 18 % des coupes sur un beat.
@@ -34,6 +34,6 @@ Verdict rea-video : Mixed production: code / template render 74% + screen record
 
 ## Textes et son
 
-- Sous-titres : 28 lignes (médiane 3 mots sur les lignes de 2 mots et plus, 16 lignes d'un seul mot), entrées : hard in ×18, type-on ×2, fade in ×1, scale pop ×1.
-- Effets : 35 (whoosh ×21, other ×6, click ×4, pop ×3, ding ×1) ; 11 sur un texte, 3 sur une coupe.
+- Sous-titres : 27 lignes (médiane 3 mots sur les lignes de 2 mots et plus, 10 lignes d'un seul mot), entrées : hard in ×18, type-on ×2, fade in ×1.
+- Effets : 35 (whoosh ×21, other ×6, click ×4, pop ×3, ding ×1) ; 12 sur un texte, 3 sur une coupe.
 - Musique : 141.6 BPM ; 18 % des coupes sur un beat.

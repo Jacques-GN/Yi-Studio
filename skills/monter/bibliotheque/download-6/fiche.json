@@ -1,0 +1,86 @@
+{
+ "version": 1,
+ "id": "download-6",
+ "source": {
+  "fichier": "Download 6.mp4",
+  "sha256": "f0e70d9f151dd809d8ee040de478efabd6b2e5bd59401cb3f7545c47d08c9bcd",
+  "duree_s": 55.233,
+  "largeur": 720,
+  "hauteur": 1280,
+  "ips": 30.0,
+  "ratio": "9:16"
+ },
+ "verdict": "code / template render 100%; audio: voice + 32 sound effects; packaging: 78 subtitle lines, 15 sound effects land on text / sticker pops",
+ "production": [
+  {
+   "type": "code_render",
+   "secondes": 55.23,
+   "part": 1.0
+  }
+ ],
+ "rythme": {
+  "plans": 2,
+  "coupes_par_minute": 1.1,
+  "duree_mediane_s": 27.62,
+  "plus_court_s": 5.366,
+  "plus_long_s": 49.867
+ },
+ "plans": [
+  {
+   "n": 1,
+   "debut_s": 0.0,
+   "fin_s": 49.867,
+   "duree_s": 49.867,
+   "transition": "start"
+  },
+  {
+   "n": 2,
+   "debut_s": 49.867,
+   "fin_s": 55.233,
+   "duree_s": 5.366,
+   "transition": "dissolve"
+  }
+ ],
+ "transitions": {
+  "dissolve": 1
+ },
+ "textes": {
+  "lignes_sous_titre": 78,
+  "mots_par_ligne_median": 4.0,
+  "lignes_d_un_mot": 16,
+  "entrees": {
+   "hard in": 72,
+   "scale pop": 1,
+   "slide in": 1
+  },
+  "couleurs": {
+   "grey": 31,
+   "black": 20,
+   "red": 13,
+   "white": 9,
+   "blue": 3,
+   "pink": 1,
+   "yellow": 1
+  }
+ },
+ "son": {
+  "bpm": null,
+  "coupes_sur_beat": null,
+  "effets": 32,
+  "familles": {
+   "click": 20,
+   "pop": 8,
+   "ding": 4
+  },
+  "effets_sur_texte": 15,
+  "effets_sur_coupe": 0
+ },
+ "regles": [
+  "Sous-titres : 78 lignes, médiane 4 mots sur les lignes de 2 mots et plus (16 d'un seul mot), entrée dominante « hard in ».",
+  "15 effets sur 32 tombent sur l'apparition d'un texte.",
+  "Familles d'effets dominantes : click ×20, pop ×8, ding ×4.",
+  "Transitions : dissolve ×1.",
+  "Rythme : 2 plans, 1.1 coupes/min, plan le plus long 49.867 s.",
+  "Production : code_render 100 %."
+ ]
+}

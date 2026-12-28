@@ -2,7 +2,7 @@
  "version": 1,
  "id": "download-2",
  "source": {
-  "fichier": "@r07qxo  - RΓñôDownload 2.MP4",
+  "fichier": "Download 2.mp4",
   "sha256": "65f1cced69c29ca28496046b100647fc0de7a5e2afd3db60eb8d11d34caded22",
   "duree_s": 40.667,
   "largeur": 720,
@@ -10,7 +10,7 @@
   "ips": 30.0,
   "ratio": "9:16"
  },
- "verdict": "Mixed production: code / template render 74% + screen recording / screenshot 17% + 3D render 9%; overlays: styled text, text labels, subtitles, title (composited in code / an editor); real material used: screen recording (11.9s), UI screenshot (2.8s); audio: voice + music 141.6BPM (to confirm, leaning stock library music) + 35 sound effects; packaging: 28 subtitle lines, styled text ×1, text labels ×14, 11 sound effects land on text / sticker pops",
+ "verdict": "Mixed production: code / template render 74% + screen recording / screenshot 17% + 3D render 9%; overlays: text labels, subtitles, title (composited in code / an editor); real material used: screen recording (11.9s), UI screenshot (2.8s); audio: voice + music 141.6BPM (to confirm, leaning stock library music) + 35 sound effects; packaging: 27 subtitle lines, text labels ×13, 12 sound effects land on text / sticker pops",
  "production": [
   {
    "type": "code_render",
@@ -128,19 +128,17 @@
   "wipe": 2
  },
  "textes": {
-  "lignes_sous_titre": 28,
-  "mots_par_ligne_median": 3.0,
-  "lignes_d_un_mot": 16,
+  "lignes_sous_titre": 27,
+  "mots_par_ligne_median": 3,
+  "lignes_d_un_mot": 10,
   "entrees": {
    "hard in": 18,
    "type-on": 2,
-   "fade in": 1,
-   "scale pop": 1
+   "fade in": 1
   },
   "couleurs": {
-   "grey": 14,
-   "white": 13,
-   "brown": 1
+   "grey": 15,
+   "white": 12
   }
  },
  "son": {
@@ -154,12 +152,12 @@
    "pop": 3,
    "ding": 1
   },
-  "effets_sur_texte": 11,
+  "effets_sur_texte": 12,
   "effets_sur_coupe": 3
  },
  "regles": [
-  "Sous-titres : 28 lignes, médiane 3 mots sur les lignes de 2 mots et plus (16 d'un seul mot), entrée dominante « hard in ».",
-  "11 effets sur 35 tombent sur l'apparition d'un texte.",
+  "Sous-titres : 27 lignes, médiane 3 mots sur les lignes de 2 mots et plus (10 d'un seul mot), entrée dominante « hard in ».",
+  "12 effets sur 35 tombent sur l'apparition d'un texte.",
   "3 effets tombent sur une coupe.",
   "Familles d'effets dominantes : whoosh ×21, other ×6, click ×4.",
   "Musique à 141.6 BPM, 18 % des coupes sur un beat.",

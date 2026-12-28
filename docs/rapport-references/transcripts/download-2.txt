@@ -1,0 +1,16 @@
+Cinq repos github gratuits qui font de Claude un vrai motion designer.
+Numéro 1, cinétique.
+Tu demandes une vidéo de lancement et Claude l'anime direct en code dans le style que tu veux.
+Numéro 2, réanimate.
+Tu lui montres une animation trouvée en ligne et il la recopie image par image.
+Numéro 3, mon préféré motion maxing.
+Le nom dit tout.
+Il ajuste le timing de chaque mouvement et ton animation a l'air faite par un vrai designer.
+Numéro 4, Librosa.
+Il trouve les bits de ta chanson et Claude calme les animations dessus.
+Numéro 5, Whisperix.
+Il ajoute les sous-titres calés à la millisecondes près.
+Tu mets les cinq ensembles et Claude te sort une vidéo complète du début à la fin.
+Lequel tu installes en premier ?
+Moi c'est Bartelomiu.
+Abonne-toi pour des astucia.
