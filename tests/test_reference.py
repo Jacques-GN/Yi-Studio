@@ -255,8 +255,8 @@ class TestStyleSousTitre(unittest.TestCase):
             self.assertEqual(reference.style_sous_titre(tmp)["mots_par_ligne"], 4)
 
     def test_bibliotheque_du_pack(self):
-        """Les deux fiches versionnées donnent bien le défaut de la v4 : 3 mots au plus, entrée franche."""
-        self.assertEqual(reference.style_sous_titre(), {"mots_par_ligne": 3, "entree": "franche"})
+        """Les neuf fiches versionnées donnent bien le défaut du gabarit : 2 mots par ligne, entrée franche."""
+        self.assertEqual(reference.style_sous_titre(), {"mots_par_ligne": 2, "entree": "franche"})
 
 
 class TestOutilRequis(unittest.TestCase):

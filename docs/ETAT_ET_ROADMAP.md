@@ -3,6 +3,11 @@
 **Date de consolidation : 21 décembre 2026.** Ce document synthétise l'état du dépôt et les priorités. Les points non vérifiés sont
 explicitement signalés. Les chiffres de tests doivent être revalidés en lançant la suite sur le poste courant.
 
+**Mise à jour du 28 décembre 2026** : les 9 références sont analysées (rapport `docs/RAPPORT_RETRO_INGENIERIE_REFERENCES.md`, annexes
+`docs/rapport-references/`, branche `feat/rapport-references`). 129 tests passent ; le test de la bibliothèque du pack est mis à jour (le pack
+passe de 2 à 9 fiches : médiane 2 mots par ligne, entrée franche). Les kits Remotion et HyperFrames livrés dans les annexes ne sont pas encore
+exécutés (voir §4).
+
 ## 1. Capacités présentes (à revalider sur chaque poste)
 
 - Pack Python `yi`, skills et agents.
@@ -25,7 +30,7 @@ Ne pas déduire de cette liste que chaque capacité est installée sur chaque PC
 - Montage vertical v1 puis v2 avec 19 sous-titres : validés par le créateur.
 - Export 16:9 v3 puis v4 avec 19 sous-titres : rendus, contrôles techniques passés ; **revue humaine finale de v4 encore à faire**.
 - Whisper small : transcription de 97,742 s en 33,58 s sur la machine de référence, avec 16 threads.
-- Tests Python : **129 tests passent le 21/12/2026** (`python -m unittest discover -s tests`, 22,9 s).
+- Tests Python : **129 tests passent le 28/12/2026** (`python -m unittest discover -s tests`, 13,1 s) ; 129 le 21/12/2026.
 - Régie : 11 parcours Playwright rapportés réussis le 04/12/2026 ; lors de la passe du 21/12/2026 sur le PC de développement,
   `node --test tests/test_regie_navigateur.cjs` a produit des timeouts intermittents (attente de rendu/lecture vidéo Chromium),
   à relancer sur un poste stable. Aucun changement de la régie n'a été fait dans cette passe.
@@ -40,9 +45,13 @@ inserts et sound design.
 ## 3. REA-Video et références
 
 - REA-Video 0.1.0 est installé dans le runtime local dédié par `yi installer` (dépendance, licence Apache-2.0).
-- Deux analyses de références effectuées (Download 2 et Download 5) ; fiches de style dans `skills/monter/bibliotheque/<id>/`.
-- **Download 3 et Download 4 restent à analyser.** L'analyse de Download 3 est **déléguée** à un collaborateur/PC plus performant : voir
-  `docs/DELEGATION.md`. Download 6 est moins prioritaire et semble impliquer davantage de 3D.
+- Neuf analyses de références effectuées (Download, Download 2 … Download 9) : rea-video (`--lang en`) + whisper.cpp local (`-l fr`) +
+  revue visuelle ; fiches de style dans `skills/monter/bibliotheque/<id>/`.
+- **Délégation D1/D2 close** (`docs/DELEGATION.md`) : Download 3 et Download 4 ont été analysées le 28/12/2026 avec les 7 autres.
+- Rapport autonome de rétro-ingénierie : `docs/RAPPORT_RETRO_INGENIERIE_REFERENCES.md` ; annexes `docs/rapport-references/`
+  (`design-tokens.json`, 9 JSON de données, notes, extraits rea, transcripts, kits Remotion et HyperFrames, skill copiable, checklist QA).
+  Limites : transcripts whisper à corriger sur les noms propres, pas de VLM (revue visuelle humaine), verdicts de production rea corrigés
+  dans `lecture_critique`.
 - Le rôle visé est l'analyse visuelle de référence et l'extraction d'observations réutilisables, pas la reconstruction automatique garantie
   de chaque animation. Vérifier l'installation et les sorties sur chaque poste.
 
@@ -75,8 +84,10 @@ inserts et sound design.
 - contradictions historiques supprimées de README et documentation.
 
 ### P1 — preuve de production avancée (priorité V1)
-- analyser Download 3 (délégué) ;
-- concevoir une représentation structurée des éléments UI, titres, graphiques, inserts, transitions et sons ;
+- analyser Download 3 (délégué) → **fait le 28/12/2026**, avec les 8 autres références ;
+- tester les kits Remotion et HyperFrames livrés (installation, types, lint, rendu de Download 4) ;
+- concevoir une représentation structurée des éléments UI, titres, graphiques, inserts, transitions et sons (tokens et composants livrés
+  dans `docs/rapport-references/`) ;
 - connecter au moins un vrai gabarit au contrat `scenes.json` ;
 - produire et faire valider un cycle réel avec ces éléments ;
 - conserver preuves, captures et métriques de rendu ;
