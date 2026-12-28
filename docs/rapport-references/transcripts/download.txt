@@ -1,0 +1,9 @@
+L'équipe qui a recréé toutes les appliques d'Adob et de Microsoft vient de sortir un truc de fou.
+Ils ont créé une applique gratuite qui te permet de faire du reverse engineering et de reconstruire n'importe quoi.
+Ça s'appelle "Craft Anything".
+Tu la pointes sur n'importe quel site appliqué ou bien jeu.
+Tu les dis ce que tu veux, genre recréer ce site et t'appuies sur "Démarrer".
+D'abord, elle parcourt tout le site d'origine et note chaque page, chaque couleur, chaque police et chaque espacement.
+Ensuite, ton propre cloud code prend le relais et en construit une toute nouvelle version dans le langage que tu veux.
+Une fois que c'est construit, "Craft Anything" part ta version à l'original et continue de la corriger jusqu'à ce que les deux soient quasiment identiques.
+C'est entièrement gratuit et open source donc si tu veux le tester toi-même, comment te clone et je t'envoie le lien directement.

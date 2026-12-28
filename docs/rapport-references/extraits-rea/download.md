@@ -1,0 +1,348 @@
+# Extraction rea-video — download
+
+- fichier : Download.mp4 — 720x1280, 30.0 fps, 41.9 s, h264, ratio 9:16
+- encoder/container : AVC Coding / mov,mp4,m4a,3gp,3g2,mj2
+- verdict rea : Mixed production: live action or AI, to confirm 67% + code / template render 33%; overlays: styled text, subtitles (composited in code / an editor); audio: 30 sound effects; packaging: 12 subtitle lines, styled text ×5, text labels ×297, 19 sound effects land on text / sticker pops
+- confiance : 0.531 ; plan moyen 8.38 s ; 5 plans
+- production : ai_video 67% (28.23 s) ; code_render 33% (13.67 s)
+- overlays : huazi, subtitle
+- transitions : {"dissolve": 1, "start": 1, "wipe": 3}
+
+## Résumé packaging (rea)
+- 12 subtitle lines (middle, up to 1 rows): white text, keywords highlighted in red, line height 3.7%; entrance: hard in×6, type-on×3, scale pop×2; keywords change colour as they are spoken
+- styled text ×5 (large size, tilted, orange fill, multi-colour / gradient, thick outline, brown fill, red fill): "DANGERDANGERDA", "9:41", "C", "GRATUIT", "CLONE @sa1 min"
+- text label ×297 (8 of them follow an object): "ArtCraft", "Membres", "Pr", "A", "Ae40", "Photoshop" …
+- SFX hits on: text label in ×18, subtitle in ×1
+- Placed by spoken line ×2 (with new wording they follow the line, not the old second): text label "espacements" → 0.2s into "et chaque espaceme", on "espacement", text label "Langage" → 0.3s before "langage", on "langage"
+
+## Plans
+| # | début | fin | durée | transition | type rea | événements motion |
+|---|---|---|---|---|---|---|
+| 1 | 0.0 | 13.4 | 13.4 | start | ai_video | 0 |
+| 2 | 13.4 | 19.667 | 6.267 | wipe | code_render | 13 |
+| 3 | 19.667 | 28.167 | 8.5 | dissolve | ai_video | 0 |
+| 4 | 28.167 | 35.567 | 7.4 | wipe | code_render | 8 |
+| 5 | 35.567 | 41.9 | 6.333 | wipe | ai_video | 0 |
+
+## Textes OCR par plan (dédupliqués, horodatés)
+- plan 1 (0.0–13.4) : ArtCraft [0.0] | @storytold [0.0] | Membres [0.0] | Outils et modeles open source pour createurs et makers [0.0] | getartcraft.com [0.0] | Ai [0.0] | Pr. [0.0] | Ps [0.0] | Ae [0.0] | A [0.0] | Photoshop [0.0] | Pr [0.5] | Photoshope [0.5] | W [0.5] | L'equipe [0.5] | L'equipe qui a [1.0] | recree [1.0] | PhotoCraft [1.5] | toutes [1.5] | Adobe [2.0] | PsI [2.0] | ILLustrator [2.0] | VectorCraft [2.0] | Preniere [2.0] | Lr [2.0] | Afte [2.0] | Ps Mi [2.5] | IlLustrator [2.5] | FilaCraft [2.5]
+- plan 2 (13.4–19.667) : Creer ma propre version [13.5] | Travailler sur mon projet [13.5] | Juste regarder a I'interieur [13.5] | Que voulez-vous creer ? [13.5] | Choisissez quoi recreer, dites ce que vous voulez,puis appuyez sur Demarrer. [13.5] | Que voulez-vous recr [13.5] | Courses [13.5] | O citrons [13.5] | Rien-partir [13.5] | Un site wel [13.5] | Une app [13.5] | de zero [13.5] | direct [13.5] | Tapez I'adresse du site web: [13.5] | honey.com [13.5] | KNOW YOUR HONEY [13.5] | https://www.busybeehoney.com [13.5] | Dites ce que vous voulez [13.5] | Construit par [13.5] | Automatique (Claude Code) [13.5] | Demarrer [13.5] | Enregistre dans un nouveau dossier ~/Documents/Craft Anything [13.5] | appli ou bien [13.5] | Choisissez quoi recreer, dites ce que vous voulez, puis appuyez sur Demarrer. [14.0] | Que voulez-vous recree [14.0] | Une appli [14.0] | Un site web [14.0] | busyboehoney.com [14.0] | Entree pour envoyerMaj+Entree pour aller a la ligne [14.0] | Construitpar [14.0] | appli ou bien jeu, [14.0] | Juste regarder a l'interieur [14.5] | Que voulez-vous recreer ? [14.5] | Un jeu [14.5] | TapezI'adresse du site web: [14.5] | Entree pour envoyerMaj+E [14.5] | e pour aller a la ligne [14.5] | tului [14.5] | dis [14.5] | Rienpartir [15.0] | } Unjeu [15.0]
+- plan 3 (19.667–28.167) : Etudier [20.0] | Construire [20.0] | Verifier [20.0] | Pret [20.0] | busybeehoney [20.0] | ORIGINAL [20.0] | BUSY BES [20.0] | 12 pages [20.0] | KNOW YOUR HONEY [20.0] | /contact [20.0] | COMMENTS? [20.0] | AMERICAS [20.0] | genome 0/24 bases [20.0] | 1000000 [20.0] | et note [20.0] | busybeehoney. [20.5] | OUESTIONS? [20.5] | MAENTS? [20.5] | KNOWYO [20.5] | BUSY BE [20.5] | OOOX [20.5] | et note chaquepage, [20.5] | #382722 [21.0] | BEE [21.0] | YUR HONEY [21.0] | KNOW [21.0] | QUESTIONS? [21.0] | COMLMENTS? [21.0] | genome [21.0] | 8/24 bases [21.0] | 12pages [21.0] | pages [21.0] | chaque [21.0] | couleur, [21.0] | BUST BEE [21.5] | COMMLENTS? [21.5] | #6FA162 [21.5] | #A0342A [21.5] | 6AACC2 [21.5] | 18/24 bases [21.5] | couLeurs [21.5]
+- plan 4 (28.167–35.567) : Craft Anything [28.5] | busybeehoney.com [28.5] | Salle blanche [28.5] | 0X [28.5] | KNOW YOUR HONEY [28.5] | En cours [28.5] | Source https://www.busybeehoney.com [28.5] | Progression [28.5] | Etudier [28.5] | Termine [28.5] | Construire [28.5] | Verifier [28.5] | Pret [28.5] | Ressemblance [28.5] | Unefois [28.5] | Une fois que c'est construit, [29.0] | ORIGINAL [29.5] | TA VERSION [29.5] | busybeel [29.5] | noney.con [29.5] | Craft [29.5] | busybeeh [30.0] | noney.com [30.0] | localhost5173 [30.5] | KNOW YOUR HONEY KNOW YOUR HONEY [30.5] | 49 % [30.5] | ta [30.5] | localhost:5173 [31.0] | Xtitre [31.0] | Ximage [31.0] | couLeurs [31.0] | X3 ecarts [31.0] | 61% [31.0] | VERSION [31.0] | versionaI'originale [31.0]
+- plan 5 (35.567–41.9) : Verifier Pret [36.0] | KNOW YOUR HONEY KNOW YOUR HONEY [36.0] | Ressemblance [36.0] | 93% [36.0] | storytold /craft-anythina [36.0] | Comprendre comment mar [36.0] | et fabriquer le tien. [36.0] | ORust *43,0k [36.0] | GRATUIT [36.0] | C'est entierement [36.0] | Etudiere [36.5] | Construire [36.5] | storytold /craft-anything [36.5] | Public [36.5] | Comprendre comment marche n'importe quel logiciel, [36.5] | ORust *43,3k [36.5] | MIT ou Apache-2.0 [36.5] | et [36.5] | Etudier Construire [37.0] | storytold/ craft-anything [37.0] | Rust *43,3k [37.0] | </>Code [37.0] | Local [37.0] | Codespaces [37.0] | Cloner [37.0] | HTTPS [37.0] | SSH [37.0] | GitHub CLI [37.0] | https://github.com/storytold/craft-anything.git [37.0] | Cloner avec I'URL wel [37.0] | open source. [37.0] | Rust 43,3k [37.5] | SSH GitHub CLI [37.5] | Copie! [37.5] | Cloner avec I'URL web. [37.5] | Donc si [37.5] | Craft Anything v0.6.1 [38.0] | Derniere [38.0] | v0.6.1 [38.0] | storytold / craft-anything [38.0]
+
+## Pistes de texte (packaging.text_cues) — indices par bande
+- ('label', 'middle', 10) : 40 cues ; 0.8–39.1 ; ex. « recree » (fill #f9f7f3, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 15) : 30 cues ; 2.0–41.9 ; ex. « PhotoCraft » (fill #b2b2b2, anim_in fade, anim_out cut_out, reveal False)
+- ('label', 'middle', 3) : 30 cues ; 0.0–41.9 ; ex. « Pr » (fill #3e3d61, anim_in None, anim_out cut_out, reveal False)
+- ('label', 'middle', 11) : 28 cues ; 0.5–41.9 ; ex. « W » (fill #f0fafc, anim_in pop, anim_out cut_out, reveal False)
+- ('label', 'middle', 5) : 20 cues ; 0.0–34.0 ; ex. « A » (fill #675a58, anim_in None, anim_out cut_out, reveal False)
+- ('label', 'middle', 14) : 19 cues ; 2.0–41.6 ; ex. « Photoshop » (fill #0e0f10, anim_in slide, anim_out pop_out, reveal False)
+- ('label', 'middle', 20) : 18 cues ; 2.0–35.6 ; ex. « After Effects » (fill #0d0e10, anim_in reveal, anim_out cut_out, reveal True)
+- ('label', 'middle', 35) : 17 cues ; 5.8–33.1 ; ex. «  Windows » (fill #f1f3f6, anim_in None, anim_out cut_out, reveal False)
+- ('label', 'top', 0) : 17 cues ; 0.0–41.6 ; ex. « ArtCraft » (fill #f9fbfe, anim_in None, anim_out cut_out, reveal False)
+- ('scene', 'top', 2) : 16 cues ; 6.2–41.9 ; ex. « HIT ou Apache-2.8 » (fill #e29597, anim_in cut, anim_out None, reveal False)
+- ('label', 'middle', 27) : 15 cues ; 2.7–41.9 ; ex. « Excel » (fill #161718, anim_in fade, anim_out cut_out, reveal False)
+- ('label', 'middle', 36) : 15 cues ; 6.5–31.6 ; ex. « AMERICA'S/-RawHloney » (fill #6c4f4b, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 6) : 15 cues ; 0.0–26.6 ; ex. « Photoshop » (fill #0c0d0f, anim_in None, anim_out None, reveal False)
+- ('scene', 'middle', 21) : 13 cues ; 2.4–39.6 ; ex. « Acrobat » (fill #5a5859, anim_in cut, anim_out fade_out, reveal False)
+- ('label', 'middle', 29) : 12 cues ; 10.0–41.9 ; ex. « HONEY » (fill #cabfba, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 7) : 11 cues ; 21.0–41.6 ; ex. « #382722 » (fill #0e1013, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 16) : 11 cues ; 2.0–41.6 ; ex. « IlLustrator » (fill #131011, anim_in fade, anim_out None, reveal False)
+- ('label', 'top', 8) : 10 cues ; 0.0–19.7 ; ex. « Outils et modeles open source pour createurs et makers » (fill #a8a8ae, anim_in None, anim_out cut_out, reveal False)
+- ('label', 'middle', 25) : 9 cues ; 2.5–41.9 ; ex. « LightCraft » (fill #484344, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 38) : 9 cues ; 7.0–37.5 ; ex. « FROW THE woME er woxt » (fill #342622, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 8) : 9 cues ; 19.4–41.6 ; ex. « EXPLORE HONEY » (fill #222835, anim_in cut, anim_out cut_out, reveal False)
+- ('subtitle', 'middle', 33) : 9 cues ; 10.0–36.4 ; ex. « Ca s'appelle » (fill #f9f7f3, anim_in pop, anim_out cut_out, reveal False)
+- ('label', 'top', 1) : 8 cues ; 0.0–17.1 ; ex. « Membres » (fill #1f2026, anim_in None, anim_out cut_out, reveal False)
+- ('label', 'middle', 1) : 7 cues ; 17.0–41.6 ; ex. « direct » (fill #fadcda, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 19) : 7 cues ; 2.0–39.6 ; ex. « Lr » (fill #3c9fec, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 41) : 7 cues ; 8.9–26.6 ; ex. « SCORE 7 » (fill #04210a, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 10) : 7 cues ; 0.1–41.9 ; ex. « L'equipe qui a » (fill #fafbfc, anim_in reveal, anim_out cut_out, reveal True)
+- ('scene', 'middle', 49) : 7 cues ; 12.0–41.1 ; ex. « Que voulez-vous creer ? » (fill #f6f8fc, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 39) : 6 cues ; 7.5–38.1 ; ex. « AA TAY Birdie » (fill #5a585c, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'top', 13) : 6 cues ; 13.5–33.6 ; ex. « Rien-partir » (fill #f5f3f6, anim_in fade, anim_out cut_out, reveal False)
+- ('label', 'top', 7) : 6 cues ; 0.0–23.3 ; ex. « @storytold » (fill #0c0f14, anim_in None, anim_out cut_out, reveal False)
+- ('scene', 'top', 34) : 6 cues ; 5.5–35.6 ; ex. « OGRATUIT » (fill #feede9, anim_in fade, anim_out None, reveal False)
+- ('scene', 'top', 40) : 6 cues ; 8.5–35.6 ; ex. « OGRATUIT » (fill #fee5e3, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 13) : 5 cues ; 2.0–25.1 ; ex. « Ps Mi » (fill #3aa1ee, anim_in reveal, anim_out cut_out, reveal True)
+- ('label', 'middle', 37) : 5 cues ; 6.9–37.1 ; ex. « du » (fill #130c10, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 12) : 5 cues ; 2.0–19.7 ; ex. « Adobe » (fill #d41412, anim_in cut, anim_out None, reveal False)
+- ('scene', 'middle', 23) : 5 cues ; 2.4–37.5 ; ex. « PdfCraft » (fill #979092, anim_in cut, anim_out fade_out, reveal False)
+- ('scene', 'middle', 24) : 5 cues ; 2.5–35.6 ; ex. « FilaCraft » (fill #b1b2b4, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 33) : 5 cues ; 14.5–41.9 ; ex. « dis » (fill #faf4ef, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'bottom', 74) : 4 cues ; 38.5–38.6 ; ex. « @ja.. 4 min Repondre » (fill #27282e, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 4) : 4 cues ; 3.7–37.6 ; ex. « NGER-DANGER-DANGER/DANGERDANGEn » (fill #d5313b, anim_in reveal, anim_out cut_out, reveal True)
+- ('scene', 'middle', 28) : 4 cues ; 3.0–33.4 ; ex. « Bord » (fill #18191a, anim_in None, anim_out slide_out, reveal False)
+- ('scene', 'middle', 46) : 4 cues ; 10.9–41.9 ; ex. « 43,3kMIT ou Apache-2.0 » (fill #cec6b6, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'top', 48) : 4 cues ; 12.0–41.9 ; ex. « Juste regarder a I'interieur » (fill #808188, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 30) : 3 cues ; 4.4–33.3 ; ex. « GER » (fill #140c0c, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 44) : 3 cues ; 14.5–18.6 ; ex. « e pour aller a la ligne » (fill #55575d, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 45) : 3 cues ; 10.5–20.7 ; ex. « Craft Anything » (fill #f0485b, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 61) : 3 cues ; 18.0–30.1 ; ex. « KNOW YOUR HONEY » (fill #f0e7d2, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 63) : 3 cues ; 26.0–41.9 ; ex. «  writKNOW YOUR HONEY » (fill #461718, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 14) : 3 cues ; 4.0–33.1 ; ex. « Craft » (fill #474448, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 3) : 3 cues ; 6.5–38.6 ; ex. « busybeehoney.com/BUSY BEE » (fill #c4858a, anim_in fade, anim_out None, reveal False)
+- ('scene', 'middle', 50) : 3 cues ; 12.0–41.6 ; ex. «  Unjeu » (fill #17191e, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 9) : 3 cues ; 8.9–19.7 ; ex. « site » (fill #161416, anim_in cut, anim_out fade_out, reveal False)
+- ('scene', 'top', 47) : 3 cues ; 12.0–37.6 ; ex. « Salle blanche » (fill #bdbebf, anim_in cut, anim_out cut_out, reveal False)
+- ('subtitle', 'middle', 42) : 3 cues ; 8.9–31.9 ; ex. « n'importe quoi. » (fill #faf9f7, anim_in reveal, anim_out cut_out, reveal True)
+- ('label', 'middle', 0) : 2 cues ; 37.7–41.6 ; ex. « et fabriquer le tien. » (fill #a1a5ab, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 18) : 2 cues ; 2.0–22.6 ; ex. « Preniere » (fill #76171f, anim_in cut, anim_out pop_out, reveal False)
+- ('label', 'middle', 22) : 2 cues ; 2.4–9.8 ; ex. « Lightroon » (fill #3d3d40, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 67) : 2 cues ; 32.0–38.1 ; ex. « BUSY BEE » (fill #eddfce, anim_in None, anim_out cut_out, reveal False)
+- ('label', 'middle', 71) : 2 cues ; 38.3–41.9 ; ex. « toi-meme, » (fill #faf9f7, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'top', 60) : 2 cues ; 18.0–28.1 ; ex. « Construire/ORIGINAL » (fill #061014, anim_in reveal, anim_out slide_out, reveal True)
+- ('label', 'top', 62) : 2 cues ; 21.5–32.0 ; ex. « BUST BEE » (fill #f0e2d5, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 15) : 2 cues ; 19.5–37.6 ; ex. « genome 0/24 bases » (fill #202224, anim_in fade, anim_out fade_out, reveal False)
+- ('scene', 'middle', 2) : 2 cues ; 0.0–6.1 ; ex. « Ai ong » (fill #63400f, anim_in None, anim_out cut_out, reveal True)
+- ('scene', 'middle', 34) : 2 cues ; 14.0–41.6 ; ex. « de zero » (fill #f4f6fa, anim_in fade, anim_out None, reveal False)
+- ('scene', 'middle', 40) : 2 cues ; 20.0–22.6 ; ex. « KNOW YOUR HONEY » (fill #753029, anim_in cut, anim_out None, reveal False)
+- ('scene', 'middle', 44) : 2 cues ; 9.0–14.6 ; ex. « Serpent » (fill #150d11, anim_in cut, anim_out None, reveal False)
+- ('scene', 'top', 0) : 2 cues ; 17.5–27.6 ; ex. « Verifier » (fill #1c2228, anim_in pop, anim_out None, reveal False)
+- ('scene', 'top', 9) : 2 cues ; 0.0–8.4 ; ex. « getartcraft.com » (fill #11284f, anim_in None, anim_out cut_out, reveal False)
+- ('huazi', 'bottom', 75) : 1 cues ; 38.5–38.6 ; ex. « CLONE/@sa1 min » (fill #0c0e12, anim_in cut, anim_out cut_out, reveal False)
+- ('huazi', 'middle', 32) : 1 cues ; 5.0–5.1 ; ex. « DANGERDANGERDANGER » (fill #100b0d, anim_in cut, anim_out cut_out, reveal False)
+- ('huazi', 'middle', 43) : 1 cues ; 9.0–9.6 ; ex. « 9:41 » (fill #ba882e, anim_in None, anim_out cut_out, reveal False)
+- ('huazi', 'middle', 64) : 1 cues ; 26.5–26.6 ; ex. « C » (fill #410a0f, anim_in cut, anim_out cut_out, reveal False)
+- ('huazi', 'middle', 68) : 1 cues ; 32.0–33.2 ; ex. « AMERICA'S » (fill #68403d, anim_in cut, anim_out cut_out, reveal False)
+- ('huazi', 'middle', 70) : 1 cues ; 37.6–38.1 ; ex. « GRATUIT » (fill #f44151, anim_in None, anim_out cut_out, reveal False)
+- ('label', 'bottom', 72) : 1 cues ; 38.4–38.6 ; ex. « dre » (fill #272224, anim_in reveal, anim_out cut_out, reveal False)
+- ('label', 'bottom', 73) : 1 cues ; 38.5–38.6 ; ex. « Commentaira » (fill #bebec4, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'bottom', 76) : 1 cues ; 38.5–38.6 ; ex. « CLONE » (fill #0c0e12, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 17) : 1 cues ; 2.0–3.6 ; ex. « VectorCraft » (fill #781922, anim_in fade, anim_out None, reveal False)
+- ('label', 'middle', 26) : 1 cues ; 2.5–3.7 ; ex. « EffectCraft » (fill #828080, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 31) : 1 cues ; 5.0–5.1 ; ex. « DANGER » (fill #f6f3ee, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 33) : 1 cues ; 5.0–5.1 ; ex. « DAN( » (fill #f1c22e, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 43) : 1 cues ; 9.0–9.9 ; ex. « 9:41 » (fill #6e4604, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 51) : 1 cues ; 12.0–13.1 ; ex. « Rien-partir/de zero » (fill #34353b, anim_in reveal, anim_out None, reveal True)
+- ('label', 'middle', 52) : 1 cues ; 12.0–13.3 ; ex. « Construit par » (fill #0c0f14, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 53) : 1 cues ; 12.0–13.3 ; ex. « Automatique (Claude Code)/ Enregistre dans un nouveau dossier ~/Documents/Craft Anything » (fill #0c0f14, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 65) : 1 cues ; 28.0–28.1 ; ex. « Unr » (fill #9a9ea5, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 66) : 1 cues ; 30.3–30.9 ; ex. « 49 % » (fill #fafbfc, anim_in pop, anim_out pop_out, reveal False)
+- ('label', 'middle', 69) : 1 cues ; 33.5–34.0 ; ex. « AA » (fill #f7f5f8, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'top', 54) : 1 cues ; 13.5–17.1 ; ex. « Creer ma propre version » (fill #f1f3f6, anim_in fade, anim_out cut_out, reveal False)
+- ('label', 'top', 55) : 1 cues ; 13.5–17.1 ; ex. « Travailler sur mon projet » (fill #b6b9be, anim_in fade, anim_out cut_out, reveal False)
+- ('label', 'top', 56) : 1 cues ; 13.5–17.1 ; ex. « Juste regarder a I'interieur » (fill #b9bac2, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'top', 57) : 1 cues ; 13.5–17.1 ; ex. « Que voulez-vous creer ? » (fill #f6f8fc, anim_in fade, anim_out cut_out, reveal False)
+- ('label', 'top', 58) : 1 cues ; 13.5–16.6 ; ex. « Choisissez quoi recreer, dites ce que vous voulez, puis appuyez sur Demarrer. » (fill #b7babf, anim_in fade, anim_out pop_out, reveal False)
+- ('scene', 'middle', 29) : 1 cues ; 3.8–5.1 ; ex. « DANGER » (fill #4a342c, anim_in None, anim_out None, reveal False)
+- ('scene', 'middle', 31) : 1 cues ; 6.5–8.1 ; ex. « KNOW YOUR HONEY » (fill #d99590, anim_in fade, anim_out pop_out, reveal False)
+- ('scene', 'middle', 35) : 1 cues ; 6.5–7.1 ; ex. « TASTE YOs CAN TRACE » (fill #634c42, anim_in slide, anim_out None, reveal False)
+- ('scene', 'middle', 38) : 1 cues ; 9.0–9.6 ; ex. «  Idees voyage » (fill #484042, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 4) : 1 cues ; 0.0–1.7 ; ex. « Ps » (fill #29a6fa, anim_in None, anim_out cut_out, reveal False)
+- ('scene', 'middle', 42) : 1 cues ; 14.5–15.3 ; ex. « ce que tuveux, » (fill #908d91, anim_in reveal, anim_out cut_out, reveal False)
+- ('scene', 'middle', 5) : 1 cues ; 24.5–26.1 ; ex. « craft-anythingconnecte » (fill #7ca684, anim_in None, anim_out None, reveal False)
+- ('scene', 'middle', 7) : 1 cues ; 41.0–41.6 ; ex. « CLONE » (fill #303036, anim_in fade, anim_out None, reveal False)
+- ('scene', 'top', 59) : 1 cues ; 18.0–35.6 ; ex. « Pret » (fill #7c8185, anim_in None, anim_out cut_out, reveal False)
+- ('scene', 'top', 60) : 1 cues ; 28.8–37.6 ; ex. « Construire » (fill #f5f9fa, anim_in None, anim_out fade_out, reveal False)
+- ('scene', 'top', 77) : 1 cues ; 38.7–41.9 ; ex. « Craft Anything » (fill #fcfcfc, anim_in cut, anim_out None, reveal False)
+
+### Cues « subtitle / scene / huazi » (texte, t0–t1, anim_in, anim_out, style)
+- 0.0–5.1 « Ai ong » [scene/middle in:None out:cut_out fill:#63400f]
+- 0.0–1.7 « Ps » [scene/middle in:None out:cut_out fill:#29a6fa]
+- 0.0–5.6 « getartcraft.com » [scene/top in:None out:cut_out fill:#11284f]
+- 0.1–1.2 « L'equipe qui a » [scene/middle in:reveal out:cut_out fill:#fafbfc]
+- 2.0–5.6 « Adobe » [scene/middle in:cut out:None fill:#d41412]
+- 2.0–4.1 « IlLustrator » [scene/middle in:fade out:None fill:#131011]
+- 2.5–5.6 « FilaCraft » [scene/middle in:cut out:cut_out fill:#b1b2b4]
+- 2.4–3.6 « Acrobat » [scene/middle in:cut out:fade_out fill:#5a5859]
+- 2.4–5.9 « PdfCraft » [scene/middle in:cut out:fade_out fill:#979092]
+- 3.0–3.8 « Bord » [scene/middle in:None out:slide_out fill:#18191a]
+- 2.7–3.4 « PowerPoint » [scene/middle in:cut out:cut_out fill:#171819]
+- 3.8–5.1 « DANGER » [scene/middle in:None out:None fill:#4a342c]
+- 4.0–5.1 « Craft » [scene/middle in:cut out:cut_out fill:#474448]
+- 5.0–5.1 « DANGERDANGERDANGER » [huazi/middle in:cut out:cut_out fill:#100b0d]
+- 4.9–5.6 « Ils ont cree une appli gratuite » [scene/middle in:reveal out:None fill:#8e8d91]
+- 5.5–6.1 « OGRATUIT » [scene/top in:fade out:None fill:#feede9]
+- 5.5–6.1 « MIT ou Apache-2.0 » [scene/middle in:fade out:slide_out fill:#fee2df]
+- 6.0–6.6 « qui te permet de » [scene/middle in:reveal out:slide_out fill:#faf9fb]
+- 6.1–8.4 « OGRATUIT/HIT ou Apache-2.8 » [scene/top in:None out:cut_out fill:#faf1eb]
+- 6.3–8.4 « macOs/Linux/v0.6.1 » [scene/top in:reveal out:cut_out fill:#18191d]
+- 6.2–8.1 « HIT ou Apache-2.8 » [scene/top in:cut out:None fill:#e29597]
+- 6.4–8.4 « v0.6.1 » [scene/middle in:cut out:cut_out fill:#656565]
+- 6.5–7.1 « busybeehoney.com/BUSY BEE » [scene/middle in:fade out:None fill:#c4858a]
+- 6.5–7.1 « TASTE YOs CAN TRACE » [scene/middle in:slide out:None fill:#634c42]
+- 6.5–8.1 « KNOW YOUR HONEY » [scene/middle in:fade out:pop_out fill:#d99590]
+- 7.5–8.3 « 80px » [scene/middle in:cut out:cut_out fill:#755a60]
+- 8.5–8.6 « OGRATUIT » [scene/top in:cut out:cut_out fill:#fee5e3]
+- 8.5–9.6 « KNOW YOUR HONEY » [scene/top in:None out:None fill:#f2e6d8]
+- 8.5–9.9 « KNOW YOUR HONEY » [scene/top in:None out:cut_out fill:#f3dcd2]
+- 8.9–9.9 « site » [scene/middle in:cut out:fade_out fill:#161416]
+- 9.0–9.6 « 9:41 » [huazi/middle in:None out:cut_out fill:#ba882e]
+- 9.0–9.6 «  Idees voyage » [scene/middle in:cut out:cut_out fill:#484042]
+- 9.0–9.6 « lait d'avoine » [scene/middle in:cut out:cut_out fill:#261f21]
+- 9.0–9.6 « O citrons/O pain » [scene/middle in:cut out:cut_out fill:#1f2021]
+- 9.0–9.6 « Sport » [scene/middle in:cut out:cut_out fill:#9e9a99]
+- 9.0–9.6 « Serpent » [scene/middle in:cut out:None fill:#150d11]
+- 8.9–9.9 « n'importe quoi. » [subtitle/middle in:reveal out:cut_out fill:#faf9f7]
+- 10.0–11.5 « Ca s'appelle » [subtitle/middle in:pop out:cut_out fill:#f9f7f3]
+- 10.4–11.6 « KNOW YOUR HONEY » [scene/middle in:cut out:cut_out fill:#aaa49e]
+- 10.4–11.5 « Craft Anything. » [subtitle/middle in:reveal out:cut_out fill:#faf9f7]
+- 10.9–11.6 « 43,3kMIT ou Apache-2.0 » [scene/middle in:cut out:cut_out fill:#cec6b6]
+- 12.0–13.2 « Salle blanche » [scene/top in:cut out:cut_out fill:#bdbebf]
+- 12.0–13.0 « Creer ma propre version » [scene/top in:cut out:None fill:#50545c]
+- 12.0–13.2 « Juste regarder a I'interieur » [scene/top in:cut out:cut_out fill:#808188]
+- 12.0–13.0 « Que voulez-vous creer ? » [scene/middle in:cut out:cut_out fill:#f6f8fc]
+- 12.0–13.1 « Choisissez quoi recreer, dites ce que vous voulez, puis appuyez sur Demarrer. » [scene/middle in:cut out:slide_out fill:#0c0f14]
+- 12.0–13.0 « Que voulez-vous recreer? » [scene/middle in:cut out:None fill:#f6f8fc]
+- 12.0–13.2 «  Unjeu » [scene/middle in:cut out:cut_out fill:#17191e]
+- 12.0–13.2 « #Demarrer » [scene/middle in:cut out:cut_out fill:#f0f2ef]
+- 12.0–12.9 « sur n'importe » [scene/middle in:reveal out:cut_out fill:#f8f8f8]
+- 13.0–13.1 « Creer ma p » [scene/top in:cut out:cut_out fill:#65585c]
+- 13.0–13.2 « sur mon projet » [scene/top in:cut out:cut_out fill:#4e484e]
+- 13.0–13.1 « .miel » [scene/top in:cut out:cut_out fill:#c1a444]
+- 13.0–13.6 « O citrons » [scene/top in:None out:None fill:#a5a3a3]
+- 13.0–13.1 « reer ? » [scene/middle in:cut out:None fill:#f8f7f9]
+- 13.0–17.1 « https://www.busybeehoney.com » [scene/middle in:None out:cut_out fill:#f7f9fd]
+- 13.0–17.1 « Dites ce que vous voulez » [scene/middle in:None out:cut_out fill:#f6f7f9]
+- 13.0–14.2 « appli ou bien jeu, » [subtitle/middle in:reveal out:cut_out fill:#8a0f1f]
+- 13.5–17.1 « Un site web » [scene/top in:None out:cut_out fill:#eff7ff]
+- 13.5–17.1 « Tapez I'adresse du site web:/https://www.busybeehoney.com » [scene/middle in:reveal out:cut_out fill:#eceef2]
+- 13.5–16.6 « direct » [scene/middle in:fade out:pop_out fill:#8a091f]
+- 14.0–16.6 « de zero » [scene/middle in:fade out:None fill:#f4f6fa]
+- 14.0–17.1 « KNOW YOUR HONEY » [scene/middle in:fade out:cut_out fill:#ebe3d9]
+- 14.0–14.6 « Entree pour envoyerMaj+Entree pour aller a la ligne » [scene/middle in:fade out:None fill:#51545a]
+- 14.5–16.6 « Un jeu » [scene/top in:cut out:None fill:#edeff3]
+- 14.5–15.3 « dis » [scene/middle in:cut out:cut_out fill:#faf4ef]
+- 14.5–15.3 « ce que tuveux, » [scene/middle in:reveal out:cut_out fill:#908d91]
+- 17.2–17.8 « Progression » [scene/middle in:cut out:cut_out fill:#bfbfc5]
+- 17.5–22.6 « Verifier » [scene/top in:pop out:None fill:#1c2228]
+- 18.0–22.6 « Etudier » [scene/top in:None out:None fill:#753438]
+- 18.0–35.6 « Pret » [scene/top in:None out:cut_out fill:#7c8185]
+- 18.5–19.6 « TRACYOUR » [scene/middle in:cut out:cut_out fill:#6f442e]
+- 18.9–19.7 « MADE INTHE USA » [scene/middle in:cut out:cut_out fill:#3d4f57]
+- 18.9–19.7 « MADE IN THED » [scene/middle in:cut out:cut_out fill:#385359]
+- 19.0–19.3 « 02MADE IN THE USA » [scene/middle in:cut out:cut_out fill:#f0f2f3]
+- 19.5–22.6 « genome 0/24 bases » [scene/middle in:fade out:fade_out fill:#202224]
+- 20.0–21.0 « BUSY BES » [scene/top in:cut out:None fill:#a09083]
+- 20.0–20.6 « KNOW YOUR HONEY » [scene/middle in:cut out:None fill:#753029]
+- 20.5–22.6 « COMLMENTS? » [scene/middle in:None out:cut_out fill:#6ca9be]
+- 21.0–22.6 « KNOW YOUR HONEY » [scene/middle in:None out:cut_out fill:#f3e7d5]
+- 21.0–21.9 « couleur, » [scene/middle in:cut out:cut_out fill:#f9f7f3]
+- 21.5–21.6 « ORIGINAL » [scene/top in:cut out:cut_out fill:#3d4046]
+- 21.5–27.1 « busybeehoney.com » [scene/top in:None out:cut_out fill:#111316]
+- 22.3–23.1 « et chaque espacement. » [subtitle/middle in:cut out:cut_out fill:#f9f7f3]
+- 23.0–27.6 « Etudier /TA VERSIONE » [scene/top in:reveal out:None fill:#0b1012]
+- 23.5–37.6 « Verifier » [scene/top in:cut out:cut_out fill:#ce566f]
+- 23.2–24.4 « Ensuite,ton propre » [scene/middle in:reveal out:None fill:#918e92]
+- 24.5–26.1 « craft-anythingconnecte » [scene/middle in:None out:None fill:#7ca684]
+- 24.5–25.8 « prend le relais et en » [scene/middle in:reveal out:None fill:#fafbfc]
+- 25.0–25.6 « connecte » [scene/middle in:pop out:None fill:#2e6236]
+- 25.8–26.1 « L#3B2722 #F2EBD0 #FFCA5 » [scene/middle in:cut out:cut_out fill:#080a0e]
+- 26.5–26.6 « C » [huazi/middle in:cut out:cut_out fill:#410a0f]
+- 26.5–26.6 « ts » [scene/middle in:cut out:cut_out fill:#bc8880]
+- 26.3–27.0 « toute nouvelle » [scene/middle in:cut out:cut_out fill:#faf8f4]
+- 27.1–28.2 « Ta version » [scene/top in:cut out:cut_out fill:#666a70]
+- 27.1–28.6 « busybeehoney.com » [scene/top in:cut out:None fill:#f2e1d5]
+- 27.3–27.7 « langage » [subtitle/middle in:cut out:cut_out fill:#f9f7f3]
+- 28.3–28.8 « KNOW YOUR HONEY » [scene/top in:cut out:cut_out fill:#eee5d9]
+- 28.2–28.7 « Progression/Etudier » [scene/middle in:cut out:cut_out fill:#f6f8fc]
+- 28.8–37.6 « Construire » [scene/top in:None out:fade_out fill:#f5f9fa]
+- 29.5–35.6 « ORIGINAL » [scene/top in:pop out:cut_out fill:#eef2f3]
+- 29.5–31.6 « TA VERSION » [scene/top in:pop out:cut_out fill:#f8eaeb]
+- 29.3–32.0 « busybeeh » [scene/top in:cut out:cut_out fill:#bcb1b8]
+- 29.4–30.1 « KNOW YOUR HONEY » [scene/middle in:cut out:cut_out fill:#f5e8d8]
+- 30.5–33.6 « localhost:5173 » [scene/top in:cut out:None fill:#c6c7cf]
+- 30.5–31.1 « KNOW YOUR HONEY KNOW YOUR HONEY » [scene/middle in:fade out:cut_out fill:#f1e3d2]
+- 30.5–31.9 « ta » [subtitle/middle in:pop out:cut_out fill:#8d8c90]
+- 31.0–32.0 « Ressemblance » [scene/middle in:cut out:cut_out fill:#f3f7f8]
+- 31.0–32.0 « ORIGINAL » [scene/middle in:cut out:cut_out fill:#c3bfc2]
+- 30.5–35.6 « KNOW YOUR HONEY » [scene/middle in:None out:cut_out fill:#efe5d7]
+- 31.5–35.6 « KNOW YOUR HONEY » [scene/middle in:cut out:cut_out fill:#eee4d6]
+- 32.0–33.6 « TA VERSION » [scene/top in:cut out:fade_out fill:#f3dedd]
+- 32.0–33.2 « X image » [scene/middle in:cut out:cut_out fill:#fbe3e3]
+- 32.0–33.4 « couLeurs » [scene/middle in:cut out:cut_out fill:#f5f5f5]
+- 32.0–33.2 « BUSY BEE » [scene/middle in:cut out:cut_out fill:#663c34]
+- 32.0–33.2 « AMERICA'S » [huazi/middle in:cut out:cut_out fill:#68403d]
+- 32.0–33.4 « VERSION » [scene/middle in:cut out:cut_out fill:#ce8d9e]
+- 32.5–33.1 « tour » [scene/middle in:pop out:cut_out fill:#47c27d]
+- 33.0–33.1 « 213 » [scene/middle in:cut out:cut_out fill:#f3f5f9]
+- 32.8–33.2 « et continue de la corriger » [subtitle/middle in:cut out:cut_out fill:#f9f4f1]
+- 33.5–34.1 « 87 % » [scene/middle in:cut out:fade_out fill:#f4f8f9]
+- 33.2–34.6 « soient quasiment » [subtitle/middle in:None out:cut_out fill:#8f8d93]
+- 34.0–34.1 « URIVERSLUN » [scene/top in:cut out:cut_out fill:#e6cfcf]
+- 34.2–35.6 « TA VERSION » [scene/top in:cut out:cut_out fill:#fbe4e6]
+- 34.2–35.6 « localhost:5173 » [scene/top in:cut out:cut_out fill:#c0c2c9]
+- 34.5–35.6 « 93 % » [scene/middle in:fade out:cut_out fill:#df627c]
+- 34.8–35.4 « soient quasiment identiques. » [subtitle/middle in:cut out:cut_out fill:#f9f6f7]
+- 35.5–35.6 « busybe » [scene/top in:cut out:cut_out fill:#75665f]
+- 35.4–35.7 « C'est » [subtitle/middle in:cut out:cut_out fill:#f9f9f9]
+- 36.0–37.6 « Comprendre comment marche n'importe quel logiciel, » [scene/middle in:cut out:cut_out fill:#0b0f16]
+- 35.7–36.4 « C'est entierement » [subtitle/middle in:cut out:slide_out fill:#f9f7f3]
+- 36.0–37.1 « Rust *43,3k » [scene/middle in:cut out:cut_out fill:#dbad7d]
+- 36.1–37.5 « Public » [scene/middle in:cut out:cut_out fill:#6a6e74]
+- 36.5–37.5 « et fabriquer le tien. » [scene/middle in:None out:cut_out fill:#3f4349]
+- 37.5–37.6 « </>Code » [scene/middle in:cut out:cut_out fill:#dbf9e2]
+- 37.5–38.6 « Craft Anything » [scene/middle in:cut out:cut_out fill:#20242b]
+- 37.8–38.1 « Public » [scene/top in:pop out:cut_out fill:#2a2e35]
+- 37.6–38.1 « GRATUIT » [huazi/middle in:None out:cut_out fill:#f44151]
+- 37.7–38.1 « Rust *43,3k » [scene/middle in:cut out:cut_out fill:#bfafa5]
+- 38.0–38.1 « v0.6.1 » [scene/middle in:cut out:cut_out fill:#091016]
+- 37.6–38.7 « Donc si tu veux le tester » [scene/middle in:slide out:None fill:#8d8c90]
+- 38.5–38.6 « CLONE/@sa1 min » [huazi/bottom in:cut out:cut_out fill:#0c0e12]
+- 38.7–41.9 « Craft Anything » [scene/top in:cut out:None fill:#fcfcfc]
+- 38.7–41.9 «  gratuit » [scene/top in:cut out:None fill:#d9a2a2]
+- 38.7–41.9 « 43,3k » [scene/top in:cut out:None fill:#f5f7fb]
+- 38.8–39.6 « @to... 2 min Repondre » [scene/middle in:cut out:cut_out fill:#f0f2f5]
+- 38.8–39.6 « Ajouter un commentaire... » [scene/middle in:cut out:cut_out fill:#05070c]
+- 39.0–41.9 « et je t'envoie le » [scene/middle in:reveal out:None fill:#8d8d93]
+- 40.0–41.1 « @to... » [scene/middle in:cut out:None fill:#131418]
+- 40.0–40.1 « automatise_avec_igor » [scene/middle in:cut out:cut_out fill:#0d0f13]
+- 40.0–41.6 « repond a ton commentaire » [scene/middle in:cut out:None fill:#2b2f34]
+- 40.0–41.9 « lien » [scene/middle in:cut out:None fill:#faf8f8]
+- 40.5–41.6 « @mo./@sa » [scene/middle in:fade out:fade_out fill:#14161b]
+- 40.3–41.9 « Distribue » [scene/middle in:cut out:None fill:#4e2229]
+- 40.5–41.6 « automatise_avec_igor » [scene/middle in:cut out:cut_out fill:#0d0f13]
+- 41.0–41.6 « CLONE » [scene/middle in:fade out:None fill:#303036]
+
+## Audio
+- rms -16.9 dBFS ; peak -0.5 dBFS ; silence 0.028 ; tempo None ; cut_sur_beat None (hasard None) ; beat_synced_edit False
+- voix : present False ; part 0.0 ; f0 184.5 Hz ; genre suggéré uncertain ; style speech ; sung False ; détecté par speech_recognition
+- musique : present False ; part 0.095 ; BPM None (alt. None) ; tonalité None ; beat_strength None ; segments None–None ; section_changes None
+- SFX : 31 événements ; types {'pop': 20, 'other': 3, 'ding': 3, 'whoosh': 2, 'click': 3} ; groupes 13
+  - t=0.95 type=pop dur=0.06 niveau=-22.2 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=1.79 type=pop dur=0.08 niveau=-23.3 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=2.5 type=pop dur=0.07 niveau=-24.3 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=3.43 type=pop dur=0.39 niveau=-29.2 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=4.27 type=pop dur=0.34 niveau=-36.1 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=5.36 type=pop dur=0.15 niveau=-20.5 dB groupe=F3 conf=medium clip=sfx/sfx_03.wav
+  - t=5.85 type=pop dur=0.08 niveau=-36.6 dB groupe=F4 conf=medium clip=sfx/sfx_04.wav
+  - t=6.84 type=other dur=0.17 niveau=-40.8 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=9.81 type=pop dur=0.11 niveau=-45.5 dB groupe=F5 conf=medium clip=sfx/sfx_05.wav
+  - t=12.68 type=ding dur=0.63 niveau=-19.9 dB groupe=F6 conf=medium clip=sfx/sfx_06.wav
+  - t=14.24 type=pop dur=0.09 niveau=-21.5 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=16.81 type=pop dur=0.08 niveau=-18.1 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=17.62 type=pop dur=0.08 niveau=-22.7 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=18.07 type=whoosh dur=0.47 niveau=-39.9 dB groupe=F7 conf=medium clip=sfx/sfx_07.wav
+  - t=18.96 type=click dur=0.03 niveau=-54.5 dB groupe=F8 conf=medium clip=sfx/sfx_08.wav
+  - t=19.36 type=whoosh dur=0.35 niveau=-25.6 dB groupe=F9 conf=medium clip=sfx/sfx_09.wav
+  - t=20.54 type=pop dur=0.07 niveau=-26.3 dB groupe=F10 conf=medium clip=sfx/sfx_10.wav
+  - t=21.03 type=pop dur=0.07 niveau=-24.7 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=21.62 type=pop dur=0.14 niveau=-23.3 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=22.43 type=pop dur=0.09 niveau=-20.5 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=27.81 type=other dur=0.14 niveau=-35.2 dB groupe=F4 conf=medium clip=sfx/sfx_04.wav
+  - t=32.3 type=pop dur=0.08 niveau=-22.1 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=32.89 type=ding dur=0.35 niveau=-20.7 dB groupe=F6 conf=medium clip=sfx/sfx_06.wav
+  - t=34.3 type=click dur=0.05 niveau=-28.4 dB groupe=F10 conf=medium clip=sfx/sfx_10.wav
+  - t=35.59 type=other dur=0.07 niveau=-50.5 dB groupe=F11 conf=medium clip=None
+  - t=36.72 type=pop dur=0.08 niveau=-22.4 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=37.27 type=pop dur=0.07 niveau=-21.6 dB groupe=F10 conf=medium clip=sfx/sfx_10.wav
+  - t=38.15 type=ding dur=0.27 niveau=-20.3 dB groupe=F6 conf=medium clip=sfx/sfx_06.wav
+  - t=38.73 type=click dur=0.02 niveau=-43.5 dB groupe=F12 conf=medium clip=sfx/sfx_11.wav
+  - t=39.38 type=pop dur=0.06 niveau=-19.4 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=40.26 type=pop dur=1.2 niveau=-30.7 dB groupe=F13 conf=medium clip=sfx/sfx_12.wav
+- alignement SFX : {"sfx_on": {"label_in": 18, "subtitle_in": 1}, "sfx_on_possible": {}, "events_with_sfx": {"label_in": {"with_sfx": 62, "total": 297}, "huazi_in": {"with_sfx": 0, "total": 5}, "subtitle_in": {"with_sfx": 5, "total": 12}}}
+- sfx_anchored (extrait) : [{"t": 0.569, "type": "whoosh", "dur": 1.509, "centroid_hz": 2606, "hf_ratio": 0.269, "strength": 2.0, "source": "deterministic_anchored", "confidence": "medium", "anchor": "text label \"W\" appears"}, {"t": 1.451, "type": "whoosh", "dur": 1.509, "centroid_hz": 2836, "hf_ratio": 0.293, "strength": 2.6, "source": "deterministic_anchored", "confidence": "medium", "anchor": "text label \"PhotoCraft\" appears"}, {"t": 1.962, "type": "ding", "dur": 1.509, "centroid_hz": 1891, "hf_ratio": 0.164, "strength": 2.9, "source": "deterministic_anchored", "confidence": "medium", "anchor": "text label \"Ps Mi\" appears"}, {"t": 2.485, "type": "ding", "dur": 1.045, "centroid_hz": 1327, "hf_ratio": 0.089, "strength": 2.1, "source": "deterministic_anchored", "confidence": "medium", "anchor": "text label \"LightCraft\" appears"}, {"t": 2.357, "type": "ding", "dur": 1.509, "centroid_hz": 1657, "hf_ratio": 0.138, "strength": 3.1, "source": "deterministic_anchored", "confidence": "medium", "anchor": "text label \"Lightroon\" appears"}, {"t": 2.937, "type": "pop", "dur": 0.592, "centroid_hz": 1194, "hf_ratio": 0.054, "strength": 2.0, "source": "deterministic_anchored", "confidence": "medium", "anchor": "
+- sound_sources : {"format_context": {"format": null, "music_mv": false, "vocal_style": "speech", "music_mv_maybe": false, "ai_picture_share": 0.674, "live_picture_share": 0.0, "video_type": "ai_native_audio", "video_type_zh": "AI video with native audio (each clip carries its own sound)"}, "sfx": {"source": "ai_native", "source_zh": "generated with the picture by the video model (native audio)", "leaning": "ai_native", "probs": {"library_editor": 0.235, "ai_native": 0.706, "live_sync": 0.059}, "evidence": ["Background / ambience jumps at cuts (9.2dB at cuts vs 4.8dB within shots) and the picture is AI video: each clip's own SFX / ambience was generated natively by the video model"]}, "summary_zh": "Video type: AI video with native audio (each clip carries its own sound) → SFX: generated with the picture by the video model (native audio)"}
+- speech rea : ok=True engine=sensevoice-small-int8 (sherpa-onnx) lang= lignes=0
+
+## Couleurs (palettes par plan, motion.palette / features.palette95)
+- plan 1 : palette=None palette95=69
+- plan 2 : palette={'background': '#130f12', 'colours': [{'hex': '#130f12', 'share': 0.8}, {'hex': '#3e2422', 'share': 0.05}, {'hex': '#9b2525', 'share': 0.04}, {'hex': '#e8d6c2', 'share': 0.03}, {'hex': '#5e483f', 'share': 0.03}, {'hex': '#8f726a', 'share': 0.02}, {'hex': '#b79c8e', 'share': 0.02}]} palette95=53
+- plan 3 : palette=None palette95=58
+- plan 4 : palette={'background': '#120e10', 'colours': [{'hex': '#120e10', 'share': 0.57}, {'hex': '#1d1417', 'share': 0.17}, {'hex': '#402521', 'share': 0.11}, {'hex': '#9a1e24', 'share': 0.04}, {'hex': '#b89884', 'share': 0.03}, {'hex': '#5c4741', 'share': 0.03}, {'hex': '#8f7670', 'share': 0.02}, {'hex': '#ddc5bb', 'share': 0.02}]} palette95=78
+- plan 5 : palette=None palette95=49
+
+## Moments / narrative (rea)
+- genre  ; status pending ; hints [{"t": 10.25, "score": 0.36, "why": ["a fast move stops dead"]}, {"t": 40.5, "score": 0.46, "why": ["a fast move stops dead"]}]

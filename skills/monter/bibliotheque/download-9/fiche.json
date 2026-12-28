@@ -1,0 +1,139 @@
+{
+ "version": 1,
+ "id": "download-9",
+ "source": {
+  "fichier": "Download 9.mp4",
+  "sha256": "13c165d3007ff425c4808dca8923e752096ddf96c777092dfd85ab6d6c05fec5",
+  "duree_s": 73.967,
+  "largeur": 720,
+  "hauteur": 1280,
+  "ips": 30.0,
+  "ratio": "9:16"
+ },
+ "verdict": "Mixed production: 3D render 71% + screen recording / screenshot 26% + code / template render 3%; overlays: styled text, text labels, static graphics, subtitles, title (composited in code / an editor); real material used: UI screenshot (38.0s), screen recording (19.1s); audio: 40 sound effects; packaging: 5 subtitle lines, styled text ×1, text labels ×411, 25 sound effects land on text / sticker pops",
+ "production": [
+  {
+   "type": "cg_3d",
+   "secondes": 52.37,
+   "part": 0.708
+  },
+  {
+   "type": "screen_capture",
+   "secondes": 19.1,
+   "part": 0.2582
+  },
+  {
+   "type": "code_render",
+   "secondes": 2.5,
+   "part": 0.0338
+  }
+ ],
+ "rythme": {
+  "plans": 8,
+  "coupes_par_minute": 5.7,
+  "duree_mediane_s": 7.33,
+  "plus_court_s": 2.5,
+  "plus_long_s": 19.1
+ },
+ "plans": [
+  {
+   "n": 1,
+   "debut_s": 0.0,
+   "fin_s": 2.633,
+   "duree_s": 2.633,
+   "transition": "start"
+  },
+  {
+   "n": 2,
+   "debut_s": 2.633,
+   "fin_s": 6.833,
+   "duree_s": 4.2,
+   "transition": "dissolve"
+  },
+  {
+   "n": 3,
+   "debut_s": 6.833,
+   "fin_s": 18.8,
+   "duree_s": 11.967,
+   "transition": "wipe"
+  },
+  {
+   "n": 4,
+   "debut_s": 18.8,
+   "fin_s": 37.7,
+   "duree_s": 18.9,
+   "transition": "wipe"
+  },
+  {
+   "n": 5,
+   "debut_s": 37.7,
+   "fin_s": 45.833,
+   "duree_s": 8.133,
+   "transition": "wipe"
+  },
+  {
+   "n": 6,
+   "debut_s": 45.833,
+   "fin_s": 64.933,
+   "duree_s": 19.1,
+   "transition": "flash"
+  },
+  {
+   "n": 7,
+   "debut_s": 64.933,
+   "fin_s": 71.467,
+   "duree_s": 6.534,
+   "transition": "flash"
+  },
+  {
+   "n": 8,
+   "debut_s": 71.467,
+   "fin_s": 73.967,
+   "duree_s": 2.5,
+   "transition": "fade"
+  }
+ ],
+ "transitions": {
+  "dissolve": 1,
+  "fade": 1,
+  "flash": 2,
+  "wipe": 3
+ },
+ "textes": {
+  "lignes_sous_titre": 5,
+  "mots_par_ligne_median": 2,
+  "lignes_d_un_mot": 4,
+  "entrees": {
+   "hard in": 4,
+   "fade in": 1
+  },
+  "couleurs": {
+   "black": 2,
+   "white": 2,
+   "blue": 1
+  }
+ },
+ "son": {
+  "bpm": null,
+  "coupes_sur_beat": null,
+  "effets": 40,
+  "familles": {
+   "whoosh": 27,
+   "pop": 5,
+   "other": 4,
+   "ding": 2,
+   "click": 2
+  },
+  "effets_sur_texte": 25,
+  "effets_sur_coupe": 1
+ },
+ "regles": [
+  "Sous-titres : 5 lignes, médiane 2 mots sur les lignes de 2 mots et plus (4 d'un seul mot), entrée dominante « hard in ».",
+  "25 effets sur 40 tombent sur l'apparition d'un texte.",
+  "1 effets tombent sur une coupe.",
+  "Familles d'effets dominantes : whoosh ×27, pop ×5, other ×4.",
+  "Transitions : dissolve ×1, fade ×1, flash ×2, wipe ×3.",
+  "Rythme : 8 plans, 5.7 coupes/min, plan le plus long 19.1 s.",
+  "Production : cg_3d 71 %, screen_capture 26 %, code_render 3 %."
+ ]
+}

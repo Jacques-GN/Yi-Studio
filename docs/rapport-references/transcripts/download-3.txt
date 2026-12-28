@@ -1,0 +1,21 @@
+J'ai arrêté d'utiliser Cloud Code, Codex et Antigravity, chacun dans leur coin.
+Maintenant, je les utilise tous depuis la même application.
+Ça s'appelle T3 Code, ça a été fait par Theo, un youtubeur américain.
+C'est gratuit, open source, il y a beaucoup de contributeurs, ça avance très vite
+et ça utilise directement tes abonnements, du coup, il n'y a pas besoin de payer des prix à pays exorbitants.
+Ce qui m'a fait vraiment switcher, c'est tout l'écosystème qui a été construit autour du projet.
+Dedans, ils ont intégré un navigateur internet, un émulateur de téléphone, ton terminal, un explorateur de fichiers,
+toutes les fonctionnalités, guides, que ce soit les issues, les PR, les work trees sont même mis en avant
+pour que tu puisses faire bosser des agents en parallèle sans qu'ils se marchent dessus et toutes tes conversations sont engouplées par état.
+Donc tu vois directement toutes celles qu'on besoin de toi sans avoir à cliquer partout.
+C'est vraiment l'envers de mon travail qui a été pensé pour les développeurs qui utilisent l'IA sans qu'ils se bloquent dans un fournisseur.
+Et il y a un truc que j'utilise tous les jours maintenant, c'est l'application est disponible sur ton PC et ton téléphone
+et tu peux faire un tunnel entre les deux.
+Tu peux aussi connecter des services à 10 pour pouvoir orchestrer des agents entre tes différentes machines.
+Et avec l'application de téléphone, tu peux orchestrer depuis n'importe où.
+Et dernier point devenue, c'est tes trois codes, ils fait tourner directement en Cloud Code, Antigravity, Codex et toutes tes harnesses, pareil Open Code, peu importe, directement et ils communiquent avec eux.
+Du coup, tu as tout ton setup, tes skills, tes MCP, toutes ta config, toutes tes leurs.
+Tu peux même emporter les conversations que tu as eu dans toutes tes harnesses directement dans tes trois.
+Et du coup, ça va être plaisir parce que je peux faire bosser Cloud Code, Codex et Antigravity sur un même projet ou changer un peu comme je veux.
+Si tu utilises déjà Cloud Code, Codex, Antigravity, pareil, peu importe, je t'invite à essayer tes trois codes pour regrouper tout ça en un seul endroit.
+En attendant, c'était Nicolas, je fais une vidéo par jour, abonne-toi et à demain.

@@ -1,0 +1,284 @@
+{
+ "version": 1,
+ "id": "download-3",
+ "source": {
+  "fichier": "Download 3.mp4",
+  "sha256": "9fef4ae761eda68c874f08b2be37b86de24339f34820d3b17fd5c1dcecdefa1a",
+  "duree_s": 75.133,
+  "largeur": 720,
+  "hauteur": 1280,
+  "ips": 30.0,
+  "ratio": "9:16"
+ },
+ "verdict": "Mixed production: 3D render 60% + AI-generated video 36% + screen recording / screenshot 3% + live action 0% (37% of the duration lacks evidence for live action vs AI, to confirm); overlays: animated sticker / GIF, styled text, text labels, static graphics, subtitles, title (composited in code / an editor); real material used: screen recording (7.9s), live footage (whether it is filmed at all, and own footage or a film / drama clip, confirm by looking) (0.3s); audio: 34 sound effects; packaging: 37 subtitle lines, styled text ×5, text labels ×146, stickers / GIFs ×3, 22 sound effects land on text / sticker pops",
+ "production": [
+  {
+   "type": "cg_3d",
+   "secondes": 45.13,
+   "part": 0.6007
+  },
+  {
+   "type": "ai_video",
+   "secondes": 27.2,
+   "part": 0.362
+  },
+  {
+   "type": "screen_capture",
+   "secondes": 2.47,
+   "part": 0.0328
+  },
+  {
+   "type": "live_action",
+   "secondes": 0.33,
+   "part": 0.0044
+  }
+ ],
+ "rythme": {
+  "plans": 28,
+  "coupes_par_minute": 21.6,
+  "duree_mediane_s": 2.55,
+  "plus_court_s": 0.333,
+  "plus_long_s": 6.2
+ },
+ "plans": [
+  {
+   "n": 1,
+   "debut_s": 0.0,
+   "fin_s": 6.067,
+   "duree_s": 6.067,
+   "transition": "start"
+  },
+  {
+   "n": 2,
+   "debut_s": 6.067,
+   "fin_s": 7.9,
+   "duree_s": 1.833,
+   "transition": "cut"
+  },
+  {
+   "n": 3,
+   "debut_s": 7.9,
+   "fin_s": 11.6,
+   "duree_s": 3.7,
+   "transition": "cut"
+  },
+  {
+   "n": 4,
+   "debut_s": 11.6,
+   "fin_s": 14.933,
+   "duree_s": 3.333,
+   "transition": "cut"
+  },
+  {
+   "n": 5,
+   "debut_s": 14.933,
+   "fin_s": 17.867,
+   "duree_s": 2.934,
+   "transition": "cut"
+  },
+  {
+   "n": 6,
+   "debut_s": 17.867,
+   "fin_s": 18.4,
+   "duree_s": 0.533,
+   "transition": "cut"
+  },
+  {
+   "n": 7,
+   "debut_s": 18.4,
+   "fin_s": 22.1,
+   "duree_s": 3.7,
+   "transition": "jump"
+  },
+  {
+   "n": 8,
+   "debut_s": 22.1,
+   "fin_s": 28.3,
+   "duree_s": 6.2,
+   "transition": "jump"
+  },
+  {
+   "n": 9,
+   "debut_s": 28.3,
+   "fin_s": 30.367,
+   "duree_s": 2.067,
+   "transition": "cut"
+  },
+  {
+   "n": 10,
+   "debut_s": 30.367,
+   "fin_s": 32.467,
+   "duree_s": 2.1,
+   "transition": "jump"
+  },
+  {
+   "n": 11,
+   "debut_s": 32.467,
+   "fin_s": 37.067,
+   "duree_s": 4.6,
+   "transition": "cut"
+  },
+  {
+   "n": 12,
+   "debut_s": 37.067,
+   "fin_s": 39.033,
+   "duree_s": 1.966,
+   "transition": "jump"
+  },
+  {
+   "n": 13,
+   "debut_s": 39.033,
+   "fin_s": 42.267,
+   "duree_s": 3.234,
+   "transition": "cut"
+  },
+  {
+   "n": 14,
+   "debut_s": 42.267,
+   "fin_s": 45.633,
+   "duree_s": 3.366,
+   "transition": "jump"
+  },
+  {
+   "n": 15,
+   "debut_s": 45.633,
+   "fin_s": 48.1,
+   "duree_s": 2.467,
+   "transition": "cut"
+  },
+  {
+   "n": 16,
+   "debut_s": 48.1,
+   "fin_s": 49.7,
+   "duree_s": 1.6,
+   "transition": "cut"
+  },
+  {
+   "n": 17,
+   "debut_s": 49.7,
+   "fin_s": 55.367,
+   "duree_s": 5.667,
+   "transition": "cut"
+  },
+  {
+   "n": 18,
+   "debut_s": 55.367,
+   "fin_s": 57.433,
+   "duree_s": 2.066,
+   "transition": "cut"
+  },
+  {
+   "n": 19,
+   "debut_s": 57.433,
+   "fin_s": 58.533,
+   "duree_s": 1.1,
+   "transition": "jump"
+  },
+  {
+   "n": 20,
+   "debut_s": 58.533,
+   "fin_s": 61.967,
+   "duree_s": 3.434,
+   "transition": "cut"
+  },
+  {
+   "n": 21,
+   "debut_s": 61.967,
+   "fin_s": 63.233,
+   "duree_s": 1.266,
+   "transition": "cut"
+  },
+  {
+   "n": 22,
+   "debut_s": 63.233,
+   "fin_s": 66.033,
+   "duree_s": 2.8,
+   "transition": "cut"
+  },
+  {
+   "n": 23,
+   "debut_s": 66.033,
+   "fin_s": 67.233,
+   "duree_s": 1.2,
+   "transition": "cut"
+  },
+  {
+   "n": 24,
+   "debut_s": 67.233,
+   "fin_s": 70.133,
+   "duree_s": 2.9,
+   "transition": "jump"
+  },
+  {
+   "n": 25,
+   "debut_s": 70.133,
+   "fin_s": 72.767,
+   "duree_s": 2.634,
+   "transition": "cut"
+  },
+  {
+   "n": 26,
+   "debut_s": 72.767,
+   "fin_s": 74.433,
+   "duree_s": 1.666,
+   "transition": "cut"
+  },
+  {
+   "n": 27,
+   "debut_s": 74.433,
+   "fin_s": 74.8,
+   "duree_s": 0.367,
+   "transition": "jump"
+  },
+  {
+   "n": 28,
+   "debut_s": 74.8,
+   "fin_s": 75.133,
+   "duree_s": 0.333,
+   "transition": "jump"
+  }
+ ],
+ "transitions": {
+  "cut": 18,
+  "jump": 9
+ },
+ "textes": {
+  "lignes_sous_titre": 37,
+  "mots_par_ligne_median": 2.0,
+  "lignes_d_un_mot": 31,
+  "entrees": {
+   "hard in": 25,
+   "scale pop": 2,
+   "fade in": 2,
+   "type-on": 1
+  },
+  "couleurs": {
+   "white": 13,
+   "black": 12,
+   "grey": 11,
+   "orange": 1
+  }
+ },
+ "son": {
+  "bpm": null,
+  "coupes_sur_beat": null,
+  "effets": 37,
+  "familles": {
+   "other": 29,
+   "click": 5,
+   "whoosh": 2,
+   "pop": 1
+  },
+  "effets_sur_texte": 22,
+  "effets_sur_coupe": 2
+ },
+ "regles": [
+  "Sous-titres : 37 lignes, médiane 2 mots sur les lignes de 2 mots et plus (31 d'un seul mot), entrée dominante « hard in ».",
+  "22 effets sur 37 tombent sur l'apparition d'un texte.",
+  "2 effets tombent sur une coupe.",
+  "Familles d'effets dominantes : other ×29, click ×5, whoosh ×2.",
+  "Transitions : cut ×18, jump ×9.",
+  "Rythme : 28 plans, 21.6 coupes/min, plan le plus long 6.2 s.",
+  "Production : cg_3d 60 %, ai_video 36 %, screen_capture 3 %, live_action 0 %."
+ ]
+}

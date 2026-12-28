@@ -1,0 +1,7670 @@
+{
+ "id": "download-8",
+ "lecture_critique": {
+  "famille": "V4 — sombre violet + mascotte cartoon + cartes data",
+  "production_reelle": "code/maquette 100 % (cartes UI, chiffres, terminal) + mascotte cartoon ; rea : « 85 % screen recording » (trompé par les cartes).",
+  "note_plans": "2 plans rea (succession de cartes dans un plan continu)."
+ },
+ "source": {
+  "filename": "Download 8.mp4",
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 34.3,
+  "vcodec": "h264",
+  "aspect_ratio": "9:16"
+ },
+ "summary": {
+  "verdict_rea": "Mixed production: screen recording / screenshot 85% + code / template render 15%; real material used: screen recording (29.1s); audio: voice + 1 sound effects; packaging: 20 subtitle lines",
+  "confidence_rea": 0.448,
+  "avg_shot_s": 17.15,
+  "transitions": {
+   "start": 1,
+   "wipe": 1
+  },
+  "production_mix": [
+   {
+    "label": "screen_capture",
+    "label_zh": "screen recording / screenshot",
+    "seconds": 29.13,
+    "ratio": 0.8494
+   },
+   {
+    "label": "code_render",
+    "label_zh": "code / template render",
+    "seconds": 5.17,
+    "ratio": 0.1506
+   }
+  ],
+  "overlays": [],
+  "packaging_summary": [
+   "20 subtitle lines (bottom/middle/top, up to 2 rows): white text, line height 2.8%; entrance: hard in×13, scale pop×2, type-on×2, fade in×2; keywords change colour as they are spoken"
+  ],
+  "note": "Données rea-video brutes ; la classification de production (3D/IA/code) est peu fiable sans VLM (voir notes d'analyse humaines)."
+ },
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "end": 29.133,
+   "duration": 29.133,
+   "transition_in": "start",
+   "type_rea": "screen_capture",
+   "palette": {
+    "background": "#140a12",
+    "colours": [
+     {
+      "hex": "#140a12",
+      "share": 0.58
+     },
+     {
+      "hex": "#1a1315",
+      "share": 0.26
+     },
+     {
+      "hex": "#34243d",
+      "share": 0.08
+     },
+     {
+      "hex": "#594b59",
+      "share": 0.03
+     },
+     {
+      "hex": "#e5c0ba",
+      "share": 0.02
+     },
+     {
+      "hex": "#9c8891",
+      "share": 0.01
+     }
+    ]
+   },
+   "motion_events": 20
+  },
+  {
+   "index": 2,
+   "start": 29.133,
+   "end": 34.3,
+   "duration": 5.167,
+   "transition_in": "wipe",
+   "type_rea": "code_render",
+   "palette": {
+    "background": "#140a12",
+    "colours": [
+     {
+      "hex": "#140a12",
+      "share": 0.62
+     },
+     {
+      "hex": "#1e131c",
+      "share": 0.25
+     },
+     {
+      "hex": "#342734",
+      "share": 0.05
+     },
+     {
+      "hex": "#624f62",
+      "share": 0.03
+     },
+     {
+      "hex": "#e6c2bb",
+      "share": 0.02
+     },
+     {
+      "hex": "#9f8992",
+      "share": 0.02
+     }
+    ]
+   },
+   "motion_events": 11
+  }
+ ],
+ "audio": {
+  "rms_dbfs": -17.1,
+  "peak_dbfs": -1.4,
+  "silence_ratio": 0.06,
+  "tempo_bpm": null,
+  "cuts_on_beat_ratio": null,
+  "cuts_on_beat_chance": null,
+  "voice": {
+   "present": true,
+   "ratio": 0.494,
+   "f0_median_hz": 145.1,
+   "gender_hint": "male",
+   "style": "speech",
+   "sung": false,
+   "detected_by": null
+  },
+  "music": {
+   "present": false,
+   "ratio": 0.058,
+   "tempo_bpm": null,
+   "tempo_alternatives": null,
+   "key": null,
+   "beat_strength": null,
+   "start": null,
+   "end": null,
+   "section_changes": null
+  },
+  "sfx_count": 1,
+  "sfx_events": [
+   {
+    "t": 14.18,
+    "type": "pop",
+    "dur": 0.19,
+    "level_db": -24.9,
+    "group": "F1",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   }
+  ]
+ },
+ "packaging": {
+  "counts": {
+   "text": {
+    "scene": 126,
+    "label": 183,
+    "subtitle": 20,
+    "counter": 3
+   },
+   "stickers": 0
+  },
+  "sfx_alignment": {
+   "sfx_on": {},
+   "sfx_on_possible": {},
+   "events_with_sfx": {
+    "subtitle_in": {
+     "with_sfx": 0,
+     "total": 20
+    }
+   }
+  },
+  "text_cues": [
+   {
+    "id": "text_001",
+    "t0": 0.0,
+    "t1": 3.1,
+    "text": "NVIDIA vient de/Claude Code et Codex.",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#f8f2f4",
+     "fill_name": "white",
+     "stroke": "#40191f",
+     "stroke_name": "brown",
+     "stroke_ratio": 0.03,
+     "weight": 0.049
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_002",
+    "t0": 0.5,
+    "t1": 34.3,
+    "text": "GRATUIT",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#faf6f9",
+     "fill_name": "white",
+     "box": true,
+     "box_color": "#8539f7",
+     "box_name": "purple",
+     "weight": 0.136
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_003",
+    "t0": 0.5,
+    "t1": 34.3,
+    "text": "NEMOTRON 3 ULTRA",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#faf9fd",
+     "fill_name": "white",
+     "weight": 0.179
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_004",
+    "t0": 1.5,
+    "t1": 3.1,
+    "text": "tuer",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#faf5f6",
+     "fill_name": "white",
+     "stroke": "#41171b",
+     "stroke_name": "brown",
+     "stroke_ratio": 0.074,
+     "weight": 0.122
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_005",
+    "t0": 1.3,
+    "t1": 3.1,
+    "text": "NVIDIA",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a479c8",
+     "fill_name": "purple",
+     "stroke": "#280b31",
+     "stroke_name": "black",
+     "stroke_ratio": 0.062,
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_006",
+    "t0": 1.3,
+    "t1": 3.1,
+    "text": "Claude Code/Anthropic",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f4eff6",
+     "fill_name": "white",
+     "stroke": "#322631",
+     "stroke_name": "black",
+     "stroke_ratio": 0.033,
+     "weight": 0.032
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_007",
+    "t0": 1.3,
+    "t1": 3.1,
+    "text": "Anthropic",
+    "kind": "scene",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#a295a2",
+     "fill_name": "grey",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_008",
+    "t0": 2.5,
+    "t1": 2.6,
+    "text": "Claude Code et Codex.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f6f3f8",
+     "fill_name": "white",
+     "weight": 0.126
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_009",
+    "t0": 2.4,
+    "t1": 3.1,
+    "text": "Codex",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f9f4fc",
+     "fill_name": "white",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_010",
+    "t0": 2.2,
+    "t1": 3.1,
+    "text": "OpenAI",
+    "kind": "scene",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a69ba5",
+     "fill_name": "grey",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_012",
+    "t0": 3.5,
+    "t1": 5.1,
+    "text": "nvidia/NVIDIA-Nemotron-3-U1tra-550B-A55B-BF16",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#dcd8d7",
+     "fill_name": "white",
+     "gradient": true,
+     "weight": 0.032
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_014",
+    "t0": 3.5,
+    "t1": 4.6,
+    "text": "Like 385",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#65685f",
+     "fill_name": "grey",
+     "weight": 0.043
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_013",
+    "t0": 3.5,
+    "t1": 5.1,
+    "text": "Follow",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#dfd9e5",
+     "fill_name": "white",
+     "weight": 0.099
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_018",
+    "t0": 3.5,
+    "t1": 4.1,
+    "text": "Text Generation/nvidia",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#9d9791",
+     "fill_name": "grey",
+     "stroke": "#16140a",
+     "stroke_name": "black",
+     "stroke_ratio": 0.038,
+     "weight": 0.028
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_019",
+    "t0": 3.5,
+    "t1": 4.1,
+    "text": "Transformers",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#949088",
+     "fill_name": "grey",
+     "weight": 0.05
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_015",
+    "t0": 3.5,
+    "t1": 4.6,
+    "text": "8 Safetensors",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#827d73",
+     "fill_name": "grey",
+     "weight": 0.042
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_016",
+    "t0": 3.5,
+    "t1": 4.6,
+    "text": "nvidia/nemotron-post-training-v3/Licenseopenmdw-1.1",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill": "#9b988d",
+     "fill_name": "grey",
+     "weight": 0.036
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_017",
+    "t0": 3.5,
+    "t1": 5.1,
+    "text": "O PyTorch",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#918f84",
+     "fill_name": "grey",
+     "weight": 0.042
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_023",
+    "t0": 3.5,
+    "t1": 3.6,
+    "text": "nvidia",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4d4b41",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_022",
+    "t0": 3.5,
+    "t1": 4.1,
+    "text": "conversational",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#9c978d",
+     "fill_name": "grey",
+     "weight": 0.049
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_021",
+    "t0": 3.5,
+    "t1": 5.1,
+    "text": "Eval Results",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#cdc8bf",
+     "fill_name": "white",
+     "gradient": true,
+     "weight": 0.045
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_024",
+    "t0": 3.5,
+    "t1": 3.6,
+    "text": "License:openmdw-1.1",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#535047",
+     "fill_name": "grey",
+     "weight": 0.147
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_011",
+    "t0": 3.5,
+    "t1": 5.2,
+    "text": "Ils ont lance",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#8d8a8f",
+     "fill_name": "grey",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_020",
+    "t0": 3.5,
+    "t1": 5.1,
+    "text": "latent-moe",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#939186",
+     "fill_name": "grey",
+     "weight": 0.045
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_025",
+    "t0": 3.8,
+    "t1": 5.1,
+    "text": "Nemotron",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#faf4fe",
+     "fill_name": "white",
+     "stroke": "#2e1752",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.061,
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_026",
+    "t0": 4.0,
+    "t1": 4.2,
+    "text": ">mtp",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#959388",
+     "fill_name": "grey",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_027",
+    "t0": 4.0,
+    "t1": 4.6,
+    "text": "nemotron-3",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#868479",
+     "fill_name": "grey",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_028",
+    "t0": 3.6,
+    "t1": 5.3,
+    "text": "NEMOTRON 3 ULTRA",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#fbf9f9",
+     "fill_name": "white",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_029",
+    "t0": 3.6,
+    "t1": 6.7,
+    "text": "huggingface.co/nvidiaNvIDIA-Nemotron-3-ULtra model card",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#8c818b",
+     "fill_name": "grey",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_030",
+    "t0": 4.5,
+    "t1": 5.1,
+    "text": "3 Ultra,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#faf5fd",
+     "fill_name": "white",
+     "weight": 0.083
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_031",
+    "t0": 4.5,
+    "t1": 4.7,
+    "text": "E",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f5f1f6",
+     "fill_name": "white",
+     "weight": 0.191
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_032",
+    "t0": 4.5,
+    "t1": 5.1,
+    "text": "8Safetensors/conversational",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#aca89f",
+     "fill_name": "grey",
+     "weight": 0.037
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_033",
+    "t0": 4.5,
+    "t1": 4.6,
+    "text": "Text Generation",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#9d9a8f",
+     "fill_name": "grey",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_034",
+    "t0": 4.5,
+    "t1": 5.1,
+    "text": "nvidia",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a29f94",
+     "fill_name": "grey",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_035",
+    "t0": 4.5,
+    "t1": 5.1,
+    "text": "MTP head",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f4f9",
+     "fill_name": "white",
+     "weight": 0.087
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_036",
+    "t0": 4.5,
+    "t1": 4.6,
+    "text": "m",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a396a1",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_037",
+    "t0": 5.0,
+    "t1": 5.1,
+    "text": "Like 385",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#686d63",
+     "fill_name": "grey",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_038",
+    "t0": 5.0,
+    "t1": 5.1,
+    "text": "nvidia/ne motron-post-training-v3",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#9d9a8d",
+     "fill_name": "grey",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_039",
+    "t0": 5.0,
+    "t1": 5.1,
+    "text": "Transformers",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a5a29d",
+     "fill_name": "grey",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_040",
+    "t0": 5.0,
+    "t1": 5.1,
+    "text": "Text Generation",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#98968b",
+     "fill_name": "grey",
+     "weight": 0.147
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_041",
+    "t0": 5.0,
+    "t1": 5.1,
+    "text": "License:openmdw-1.1",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#9c998c",
+     "fill_name": "grey",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_042",
+    "t0": 5.0,
+    "t1": 5.1,
+    "text": "nemotron-3",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#979185",
+     "fill_name": "grey",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_043",
+    "t0": 5.0,
+    "t1": 5.1,
+    "text": "O",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f8f3fb",
+     "fill_name": "white"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_044",
+    "t0": 5.0,
+    "t1": 5.1,
+    "text": "multi-token",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a79ca6",
+     "fill_name": "grey",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_045",
+    "t0": 4.8,
+    "t1": 5.5,
+    "text": "Attention",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f9f6fb",
+     "fill_name": "white",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_046",
+    "t0": 4.8,
+    "t1": 5.4,
+    "text": "Long-range recal",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a59aa4",
+     "fill_name": "grey",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_047",
+    "t0": 4.8,
+    "t1": 5.4,
+    "text": "LatentMoE/55B activ",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#ebbff6",
+     "fill_name": "purple",
+     "stroke": "#290836",
+     "stroke_name": "black",
+     "stroke_ratio": 0.023,
+     "weight": 0.042
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_048",
+    "t0": 5.0,
+    "t1": 5.3,
+    "text": "Mamba-2",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f6f3f8",
+     "fill_name": "white",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_049",
+    "t0": 5.0,
+    "t1": 5.1,
+    "text": "fas",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a196a0",
+     "fill_name": "grey",
+     "stroke": "#190a17",
+     "stroke_name": "black",
+     "stroke_ratio": 0.128
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_050",
+    "t0": 5.5,
+    "t1": 6.1,
+    "text": "une IA100 %",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f8f0fc",
+     "fill_name": "white",
+     "stroke": "#2b1751",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.068,
+     "weight": 0.111
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_051",
+    "t0": 5.5,
+    "t1": 5.6,
+    "text": "7%",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#faf5fd",
+     "fill_name": "white",
+     "weight": 0.098
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_052",
+    "t0": 6.0,
+    "t1": 6.6,
+    "text": "une IA",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#908b92",
+     "fill_name": "grey",
+     "weight": 0.098
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_053",
+    "t0": 5.6,
+    "t1": 6.4,
+    "text": "99%",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill": "#faf5fd",
+     "fill_name": "white",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_057",
+    "t0": 6.4,
+    "t1": 6.8,
+    "text": "Open weights",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f8f2f8",
+     "fill_name": "white",
+     "multicolor": true,
+     "highlight": "#201223",
+     "highlight_name": "black",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_058",
+    "t0": 6.5,
+    "t1": 6.6,
+    "text": "Training recipe",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#7c6e7d",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_054",
+    "t0": 6.5,
+    "t1": 7.6,
+    "text": "100 %/gratuite.",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#f5eef8",
+     "fill_name": "white",
+     "stroke": "#2c1854",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.02,
+     "weight": 0.046
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_055",
+    "t0": 6.5,
+    "t1": 7.6,
+    "text": "$0",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f3adfa",
+     "fill_name": "purple",
+     "weight": 0.074
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_056",
+    "t0": 6.5,
+    "t1": 7.6,
+    "text": "Downloads last month",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eee3ec",
+     "fill_name": "white",
+     "weight": 0.056
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_059",
+    "t0": 7.0,
+    "t1": 7.6,
+    "text": "une IA/open source et",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f0fa",
+     "fill_name": "white",
+     "stroke": "#2d1955",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.028,
+     "weight": 0.049
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_060",
+    "t0": 6.8,
+    "t1": 7.6,
+    "text": "FREE TO DOWNLOAD",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#b4a8b3",
+     "fill_name": "grey",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_061",
+    "t0": 7.0,
+    "t1": 7.1,
+    "text": "165,423",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#efe4ed",
+     "fill_name": "white",
+     "weight": 0.103
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_062",
+    "t0": 7.0,
+    "t1": 7.6,
+    "text": "Downloads Last month, read 3 Dec 2026Hugging Face",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#8d828c",
+     "fill_name": "grey",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_063",
+    "t0": 7.5,
+    "t1": 7.6,
+    "text": "537,415",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#c9bfc8",
+     "fill_name": "white",
+     "stroke": "#564a54",
+     "stroke_name": "grey",
+     "stroke_ratio": 0.021,
+     "weight": 0.103
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_064",
+    "t0": 8.0,
+    "t1": 8.9,
+    "text": "Tu asune fenetre",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#908c93",
+     "fill_name": "grey",
+     "weight": 0.07
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_068",
+    "t0": 8.0,
+    "t1": 8.1,
+    "text": "api",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#3b303a",
+     "fill_name": "grey",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_069",
+    "t0": 8.0,
+    "t1": 8.1,
+    "text": "three",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#3c333b",
+     "fill_name": "grey",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_070",
+    "t0": 7.9,
+    "t1": 8.1,
+    "text": "Loop",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#443a43",
+     "fill_name": "grey",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_066",
+    "t0": 8.0,
+    "t1": 9.1,
+    "text": "Scene",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#403740",
+     "fill_name": "grey",
+     "weight": 0.035
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_071",
+    "t0": 8.0,
+    "t1": 9.1,
+    "text": "-button",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#443942",
+     "fill_name": "grey",
+     "stroke": "#180e17",
+     "stroke_name": "black",
+     "stroke_ratio": 0.038,
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_067",
+    "t0": 8.0,
+    "t1": 9.1,
+    "text": "Scene",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#443942",
+     "fill_name": "grey",
+     "weight": 0.035
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_072",
+    "t0": 8.0,
+    "t1": 8.1,
+    "text": "fetch/Scene",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#463b44",
+     "fill_name": "grey",
+     "weight": 0.032
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_073",
+    "t0": 8.0,
+    "t1": 9.1,
+    "text": "import",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#493d47",
+     "fill_name": "grey",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_075",
+    "t0": 8.0,
+    "t1": 9.1,
+    "text": "api",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#453a43",
+     "fill_name": "grey",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_076",
+    "t0": 8.0,
+    "t1": 8.1,
+    "text": "imp",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#483f48",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_079",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "grid",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#483d46",
+     "fill_name": "grey",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_078",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "pass",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#493d47",
+     "fill_name": "grey",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_080",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "-pLan",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#453b44",
+     "fill_name": "grey",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_081",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": ".Loop/fix",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#463b44",
+     "fill_name": "grey",
+     "weight": 0.021
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_082",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "plan",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#453a43",
+     "fill_name": "grey",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_083",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "hero",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#473d48",
+     "fill_name": "grey",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_084",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "style",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#453a43",
+     "fill_name": "grey",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_085",
+    "t0": 8.0,
+    "t1": 8.6,
+    "text": "cam",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#403740",
+     "fill_name": "grey",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_087",
+    "t0": 8.0,
+    "t1": 8.1,
+    "text": "Loop/Scene",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#493e49",
+     "fill_name": "grey",
+     "weight": 0.032
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_086",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "from/-build",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#4d424b",
+     "fill_name": "grey",
+     "weight": 0.032
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_089",
+    "t0": 8.0,
+    "t1": 8.1,
+    "text": "-peno",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#443a43",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_090",
+    "t0": 8.0,
+    "t1": 8.1,
+    "text": "fix",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#494049",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_093",
+    "t0": 8.0,
+    "t1": 8.1,
+    "text": "api",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#473c45",
+     "fill_name": "grey",
+     "stroke": "#170a16",
+     "stroke_name": "black",
+     "stroke_ratio": 0.042,
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_088",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "fix",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#443942",
+     "fill_name": "grey",
+     "weight": 0.035
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_095",
+    "t0": 8.0,
+    "t1": 8.1,
+    "text": ".new",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#433843",
+     "fill_name": "grey",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_091",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "pass/from",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#443942",
+     "fill_name": "grey",
+     "weight": 0.035
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_094",
+    "t0": 7.8,
+    "t1": 8.6,
+    "text": "-new/three",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#4b3d4d",
+     "fill_name": "grey",
+     "weight": 0.034
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_096",
+    "t0": 8.0,
+    "t1": 8.1,
+    "text": "hero/fetch",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a196a0",
+     "fill_name": "grey",
+     "weight": 0.034
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_092",
+    "t0": 8.0,
+    "t1": 8.6,
+    "text": "abed",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#423942",
+     "fill_name": "grey",
+     "weight": 0.032
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_099",
+    "t0": 7.9,
+    "t1": 8.6,
+    "text": ".cam",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill": "#453944",
+     "fill_name": "grey",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_097",
+    "t0": 8.0,
+    "t1": 8.6,
+    "text": "-nav",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#433843",
+     "fill_name": "grey",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_103",
+    "t0": 7.9,
+    "t1": 8.3,
+    "text": "def",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#f1cffc",
+     "fill_name": "purple",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_105",
+    "t0": 7.8,
+    "t1": 8.1,
+    "text": "butt",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a0959f",
+     "fill_name": "grey",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_101",
+    "t0": 8.0,
+    "t1": 8.6,
+    "text": "build",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill": "#a99ea8",
+     "fill_name": "grey",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_100",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "nav",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a59aa4",
+     "fill_name": "grey",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_104",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "page",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#b091ba",
+     "fill_name": "purple",
+     "weight": 0.083
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_102",
+    "t0": 7.8,
+    "t1": 9.1,
+    "text": "CONTEXT/WINDOW",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#dcb1ed",
+     "fill_name": "purple",
+     "stroke": "#321640",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.018,
+     "weight": 0.029
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_107",
+    "t0": 8.0,
+    "t1": 9.1,
+    "text": ".new",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1d111a",
+     "fill_name": "black"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_106",
+    "t0": 7.8,
+    "t1": 9.1,
+    "text": "return",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#49384d",
+     "fill_name": "grey",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_108",
+    "t0": 7.9,
+    "t1": 8.6,
+    "text": "Loop",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#dcb5ee",
+     "fill_name": "purple",
+     "stroke": "#311740",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.045,
+     "weight": 0.038
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_109",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "-hover",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4b404b",
+     "fill_name": "grey",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_111",
+    "t0": 8.0,
+    "t1": 8.6,
+    "text": "step",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#4c404a",
+     "fill_name": "grey",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_110",
+    "t0": 8.0,
+    "t1": 8.6,
+    "text": "eturn",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#433a42",
+     "fill_name": "grey",
+     "stroke": "#150a13",
+     "stroke_name": "black",
+     "stroke_ratio": 0.069,
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_113",
+    "t0": 8.0,
+    "t1": 9.1,
+    "text": "def",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#493d47",
+     "fill_name": "grey",
+     "stroke": "#1c101b",
+     "stroke_name": "black",
+     "stroke_ratio": 0.058,
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_115",
+    "t0": 8.0,
+    "t1": 8.6,
+    "text": "-hover",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#4b3f49",
+     "fill_name": "grey",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_118",
+    "t0": 7.9,
+    "t1": 8.1,
+    "text": "-bug",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4a3e48",
+     "fill_name": "grey",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_116",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "Loop",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#413841",
+     "fill_name": "grey",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_119",
+    "t0": 8.0,
+    "t1": 8.6,
+    "text": "ssed.",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#453a43",
+     "fill_name": "grey",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_121",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "button",
+    "kind": "scene",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#3d323b",
+     "fill_name": "grey",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_122",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "hero",
+    "kind": "scene",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#3d323b",
+     "fill_name": "grey",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_123",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "three",
+    "kind": "scene",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#392e37",
+     "fill_name": "grey",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_120",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "-build",
+    "kind": "scene",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#392e37",
+     "fill_name": "grey",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_125",
+    "t0": 8.0,
+    "t1": 10.5,
+    "text": "Context Length: up to 1M tokens NvIDIA model card",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#938892",
+     "fill_name": "grey",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_065",
+    "t0": 8.0,
+    "t1": 9.1,
+    "text": "V1",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#382d36",
+     "fill_name": "grey",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_074",
+    "t0": 8.0,
+    "t1": 9.1,
+    "text": "return/three",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#423942",
+     "fill_name": "grey",
+     "weight": 0.033
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_077",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "three",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#423942",
+     "fill_name": "grey",
+     "weight": 0.023
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_098",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": ".hover",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1c111b",
+     "fill_name": "black",
+     "weight": 0.254
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_112",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "cam",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#3c313a",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_114",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "hero",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#443942",
+     "fill_name": "grey",
+     "weight": 0.032
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_117",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "-new",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#473c45",
+     "fill_name": "grey",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_124",
+    "t0": 8.0,
+    "t1": 9.6,
+    "text": "import",
+    "kind": "scene",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#3a3039",
+     "fill_name": "grey",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_126",
+    "t0": 8.4,
+    "t1": 8.9,
+    "text": "de",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#908991",
+     "fill_name": "grey",
+     "weight": 0.127
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_127",
+    "t0": 8.4,
+    "t1": 8.9,
+    "text": "contexte",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#fdf5fd",
+     "fill_name": "white",
+     "stroke": "#2c1854",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.073,
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_128",
+    "t0": 8.5,
+    "t1": 9.1,
+    "text": "Scene",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#231923",
+     "fill_name": "black",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_130",
+    "t0": 8.5,
+    "t1": 8.6,
+    "text": "three/Loop",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#413841",
+     "fill_name": "grey",
+     "weight": 0.032
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_129",
+    "t0": 8.5,
+    "t1": 9.6,
+    "text": "api",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#413841",
+     "fill_name": "grey",
+     "weight": 0.034
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_131",
+    "t0": 8.5,
+    "t1": 8.6,
+    "text": "Le",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#3a3039",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_132",
+    "t0": 8.5,
+    "t1": 8.6,
+    "text": "0",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#3f363f",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_135",
+    "t0": 8.5,
+    "t1": 9.1,
+    "text": "V1",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#3d323b",
+     "fill_name": "grey",
+     "weight": 0.127
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_136",
+    "t0": 8.5,
+    "t1": 8.6,
+    "text": "three/Loop/Loop/Scene/hero/fetch",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#b29db4",
+     "fill_name": "grey",
+     "weight": 0.01
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_137",
+    "t0": 8.5,
+    "t1": 8.6,
+    "text": "renden",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#413841",
+     "fill_name": "grey",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_138",
+    "t0": 8.5,
+    "t1": 8.6,
+    "text": "-build",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4d424b",
+     "fill_name": "grey",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_139",
+    "t0": 8.5,
+    "t1": 8.6,
+    "text": "-bog",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#453b44",
+     "fill_name": "grey",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_140",
+    "t0": 8.5,
+    "t1": 9.6,
+    "text": "three",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a499a3",
+     "fill_name": "grey",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_141",
+    "t0": 8.5,
+    "t1": 8.6,
+    "text": "fix",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#403740",
+     "fill_name": "grey",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_143",
+    "t0": 8.5,
+    "t1": 9.6,
+    "text": "hero",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4b3f49",
+     "fill_name": "grey",
+     "weight": 0.034
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_144",
+    "t0": 8.5,
+    "t1": 8.6,
+    "text": "6nq",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#453a43",
+     "fill_name": "grey",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_133",
+    "t0": 8.5,
+    "t1": 9.6,
+    "text": "fetch",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#433a42",
+     "fill_name": "grey",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_134",
+    "t0": 8.5,
+    "t1": 9.6,
+    "text": "Scene",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#453a43",
+     "fill_name": "grey",
+     "weight": 0.032
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_142",
+    "t0": 8.5,
+    "t1": 9.6,
+    "text": "new",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#d7aeeb",
+     "fill_name": "purple",
+     "stroke": "#351941",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.05,
+     "weight": 0.062
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_145",
+    "t0": 9.0,
+    "t1": 10.6,
+    "text": "geante d'un million/de",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7effb",
+     "fill_name": "white",
+     "stroke": "#2c1854",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.028,
+     "weight": 0.049
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_146",
+    "t0": 9.0,
+    "t1": 9.1,
+    "text": "pass",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#231923",
+     "fill_name": "black",
+     "weight": 0.136
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_147",
+    "t0": 9.0,
+    "t1": 9.6,
+    "text": "build",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#170b14",
+     "fill_name": "black",
+     "weight": 0.136
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_148",
+    "t0": 9.0,
+    "t1": 9.1,
+    "text": "api/Loop",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#433842",
+     "fill_name": "grey",
+     "weight": 0.032
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_149",
+    "t0": 9.0,
+    "t1": 9.1,
+    "text": "new",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#3d343c",
+     "fill_name": "grey",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_150",
+    "t0": 9.0,
+    "t1": 9.1,
+    "text": "three",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#413841",
+     "fill_name": "grey",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_151",
+    "t0": 9.0,
+    "t1": 9.1,
+    "text": "three",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#403740",
+     "fill_name": "grey",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_152",
+    "t0": 9.0,
+    "t1": 9.1,
+    "text": "pta",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#3f363f",
+     "fill_name": "grey",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_153",
+    "t0": 9.0,
+    "t1": 9.1,
+    "text": "ee",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#423942",
+     "fill_name": "grey",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_154",
+    "t0": 9.0,
+    "t1": 9.6,
+    "text": "cam",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#423942",
+     "fill_name": "grey",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_155",
+    "t0": 9.0,
+    "t1": 9.1,
+    "text": ".Loop",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#493d47",
+     "fill_name": "grey",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_156",
+    "t0": 9.0,
+    "t1": 9.1,
+    "text": "def",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#3a2f38",
+     "fill_name": "grey",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_158",
+    "t0": 9.0,
+    "t1": 9.1,
+    "text": "api",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#463c47",
+     "fill_name": "grey",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_157",
+    "t0": 9.0,
+    "t1": 9.6,
+    "text": "Scene",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#493d47",
+     "fill_name": "grey",
+     "weight": 0.035
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_159",
+    "t0": 9.0,
+    "t1": 9.6,
+    "text": "-new",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#443942",
+     "fill_name": "grey",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_160",
+    "t0": 9.0,
+    "t1": 9.1,
+    "text": "cam",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#453b46",
+     "fill_name": "grey",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_161",
+    "t0": 9.0,
+    "t1": 9.1,
+    "text": "hero",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4a3f4a",
+     "fill_name": "grey",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_162",
+    "t0": 8.8,
+    "t1": 9.3,
+    "text": "three",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#50434f",
+     "fill_name": "grey",
+     "stroke": "#261923",
+     "stroke_name": "black",
+     "stroke_ratio": 0.071,
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_163",
+    "t0": 9.0,
+    "t1": 9.1,
+    "text": ".nav/build",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a398a2",
+     "fill_name": "grey",
+     "stroke": "#170a15",
+     "stroke_name": "black",
+     "stroke_ratio": 0.014,
+     "weight": 0.035
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_164",
+    "t0": 9.0,
+    "t1": 9.1,
+    "text": "_page",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#443a43",
+     "fill_name": "grey",
+     "stroke": "#180e17",
+     "stroke_name": "black",
+     "stroke_ratio": 0.051,
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_166",
+    "t0": 9.0,
+    "t1": 9.6,
+    "text": "fetch",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#e4cbf2",
+     "fill_name": "purple",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_165",
+    "t0": 9.0,
+    "t1": 9.6,
+    "text": "def",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f1d7f9",
+     "fill_name": "white",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_168",
+    "t0": 9.0,
+    "t1": 9.6,
+    "text": ".Loop",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#4d414b",
+     "fill_name": "grey",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_167",
+    "t0": 9.0,
+    "t1": 9.6,
+    "text": "step/def",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill": "#4c404a",
+     "fill_name": "grey",
+     "weight": 0.035
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_169",
+    "t0": 9.0,
+    "t1": 9.1,
+    "text": "three/.bug/import",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4a3e48",
+     "fill_name": "grey",
+     "weight": 0.021
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_170",
+    "t0": 9.0,
+    "t1": 9.1,
+    "text": "cam",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#50454e",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_171",
+    "t0": 9.0,
+    "t1": 9.1,
+    "text": "pass",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4b3f49",
+     "fill_name": "grey",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_172",
+    "t0": 9.5,
+    "t1": 9.6,
+    "text": "80,495",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#fbf4fc",
+     "fill_name": "white",
+     "weight": 0.118
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_173",
+    "t0": 9.5,
+    "t1": 9.6,
+    "text": "ap1/.three/Scene",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#3a2f38",
+     "fill_name": "grey",
+     "weight": 0.022
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_174",
+    "t0": 9.5,
+    "t1": 9.6,
+    "text": "_page/.loop",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#463c47",
+     "fill_name": "grey",
+     "weight": 0.037
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_175",
+    "t0": 9.5,
+    "t1": 9.6,
+    "text": "three/loop/'api",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#3d323b",
+     "fill_name": "grey",
+     "weight": 0.021
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_176",
+    "t0": 9.5,
+    "t1": 10.5,
+    "text": "TOKENS",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e4c0f5",
+     "fill_name": "purple",
+     "stroke": "#210a2e",
+     "stroke_name": "black",
+     "stroke_ratio": 0.035,
+     "weight": 0.056
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_177",
+    "t0": 9.5,
+    "t1": 9.6,
+    "text": "three",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#433a42",
+     "fill_name": "grey",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_178",
+    "t0": 9.5,
+    "t1": 9.6,
+    "text": "render",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#433a42",
+     "fill_name": "grey",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_179",
+    "t0": 9.5,
+    "t1": 9.6,
+    "text": "def",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#423942",
+     "fill_name": "grey",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_180",
+    "t0": 9.5,
+    "t1": 9.6,
+    "text": "fix",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#483f48",
+     "fill_name": "grey",
+     "stroke": "#180f18",
+     "stroke_name": "black",
+     "stroke_ratio": 0.118,
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_181",
+    "t0": 9.5,
+    "t1": 9.6,
+    "text": "api",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#473c45",
+     "fill_name": "grey",
+     "stroke": "#180e17",
+     "stroke_name": "black",
+     "stroke_ratio": 0.034,
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_182",
+    "t0": 9.5,
+    "t1": 9.6,
+    "text": "build",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e2c7f7",
+     "fill_name": "purple",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_183",
+    "t0": 9.5,
+    "t1": 9.6,
+    "text": "return",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#423a44",
+     "fill_name": "grey",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_184",
+    "t0": 9.5,
+    "t1": 9.6,
+    "text": "three",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4d414b",
+     "fill_name": "grey",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_185",
+    "t0": 9.5,
+    "t1": 9.6,
+    "text": "-hover",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#493d47",
+     "fill_name": "grey",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_186",
+    "t0": 9.5,
+    "t1": 9.6,
+    "text": ".bug",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#50454e",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_187",
+    "t0": 9.5,
+    "t1": 9.6,
+    "text": "ssed.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#4c404a",
+     "fill_name": "grey",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_188",
+    "t0": 10.0,
+    "t1": 10.1,
+    "text": "917,115",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#fcf8fd",
+     "fill_name": "white",
+     "weight": 0.121
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_189",
+    "t0": 10.0,
+    "t1": 10.5,
+    "text": "CONTEXT WINDOW",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#b28dc8",
+     "fill_name": "purple",
+     "stroke": "#2d0f3f",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.05,
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_190",
+    "t0": 10.5,
+    "t1": 10.7,
+    "text": "de tokens,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f2f9",
+     "fill_name": "white",
+     "weight": 0.089
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_191",
+    "t0": 10.5,
+    "t1": 10.6,
+    "text": "1,000,000",
+    "kind": "counter",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#2a1d28",
+     "fill_name": "black",
+     "weight": 0.245
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_192",
+    "t0": 11.0,
+    "t1": 11.1,
+    "text": "et il est cinq",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#d8cee0",
+     "fill_name": "white",
+     "stroke": "#2b174a",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.062,
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_193",
+    "t0": 10.7,
+    "t1": 12.9,
+    "text": "OUTPUT SPEED RELATIVE",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#b3a9b1",
+     "fill_name": "grey",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_194",
+    "t0": 10.8,
+    "t1": 13.0,
+    "text": "TOK/S",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#aca1ac",
+     "fill_name": "grey",
+     "weight": 0.062
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_195",
+    "t0": 10.9,
+    "t1": 12.6,
+    "text": "GLM-5.1",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#b4abb5",
+     "fill_name": "grey",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_196",
+    "t0": 11.0,
+    "t1": 12.6,
+    "text": "1.0x",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#faf4fa",
+     "fill_name": "white",
+     "weight": 0.083
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_197",
+    "t0": 10.8,
+    "t1": 12.6,
+    "text": "Kimi K2.6",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#bbb2bc",
+     "fill_name": "grey",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_198",
+    "t0": 11.0,
+    "t1": 12.9,
+    "text": "1.2x",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#f8f5fa",
+     "fill_name": "white",
+     "weight": 0.081
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_199",
+    "t0": 10.9,
+    "t1": 12.9,
+    "text": "Nemotron 3 Ultra",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#f6f0f5",
+     "fill_name": "white",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_200",
+    "t0": 11.0,
+    "t1": 11.1,
+    "text": "0.9x",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#3d0e47",
+     "fill_name": "purple",
+     "weight": 0.055
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_201",
+    "t0": 10.9,
+    "t1": 13.0,
+    "text": "Relative output throughput, 8k in / 64k out, NVFP4NvIDIA model card",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#90858f",
+     "fill_name": "grey",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_202",
+    "t0": 11.1,
+    "t1": 11.8,
+    "text": "cinq",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#fbf2fd",
+     "fill_name": "white",
+     "stroke": "#2e1851",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.061,
+     "weight": 0.085
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_203",
+    "t0": 11.3,
+    "t1": 11.8,
+    "text": "et il est/fois plus",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f9f1fa",
+     "fill_name": "white",
+     "weight": 0.051
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_204",
+    "t0": 11.4,
+    "t1": 13.1,
+    "text": "5.9x",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f4aff9",
+     "fill_name": "pink",
+     "stroke": "#250a2a",
+     "stroke_name": "black",
+     "stroke_ratio": 0.019,
+     "weight": 0.114
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_205",
+    "t0": 11.5,
+    "t1": 13.0,
+    "text": "VS GLM-5.1",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#92858f",
+     "fill_name": "grey",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_206",
+    "t0": 11.5,
+    "t1": 13.0,
+    "text": "5.9x",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#23042f",
+     "fill_name": "black",
+     "stroke": "#f2bafa",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.035,
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_207",
+    "t0": 11.9,
+    "t1": 12.1,
+    "text": "que les",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e0d9e1",
+     "fill_name": "white",
+     "weight": 0.085
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_208",
+    "t0": 12.0,
+    "t1": 12.6,
+    "text": "open model",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#aca1ac",
+     "fill_name": "grey",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_209",
+    "t0": 12.0,
+    "t1": 12.6,
+    "text": "open model",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#afa4af",
+     "fill_name": "grey",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_210",
+    "t0": 12.1,
+    "t1": 13.0,
+    "text": "que les autres/outils open",
+    "kind": "label",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill": "#ddd6de",
+     "fill_name": "white",
+     "weight": 0.041
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_211",
+    "t0": 13.0,
+    "t1": 14.6,
+    "text": "Donne-lui/un",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#8e898e",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#f9f6fb",
+     "highlight_name": "white",
+     "weight": 0.041
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_212",
+    "t0": 13.5,
+    "t1": 14.1,
+    "text": "Build me a stunning",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#faf7fc",
+     "fill_name": "white",
+     "weight": 0.053
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_213",
+    "t0": 13.4,
+    "t1": 14.8,
+    "text": "Nemotron 3 Ultra",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#b3a9b1",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#a469c9",
+     "highlight_name": "purple",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_214",
+    "t0": 14.0,
+    "t1": 14.6,
+    "text": "seul prompt :",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#faf5fd",
+     "fill_name": "white",
+     "weight": 0.083
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_215",
+    "t0": 14.5,
+    "t1": 14.6,
+    "text": "un",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#8b878e",
+     "weight": 0.136
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_216",
+    "t0": 14.3,
+    "t1": 14.8,
+    "text": "Build me a stunning 3D landing pa",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#fcf8fd",
+     "fill_name": "white",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_217",
+    "t0": 14.8,
+    "t1": 16.0,
+    "text": "il gere le code,",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f6eefa",
+     "fill_name": "white",
+     "stroke": "#2c1854",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.057,
+     "weight": 0.101
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_218",
+    "t0": 15.0,
+    "t1": 17.6,
+    "text": "<>CODING",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#b4a5b3",
+     "fill_name": "grey",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_219",
+    "t0": 15.0,
+    "t1": 17.0,
+    "text": "AGENT",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#a297a1",
+     "fill_name": "grey",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_220",
+    "t0": 15.5,
+    "t1": 15.7,
+    "text": "le",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f9f6fb",
+     "fill_name": "white",
+     "weight": 0.141
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_221",
+    "t0": 15.5,
+    "t1": 17.6,
+    "text": "1 const scene =new Scene",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#dfd6e1",
+     "fill_name": "white",
+     "weight": 0.019
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_222",
+    "t0": 15.5,
+    "t1": 17.6,
+    "text": "Hero with 3D object/ Nav + call to action",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e6dce4",
+     "fill_name": "white",
+     "weight": 0.024
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_223",
+    "t0": 15.5,
+    "t1": 17.6,
+    "text": " Responsive layout/Ship it",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e7dde5",
+     "fill_name": "white",
+     "weight": 0.028
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_224",
+    "t0": 16.0,
+    "t1": 17.6,
+    "text": "PLANNING",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#b8a6b8",
+     "fill_name": "grey",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_225",
+    "t0": 16.0,
+    "t1": 17.1,
+    "text": " Nav + call to action",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#e2d8e1",
+     "fill_name": "white",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_226",
+    "t0": 15.8,
+    "t1": 16.3,
+    "text": "3 renderer.setAnimationLoop(tick)",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e2d8e1",
+     "fill_name": "white",
+     "stroke": "#0d050e",
+     "stroke_name": "black",
+     "stroke_ratio": 0.038,
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_227",
+    "t0": 16.0,
+    "t1": 17.6,
+    "text": "export default Landing",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#dad1db",
+     "fill_name": "white",
+     "weight": 0.042
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_228",
+    "t0": 15.9,
+    "t1": 17.6,
+    "text": "TESTING",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#af9eb2",
+     "fill_name": "grey",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_229",
+    "t0": 15.8,
+    "t1": 17.6,
+    "text": "PASS 11/12 tests",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#d7cdd6",
+     "fill_name": "white",
+     "multicolor": true,
+     "highlight": "#d7ade8",
+     "highlight_name": "purple",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_231",
+    "t0": 16.5,
+    "t1": 16.6,
+    "text": "2 const hero =new Mesh(knot)",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#9c919c",
+     "fill_name": "grey",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_232",
+    "t0": 16.5,
+    "t1": 17.0,
+    "text": " Ship it",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#dfd3de",
+     "fill_name": "white",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_233",
+    "t0": 16.5,
+    "t1": 16.6,
+    "text": "DEBUGBINE",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#6a5d6b",
+     "fill_name": "grey",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_234",
+    "t0": 16.5,
+    "t1": 16.6,
+    "text": "Itcn Landng ton",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#766973",
+     "fill_name": "grey",
+     "weight": 0.127
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_230",
+    "t0": 16.5,
+    "t1": 17.8,
+    "text": "les tests et le",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#928a95",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#f6ecfb",
+     "highlight_name": "white",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_235",
+    "t0": 16.8,
+    "t1": 17.8,
+    "text": "debogage",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f8f0fc",
+     "fill_name": "white",
+     "stroke": "#2d1750",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.053,
+     "weight": 0.116
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_236",
+    "t0": 17.0,
+    "t1": 17.1,
+    "text": "1 const scene = new Scene(/2 const hero = new Mesh(knot)/3 renderer.setAnimationLoop(tick)",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e4d9e6",
+     "fill_name": "white",
+     "weight": 0.03
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_237",
+    "t0": 17.0,
+    "t1": 17.6,
+    "text": "AUTONOMOUS",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#c6a6de",
+     "fill_name": "purple",
+     "stroke": "#2a0d3d",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.033,
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_238",
+    "t0": 16.7,
+    "t1": 17.6,
+    "text": "DEBUGGING/ TypeError: hero is undefined/patch Landing.tsx:42",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#ac9eb3",
+     "fill_name": "grey",
+     "weight": 0.025
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_239",
+    "t0": 17.2,
+    "t1": 17.6,
+    "text": "tout",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#fcf8fd",
+     "fill_name": "white",
+     "weight": 0.109
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_240",
+    "t0": 17.5,
+    "t1": 17.6,
+    "text": "3 renderer.setAnimationLoop(tick)",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#d5cad4",
+     "fill_name": "white",
+     "stroke": "#120610",
+     "stroke_name": "black",
+     "stroke_ratio": 0.04,
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_241",
+    "t0": 17.5,
+    "t1": 17.6,
+    "text": "DEBUGGING",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#b6a4b6",
+     "fill_name": "grey",
+     "stroke": "#160615",
+     "stroke_name": "black",
+     "stroke_ratio": 0.028,
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_242",
+    "t0": 17.2,
+    "t1": 17.6,
+    "text": "fixed, re-running tests",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#c3acda",
+     "fill_name": "purple",
+     "stroke": "#210a2d",
+     "stroke_name": "black",
+     "stroke_ratio": 0.071,
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_243",
+    "t0": 18.0,
+    "t1": 19.0,
+    "text": "et il te livre/une superbe",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#807981",
+     "fill_name": "grey",
+     "weight": 0.039
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_244",
+    "t0": 18.0,
+    "t1": 19.6,
+    "text": "localhost:3000",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#9a8e97",
+     "fill_name": "grey",
+     "weight": 0.05
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_245",
+    "t0": 18.0,
+    "t1": 19.6,
+    "text": "Get started",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#370747",
+     "fill_name": "purple",
+     "stroke": "#f4aefd",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.072,
+     "weight": 0.058
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_246",
+    "t0": 18.0,
+    "t1": 19.3,
+    "text": "Docs",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#99969a",
+     "fill_name": "grey",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_248",
+    "t0": 18.0,
+    "t1": 19.6,
+    "text": "Product",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#a69da7",
+     "fill_name": "grey",
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_247",
+    "t0": 18.0,
+    "t1": 19.2,
+    "text": "Pricing",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#a69fa6",
+     "fill_name": "grey",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_249",
+    "t0": 18.0,
+    "t1": 19.6,
+    "text": "+orbit",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#f4f2f4",
+     "fill_name": "white",
+     "weight": 0.122
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_250",
+    "t0": 18.0,
+    "t1": 19.8,
+    "text": "Ship ideas/at orbit speed",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f9f4fc",
+     "fill_name": "white",
+     "weight": 0.045
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_251",
+    "t0": 18.0,
+    "t1": 19.6,
+    "text": "at orbit speed",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#f9f4fc",
+     "fill_name": "white",
+     "weight": 0.062
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_252",
+    "t0": 18.2,
+    "t1": 19.8,
+    "text": "Start free-",
+    "kind": "scene",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#ddbbf6",
+     "fill_name": "purple",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_253",
+    "t0": 19.0,
+    "t1": 19.8,
+    "text": "3Dhero/three.js",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e4c1f1",
+     "fill_name": "purple",
+     "weight": 0.041
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_254",
+    "t0": 19.4,
+    "t1": 19.7,
+    "text": "landing page",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#928d94",
+     "fill_name": "grey",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_255",
+    "t0": 19.5,
+    "t1": 19.6,
+    "text": "Haing+CTA",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f7f4f9",
+     "fill_name": "white",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_256",
+    "t0": 20.0,
+    "t1": 21.6,
+    "text": "L'installation/est super",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f0ebf3",
+     "fill_name": "white",
+     "weight": 0.048
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_257",
+    "t0": 20.0,
+    "t1": 21.6,
+    "text": "3 steps",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#faf7fe",
+     "fill_name": "white",
+     "weight": 0.09
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_258",
+    "t0": 20.5,
+    "t1": 29.1,
+    "text": "PICK MODEL",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a0959f",
+     "fill_name": "grey",
+     "weight": 0.035
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_259",
+    "t0": 20.5,
+    "t1": 29.1,
+    "text": "INSTALL",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f5f1f6",
+     "fill_name": "white",
+     "weight": 0.039
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_260",
+    "t0": 20.5,
+    "t1": 29.1,
+    "text": "CONNECT",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f8f2f8",
+     "fill_name": "white",
+     "weight": 0.039
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_261",
+    "t0": 20.1,
+    "t1": 21.7,
+    "text": "OPENCODE FREE API",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#b4a8b3",
+     "fill_name": "grey",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_262",
+    "t0": 21.5,
+    "t1": 21.9,
+    "text": "simple.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f9f3fd",
+     "fill_name": "white",
+     "stroke": "#2c1852",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.058,
+     "weight": 0.089
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_263",
+    "t0": 22.0,
+    "t1": 23.1,
+    "text": "Ouvre ton terminal/et installe.",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f8f3fb",
+     "fill_name": "white",
+     "stroke": "#2e1752",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.028,
+     "weight": 0.05
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_264",
+    "t0": 22.0,
+    "t1": 24.6,
+    "text": "zsh-~/projects",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#958992",
+     "fill_name": "grey",
+     "weight": 0.056
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_265",
+    "t0": 21.8,
+    "t1": 24.8,
+    "text": "Official install commandopencode.ai",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "highlight_timing": "spoken",
+     "fill": "#8e858d",
+     "fill_name": "grey",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_266",
+    "t0": 23.0,
+    "t1": 23.9,
+    "text": "~$ curL -fsSL https://opencod",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#f7f2f9",
+     "fill_name": "white",
+     "weight": 0.073
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_267",
+    "t0": 23.5,
+    "t1": 25.0,
+    "text": "OpenCode avec cette",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#908b92",
+     "fill_name": "grey",
+     "weight": 0.095
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_268",
+    "t0": 24.0,
+    "t1": 25.0,
+    "text": "seule",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#faf5fd",
+     "fill_name": "white",
+     "stroke": "#2f1853",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.074,
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_270",
+    "t0": 24.0,
+    "t1": 24.8,
+    "text": "bash",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#eac7f9",
+     "fill_name": "purple",
+     "stroke": "#412659",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.088,
+     "weight": 0.073
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_269",
+    "t0": 24.0,
+    "t1": 24.8,
+    "text": "curL -fssL https://opencode.ai/install",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#e9d0f9",
+     "fill_name": "purple",
+     "stroke": "#402657",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.121,
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_271",
+    "t0": 23.9,
+    "t1": 24.8,
+    "text": "Installing opencode...",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#ada6b0",
+     "fill_name": "grey",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_272",
+    "t0": 24.4,
+    "t1": 25.0,
+    "text": "commande.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f9f6fb",
+     "fill_name": "white",
+     "weight": 0.103
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_273",
+    "t0": 24.1,
+    "t1": 24.8,
+    "text": "opencode installed",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#d7b9ed",
+     "fill_name": "purple",
+     "stroke": "#190529",
+     "stroke_name": "black",
+     "stroke_ratio": 0.046,
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_274",
+    "t0": 24.8,
+    "t1": 29.1,
+    "text": "opencode",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#998d96",
+     "fill_name": "grey",
+     "weight": 0.058
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_275",
+    "t0": 24.8,
+    "t1": 25.4,
+    "text": "/connect/Provider/API key/o connecting...",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#efebee",
+     "fill_name": "white",
+     "weight": 0.015
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_276",
+    "t0": 24.8,
+    "t1": 26.1,
+    "text": "OpenCode Zen",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill": "#ede8ec",
+     "fill_name": "white",
+     "weight": 0.033
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_279",
+    "t0": 24.9,
+    "t1": 26.1,
+    "text": " trailer-page",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#353535",
+     "fill_name": "black",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_280",
+    "t0": 24.8,
+    "t1": 26.1,
+    "text": "Local",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#444446",
+     "fill_name": "grey",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_277",
+    "t0": 25.0,
+    "t1": 26.1,
+    "text": "Ask anything,/ for commands,@ for context",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#333435",
+     "fill_name": "black",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_278",
+    "t0": 24.8,
+    "t1": 26.1,
+    "text": "Claude Opus 5.5",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#444547",
+     "fill_name": "grey",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_281",
+    "t0": 24.8,
+    "t1": 26.1,
+    "text": "antarctica-site",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#444547",
+     "fill_name": "grey",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_282",
+    "t0": 25.4,
+    "t1": 26.4,
+    "text": "Connecte ton API",
+    "kind": "label",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#908b92",
+     "fill_name": "grey",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_283",
+    "t0": 24.8,
+    "t1": 26.0,
+    "text": "/connect",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#a49e9d",
+     "fill_name": "grey",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_284",
+    "t0": 25.5,
+    "t1": 26.0,
+    "text": "Provider",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f1eef3",
+     "fill_name": "white",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_285",
+    "t0": 25.4,
+    "t1": 26.0,
+    "text": "API key",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#f1efef",
+     "fill_name": "white",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_286",
+    "t0": 25.0,
+    "t1": 26.0,
+    "text": "connected .free tier",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#dcbdf4",
+     "fill_name": "purple",
+     "stroke": "#210b30",
+     "stroke_name": "black",
+     "stroke_ratio": 0.063,
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_287",
+    "t0": 25.6,
+    "t1": 26.4,
+    "text": "gratuite,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#fbf4fc",
+     "fill_name": "white",
+     "stroke": "#2e1754",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.054,
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_288",
+    "t0": 26.4,
+    "t1": 26.6,
+    "text": "choisis",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f3ecf4",
+     "fill_name": "white",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_289",
+    "t0": 26.2,
+    "t1": 29.1,
+    "text": "Select model",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#9a9395",
+     "fill_name": "grey",
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_290",
+    "t0": 26.2,
+    "t1": 29.1,
+    "text": "Claude Opus 5.5 Anthropic",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#b3aeaf",
+     "fill_name": "grey",
+     "weight": 0.053
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_291",
+    "t0": 26.2,
+    "t1": 28.6,
+    "text": "Kimi K2.6 Moonshot Al",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#b0acae",
+     "fill_name": "grey",
+     "weight": 0.06
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_292",
+    "t0": 26.2,
+    "t1": 27.1,
+    "text": "Moonshot Al",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill": "#6d5a72",
+     "fill_name": "grey",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_293",
+    "t0": 26.2,
+    "t1": 29.1,
+    "text": "GLM-5.1Z.ai",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#b5b0b1",
+     "fill_name": "grey",
+     "weight": 0.055
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_294",
+    "t0": 26.5,
+    "t1": 29.1,
+    "text": "Qwen3.5 Alibaba",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#b0aaad",
+     "fill_name": "grey",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_295",
+    "t0": 26.2,
+    "t1": 29.1,
+    "text": "Nemotron 3 Ultra",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#f6ebf8",
+     "fill_name": "white",
+     "stroke": "#251729",
+     "stroke_name": "black",
+     "stroke_ratio": 0.021,
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_296",
+    "t0": 26.3,
+    "t1": 29.1,
+    "text": "FREE",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f4b0fc",
+     "fill_name": "purple"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_297",
+    "t0": 26.9,
+    "t1": 28.2,
+    "text": "choisis",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#938a98",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#f7f3fd",
+     "highlight_name": "white",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_299",
+    "t0": 27.0,
+    "t1": 27.6,
+    "text": "Alibaba",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill": "#655c62",
+     "fill_name": "grey",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_298",
+    "t0": 26.9,
+    "t1": 28.1,
+    "text": "Nemotron",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f8f2fb",
+     "fill_name": "white",
+     "stroke": "#2f1853",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.068,
+     "weight": 0.116
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_300",
+    "t0": 27.5,
+    "t1": 28.1,
+    "text": "3 Ultra",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#8d8990",
+     "fill_name": "grey",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_301",
+    "t0": 27.3,
+    "t1": 28.2,
+    "text": "dans la liste,.",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#8f8a8f",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#f8f3fb",
+     "highlight_name": "white",
+     "weight": 0.089
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_302",
+    "t0": 28.0,
+    "t1": 28.6,
+    "text": "NVIDIA",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#b095c5",
+     "fill_name": "purple"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_304",
+    "t0": 28.0,
+    "t1": 29.1,
+    "text": "esc interrupt",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#403a3b",
+     "fill_name": "grey",
+     "stroke": "#171312",
+     "stroke_name": "black",
+     "stroke_ratio": 0.062,
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_303",
+    "t0": 27.9,
+    "t1": 29.1,
+    "text": "BuildNemotron 3 Ultra",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#8d8682",
+     "fill_name": "grey",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_305",
+    "t0": 28.5,
+    "t1": 29.0,
+    "text": "et c'est tout.",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f8f0fc",
+     "fill_name": "white",
+     "stroke": "#2e1a50",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.073,
+     "weight": 0.113
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_306",
+    "t0": 29.0,
+    "t1": 29.1,
+    "text": "Si",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f0e8f0",
+     "fill_name": "white",
+     "weight": 0.05
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_307",
+    "t0": 29.0,
+    "t1": 29.1,
+    "text": "Kimi K2.6",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#2e232f",
+     "fill_name": "black",
+     "weight": 0.283
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_308",
+    "t0": 28.6,
+    "t1": 29.1,
+    "text": "That's it",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#1b041b",
+     "fill_name": "black",
+     "weight": 0.098
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_309",
+    "t0": 29.5,
+    "t1": 30.1,
+    "text": "Si tu veux",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f9f4fc",
+     "fill_name": "white",
+     "weight": 0.039
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_310",
+    "t0": 29.5,
+    "t1": 29.6,
+    "text": "le",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f9f0fa",
+     "fill_name": "white",
+     "stroke": "#1d0e34",
+     "stroke_name": "black",
+     "stroke_ratio": 0.034,
+     "weight": 0.136
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_311",
+    "t0": 29.3,
+    "t1": 34.1,
+    "text": "STEP-BY-STEP",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#cdaee0",
+     "fill_name": "purple",
+     "stroke": "#220d31",
+     "stroke_name": "black",
+     "stroke_ratio": 0.02,
+     "weight": 0.032
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_312",
+    "t0": 29.3,
+    "t1": 34.1,
+    "text": "Free API guide",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#f9f6fb",
+     "fill_name": "white",
+     "weight": 0.043
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_313",
+    "t0": 29.4,
+    "t1": 30.6,
+    "text": "Get your free API key./Install OpenCode/Connect the provider",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f6f0f5",
+     "fill_name": "white",
+     "weight": 0.018
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_314",
+    "t0": 29.4,
+    "t1": 30.1,
+    "text": "Get your free API key./Install OpenCode/Connect the provider/Pick Nemotron 3 Ultra/Prompt your first app",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#6e646d",
+     "fill_name": "grey",
+     "weight": 0.01
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_315",
+    "t0": 30.0,
+    "t1": 30.1,
+    "text": "guide complet,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f9f4fc",
+     "fill_name": "white",
+     "weight": 0.108
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_316",
+    "t0": 29.6,
+    "t1": 30.4,
+    "text": "e",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#918e92",
+     "fill_name": "grey",
+     "weight": 0.153
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_317",
+    "t0": 30.5,
+    "t1": 30.6,
+    "text": "etape par",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#514952",
+     "fill_name": "grey",
+     "multicolor": true,
+     "highlight": "#8f8a8f",
+     "highlight_name": "grey",
+     "weight": 0.117
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_318",
+    "t0": 30.5,
+    "t1": 32.1,
+    "text": "Pick Nemotron 3 Ultra",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f8f5fa",
+     "fill_name": "white",
+     "weight": 0.052
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_319",
+    "t0": 29.7,
+    "t1": 32.1,
+    "text": "Prompt your first app",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#faf4fa",
+     "fill_name": "white",
+     "weight": 0.05
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_320",
+    "t0": 31.0,
+    "t1": 31.8,
+    "text": "pour I'API gratuite,",
+    "kind": "label",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill": "#f7f5fc",
+     "fill_name": "white",
+     "weight": 0.091
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_322",
+    "t0": 30.0,
+    "t1": 32.0,
+    "text": "Get your free API key.",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f8f5fa",
+     "fill_name": "white",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_321",
+    "t0": 31.0,
+    "t1": 32.6,
+    "text": " Install OpenCode/Connect the provider/Pick Nemotron 3 Ultra/Prompt your first app",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f7f4f9",
+     "fill_name": "white",
+     "weight": 0.015
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_323",
+    "t0": 31.8,
+    "t1": 33.5,
+    "text": "abonne-toi",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#908d91",
+     "fill_name": "grey",
+     "weight": 0.109
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_324",
+    "t0": 32.0,
+    "t1": 34.3,
+    "text": "+ Following ",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#faf5fd",
+     "fill_name": "white",
+     "box": true,
+     "box_color": "#342532",
+     "box_name": "black",
+     "weight": 0.103
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_325",
+    "t0": 32.5,
+    "t1": 33.2,
+    "text": "et commente",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill": "#f6f4fb",
+     "fill_name": "white",
+     "weight": 0.106
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_326",
+    "t0": 32.3,
+    "t1": 34.2,
+    "text": "Get your free API key/Install OpenCode/Connect the provider",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#f4eff6",
+     "fill_name": "white",
+     "weight": 0.021
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_328",
+    "t0": 32.5,
+    "t1": 34.2,
+    "text": "Post",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#ecbdf8",
+     "fill_name": "purple",
+     "stroke": "#290a35",
+     "stroke_name": "black",
+     "stroke_ratio": 0.035,
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_327",
+    "t0": 32.5,
+    "t1": 34.3,
+    "text": "GUIDE",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#ecb2f9",
+     "fill_name": "purple",
+     "stroke": "#562471",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.027,
+     "weight": 0.093
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_329",
+    "t0": 33.0,
+    "t1": 34.3,
+    "text": "Pick Nemotron 3 Ultra/Prompt your first appe",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f5f0f7",
+     "fill_name": "white",
+     "weight": 0.033
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_330",
+    "t0": 32.3,
+    "t1": 34.2,
+    "text": "Prompt your first app",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill": "#f5f0f7",
+     "fill_name": "white",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_331",
+    "t0": 33.8,
+    "t1": 34.3,
+    "text": "je teI'envoie.",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill": "#f7effb",
+     "fill_name": "white",
+     "stroke": "#2b1751",
+     "stroke_name": "purple",
+     "stroke_ratio": 0.055,
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_332",
+    "t0": 34.0,
+    "t1": 34.1,
+    "text": "Guide sent ",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#260637",
+     "fill_name": "purple",
+     "box": true,
+     "box_color": "#f8a8f8",
+     "box_name": "pink",
+     "weight": 0.071
+    },
+    "reveal": false
+   }
+  ]
+ },
+ "captions_ocr_brutes": [
+  {
+   "t0": 1.5,
+   "t1": 3.1,
+   "text": "tuer",
+   "band": "top",
+   "anim_in": "pop",
+   "fill": "#faf5f6"
+  },
+  {
+   "t0": 3.6,
+   "t1": 6.7,
+   "text": "huggingface.co/nvidiaNvIDIA-Nemotron-3-ULtra model card",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#8c818b"
+  },
+  {
+   "t0": 5.5,
+   "t1": 6.1,
+   "text": "une IA100 %",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#f8f0fc"
+  },
+  {
+   "t0": 5.5,
+   "t1": 5.6,
+   "text": "7%",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#faf5fd"
+  },
+  {
+   "t0": 6.0,
+   "t1": 6.6,
+   "text": "une IA",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#908b92"
+  },
+  {
+   "t0": 5.6,
+   "t1": 6.4,
+   "text": "99%",
+   "band": "middle",
+   "anim_in": null,
+   "fill": "#faf5fd"
+  },
+  {
+   "t0": 7.0,
+   "t1": 7.6,
+   "text": "Downloads Last month, read 3 Dec 2026Hugging Face",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#8d828c"
+  },
+  {
+   "t0": 8.0,
+   "t1": 10.5,
+   "text": "Context Length: up to 1M tokens NvIDIA model card",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#938892"
+  },
+  {
+   "t0": 11.0,
+   "t1": 11.1,
+   "text": "et il est cinq",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#d8cee0"
+  },
+  {
+   "t0": 11.0,
+   "t1": 11.1,
+   "text": "0.9x",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#3d0e47"
+  },
+  {
+   "t0": 10.9,
+   "t1": 13.0,
+   "text": "Relative output throughput, 8k in / 64k out, NVFP4NvIDIA model card",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#90858f"
+  },
+  {
+   "t0": 11.1,
+   "t1": 11.8,
+   "text": "cinq",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#fbf2fd"
+  },
+  {
+   "t0": 14.8,
+   "t1": 16.0,
+   "text": "il gere le code,",
+   "band": "top",
+   "anim_in": "reveal",
+   "fill": "#f6eefa"
+  },
+  {
+   "t0": 18.0,
+   "t1": 19.8,
+   "text": "Ship ideas/at orbit speed",
+   "band": "middle",
+   "anim_in": "reveal",
+   "fill": "#f9f4fc"
+  },
+  {
+   "t0": 20.0,
+   "t1": 21.6,
+   "text": "3 steps",
+   "band": "middle",
+   "anim_in": "fade",
+   "fill": "#faf7fe"
+  },
+  {
+   "t0": 21.8,
+   "t1": 24.8,
+   "text": "Official install commandopencode.ai",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#8e858d"
+  },
+  {
+   "t0": 24.0,
+   "t1": 25.0,
+   "text": "seule",
+   "band": "top",
+   "anim_in": "fade",
+   "fill": "#faf5fd"
+  },
+  {
+   "t0": 24.9,
+   "t1": 26.1,
+   "text": " trailer-page",
+   "band": "middle",
+   "anim_in": "pop",
+   "fill": "#353535"
+  },
+  {
+   "t0": 29.5,
+   "t1": 29.6,
+   "text": "le",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#f9f0fa"
+  },
+  {
+   "t0": 29.6,
+   "t1": 30.4,
+   "text": "e",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#918e92"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+1
+00:00:00,000 --> 00:00:03,240
+ Nvidia vient de tuer Cloud Code et Codex.
+
+2
+00:00:03,240 --> 00:00:05,080
+ Ils ont lancé Nemotron 3 Ultra.
+
+3
+00:00:05,080 --> 00:00:07,720
+ Une IA 100% open source et gratuite.
+
+4
+00:00:07,720 --> 00:00:10,620
+ Tu as une fenêtre de contexte géante d'un million de tokens.
+
+5
+00:00:10,620 --> 00:00:13,220
+ Et il est 5 fois plus rapide que les autres outils open source.
+
+6
+00:00:13,220 --> 00:00:14,520
+ Donne lui un seul prompt.
+
+7
+00:00:14,520 --> 00:00:17,760
+ Il gère le code, le plan, les tests et le débeugage tout seul.
+
+8
+00:00:17,760 --> 00:00:20,160
+ Et il te livre une superbe landing page en 3D.
+
+9
+00:00:20,160 --> 00:00:21,760
+ L'installation est super simple.
+
+10
+00:00:21,760 --> 00:00:24,760
+ Ouvre ton terminal et installe Open Code avec cette seule commande.
+
+11
+00:00:24,760 --> 00:00:26,200
+ Connecte ton API gratuite.
+
+12
+00:00:26,200 --> 00:00:28,920
+ Choisis Nemotron 3 Ultra dans la liste et c'est tout.
+
+13
+00:00:28,920 --> 00:00:31,960
+ Si tu veux le guide complet, étape par étape pour l'API gratuite.
+
+14
+00:00:31,960 --> 00:00:33,600
+ Abonne-toi et commande guide.
+
+15
+00:00:33,600 --> 00:00:34,120
+ Je te l'envoie.
+

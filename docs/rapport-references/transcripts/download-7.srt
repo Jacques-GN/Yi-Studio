@@ -1,0 +1,64 @@
+1
+00:00:00,000 --> 00:00:07,700
+ Ok, vous savez utiliser JETGPT, mais est-ce que vous savez vraiment tout ce que Lia peut faire aujourd'hui ?
+
+2
+00:00:07,700 --> 00:00:11,000
+ Elle répond, elle résonne, elle agit, non !
+
+3
+00:00:11,000 --> 00:00:16,000
+ Vous ne savez pas parce que vous êtes concentré sur votre travail et vous n'avez pas le temps.
+
+4
+00:00:16,000 --> 00:00:18,000
+ Nous, c'est Blink.
+
+5
+00:00:18,000 --> 00:00:20,000
+ Et c'est exactement là qu'on vous accompagne.
+
+6
+00:00:20,000 --> 00:00:23,000
+ On intègre Lia dans votre entreprise, de A à Z.
+
+7
+00:00:23,000 --> 00:00:27,000
+ On vous l'écoute, on cartographie, on développe vos premiers agents sur mesure,
+
+8
+00:00:27,000 --> 00:00:32,000
+ branchez sur vos outils, puis les suivants et on centralise tout dans une seule et même application.
+
+9
+00:00:32,000 --> 00:00:35,000
+ Tout vide dans votre application Blink sur mesure.
+
+10
+00:00:35,000 --> 00:00:37,000
+ Lia prépare, votre équipe valide.
+
+11
+00:00:37,000 --> 00:00:40,000
+ Ensuite, on vous forme, Lia, vous et vos équipes.
+
+12
+00:00:40,000 --> 00:00:43,000
+ On suit chacun de nos clients.
+
+13
+00:00:43,000 --> 00:00:45,000
+ Blink, c'est Paul Hébastien.
+
+14
+00:00:45,000 --> 00:00:47,000
+ Déjà une vingtaine d'applications construites.
+
+15
+00:00:47,000 --> 00:00:49,000
+ La prochaine, c'est la vôtre.
+
+16
+00:00:49,000 --> 00:00:51,000
+ Prenez de l'avance.
+

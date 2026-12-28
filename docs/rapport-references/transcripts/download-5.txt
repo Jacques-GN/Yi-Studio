@@ -1,0 +1,15 @@
+Voici les 10 dépaux github gratuits pour monter tes vidéos avec Cloudcode, du rush brut jusqu'à la 3D.
+Tu peux tous les installer aujourd'hui et le plus utile ce n'est pas celui qui fait le montage de ta vidéo.
+D'abord il faut couper ton rush, FFM PEG enlève les blancs et il recolle tes reprises.
+Mais pour caler les sous-titres, Cloud doit savoir quand tu dis chaque mot.
+Donc il y a Whisper qui va venir transcrire ta voix, mot pour mot, sur ton ordinateur.
+Ensuite, il y a le moteur HyperFrames qui permet de faire le montage.
+Cloud écrit ta vidéo comme une page web, HyperFrame la transforme en vidéo.
+Ensuite, des JZAP anime, chaque test au rythme de ta voix et Raw.js dessine tes schémas à la main.
+D'ailleurs tu peux commenter montage et je t'envoie la liste des 10 dépaux github avec le guide.
+Sauf que Cloud ne voit pas ce qu'il monte, Cloud vidéo lui donne des yeux.
+Il regarde une vidéo image par image et c'est le plus utile des 10 et Airshot lui donne des oreilles.
+Il vérifie que chaque bruitage tombe pile sur l'image.
+RMBG te détour pour passer un titre derrière toi et pour la 3D, 3JS et Blender et piloter par Cloudcode.
+10 outils gratuits et un seul moteur, Cloud.
+Donc n'oublie pas de commenter montage et je t'envoie la liste avec le guide.

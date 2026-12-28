@@ -1,0 +1,8953 @@
+{
+ "id": "download-3",
+ "lecture_critique": {
+  "famille": "V1 — face caméra + maquettes UI (PiP / plein cadre)",
+  "production_reelle": "tournage réel (webcam/téléphone) + motion design d'interface ; aucun 3D ni IA générative. rea : « 60 % 3D + 36 % IA » (faux).",
+  "note_plans": "28 plans rea = ~8 bascules plein cadre et de nombreux changements de maquettes."
+ },
+ "source": {
+  "filename": "Download 3.mp4",
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 75.133,
+  "vcodec": "h264",
+  "aspect_ratio": "9:16"
+ },
+ "summary": {
+  "verdict_rea": "Mixed production: 3D render 60% + AI-generated video 36% + screen recording / screenshot 3% + live action 0% (37% of the duration lacks evidence for live action vs AI, to confirm); overlays: animated sticker / GIF, styled text, text labels, static graphics, subtitles, title (composited in code / an editor); real material used: screen recording (7.9s), live footage (whether it is filmed at all, and own footage or a film / drama clip, confirm by looking) (0.3s); audio: 34 sound effects; packaging: 37 subtitle lines, styled text ×5, text labels ×146, stickers / GIFs ×3, 22 sound effects land on text / sticker pops",
+  "confidence_rea": 0.542,
+  "avg_shot_s": 2.68,
+  "transitions": {
+   "cut": 18,
+   "jump": 9,
+   "start": 1
+  },
+  "production_mix": [
+   {
+    "label": "cg_3d",
+    "label_zh": "3D render",
+    "seconds": 45.13,
+    "ratio": 0.6007
+   },
+   {
+    "label": "ai_video",
+    "label_zh": "AI-generated video",
+    "seconds": 27.2,
+    "ratio": 0.362,
+    "unconfirmed": 0.362
+   },
+   {
+    "label": "screen_capture",
+    "label_zh": "screen recording / screenshot",
+    "seconds": 2.47,
+    "ratio": 0.0328
+   },
+   {
+    "label": "live_action",
+    "label_zh": "live action",
+    "seconds": 0.33,
+    "ratio": 0.0044,
+    "unconfirmed": 0.0044
+   }
+  ],
+  "overlays": [
+   "animated_sticker",
+   "huazi",
+   "label",
+   "static_graphic",
+   "subtitle",
+   "title"
+  ],
+  "packaging_summary": [
+   "37 subtitle lines (bottom/middle/top, up to 1 rows): white text, line height 3.3%; entrance: hard in×25, scale pop×2, fade in×2, type-on×1; keywords change colour as they are spoken",
+   "styled text ×5 (large size, multi-colour / gradient, brown fill): \"AAA\", \"AAA\", \"AAA\", \"AAA\", \"AAA\"",
+   "text label ×146 (7 of them follow an object): \"J'ai\", \"AAA\", \"et Antigravity\", \"chacun\", \"chacun dans le\", \"Maintenant, je\" …",
+   "Stickers / GIFs: animated sticker / GIF ×3",
+   "SFX hits on: text label in ×19, subtitle in ×3, cut ×1",
+   "Placed by spoken line ×4 (with new wording they follow the line, not the old second): animated sticker / GIF → 0.0s into \"Ry\", animated sticker / GIF → 1.2s into \"MAA\", styled text \"AAA\" → 0.4s after \"AAA\" …",
+   "4 persistent layers (unchanged across cuts: lay each on once for its span, not per shot): styled text \"AAA\" 6.1–69.1s (3 spans), animated sticker / GIF 8.0–14.8s, animated sticker / GIF 15.0–18.3s, animated sticker / GIF 45.7–49.6s"
+  ],
+  "note": "Données rea-video brutes ; la classification de production (3D/IA/code) est peu fiable sans VLM (voir notes d'analyse humaines)."
+ },
+ "shots": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "end": 6.067,
+   "duration": 6.067,
+   "transition_in": "start",
+   "type_rea": "cg_3d",
+   "palette": {
+    "background": "#f5f2ed",
+    "colours": [
+     {
+      "hex": "#f5f2ed",
+      "share": 0.5
+     },
+     {
+      "hex": "#020305",
+      "share": 0.22
+     },
+     {
+      "hex": "#b3a496",
+      "share": 0.08
+     },
+     {
+      "hex": "#d2cabe",
+      "share": 0.06
+     },
+     {
+      "hex": "#211f1e",
+      "share": 0.04
+     },
+     {
+      "hex": "#8b786b",
+      "share": 0.04
+     },
+     {
+      "hex": "#41362f",
+      "share": 0.03
+     },
+     {
+      "hex": "#68554a",
+      "share": 0.03
+     }
+    ]
+   },
+   "motion_events": 3
+  },
+  {
+   "index": 2,
+   "start": 6.067,
+   "end": 7.9,
+   "duration": 1.833,
+   "transition_in": "cut",
+   "type_rea": "ai_video",
+   "palette": null,
+   "motion_events": 0
+  },
+  {
+   "index": 3,
+   "start": 7.9,
+   "end": 11.6,
+   "duration": 3.7,
+   "transition_in": "cut",
+   "type_rea": "ai_video",
+   "palette": null,
+   "motion_events": 0
+  },
+  {
+   "index": 4,
+   "start": 11.6,
+   "end": 14.933,
+   "duration": 3.333,
+   "transition_in": "cut",
+   "type_rea": "cg_3d",
+   "palette": {
+    "background": "#111316",
+    "colours": [
+     {
+      "hex": "#111316",
+      "share": 0.73
+     },
+     {
+      "hex": "#bbb2a4",
+      "share": 0.08
+     },
+     {
+      "hex": "#75635d",
+      "share": 0.05
+     },
+     {
+      "hex": "#958f87",
+      "share": 0.04
+     },
+     {
+      "hex": "#2a2523",
+      "share": 0.04
+     },
+     {
+      "hex": "#523f37",
+      "share": 0.03
+     },
+     {
+      "hex": "#c88365",
+      "share": 0.02
+     },
+     {
+      "hex": "#e1dcd1",
+      "share": 0.02
+     }
+    ]
+   },
+   "motion_events": 5
+  },
+  {
+   "index": 5,
+   "start": 14.933,
+   "end": 17.867,
+   "duration": 2.933,
+   "transition_in": "cut",
+   "type_rea": "ai_video",
+   "palette": null,
+   "motion_events": 0
+  },
+  {
+   "index": 6,
+   "start": 17.867,
+   "end": 18.4,
+   "duration": 0.533,
+   "transition_in": "cut",
+   "type_rea": "cg_3d",
+   "palette": {
+    "background": "#e8eaed",
+    "colours": [
+     {
+      "hex": "#e8eaed",
+      "share": 0.63
+     },
+     {
+      "hex": "#020202",
+      "share": 0.13
+     },
+     {
+      "hex": "#b9ada0",
+      "share": 0.07
+     },
+     {
+      "hex": "#d0cfcd",
+      "share": 0.04
+     },
+     {
+      "hex": "#9e8f82",
+      "share": 0.04
+     },
+     {
+      "hex": "#7f6c5f",
+      "share": 0.03
+     },
+     {
+      "hex": "#5d4c43",
+      "share": 0.03
+     },
+     {
+      "hex": "#332a21",
+      "share": 0.03
+     }
+    ]
+   },
+   "motion_events": 3
+  },
+  {
+   "index": 7,
+   "start": 18.4,
+   "end": 22.1,
+   "duration": 3.7,
+   "transition_in": "jump",
+   "type_rea": "cg_3d",
+   "palette": {
+    "background": "#e7e9ec",
+    "colours": [
+     {
+      "hex": "#e7e9ec",
+      "share": 0.44
+     },
+     {
+      "hex": "#000204",
+      "share": 0.28
+     },
+     {
+      "hex": "#beb3a2",
+      "share": 0.07
+     },
+     {
+      "hex": "#a49384",
+      "share": 0.05
+     },
+     {
+      "hex": "#d0d0d0",
+      "share": 0.05
+     },
+     {
+      "hex": "#776c62",
+      "share": 0.04
+     },
+     {
+      "hex": "#554741",
+      "share": 0.04
+     },
+     {
+      "hex": "#2e2823",
+      "share": 0.03
+     }
+    ]
+   },
+   "motion_events": 2
+  },
+  {
+   "index": 8,
+   "start": 22.1,
+   "end": 28.3,
+   "duration": 6.2,
+   "transition_in": "jump",
+   "type_rea": "cg_3d",
+   "palette": {
+    "background": "#dbe8f7",
+    "colours": [
+     {
+      "hex": "#dbe8f7",
+      "share": 0.5
+     },
+     {
+      "hex": "#0f0d10",
+      "share": 0.21
+     },
+     {
+      "hex": "#c1b7a8",
+      "share": 0.07
+     },
+     {
+      "hex": "#a99889",
+      "share": 0.05
+     },
+     {
+      "hex": "#7f7570",
+      "share": 0.04
+     },
+     {
+      "hex": "#cdd4e0",
+      "share": 0.04
+     },
+     {
+      "hex": "#38302e",
+      "share": 0.04
+     },
+     {
+      "hex": "#5f514c",
+      "share": 0.04
+     }
+    ]
+   },
+   "motion_events": 7
+  },
+  {
+   "index": 9,
+   "start": 28.3,
+   "end": 30.367,
+   "duration": 2.067,
+   "transition_in": "cut",
+   "type_rea": "cg_3d",
+   "palette": {
+    "background": "#e7e9ec",
+    "colours": [
+     {
+      "hex": "#e7e9ec",
+      "share": 0.44
+     },
+     {
+      "hex": "#040205",
+      "share": 0.2
+     },
+     {
+      "hex": "#201e1e",
+      "share": 0.09
+     },
+     {
+      "hex": "#beb1a3",
+      "share": 0.08
+     },
+     {
+      "hex": "#72625a",
+      "share": 0.05
+     },
+     {
+      "hex": "#9e8d7e",
+      "share": 0.05
+     },
+     {
+      "hex": "#d0d0d0",
+      "share": 0.05
+     },
+     {
+      "hex": "#483d38",
+      "share": 0.04
+     }
+    ]
+   },
+   "motion_events": 7
+  },
+  {
+   "index": 10,
+   "start": 30.367,
+   "end": 32.467,
+   "duration": 2.1,
+   "transition_in": "jump",
+   "type_rea": "cg_3d",
+   "palette": {
+    "background": "#e9ebee",
+    "colours": [
+     {
+      "hex": "#e9ebee",
+      "share": 0.55
+     },
+     {
+      "hex": "#d5d8dd",
+      "share": 0.18
+     },
+     {
+      "hex": "#bbb7ae",
+      "share": 0.08
+     },
+     {
+      "hex": "#9d938a",
+      "share": 0.06
+     },
+     {
+      "hex": "#766861",
+      "share": 0.05
+     },
+     {
+      "hex": "#161312",
+      "share": 0.04
+     },
+     {
+      "hex": "#4e3f36",
+      "share": 0.04
+     },
+     {
+      "hex": "#dda279",
+      "share": 0.01
+     }
+    ]
+   },
+   "motion_events": 6
+  },
+  {
+   "index": 11,
+   "start": 32.467,
+   "end": 37.067,
+   "duration": 4.6,
+   "transition_in": "cut",
+   "type_rea": "ai_video",
+   "palette": null,
+   "motion_events": 0
+  },
+  {
+   "index": 12,
+   "start": 37.067,
+   "end": 39.033,
+   "duration": 1.967,
+   "transition_in": "jump",
+   "type_rea": "ai_video",
+   "palette": null,
+   "motion_events": 0
+  },
+  {
+   "index": 13,
+   "start": 39.033,
+   "end": 42.267,
+   "duration": 3.233,
+   "transition_in": "cut",
+   "type_rea": "cg_3d",
+   "palette": {
+    "background": "#dfe8f8",
+    "colours": [
+     {
+      "hex": "#dfe8f8",
+      "share": 0.65
+     },
+     {
+      "hex": "#080908",
+      "share": 0.09
+     },
+     {
+      "hex": "#b1a397",
+      "share": 0.08
+     },
+     {
+      "hex": "#c6c1be",
+      "share": 0.07
+     },
+     {
+      "hex": "#8f786a",
+      "share": 0.04
+     },
+     {
+      "hex": "#62514b",
+      "share": 0.04
+     },
+     {
+      "hex": "#312925",
+      "share": 0.03
+     }
+    ]
+   },
+   "motion_events": 3
+  },
+  {
+   "index": 14,
+   "start": 42.267,
+   "end": 45.633,
+   "duration": 3.367,
+   "transition_in": "jump",
+   "type_rea": "cg_3d",
+   "palette": {
+    "background": "#dce6f6",
+    "colours": [
+     {
+      "hex": "#dce6f6",
+      "share": 0.47
+     },
+     {
+      "hex": "#f1f3f6",
+      "share": 0.24
+     },
+     {
+      "hex": "#c1b9af",
+      "share": 0.09
+     },
+     {
+      "hex": "#a9998e",
+      "share": 0.07
+     },
+     {
+      "hex": "#816e64",
+      "share": 0.05
+     },
+     {
+      "hex": "#191715",
+      "share": 0.04
+     },
+     {
+      "hex": "#4f4139",
+      "share": 0.04
+     }
+    ]
+   },
+   "motion_events": 3
+  },
+  {
+   "index": 15,
+   "start": 45.633,
+   "end": 48.1,
+   "duration": 2.467,
+   "transition_in": "cut",
+   "type_rea": "screen_capture",
+   "palette": {
+    "background": "#0d3ac2",
+    "colours": [
+     {
+      "hex": "#0d3ac2",
+      "share": 0.48
+     },
+     {
+      "hex": "#f6f5fa",
+      "share": 0.21
+     },
+     {
+      "hex": "#c2bbb9",
+      "share": 0.1
+     },
+     {
+      "hex": "#a8978a",
+      "share": 0.06
+     },
+     {
+      "hex": "#77645b",
+      "share": 0.04
+     },
+     {
+      "hex": "#181415",
+      "share": 0.04
+     },
+     {
+      "hex": "#453936",
+      "share": 0.04
+     },
+     {
+      "hex": "#6676c9",
+      "share": 0.03
+     }
+    ]
+   },
+   "motion_events": 3
+  },
+  {
+   "index": 16,
+   "start": 48.1,
+   "end": 49.7,
+   "duration": 1.6,
+   "transition_in": "cut",
+   "type_rea": "ai_video",
+   "palette": null,
+   "motion_events": 0
+  },
+  {
+   "index": 17,
+   "start": 49.7,
+   "end": 55.367,
+   "duration": 5.667,
+   "transition_in": "cut",
+   "type_rea": "cg_3d",
+   "palette": {
+    "background": "#111316",
+    "colours": [
+     {
+      "hex": "#111316",
+      "share": 0.74
+     },
+     {
+      "hex": "#c3b5a5",
+      "share": 0.07
+     },
+     {
+      "hex": "#322b28",
+      "share": 0.04
+     },
+     {
+      "hex": "#9e998f",
+      "share": 0.04
+     },
+     {
+      "hex": "#806f67",
+      "share": 0.04
+     },
+     {
+      "hex": "#624b42",
+      "share": 0.03
+     },
+     {
+      "hex": "#c68467",
+      "share": 0.02
+     },
+     {
+      "hex": "#e7e4de",
+      "share": 0.01
+     }
+    ]
+   },
+   "motion_events": 4
+  },
+  {
+   "index": 18,
+   "start": 55.367,
+   "end": 57.433,
+   "duration": 2.067,
+   "transition_in": "cut",
+   "type_rea": "ai_video",
+   "palette": null,
+   "motion_events": 0
+  },
+  {
+   "index": 19,
+   "start": 57.433,
+   "end": 58.533,
+   "duration": 1.1,
+   "transition_in": "jump",
+   "type_rea": "ai_video",
+   "palette": null,
+   "motion_events": 0
+  },
+  {
+   "index": 20,
+   "start": 58.533,
+   "end": 61.967,
+   "duration": 3.433,
+   "transition_in": "cut",
+   "type_rea": "cg_3d",
+   "palette": {
+    "background": "#1739c2",
+    "colours": [
+     {
+      "hex": "#1739c2",
+      "share": 0.72
+     },
+     {
+      "hex": "#bfb3a7",
+      "share": 0.08
+     },
+     {
+      "hex": "#a49690",
+      "share": 0.05
+     },
+     {
+      "hex": "#060606",
+      "share": 0.05
+     },
+     {
+      "hex": "#826e69",
+      "share": 0.03
+     },
+     {
+      "hex": "#5a443b",
+      "share": 0.03
+     },
+     {
+      "hex": "#2b2525",
+      "share": 0.03
+     },
+     {
+      "hex": "#e4e4e8",
+      "share": 0.01
+     }
+    ]
+   },
+   "motion_events": 4
+  },
+  {
+   "index": 21,
+   "start": 61.967,
+   "end": 63.233,
+   "duration": 1.267,
+   "transition_in": "cut",
+   "type_rea": "ai_video",
+   "palette": null,
+   "motion_events": 0
+  },
+  {
+   "index": 22,
+   "start": 63.233,
+   "end": 66.033,
+   "duration": 2.8,
+   "transition_in": "cut",
+   "type_rea": "cg_3d",
+   "palette": {
+    "background": "#f5f2ed",
+    "colours": [
+     {
+      "hex": "#f5f2ed",
+      "share": 0.51
+     },
+     {
+      "hex": "#0e0c0f",
+      "share": 0.21
+     },
+     {
+      "hex": "#bdb0a0",
+      "share": 0.08
+     },
+     {
+      "hex": "#a38f81",
+      "share": 0.05
+     },
+     {
+      "hex": "#d8d3ca",
+      "share": 0.04
+     },
+     {
+      "hex": "#7e685e",
+      "share": 0.04
+     },
+     {
+      "hex": "#524741",
+      "share": 0.04
+     },
+     {
+      "hex": "#2e2928",
+      "share": 0.04
+     }
+    ]
+   },
+   "motion_events": 5
+  },
+  {
+   "index": 23,
+   "start": 66.033,
+   "end": 67.233,
+   "duration": 1.2,
+   "transition_in": "cut",
+   "type_rea": "ai_video",
+   "palette": null,
+   "motion_events": 0
+  },
+  {
+   "index": 24,
+   "start": 67.233,
+   "end": 70.133,
+   "duration": 2.9,
+   "transition_in": "jump",
+   "type_rea": "ai_video",
+   "palette": null,
+   "motion_events": 0
+  },
+  {
+   "index": 25,
+   "start": 70.133,
+   "end": 72.767,
+   "duration": 2.633,
+   "transition_in": "cut",
+   "type_rea": "cg_3d",
+   "palette": {
+    "background": "#f5f4f0",
+    "colours": [
+     {
+      "hex": "#f5f4f0",
+      "share": 0.69
+     },
+     {
+      "hex": "#c2b8a9",
+      "share": 0.07
+     },
+     {
+      "hex": "#100d0e",
+      "share": 0.06
+     },
+     {
+      "hex": "#ac9d8d",
+      "share": 0.05
+     },
+     {
+      "hex": "#dddad4",
+      "share": 0.04
+     },
+     {
+      "hex": "#41352b",
+      "share": 0.03
+     },
+     {
+      "hex": "#6f5c52",
+      "share": 0.03
+     },
+     {
+      "hex": "#907d6f",
+      "share": 0.03
+     }
+    ]
+   },
+   "motion_events": 3
+  },
+  {
+   "index": 26,
+   "start": 72.767,
+   "end": 74.433,
+   "duration": 1.667,
+   "transition_in": "cut",
+   "type_rea": "ai_video",
+   "palette": null,
+   "motion_events": 0
+  },
+  {
+   "index": 27,
+   "start": 74.433,
+   "end": 74.8,
+   "duration": 0.367,
+   "transition_in": "jump",
+   "type_rea": "ai_video",
+   "palette": null,
+   "motion_events": 0
+  },
+  {
+   "index": 28,
+   "start": 74.8,
+   "end": 75.133,
+   "duration": 0.333,
+   "transition_in": "jump",
+   "type_rea": "live_action",
+   "palette": null,
+   "motion_events": 0
+  }
+ ],
+ "audio": {
+  "rms_dbfs": -16.9,
+  "peak_dbfs": -2.0,
+  "silence_ratio": 0.0,
+  "tempo_bpm": null,
+  "cuts_on_beat_ratio": null,
+  "cuts_on_beat_chance": null,
+  "voice": {
+   "present": false,
+   "ratio": 0.0,
+   "f0_median_hz": 113.7,
+   "gender_hint": "male",
+   "style": "speech",
+   "sung": false,
+   "detected_by": "speech_recognition"
+  },
+  "music": {
+   "present": false,
+   "ratio": 0.047,
+   "tempo_bpm": null,
+   "tempo_alternatives": null,
+   "key": null,
+   "beat_strength": null,
+   "start": null,
+   "end": null,
+   "section_changes": null
+  },
+  "sfx_count": 37,
+  "sfx_events": [
+   {
+    "t": 0.09,
+    "type": "other",
+    "dur": 0.13,
+    "level_db": -48.2,
+    "group": "F1",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   },
+   {
+    "t": 0.69,
+    "type": "other",
+    "dur": 0.08,
+    "level_db": -50.4,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 1.26,
+    "type": "other",
+    "dur": 0.08,
+    "level_db": -49.9,
+    "group": "F1",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   },
+   {
+    "t": 1.65,
+    "type": "other",
+    "dur": 0.09,
+    "level_db": -51.7,
+    "group": "F1",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   },
+   {
+    "t": 2.94,
+    "type": "whoosh",
+    "dur": 0.28,
+    "level_db": -32.6,
+    "group": "F3",
+    "confidence": "medium",
+    "clip": "sfx/sfx_03.wav"
+   },
+   {
+    "t": 8.5,
+    "type": "other",
+    "dur": 0.06,
+    "level_db": -50.1,
+    "group": "F4",
+    "confidence": "medium",
+    "clip": null
+   },
+   {
+    "t": 9.76,
+    "type": "click",
+    "dur": 0.04,
+    "level_db": -34.4,
+    "group": "F5",
+    "confidence": "medium",
+    "clip": "sfx/sfx_04.wav"
+   },
+   {
+    "t": 11.76,
+    "type": "other",
+    "dur": 0.14,
+    "level_db": -44.4,
+    "group": "F3",
+    "confidence": "medium",
+    "clip": "sfx/sfx_03.wav"
+   },
+   {
+    "t": 12.6,
+    "type": "other",
+    "dur": 0.07,
+    "level_db": -49.9,
+    "group": "F1",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   },
+   {
+    "t": 13.84,
+    "type": "other",
+    "dur": 0.19,
+    "level_db": -47.8,
+    "group": "F1",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   },
+   {
+    "t": 18.23,
+    "type": "other",
+    "dur": 0.07,
+    "level_db": -44.3,
+    "group": "F6",
+    "confidence": "medium",
+    "clip": "sfx/sfx_05.wav"
+   },
+   {
+    "t": 18.66,
+    "type": "other",
+    "dur": 0.07,
+    "level_db": -50.4,
+    "group": "F6",
+    "confidence": "medium",
+    "clip": "sfx/sfx_05.wav"
+   },
+   {
+    "t": 19.55,
+    "type": "other",
+    "dur": 0.09,
+    "level_db": -52.6,
+    "group": "F1",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   },
+   {
+    "t": 20.49,
+    "type": "other",
+    "dur": 0.09,
+    "level_db": -53.1,
+    "group": "F1",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   },
+   {
+    "t": 21.49,
+    "type": "other",
+    "dur": 0.09,
+    "level_db": -37.2,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 23.14,
+    "type": "other",
+    "dur": 0.13,
+    "level_db": -50.5,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 23.81,
+    "type": "other",
+    "dur": 0.12,
+    "level_db": -49.9,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 25.54,
+    "type": "other",
+    "dur": 0.18,
+    "level_db": -29.7,
+    "group": "F3",
+    "confidence": "medium",
+    "clip": "sfx/sfx_03.wav"
+   },
+   {
+    "t": 27.53,
+    "type": "pop",
+    "dur": 0.16,
+    "level_db": -53.4,
+    "group": "F7",
+    "confidence": "medium",
+    "clip": "sfx/sfx_06.wav"
+   },
+   {
+    "t": 28.57,
+    "type": "other",
+    "dur": 0.18,
+    "level_db": -35.1,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 29.98,
+    "type": "click",
+    "dur": 0.03,
+    "level_db": -49.1,
+    "group": "F8",
+    "confidence": "medium",
+    "clip": "sfx/sfx_07.wav"
+   },
+   {
+    "t": 30.32,
+    "type": "other",
+    "dur": 0.19,
+    "level_db": -39.0,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 36.02,
+    "type": "click",
+    "dur": 0.02,
+    "level_db": -54.5,
+    "group": "F9",
+    "confidence": "medium",
+    "clip": null
+   },
+   {
+    "t": 36.99,
+    "type": "click",
+    "dur": 0.02,
+    "level_db": -45.7,
+    "group": "F10",
+    "confidence": "medium",
+    "clip": null
+   },
+   {
+    "t": 37.62,
+    "type": "click",
+    "dur": 0.05,
+    "level_db": -51.0,
+    "group": "F11",
+    "confidence": "medium",
+    "clip": "sfx/sfx_08.wav"
+   },
+   {
+    "t": 39.55,
+    "type": "other",
+    "dur": 0.21,
+    "level_db": -36.8,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 42.25,
+    "type": "other",
+    "dur": 0.13,
+    "level_db": -52.2,
+    "group": "F1",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   },
+   {
+    "t": 46.07,
+    "type": "other",
+    "dur": 0.12,
+    "level_db": -47.0,
+    "group": "F1",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   },
+   {
+    "t": 50.22,
+    "type": "other",
+    "dur": 0.1,
+    "level_db": -40.2,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 50.8,
+    "type": "other",
+    "dur": 0.07,
+    "level_db": -54.8,
+    "group": "F12",
+    "confidence": "medium",
+    "clip": "sfx/sfx_09.wav"
+   },
+   {
+    "t": 51.42,
+    "type": "other",
+    "dur": 0.09,
+    "level_db": -49.7,
+    "group": "F1",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   },
+   {
+    "t": 53.2,
+    "type": "other",
+    "dur": 0.06,
+    "level_db": -47.1,
+    "group": "F13",
+    "confidence": "medium",
+    "clip": "sfx/sfx_10.wav"
+   },
+   {
+    "t": 54.02,
+    "type": "other",
+    "dur": 0.1,
+    "level_db": -44.8,
+    "group": "F13",
+    "confidence": "medium",
+    "clip": "sfx/sfx_10.wav"
+   },
+   {
+    "t": 58.46,
+    "type": "whoosh",
+    "dur": 0.45,
+    "level_db": -28.6,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   },
+   {
+    "t": 59.79,
+    "type": "other",
+    "dur": 0.19,
+    "level_db": -48.7,
+    "group": "F1",
+    "confidence": "medium",
+    "clip": "sfx/sfx_01.wav"
+   },
+   {
+    "t": 63.95,
+    "type": "other",
+    "dur": 0.15,
+    "level_db": -43.0,
+    "group": "F3",
+    "confidence": "medium",
+    "clip": "sfx/sfx_03.wav"
+   },
+   {
+    "t": 70.34,
+    "type": "other",
+    "dur": 0.22,
+    "level_db": -39.3,
+    "group": "F2",
+    "confidence": "medium",
+    "clip": "sfx/sfx_02.wav"
+   }
+  ]
+ },
+ "packaging": {
+  "counts": {
+   "text": {
+    "scene": 128,
+    "label": 155,
+    "subtitle": 37,
+    "huazi": 5
+   },
+   "stickers": 4
+  },
+  "sfx_alignment": {
+   "sfx_on": {
+    "label_in": 19,
+    "subtitle_in": 3,
+    "cut": 1
+   },
+   "sfx_on_possible": {},
+   "events_with_sfx": {
+    "label_in": {
+     "with_sfx": 32,
+     "total": 146
+    },
+    "subtitle_in": {
+     "with_sfx": 9,
+     "total": 37
+    },
+    "huazi_in": {
+     "with_sfx": 0,
+     "total": 5
+    },
+    "sticker_in": {
+     "with_sfx": 0,
+     "total": 3
+    }
+   }
+  },
+  "text_cues": [
+   {
+    "id": "text_001",
+    "t0": 0.0,
+    "t1": 3.2,
+    "text": "Claude Code",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#12110f",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_002",
+    "t0": 0.0,
+    "t1": 3.3,
+    "text": "Codex",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#14130f",
+     "weight": 0.096
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_003",
+    "t0": 0.0,
+    "t1": 3.2,
+    "text": "Antigravity",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#131312",
+     "weight": 0.077
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_004",
+    "t0": 0.0,
+    "t1": 0.7,
+    "text": "J'ai",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#13120f",
+     "weight": 0.104
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_005",
+    "t0": 0.0,
+    "t1": 0.1,
+    "text": "AAA",
+    "kind": "label",
+    "band": "bottom",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "brown",
+     "fill": "#552224",
+     "gradient": true,
+     "weight": 0.141
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_006",
+    "t0": 0.5,
+    "t1": 1.6,
+    "text": "Claude Code, Codex",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#14130f",
+     "multicolor": true,
+     "highlight_name": "orange",
+     "weight": 0.119
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_007",
+    "t0": 1.7,
+    "t1": 2.3,
+    "text": "et Antigravity",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#13110d",
+     "weight": 0.075
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_008",
+    "t0": 2.3,
+    "t1": 3.1,
+    "text": "chacun",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#14130f",
+     "weight": 0.117
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_009",
+    "t0": 2.6,
+    "t1": 3.1,
+    "text": "chacun dans leur coin.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#12100c",
+     "weight": 0.085
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_010",
+    "t0": 3.5,
+    "t1": 3.9,
+    "text": "Maintenant, je les utilise",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#151410",
+     "weight": 0.11
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_011",
+    "t0": 4.0,
+    "t1": 4.1,
+    "text": "T3",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fdfdfd",
+     "box": true,
+     "box_name": "black",
+     "box_color": "#040404",
+     "weight": 0.126
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_012",
+    "t0": 4.0,
+    "t1": 4.3,
+    "text": "tous depuis",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#605e59",
+     "multicolor": true,
+     "highlight_name": "red",
+     "weight": 0.098
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_013",
+    "t0": 3.0,
+    "t1": 6.1,
+    "text": "AAA",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#171413",
+     "box": true,
+     "box_name": "white",
+     "box_color": "#cdc7b7",
+     "weight": 0.118
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_014",
+    "t0": 4.3,
+    "t1": 6.1,
+    "text": "T3 Code",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#161512",
+     "weight": 0.127
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_015",
+    "t0": 4.4,
+    "t1": 6.1,
+    "text": "T3",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8fbfa",
+     "weight": 0.136
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_016",
+    "t0": 4.4,
+    "t1": 5.1,
+    "text": "Ia meme",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#11100e",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_017",
+    "t0": 5.0,
+    "t1": 6.1,
+    "text": "Ca s'appelle T3 Code.",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#14130f",
+     "multicolor": true,
+     "highlight_name": "orange",
+     "weight": 0.106
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_018",
+    "t0": 6.1,
+    "t1": 11.1,
+    "text": "AAA",
+    "kind": "huazi",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#3f404a",
+     "stroke_name": "grey",
+     "stroke": "#8b857d",
+     "stroke_ratio": 0.008,
+     "multicolor": true,
+     "highlight_name": "brown",
+     "weight": 0.058
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_019",
+    "t0": 6.2,
+    "t1": 6.6,
+    "text": "Ca a ete fait",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafbf7",
+     "weight": 0.102
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_020",
+    "t0": 6.7,
+    "t1": 7.1,
+    "text": "par Theo,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcfaf7",
+     "weight": 0.104
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_021",
+    "t0": 7.0,
+    "t1": 7.1,
+    "text": "03.",
+    "kind": "label",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#d6d1c6",
+     "stroke_name": "grey",
+     "stroke": "#534a41",
+     "stroke_ratio": 0.017,
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_022",
+    "t0": 7.2,
+    "t1": 7.9,
+    "text": "un YouTubeur",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#f7f6f0",
+     "weight": 0.11
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_023",
+    "t0": 7.5,
+    "t1": 7.9,
+    "text": "americain.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "grey",
+     "fill": "#b5b3af",
+     "weight": 0.11
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_024",
+    "t0": 8.0,
+    "t1": 8.7,
+    "text": "C'estgratuit,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafbf7",
+     "stroke_name": "red",
+     "stroke": "#f55735",
+     "stroke_ratio": 0.033,
+     "weight": 0.114
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_025",
+    "t0": 7.9,
+    "t1": 8.7,
+    "text": "NEGT",
+    "kind": "label",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#bab2ac",
+     "weight": 0.177
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_026",
+    "t0": 8.9,
+    "t1": 9.3,
+    "text": "open source,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcfaf7",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.124
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_027",
+    "t0": 9.5,
+    "t1": 9.8,
+    "text": "y a beaucoup",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "grey",
+     "fill": "#9a9892",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_028",
+    "t0": 9.8,
+    "t1": 10.6,
+    "text": "de contributeurs,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f4f4ee",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.1
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_029",
+    "t0": 10.7,
+    "t1": 11.6,
+    "text": "ca avancetresvite.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafbf7",
+     "stroke_name": "grey",
+     "stroke": "#695e56",
+     "stroke_ratio": 0.014,
+     "multicolor": true,
+     "highlight_name": "red",
+     "weight": 0.1
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_030",
+    "t0": 11.6,
+    "t1": 15.0,
+    "text": "Tes abonnements",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f6f8f5",
+     "weight": 0.153
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_031",
+    "t0": 11.6,
+    "t1": 15.0,
+    "text": "T3",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcfcfc",
+     "weight": 0.137
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_032",
+    "t0": 11.8,
+    "t1": 12.1,
+    "text": "Et ca utilise",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafafa",
+     "weight": 0.104
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_033",
+    "t0": 12.1,
+    "t1": 13.1,
+    "text": "directement tes",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f9f9f9",
+     "weight": 0.121
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_034",
+    "t0": 12.6,
+    "t1": 13.1,
+    "text": "abonnements.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "orange",
+     "fill": "#f9855d",
+     "weight": 0.156
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_035",
+    "t0": 13.1,
+    "t1": 15.0,
+    "text": "Frais d'API",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f6f6f6",
+     "weight": 0.13
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_036",
+    "t0": 13.5,
+    "t1": 13.9,
+    "text": "pas",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafafa",
+     "weight": 0.115
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_037",
+    "t0": 14.0,
+    "t1": 15.0,
+    "text": "des prix API",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafafa",
+     "stroke_name": "black",
+     "stroke": "#0b0b0b",
+     "stroke_ratio": 0.011,
+     "weight": 0.114
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_038",
+    "t0": 14.3,
+    "t1": 15.0,
+    "text": "exorbitants.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "orange",
+     "fill": "#f6855e",
+     "weight": 0.136
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_039",
+    "t0": 15.0,
+    "t1": 15.5,
+    "text": "AAA",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#3d3f4a",
+     "weight": 0.045
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_040",
+    "t0": 15.0,
+    "t1": 15.4,
+    "text": "Ce qui m'a",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "grey",
+     "fill": "#b0ada8",
+     "stroke_name": "white",
+     "stroke": "#d0cec5",
+     "stroke_ratio": 0.022,
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.109
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_041",
+    "t0": 15.0,
+    "t1": 15.2,
+    "text": "Ry",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "orange",
+     "fill": "#97877a",
+     "weight": 0.053
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_042",
+    "t0": 15.5,
+    "t1": 16.0,
+    "text": "vraimentswitcher,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "brown",
+     "fill": "#5d3a2f",
+     "stroke_name": "red",
+     "stroke": "#ee8068",
+     "stroke_ratio": 0.028,
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.123
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_043",
+    "t0": 16.0,
+    "t1": 16.6,
+    "text": "c'est",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcfaf7",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_044",
+    "t0": 16.2,
+    "t1": 16.6,
+    "text": "c'est tout I'ecosysteme",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fbf9f5",
+     "weight": 0.115
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_045",
+    "t0": 17.0,
+    "t1": 17.2,
+    "text": "qui a ete construit",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcfaf7",
+     "weight": 0.104
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_046",
+    "t0": 16.9,
+    "t1": 17.1,
+    "text": "LEC7",
+    "kind": "label",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#b5ada9",
+     "weight": 0.114
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_047",
+    "t0": 17.2,
+    "t1": 17.9,
+    "text": "autour du",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafbf7",
+     "weight": 0.108
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_048",
+    "t0": 17.9,
+    "t1": 18.6,
+    "text": "Dedans,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0f1114",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_049",
+    "t0": 18.0,
+    "t1": 19.6,
+    "text": "AAA",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#a09a94",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.043
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_050",
+    "t0": 18.5,
+    "t1": 21.7,
+    "text": "Open a surface",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#020202",
+     "stroke_name": "white",
+     "stroke": "#ededed",
+     "stroke_ratio": 0.055,
+     "weight": 0.202
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_051",
+    "t0": 18.5,
+    "t1": 21.7,
+    "text": "Browser",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#000000",
+     "stroke_name": "white",
+     "stroke": "#e7e7e7",
+     "stroke_ratio": 0.043,
+     "weight": 0.147
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_052",
+    "t0": 18.5,
+    "t1": 21.7,
+    "text": "Terminal",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#323232",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_053",
+    "t0": 18.5,
+    "t1": 18.6,
+    "text": "Files/Diff/i% Pull request/Linked items/Device",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#000000",
+     "stroke_name": "white",
+     "stroke": "#ebebeb",
+     "stroke_ratio": 0.041,
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.132
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_054",
+    "t0": 18.5,
+    "t1": 21.6,
+    "text": "Side chat",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#000102",
+     "stroke_name": "white",
+     "stroke": "#717271",
+     "stroke_ratio": 0.045,
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.141
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_055",
+    "t0": 18.5,
+    "t1": 18.6,
+    "text": "2",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#d1d2d4",
+     "weight": 0.382
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_056",
+    "t0": 18.1,
+    "t1": 18.6,
+    "text": "Dedans, ils ont integre",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#111316",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_057",
+    "t0": 18.5,
+    "t1": 21.7,
+    "text": "Files",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#666666",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_058",
+    "t0": 18.6,
+    "t1": 21.7,
+    "text": "Diff",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#000000",
+     "stroke_name": "white",
+     "stroke": "#ebebeb",
+     "stroke_ratio": 0.037,
+     "weight": 0.227
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_059",
+    "t0": 18.6,
+    "t1": 19.6,
+    "text": "Pull request/Linked items/Device",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#171717",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_060",
+    "t0": 19.0,
+    "t1": 19.5,
+    "text": "un navigateur Internet,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#5d5b5b",
+     "multicolor": true,
+     "highlight_name": "orange",
+     "weight": 0.096
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_061",
+    "t0": 19.5,
+    "t1": 20.5,
+    "text": "un emulateur",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#58575b",
+     "weight": 0.099
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_062",
+    "t0": 19.0,
+    "t1": 21.7,
+    "text": "Pull request",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#171717",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_063",
+    "t0": 20.0,
+    "t1": 20.1,
+    "text": "Linked items",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#343434",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_064",
+    "t0": 20.0,
+    "t1": 20.5,
+    "text": "de",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#101215",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_065",
+    "t0": 20.5,
+    "t1": 20.6,
+    "text": "Pull request/Linked items/Device",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill_name": "black",
+     "fill": "#343434",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_066",
+    "t0": 20.5,
+    "t1": 21.1,
+    "text": "ton terminal,",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0e1013",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.106
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_067",
+    "t0": 21.0,
+    "t1": 21.1,
+    "text": "Linked items",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill_name": "black",
+     "fill": "#343434",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_068",
+    "t0": 21.0,
+    "t1": 21.1,
+    "text": "Device",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#000000",
+     "stroke_name": "white",
+     "stroke": "#ebebeb",
+     "stroke_ratio": 0.035,
+     "weight": 0.194
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_069",
+    "t0": 20.2,
+    "t1": 22.1,
+    "text": "APAA",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#a09a94",
+     "weight": 0.038
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_070",
+    "t0": 21.5,
+    "t1": 21.6,
+    "text": "Pull request/Linked items/Device",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#171717",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_071",
+    "t0": 21.3,
+    "t1": 22.1,
+    "text": "un explorateur/de fichiers,.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#e9ebee",
+     "weight": 0.102
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_072",
+    "t0": 21.8,
+    "t1": 22.1,
+    "text": "Files",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#020202",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_073",
+    "t0": 21.8,
+    "t1": 22.1,
+    "text": "Search files",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#6a686a",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_075",
+    "t0": 21.7,
+    "t1": 22.1,
+    "text": "index.html",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#737373",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_076",
+    "t0": 21.7,
+    "t1": 22.1,
+    "text": "M README.md",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "green",
+     "fill": "#64bc79",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.159
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_077",
+    "t0": 21.7,
+    "t1": 22.1,
+    "text": "share.test.ts.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#000000",
+     "stroke_name": "white",
+     "stroke": "#e0e0e0",
+     "stroke_ratio": 0.043,
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_078",
+    "t0": 21.8,
+    "t1": 22.1,
+    "text": "TS",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "red",
+     "fill": "#bf6167",
+     "stroke_name": "brown",
+     "stroke": "#431111",
+     "stroke_ratio": 0.046,
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_079",
+    "t0": 21.8,
+    "t1": 22.1,
+    "text": "share.ts",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#585858",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_074",
+    "t0": 22.0,
+    "t1": 23.1,
+    "text": "Commit",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "grey",
+     "fill": "#000000",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_080",
+    "t0": 22.1,
+    "t1": 23.1,
+    "text": "main",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#2e2e2e",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.072
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_082",
+    "t0": 22.1,
+    "t1": 22.9,
+    "text": "Changes",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#2b2b2b",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_081",
+    "t0": 22.1,
+    "t1": 23.1,
+    "text": "+0-0",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0d0d0d",
+     "stroke_name": "grey",
+     "stroke": "#979797",
+     "stroke_ratio": 0.032,
+     "weight": 0.116
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_083",
+    "t0": 22.5,
+    "t1": 22.6,
+    "text": "toutes les/fonctionnalites",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "black",
+     "fill": "#101215",
+     "weight": 0.108
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_084",
+    "t0": 22.5,
+    "t1": 23.6,
+    "text": "MAA",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#a09a94",
+     "box": true,
+     "box_name": "white",
+     "box_color": "#d0cbba",
+     "multicolor": true,
+     "highlight_name": "brown",
+     "weight": 0.156
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_086",
+    "t0": 23.0,
+    "t1": 23.1,
+    "text": "D",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0d0d0d",
+     "stroke_name": "grey",
+     "stroke": "#969696",
+     "stroke_ratio": 0.032,
+     "weight": 0.174
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_087",
+    "t0": 23.0,
+    "t1": 23.1,
+    "text": "toutes les",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#eaecf0",
+     "stroke_name": "black",
+     "stroke": "#0c0e12",
+     "stroke_ratio": 0.047,
+     "weight": 0.191
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_088",
+    "t0": 22.9,
+    "t1": 23.3,
+    "text": "fonctionnalites Git",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#131417",
+     "multicolor": true,
+     "highlight_name": "red",
+     "weight": 0.094
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_085",
+    "t0": 23.0,
+    "t1": 24.7,
+    "text": "Search issues",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#535657",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_089",
+    "t0": 23.3,
+    "t1": 24.7,
+    "text": "main",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#2d2d2d",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_090",
+    "t0": 23.3,
+    "t1": 24.7,
+    "text": "Commit",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#1f1f1f",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_091",
+    "t0": 23.3,
+    "t1": 24.7,
+    "text": "Changes",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#626262",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_092",
+    "t0": 23.3,
+    "t1": 24.7,
+    "text": "+0-0",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0d0d0d",
+     "stroke_name": "grey",
+     "stroke": "#878787",
+     "stroke_ratio": 0.045,
+     "multicolor": true,
+     "highlight_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_093",
+    "t0": 23.4,
+    "t1": 24.7,
+    "text": "Issues",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#2c2b2d",
+     "multicolor": true,
+     "highlight_name": "white"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_094",
+    "t0": 23.4,
+    "t1": 24.2,
+    "text": "que ca soit les issues,.",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#5e5f62",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.104
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_095",
+    "t0": 24.0,
+    "t1": 24.7,
+    "text": "Pull requests",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#4b4b49",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.082
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_096",
+    "t0": 24.0,
+    "t1": 24.7,
+    "text": ". Search pull requests, or label:bug",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#080a0e",
+     "stroke_name": "grey",
+     "stroke": "#86898a",
+     "stroke_ratio": 0.055,
+     "weight": 0.169
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_097",
+    "t0": 24.2,
+    "t1": 24.7,
+    "text": "Ies PR.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#151719",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_098",
+    "t0": 24.7,
+    "t1": 25.6,
+    "text": "BeeBox",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0e0e0e",
+     "stroke_name": "grey",
+     "stroke": "#989b9d",
+     "stroke_ratio": 0.054,
+     "weight": 0.116
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_099",
+    "t0": 24.7,
+    "t1": 25.6,
+    "text": "Open in editor",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0d0d0d",
+     "stroke_name": "grey",
+     "stroke": "#7d8081",
+     "stroke_ratio": 0.059,
+     "weight": 0.198
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_100",
+    "t0": 24.7,
+    "t1": 25.6,
+    "text": "Setup Worktree",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0d0d0d",
+     "stroke_name": "grey",
+     "stroke": "#c3c3c3",
+     "stroke_ratio": 0.046,
+     "weight": 0.141
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_101",
+    "t0": 24.9,
+    "t1": 25.6,
+    "text": "main",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#999999",
+     "weight": 0.062
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_102",
+    "t0": 24.8,
+    "t1": 25.6,
+    "text": "Commit",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#222425",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_103",
+    "t0": 24.7,
+    "t1": 25.3,
+    "text": "Les worktrees",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "red",
+     "fill": "#b63417",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.137
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_104",
+    "t0": 25.0,
+    "t1": 25.3,
+    "text": "sont",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "grey",
+     "fill": "#54616c",
+     "weight": 0.085
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_105",
+    "t0": 25.4,
+    "t1": 25.7,
+    "text": "mis en avant",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0a131a",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_106",
+    "t0": 25.5,
+    "t1": 25.6,
+    "text": "AAA",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#a09a94",
+     "weight": 0.036
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_107",
+    "t0": 26.0,
+    "t1": 26.1,
+    "text": "Changes",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#909295",
+     "weight": 0.058
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_108",
+    "t0": 26.0,
+    "t1": 26.1,
+    "text": "+0-",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#020202",
+     "stroke_name": "grey",
+     "stroke": "#929497",
+     "stroke_ratio": 0.036,
+     "weight": 0.13
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_111",
+    "t0": 26.0,
+    "t1": 28.3,
+    "text": "Share link tests",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#cecece",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_110",
+    "t0": 26.0,
+    "t1": 28.3,
+    "text": "19s",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0d0d0d",
+     "stroke_name": "grey",
+     "stroke": "#919190",
+     "stroke_ratio": 0.043,
+     "weight": 0.141
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_113",
+    "t0": 26.0,
+    "t1": 28.3,
+    "text": "Share link API",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#848786",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_112",
+    "t0": 26.0,
+    "t1": 28.3,
+    "text": "21s",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#404040",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.069
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_115",
+    "t0": 26.0,
+    "t1": 26.1,
+    "text": "Share link API",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#abadad",
+     "weight": 0.062
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_114",
+    "t0": 26.0,
+    "t1": 26.6,
+    "text": "23s",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#595b5a",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_122",
+    "t0": 27.0,
+    "t1": 28.1,
+    "text": "25s",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#363636",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.067
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_116",
+    "t0": 26.0,
+    "t1": 26.1,
+    "text": "pour que tu puisses",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#deeafa",
+     "stroke_name": "black",
+     "stroke": "#090e16",
+     "stroke_ratio": 0.037,
+     "weight": 0.165
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_117",
+    "t0": 26.0,
+    "t1": 26.1,
+    "text": "ARAA",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#868382",
+     "weight": 0.041
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_109",
+    "t0": 26.0,
+    "t1": 28.3,
+    "text": "Share link docs",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#585858",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.058
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_118",
+    "t0": 26.1,
+    "t1": 28.3,
+    "text": "Lineage4 running",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#4f4f4f",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_119",
+    "t0": 26.5,
+    "t1": 28.1,
+    "text": "23s",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#363636",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_120",
+    "t0": 26.1,
+    "t1": 28.3,
+    "text": "Dashboard share button",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0c0f0e",
+     "stroke_name": "white",
+     "stroke": "#cdd0cf",
+     "stroke_ratio": 0.059,
+     "weight": 0.192
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_121",
+    "t0": 26.3,
+    "t1": 26.9,
+    "text": "faire bosser des",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0f141c",
+     "weight": 0.104
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_123",
+    "t0": 26.9,
+    "t1": 27.5,
+    "text": "en",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill_name": "black",
+     "fill": "#121821",
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_124",
+    "t0": 27.5,
+    "t1": 28.3,
+    "text": "sans qu'ils se",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0b141b",
+     "weight": 0.124
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_125",
+    "t0": 27.9,
+    "t1": 28.3,
+    "text": "marchent",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0d141a",
+     "weight": 0.136
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_126",
+    "t0": 28.3,
+    "t1": 28.7,
+    "text": "Reserve t3x on npm for npx alt...",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8fbfa",
+     "weight": 0.177
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_127",
+    "t0": 28.3,
+    "t1": 28.7,
+    "text": "main",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#5a5a5a",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_128",
+    "t0": 28.3,
+    "t1": 28.7,
+    "text": "postplan",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#030303",
+     "stroke_name": "grey",
+     "stroke": "#8b8b8b",
+     "stroke_ratio": 0.025,
+     "weight": 0.166
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_129",
+    "t0": 28.3,
+    "t1": 28.7,
+    "text": "4h",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#1e1d1d",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.068
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_130",
+    "t0": 28.3,
+    "t1": 28.7,
+    "text": "PN",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "red",
+     "fill": "#d4697e",
+     "stroke_name": "brown",
+     "stroke": "#4d131c",
+     "stroke_ratio": 0.032,
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_131",
+    "t0": 28.3,
+    "t1": 28.7,
+    "text": "Dark Mode Dashboard Polish/t3/dark-mode-dashboard",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#000405",
+     "stroke_name": "grey",
+     "stroke": "#b1b1b1",
+     "stroke_ratio": 0.044,
+     "weight": 0.228
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_132",
+    "t0": 28.3,
+    "t1": 28.7,
+    "text": "[) No project/Disk and RAM check",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#020305",
+     "stroke_name": "grey",
+     "stroke": "#7a7a7c",
+     "stroke_ratio": 0.044,
+     "weight": 0.161
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_133",
+    "t0": 28.3,
+    "t1": 28.7,
+    "text": "Done",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#000302",
+     "stroke_name": "green",
+     "stroke": "#2a9473",
+     "stroke_ratio": 0.037,
+     "weight": 0.169
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_134",
+    "t0": 28.5,
+    "t1": 30.1,
+    "text": "sont regroupees",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#111515",
+     "weight": 0.111
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_135",
+    "t0": 29.0,
+    "t1": 29.1,
+    "text": "Done",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#000302",
+     "stroke_name": "green",
+     "stroke": "#2c9374",
+     "stroke_ratio": 0.045,
+     "weight": 0.205
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_136",
+    "t0": 29.0,
+    "t1": 29.1,
+    "text": "Disk and RAM check",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#030303",
+     "stroke_name": "white",
+     "stroke": "#ededed",
+     "stroke_ratio": 0.065,
+     "weight": 0.169
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_137",
+    "t0": 29.0,
+    "t1": 29.1,
+    "text": "Working",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#030303",
+     "stroke_name": "grey",
+     "stroke": "#9b9b9b",
+     "stroke_ratio": 0.042,
+     "weight": 0.148
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_138",
+    "t0": 28.0,
+    "t1": 32.5,
+    "text": "AAA",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#171613",
+     "box": true,
+     "box_name": "white",
+     "box_color": "#cec7b9",
+     "multicolor": true,
+     "highlight_name": "brown",
+     "weight": 0.14,
+     "highlight_timing": "spoken"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_139",
+    "t0": 29.4,
+    "t1": 30.4,
+    "text": "Working",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#888888",
+     "stroke_name": "grey",
+     "stroke": "#9a9a9a",
+     "stroke_ratio": 0.048,
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_141",
+    "t0": 29.5,
+    "t1": 30.4,
+    "text": "Waiting 18s",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#8a8c8b",
+     "weight": 0.063
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_140",
+    "t0": 29.5,
+    "t1": 32.1,
+    "text": "postplan",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#1a1d1e",
+     "weight": 0.193
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_142",
+    "t0": 29.5,
+    "t1": 30.4,
+    "text": "PN",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "red",
+     "fill": "#d66b80",
+     "stroke_name": "brown",
+     "stroke": "#55232b",
+     "stroke_ratio": 0.038,
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_143",
+    "t0": 29.5,
+    "t1": 30.4,
+    "text": "Add Expiring Dlaft Share Links",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#1a1d1e",
+     "stroke_name": "white",
+     "stroke": "#eef1f0",
+     "stroke_ratio": 0.051,
+     "weight": 0.103
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_144",
+    "t0": 29.5,
+    "t1": 30.4,
+    "text": "main",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#6b6b6b",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_145",
+    "t0": 29.5,
+    "t1": 30.4,
+    "text": "Settled",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#000405",
+     "stroke_name": "grey",
+     "stroke": "#9d9d9d",
+     "stroke_ratio": 0.044,
+     "weight": 0.141
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_146",
+    "t0": 29.5,
+    "t1": 30.4,
+    "text": "43",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#353839",
+     "stroke_name": "grey",
+     "stroke": "#949494",
+     "stroke_ratio": 0.086,
+     "multicolor": true,
+     "highlight_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_147",
+    "t0": 30.0,
+    "t1": 30.1,
+    "text": "par etat,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "red",
+     "fill": "#b83318",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.096
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_148",
+    "t0": 30.5,
+    "t1": 32.5,
+    "text": "9:41",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#d7dae0",
+     "stroke_name": "black",
+     "stroke": "#0c0d0f",
+     "stroke_ratio": 0.052,
+     "weight": 0.144
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_149",
+    "t0": 30.5,
+    "t1": 32.5,
+    "text": "T3 Code",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#d9dae0",
+     "stroke_name": "grey",
+     "stroke": "#4f5052",
+     "stroke_ratio": 0.04,
+     "weight": 0.174
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_150",
+    "t0": 30.5,
+    "t1": 32.5,
+    "text": "Working",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#d6d9de",
+     "multicolor": true,
+     "highlight_name": "blue",
+     "weight": 0.084
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_151",
+    "t0": 30.5,
+    "t1": 31.1,
+    "text": "Share link docs/feat/share-docsBeeBox",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafbfc",
+     "stroke_name": "black",
+     "stroke": "#0d0e10",
+     "stroke_ratio": 0.055,
+     "weight": 0.102
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_152",
+    "t0": 30.5,
+    "t1": 32.4,
+    "text": "Approval",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafafa",
+     "weight": 0.085
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_153",
+    "t0": 30.5,
+    "t1": 32.1,
+    "text": "postplan",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafbfc",
+     "stroke_name": "grey",
+     "stroke": "#7f7f81",
+     "stroke_ratio": 0.039,
+     "weight": 0.172
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_154",
+    "t0": 30.5,
+    "t1": 31.1,
+    "text": "4m",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#aeafb1",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_156",
+    "t0": 30.5,
+    "t1": 32.5,
+    "text": "feat/share-dashboardMoonbase Terminal",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafbfc",
+     "weight": 0.091
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_157",
+    "t0": 30.5,
+    "t1": 30.6,
+    "text": "12m",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#d1d2d4",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_158",
+    "t0": 30.5,
+    "t1": 30.6,
+    "text": "postplan",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f1f3f6",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.166
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_159",
+    "t0": 30.5,
+    "t1": 30.6,
+    "text": "nare linktests",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#e9ebee",
+     "weight": 0.094
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_160",
+    "t0": 30.1,
+    "t1": 30.6,
+    "text": "donc tu vois",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#e8edf0",
+     "stroke_name": "black",
+     "stroke": "#0a0d10",
+     "stroke_ratio": 0.049,
+     "weight": 0.216
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_161",
+    "t0": 30.4,
+    "t1": 30.6,
+    "text": "directement",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#111316",
+     "weight": 0.133
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_155",
+    "t0": 30.5,
+    "t1": 31.6,
+    "text": "postplan",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#080908",
+     "weight": 0.153
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_162",
+    "t0": 31.0,
+    "t1": 32.1,
+    "text": "Share link API",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#afb0b2",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_163",
+    "t0": 31.0,
+    "t1": 32.1,
+    "text": "feat/share-apiMoonbase Terminal",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#fbfcfd",
+     "weight": 0.166
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_164",
+    "t0": 30.9,
+    "t1": 31.1,
+    "text": "toutes celles qui.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0f1114",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_165",
+    "t0": 31.5,
+    "t1": 32.1,
+    "text": "feat/share-docsBeeBox",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#d8d9df",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_166",
+    "t0": 31.2,
+    "t1": 32.2,
+    "text": "5",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcfcfc",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_167",
+    "t0": 31.2,
+    "t1": 32.2,
+    "text": "4m",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#7e7f86",
+     "stroke_name": "white",
+     "stroke": "#ced2d9",
+     "stroke_ratio": 0.085,
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_168",
+    "t0": 31.5,
+    "t1": 32.1,
+    "text": "T3",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#28282c",
+     "stroke_name": "black",
+     "stroke": "#030406",
+     "stroke_ratio": 0.247,
+     "box": true,
+     "box_name": "white",
+     "box_color": "#dbdbdf"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_169",
+    "t0": 31.3,
+    "t1": 31.6,
+    "text": "ont besoin de toi,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#e7ebee",
+     "stroke_name": "black",
+     "stroke": "#0c0e12",
+     "stroke_ratio": 0.038,
+     "weight": 0.165
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_170",
+    "t0": 32.0,
+    "t1": 32.1,
+    "text": "Share link docs",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#dadbe1",
+     "stroke_name": "black",
+     "stroke": "#060811",
+     "stroke_ratio": 0.072,
+     "weight": 0.166
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_171",
+    "t0": 32.0,
+    "t1": 32.3,
+    "text": "a cliquer",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#5a5c5f",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.084
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_172",
+    "t0": 32.5,
+    "t1": 39.1,
+    "text": "AAA",
+    "kind": "huazi",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#928d83",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_173",
+    "t0": 32.5,
+    "t1": 33.2,
+    "text": "C'est vraiment/un environnement",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcf9f4",
+     "stroke_name": "grey",
+     "stroke": "#686661",
+     "stroke_ratio": 0.017,
+     "weight": 0.11
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_174",
+    "t0": 33.3,
+    "t1": 33.6,
+    "text": "de travail",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcfaf7",
+     "stroke_name": "grey",
+     "stroke": "#706d69",
+     "stroke_ratio": 0.017,
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_175",
+    "t0": 33.8,
+    "t1": 34.1,
+    "text": "qui a ete pense",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcfaf7",
+     "weight": 0.096
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_176",
+    "t0": 34.3,
+    "t1": 34.8,
+    "text": "pour les developpeurs",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#1b0e09",
+     "stroke_name": "red",
+     "stroke": "#f65836",
+     "stroke_ratio": 0.035,
+     "weight": 0.121
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_177",
+    "t0": 34.4,
+    "t1": 34.6,
+    "text": "313",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#827065",
+     "weight": 0.031
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_178",
+    "t0": 34.9,
+    "t1": 35.5,
+    "text": "qui utilisent",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafbf7",
+     "stroke_name": "grey",
+     "stroke": "#6d6a66",
+     "stroke_ratio": 0.013,
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_179",
+    "t0": 35.0,
+    "t1": 35.1,
+    "text": "03J",
+    "kind": "label",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#d9d4cb",
+     "stroke_name": "grey",
+     "stroke": "#524d46",
+     "stroke_ratio": 0.031,
+     "weight": 0.098
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_180",
+    "t0": 35.5,
+    "t1": 37.1,
+    "text": "sans",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafbf7",
+     "weight": 0.131
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_181",
+    "t0": 35.7,
+    "t1": 36.3,
+    "text": "sans qu'ils se bloquent",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8f9f4",
+     "stroke_name": "grey",
+     "stroke": "#6e6e69",
+     "stroke_ratio": 0.019,
+     "weight": 0.115
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_182",
+    "t0": 36.6,
+    "t1": 37.1,
+    "text": "dans un fournisseur.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f5f5ef",
+     "weight": 0.142
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_183",
+    "t0": 37.5,
+    "t1": 37.6,
+    "text": "que",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#b9b8b0",
+     "weight": 0.099
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_184",
+    "t0": 37.9,
+    "t1": 38.4,
+    "text": "tous les",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f9faf5",
+     "weight": 0.11
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_185",
+    "t0": 38.5,
+    "t1": 38.7,
+    "text": "c'est",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#afafa9",
+     "weight": 0.09
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_186",
+    "t0": 38.6,
+    "t1": 39.1,
+    "text": "c'est I'application,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcfaf7",
+     "weight": 0.117
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_187",
+    "t0": 38.9,
+    "t1": 39.1,
+    "text": "3A3",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#8c796c",
+     "weight": 0.032
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_188",
+    "t0": 39.5,
+    "t1": 39.6,
+    "text": "sur",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#535b66",
+     "weight": 0.125
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_189",
+    "t0": 39.2,
+    "t1": 41.1,
+    "text": "NAA",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill_name": "brown",
+     "fill": "#591f1d",
+     "box": true,
+     "box_name": "white",
+     "box_color": "#d1ccbb",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.139
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_190",
+    "t0": 39.6,
+    "t1": 40.2,
+    "text": "sur ton PC",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "orange",
+     "fill": "#b63718",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.139
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_191",
+    "t0": 40.2,
+    "t1": 42.3,
+    "text": "T3Code",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f7fbfc",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.112
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_192",
+    "t0": 40.5,
+    "t1": 41.6,
+    "text": "hare link doc",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#d6d6d6",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.147
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_193",
+    "t0": 40.4,
+    "t1": 40.8,
+    "text": "et ton telephone,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "orange",
+     "fill": "#b63415",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.116
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_194",
+    "t0": 40.9,
+    "t1": 41.1,
+    "text": "et tu peux",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#545d67",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_195",
+    "t0": 41.1,
+    "t1": 42.3,
+    "text": "Tunnel",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8fbfa",
+     "box": true,
+     "box_name": "blue",
+     "box_color": "#2245e7",
+     "weight": 0.092
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_196",
+    "t0": 41.5,
+    "t1": 42.1,
+    "text": "2",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {},
+    "reveal": false
+   },
+   {
+    "id": "text_197",
+    "t0": 41.5,
+    "t1": 41.6,
+    "text": "sare link API",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#848484",
+     "weight": 0.174
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_198",
+    "t0": 41.4,
+    "t1": 41.7,
+    "text": "un tunnel",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "red",
+     "fill": "#b63419",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.153
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_199",
+    "t0": 41.8,
+    "t1": 42.3,
+    "text": "entre les",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0d151b",
+     "weight": 0.117
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_200",
+    "t0": 42.5,
+    "t1": 42.6,
+    "text": "T3 Code",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#c9cacb",
+     "stroke_name": "grey",
+     "stroke": "#424242",
+     "stroke_ratio": 0.029,
+     "weight": 0.171
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_201",
+    "t0": 42.5,
+    "t1": 42.6,
+    "text": "Environments",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#67666a",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_202",
+    "t0": 42.5,
+    "t1": 45.7,
+    "text": "BeeBox/Connected",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#eef0f4",
+     "multicolor": true,
+     "highlight_name": "green",
+     "weight": 0.182
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_203",
+    "t0": 42.5,
+    "t1": 42.6,
+    "text": "Connected",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#eff0f2",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.101
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_204",
+    "t0": 42.5,
+    "t1": 45.7,
+    "text": " Moonbase Terminal/Connected",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#eef0f4",
+     "stroke_name": "black",
+     "stroke": "#0c0c12",
+     "stroke_ratio": 0.046,
+     "weight": 0.147
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_205",
+    "t0": 42.5,
+    "t1": 44.6,
+    "text": "Available",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#eff0f2",
+     "weight": 0.108
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_206",
+    "t0": 42.5,
+    "t1": 45.6,
+    "text": " Kernel Cabin",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#98979b",
+     "multicolor": true,
+     "highlight_name": "green",
+     "weight": 0.126
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_207",
+    "t0": 42.5,
+    "t1": 42.6,
+    "text": "GitHubrouting",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#e7f1fe",
+     "weight": 0.095
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_208",
+    "t0": 42.5,
+    "t1": 42.9,
+    "text": "Tu peux aussi connecter",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#56606c",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.102
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_209",
+    "t0": 41.5,
+    "t1": 44.6,
+    "text": "AAA",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill_name": "black",
+     "fill": "#181815",
+     "multicolor": true,
+     "highlight_name": "brown",
+     "weight": 0.16
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_210",
+    "t0": 42.8,
+    "t1": 45.7,
+    "text": "Environments",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0e0d12",
+     "weight": 0.094
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_211",
+    "t0": 43.0,
+    "t1": 44.4,
+    "text": "Available",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#d1d2d4",
+     "weight": 0.137
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_212",
+    "t0": 43.0,
+    "t1": 43.4,
+    "text": "des serveurs",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "red",
+     "fill": "#b5361b",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.115
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_213",
+    "t0": 43.5,
+    "t1": 44.2,
+    "text": "pour pouvoir orchestrer",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0f141c",
+     "stroke_name": "black",
+     "stroke": "#090f18",
+     "stroke_ratio": 0.053,
+     "weight": 0.128
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_214",
+    "t0": 44.5,
+    "t1": 45.6,
+    "text": "Connected",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#d1d2d4",
+     "weight": 0.191
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_215",
+    "t0": 44.5,
+    "t1": 45.7,
+    "text": "entre",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#10151d",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_216",
+    "t0": 44.7,
+    "t1": 45.7,
+    "text": "entre tes differentes",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "pop",
+     "kind_zh": "scale pop"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0d151b",
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_217",
+    "t0": 45.3,
+    "t1": 45.7,
+    "text": "machines.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "orange",
+     "fill": "#ba3517",
+     "weight": 0.133
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_218",
+    "t0": 44.5,
+    "t1": 47.1,
+    "text": "MAA",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill": "#341512",
+     "fill_name": "black",
+     "stroke": "#8a8885",
+     "stroke_name": "grey",
+     "stroke_ratio": 0.014,
+     "gradient": true,
+     "box": true,
+     "box_color": "#cdcab9",
+     "box_name": "white",
+     "weight": 0.129
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_220",
+    "t0": 46.0,
+    "t1": 46.1,
+    "text": "Ajoute une date d'expiration aux",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#5e5e63",
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_222",
+    "t0": 46.0,
+    "t1": 46.1,
+    "text": "9:38",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafbfc",
+     "multicolor": true,
+     "highlight_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_223",
+    "t0": 46.0,
+    "t1": 46.1,
+    "text": "Les liens de partage expirent desormais a la date",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#b6b7b9",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.055
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_225",
+    "t0": 46.0,
+    "t1": 46.1,
+    "text": "La modification est prete a etre testee.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#434343",
+     "fill_name": "grey",
+     "weight": 0.062
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_226",
+    "t0": 46.0,
+    "t1": 46.1,
+    "text": "+Ask the repo agent..",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#878787",
+     "fill_name": "grey",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_227",
+    "t0": 45.7,
+    "t1": 46.6,
+    "text": "Et avec I'application/telephone,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#f5f9fa",
+     "fill_name": "white",
+     "weight": 0.057
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_219",
+    "t0": 46.0,
+    "t1": 47.3,
+    "text": "Les liens de partage expirent desormais a la date",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#090b0f",
+     "fill_name": "black",
+     "weight": 0.029
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_221",
+    "t0": 46.0,
+    "t1": 47.3,
+    "text": "La modification est prete a etre testee.",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#080a0e",
+     "fill_name": "black",
+     "weight": 0.045
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_224",
+    "t0": 46.0,
+    "t1": 47.1,
+    "text": "+Lance les tests de IAPI.",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "pop_out",
+     "kind_zh": "shrink out"
+    },
+    "style": {
+     "fill": "#090a0c",
+     "fill_name": "black",
+     "weight": 0.034
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_228",
+    "t0": 46.4,
+    "t1": 47.3,
+    "text": "Ajoute une date d'expiration aux",
+    "kind": "label",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#122a92",
+     "fill_name": "blue",
+     "stroke": "#475cc6",
+     "stroke_name": "blue",
+     "stroke_ratio": 0.049,
+     "weight": 0.087
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_229",
+    "t0": 46.4,
+    "t1": 47.3,
+    "text": "liens de partage.",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#161e4e",
+     "fill_name": "blue",
+     "stroke": "#abb3e1",
+     "stroke_name": "blue",
+     "stroke_ratio": 0.036,
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_230",
+    "t0": 46.5,
+    "t1": 47.2,
+    "text": "9:38",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#7b7b7d",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_231",
+    "t0": 46.4,
+    "t1": 47.3,
+    "text": "Worked for2m",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#737475",
+     "fill_name": "grey",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_232",
+    "t0": 46.4,
+    "t1": 47.3,
+    "text": "choisie.",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#07090b",
+     "fill_name": "black",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_233",
+    "t0": 46.5,
+    "t1": 48.1,
+    "text": "0",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#040404",
+     "fill_name": "black",
+     "weight": 0.127
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_234",
+    "t0": 47.0,
+    "t1": 47.4,
+    "text": "tu peux orchestrer",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f4cc9e",
+     "fill_name": "orange",
+     "stroke": "#2d318a",
+     "stroke_name": "blue",
+     "stroke_ratio": 0.01,
+     "multicolor": true,
+     "highlight": "#f4f8f9",
+     "highlight_name": "white",
+     "weight": 0.159
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_235",
+    "t0": 47.4,
+    "t1": 48.1,
+    "text": "Worked for2m",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#56619f",
+     "fill_name": "blue",
+     "stroke": "#9da7e3",
+     "stroke_name": "blue",
+     "stroke_ratio": 0.036,
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_236",
+    "t0": 47.4,
+    "t1": 48.1,
+    "text": "Les liens de partage expirent desormais a la date",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0d0c10",
+     "fill_name": "black",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_237",
+    "t0": 47.4,
+    "t1": 48.1,
+    "text": "choisie.",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0e0c0f",
+     "fill_name": "black",
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_238",
+    "t0": 47.4,
+    "t1": 48.1,
+    "text": "La modification est prete a etre testee.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0e0c12",
+     "fill_name": "black",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_239",
+    "t0": 47.4,
+    "t1": 48.1,
+    "text": "Lance les tests de I'API.",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#0b0b0f",
+     "fill_name": "black",
+     "weight": 0.076
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_240",
+    "t0": 47.4,
+    "t1": 48.1,
+    "text": "9:41",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#78787a",
+     "fill_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_241",
+    "t0": 47.2,
+    "t1": 48.1,
+    "text": "+ Ask the repo agent...",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#080908",
+     "fill_name": "black",
+     "weight": 0.064
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_242",
+    "t0": 47.4,
+    "t1": 48.1,
+    "text": "depuis",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f3fafa",
+     "fill_name": "white",
+     "weight": 0.137
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_243",
+    "t0": 47.7,
+    "t1": 48.1,
+    "text": "depuis n'importe ou.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill": "#f6fcfa",
+     "fill_name": "white",
+     "weight": 0.124
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_244",
+    "t0": 48.2,
+    "t1": 49.7,
+    "text": "T3 Code, il fait",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcfaf7",
+     "weight": 0.108
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_245",
+    "t0": 49.7,
+    "t1": 54.0,
+    "text": "T3",
+    "kind": "subtitle",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8fbfa",
+     "weight": 0.137
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_246",
+    "t0": 50.0,
+    "t1": 50.1,
+    "text": "*1",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "orange",
+     "fill": "#c3755f",
+     "weight": 0.141
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_247",
+    "t0": 49.7,
+    "t1": 52.9,
+    "text": "Codex",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0c1226",
+     "stroke_name": "white",
+     "stroke": "#e2ecf8",
+     "stroke_ratio": 0.052,
+     "weight": 0.13
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_248",
+    "t0": 50.0,
+    "t1": 50.1,
+    "text": "Grok Build",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#9f9f9f",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_249",
+    "t0": 50.0,
+    "t1": 52.6,
+    "text": "Antigravity",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#858889",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_250",
+    "t0": 49.9,
+    "t1": 50.3,
+    "text": "tourner directement",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8fbfa",
+     "weight": 0.157
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_251",
+    "t0": 50.3,
+    "t1": 50.6,
+    "text": "OpenCode",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0d0e10",
+     "stroke_name": "white",
+     "stroke": "#eff2f1",
+     "stroke_ratio": 0.049,
+     "weight": 0.169
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_252",
+    "t0": 50.5,
+    "t1": 50.8,
+    "text": "Claude Code,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8fbfa",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_253",
+    "t0": 50.8,
+    "t1": 52.9,
+    "text": "Grok Build",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#3d3e40",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_254",
+    "t0": 50.8,
+    "t1": 52.0,
+    "text": "Antigravity, Codex",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8fbfa",
+     "weight": 0.095
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_255",
+    "t0": 52.0,
+    "t1": 52.2,
+    "text": "et tous",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#afb1b1",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_256",
+    "t0": 52.3,
+    "t1": 52.7,
+    "text": "et tous tes harness,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "orange",
+     "fill": "#f58660",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.139
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_257",
+    "t0": 53.0,
+    "t1": 53.1,
+    "text": "Claude",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#2c2d2e",
+     "stroke_name": "white",
+     "stroke": "#e8ebed",
+     "stroke_ratio": 0.039,
+     "weight": 0.073
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_258",
+    "t0": 53.0,
+    "t1": 53.1,
+    "text": "OpenCode",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0d0e10",
+     "stroke_name": "white",
+     "stroke": "#eeeff1",
+     "stroke_ratio": 0.052,
+     "weight": 0.179
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_259",
+    "t0": 53.0,
+    "t1": 53.1,
+    "text": "Muse Code",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#eff0f2",
+     "weight": 0.083
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_260",
+    "t0": 52.9,
+    "t1": 53.2,
+    "text": "donc pareil,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8fbfa",
+     "weight": 0.104
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_261",
+    "t0": 53.2,
+    "t1": 54.0,
+    "text": "Claude",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#343536",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_262",
+    "t0": 53.2,
+    "t1": 54.0,
+    "text": "OpenCode",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0f1325",
+     "stroke_name": "white",
+     "stroke": "#eaeefa",
+     "stroke_ratio": 0.069,
+     "weight": 0.166
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_263",
+    "t0": 53.2,
+    "t1": 54.0,
+    "text": "Muse Code",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0d0e10",
+     "stroke_name": "white",
+     "stroke": "#edeef0",
+     "stroke_ratio": 0.064,
+     "weight": 0.166
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_264",
+    "t0": 53.2,
+    "t1": 53.7,
+    "text": "donc pareil, OpenCode,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8fbfa",
+     "weight": 0.108
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_265",
+    "t0": 54.0,
+    "t1": 55.4,
+    "text": "T3",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fdfdfd",
+     "weight": 0.141
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_266",
+    "t0": 54.0,
+    "t1": 55.0,
+    "text": "directement",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8fbfa",
+     "weight": 0.116
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_267",
+    "t0": 54.4,
+    "t1": 55.0,
+    "text": "et il",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8fbfa",
+     "weight": 0.117
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_268",
+    "t0": 55.0,
+    "t1": 55.4,
+    "text": "avec",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8fbfa",
+     "weight": 0.16
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_269",
+    "t0": 55.4,
+    "t1": 57.1,
+    "text": "AAA",
+    "kind": "scene",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#948f85",
+     "multicolor": true,
+     "highlight_name": "brown",
+     "weight": 0.063
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_270",
+    "t0": 55.4,
+    "t1": 55.7,
+    "text": "Du coup, tas",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#8f8c87",
+     "stroke_name": "grey",
+     "stroke": "#b7b4af",
+     "stroke_ratio": 0.026,
+     "weight": 0.062
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_271",
+    "t0": 55.9,
+    "t1": 56.4,
+    "text": "tout tonsetup,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "black",
+     "fill": "#1a0f09",
+     "stroke_name": "red",
+     "stroke": "#f55936",
+     "stroke_ratio": 0.034,
+     "weight": 0.127
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_272",
+    "t0": 56.4,
+    "t1": 57.5,
+    "text": "tes skills, tes MCP",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcfaf7",
+     "stroke_name": "grey",
+     "stroke": "#66645f",
+     "stroke_ratio": 0.015,
+     "weight": 0.107
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_273",
+    "t0": 57.5,
+    "t1": 58.6,
+    "text": "toute ta config,",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcfaf7",
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.112
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_274",
+    "t0": 58.6,
+    "t1": 60.6,
+    "text": "T3",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fdfdfd",
+     "box": true,
+     "box_name": "black",
+     "box_color": "#000204",
+     "weight": 0.135
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_275",
+    "t0": 58.8,
+    "t1": 59.2,
+    "text": "Tu peux meme importer",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "orange",
+     "fill": "#f3cb9d",
+     "multicolor": true,
+     "highlight_name": "white",
+     "weight": 0.129
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_276",
+    "t0": 59.3,
+    "t1": 60.1,
+    "text": "les conversations",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f4fbfb",
+     "multicolor": true,
+     "highlight_name": "blue",
+     "weight": 0.136
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_277",
+    "t0": 59.3,
+    "t1": 60.1,
+    "text": "que t'as eues",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f7fcf8",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_278",
+    "t0": 60.4,
+    "t1": 60.8,
+    "text": "dans tous tes harness",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f6fafb",
+     "weight": 0.13
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_279",
+    "t0": 61.0,
+    "t1": 62.0,
+    "text": "T3",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fefefe",
+     "box": true,
+     "box_name": "black",
+     "box_color": "#030303",
+     "weight": 0.138
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_280",
+    "t0": 60.8,
+    "t1": 61.6,
+    "text": "directement dans",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f5fbf9",
+     "weight": 0.145
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_281",
+    "t0": 62.0,
+    "t1": 62.6,
+    "text": "AAA",
+    "kind": "huazi",
+    "band": "top",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill_name": "brown",
+     "fill": "#4e1715",
+     "stroke_name": "grey",
+     "stroke": "#8f8a80",
+     "stroke_ratio": 0.008,
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.08
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_282",
+    "t0": 62.0,
+    "t1": 62.4,
+    "text": "Et du",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcfaf7",
+     "weight": 0.113
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_283",
+    "t0": 62.4,
+    "t1": 62.9,
+    "text": "un vrai",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcfaf7",
+     "stroke_name": "grey",
+     "stroke": "#7c7974",
+     "stroke_ratio": 0.018,
+     "weight": 0.117
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_284",
+    "t0": 63.0,
+    "t1": 64.1,
+    "text": "faire bosser",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcfaf7",
+     "weight": 0.11
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_285",
+    "t0": 63.3,
+    "t1": 64.2,
+    "text": "4 subagents/4 working",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#000002",
+     "stroke_name": "white",
+     "stroke": "#efefef",
+     "stroke_ratio": 0.059,
+     "weight": 0.089
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_286",
+    "t0": 63.3,
+    "t1": 64.2,
+    "text": "*+1",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "orange",
+     "fill": "#a2796d",
+     "multicolor": true,
+     "highlight_name": "blue",
+     "weight": 0.126
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_287",
+    "t0": 63.5,
+    "t1": 64.1,
+    "text": "Claude Code,",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#63625f",
+     "weight": 0.084
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_288",
+    "t0": 63.4,
+    "t1": 65.6,
+    "text": "AAAA",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "black",
+     "fill": "#191612",
+     "box": true,
+     "box_name": "white",
+     "box_color": "#cfc8b6",
+     "weight": 0.158
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_289",
+    "t0": 64.5,
+    "t1": 66.1,
+    "text": "Lineage4 running",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#787878",
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_290",
+    "t0": 64.3,
+    "t1": 66.1,
+    "text": "Share link docs.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#cccccc",
+     "stroke_name": "white",
+     "stroke": "#cdcdcd",
+     "stroke_ratio": 0.064,
+     "weight": 0.115
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_291",
+    "t0": 64.5,
+    "t1": 66.1,
+    "text": "19s",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0d0d0d",
+     "stroke_name": "grey",
+     "stroke": "#8d8d8d",
+     "stroke_ratio": 0.04,
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_293",
+    "t0": 64.3,
+    "t1": 66.1,
+    "text": "Share link tests",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#cecece",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_292",
+    "t0": 64.5,
+    "t1": 66.1,
+    "text": "21s",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#3d3d3d",
+     "multicolor": true,
+     "highlight_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_294",
+    "t0": 64.4,
+    "t1": 66.1,
+    "text": "Share link API",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#cbcfd0",
+     "weight": 0.06
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_295",
+    "t0": 64.5,
+    "t1": 66.1,
+    "text": "23s",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#646464",
+     "weight": 0.071
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_296",
+    "t0": 64.4,
+    "t1": 66.1,
+    "text": "Dashboard share button",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#0d0d0d",
+     "stroke_name": "white",
+     "stroke": "#cdcdcd",
+     "stroke_ratio": 0.077,
+     "weight": 0.198
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_297",
+    "t0": 64.5,
+    "t1": 66.1,
+    "text": "25s",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#d1d2d4",
+     "multicolor": true,
+     "highlight_name": "grey"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_298",
+    "t0": 64.1,
+    "t1": 64.6,
+    "text": "Codex et",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#14130f",
+     "weight": 0.11
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_299",
+    "t0": 64.6,
+    "t1": 65.3,
+    "text": "Codex et Antigravity",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#131210",
+     "weight": 0.106
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_300",
+    "t0": 65.3,
+    "t1": 66.1,
+    "text": "sur un",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#11100e",
+     "weight": 0.116
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_301",
+    "t0": 65.6,
+    "t1": 66.1,
+    "text": "sur un meme projet",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#151410",
+     "multicolor": true,
+     "highlight_name": "orange",
+     "weight": 0.113
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_302",
+    "t0": 65.0,
+    "t1": 66.1,
+    "text": "AAA",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#6e6b75",
+     "weight": 0.043
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_303",
+    "t0": 66.5,
+    "t1": 69.1,
+    "text": "AAA",
+    "kind": "huazi",
+    "band": "top",
+    "anim_in": {
+     "kind": "slide",
+     "kind_zh": "slide in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#42444f",
+     "stroke_name": "grey",
+     "stroke": "#8c847b",
+     "stroke_ratio": 0.009,
+     "multicolor": true,
+     "highlight_name": "brown",
+     "weight": 0.049
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_304",
+    "t0": 66.3,
+    "t1": 66.9,
+    "text": "ou changer",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafbf7",
+     "weight": 0.111
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_305",
+    "t0": 66.9,
+    "t1": 67.3,
+    "text": "comme je",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8f9f4",
+     "stroke_name": "grey",
+     "stroke": "#65635e",
+     "stroke_ratio": 0.015,
+     "weight": 0.119
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_306",
+    "t0": 66.9,
+    "t1": 67.1,
+    "text": "NECT",
+    "kind": "label",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#cbc4be",
+     "stroke_name": "grey",
+     "stroke": "#6c6159",
+     "stroke_ratio": 0.051,
+     "weight": 0.066
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_307",
+    "t0": 67.4,
+    "t1": 67.9,
+    "text": "Si t'utilises",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafbf7",
+     "weight": 0.124
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_308",
+    "t0": 67.9,
+    "t1": 68.7,
+    "text": "Claude",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafbf7",
+     "weight": 0.131
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_309",
+    "t0": 67.9,
+    "t1": 68.2,
+    "text": "035",
+    "kind": "subtitle",
+    "band": "bottom",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "fade_out",
+     "kind_zh": "fade out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#a09a94",
+     "weight": 0.067
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_310",
+    "t0": 68.4,
+    "t1": 68.7,
+    "text": "Claude Code, Codex,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fafbf7",
+     "weight": 0.104
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_311",
+    "t0": 68.7,
+    "t1": 69.7,
+    "text": "Antigravity, parei.",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcfaf7",
+     "weight": 0.098
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_312",
+    "t0": 69.8,
+    "t1": 70.2,
+    "text": "peu importe,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#fbf9f5",
+     "weight": 0.099
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_313",
+    "t0": 70.3,
+    "t1": 72.8,
+    "text": "T3 Code",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#131312",
+     "weight": 0.165
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_314",
+    "t0": 70.5,
+    "t1": 71.3,
+    "text": "a essayer T3",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f3f4f0",
+     "stroke_name": "black",
+     "stroke": "#0c0d08",
+     "stroke_ratio": 0.049,
+     "multicolor": true,
+     "highlight_name": "orange",
+     "weight": 0.108
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_315",
+    "t0": 70.3,
+    "t1": 72.8,
+    "text": "AAAA",
+    "kind": "subtitle",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#181513",
+     "box": true,
+     "box_name": "white",
+     "box_color": "#cfcab9",
+     "weight": 0.163
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_316",
+    "t0": 71.0,
+    "t1": 72.8,
+    "text": "T3",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fbfdfd",
+     "box": true,
+     "box_name": "black",
+     "box_color": "#020202",
+     "weight": 0.136
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_317",
+    "t0": 71.0,
+    "t1": 72.8,
+    "text": "t3.codes",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f5f5f1",
+     "stroke_name": "grey",
+     "stroke": "#4b4b49",
+     "stroke_ratio": 0.051,
+     "weight": 0.182
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_318",
+    "t0": 71.4,
+    "t1": 72.1,
+    "text": "pour regrouper tout ca",
+    "kind": "scene",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#151410",
+     "weight": 0.1
+    },
+    "reveal": true
+   },
+   {
+    "id": "text_319",
+    "t0": 72.4,
+    "t1": 72.8,
+    "text": "en un seul",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "reveal",
+     "kind_zh": "type-on"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "black",
+     "fill": "#181714",
+     "weight": 0.078
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_320",
+    "t0": 73.0,
+    "t1": 74.6,
+    "text": "AAA",
+    "kind": "huazi",
+    "band": "top",
+    "anim_in": {
+     "kind": "fade",
+     "kind_zh": "fade in"
+    },
+    "anim_out": {
+     "kind": "slide_out",
+     "kind_zh": "slide out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#472828",
+     "stroke_name": "grey",
+     "stroke": "#959086",
+     "stroke_ratio": 0.008,
+     "multicolor": true,
+     "highlight_name": "black",
+     "weight": 0.051,
+     "highlight_timing": "spoken"
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_321",
+    "t0": 72.8,
+    "t1": 73.2,
+    "text": "En attendant,",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#fcfaf7",
+     "stroke_name": "grey",
+     "stroke": "#716c68",
+     "stroke_ratio": 0.018,
+     "weight": 0.125
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_322",
+    "t0": 73.3,
+    "t1": 73.7,
+    "text": "c'etait Nicolas.",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": null,
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#898681",
+     "stroke_name": "white",
+     "stroke": "#f7f6f0",
+     "stroke_ratio": 0.021,
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.058
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_323",
+    "t0": 74.0,
+    "t1": 74.1,
+    "text": "video",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "grey",
+     "fill": "#bab7b2",
+     "weight": 0.082
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_324",
+    "t0": 74.5,
+    "t1": 74.8,
+    "text": "abonne-toi",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": {
+     "kind": "cut_out",
+     "kind_zh": "hard out"
+    },
+    "style": {
+     "fill_name": "white",
+     "fill": "#f8f7f1",
+     "weight": 0.143
+    },
+    "reveal": false
+   },
+   {
+    "id": "text_325",
+    "t0": 75.0,
+    "t1": 75.1333,
+    "text": "et a demain!",
+    "kind": "label",
+    "band": "middle",
+    "anim_in": {
+     "kind": "cut",
+     "kind_zh": "hard in"
+    },
+    "anim_out": null,
+    "style": {
+     "fill_name": "white",
+     "fill": "#f7f5ef",
+     "multicolor": true,
+     "highlight_name": "grey",
+     "weight": 0.111
+    },
+    "reveal": false
+   }
+  ]
+ },
+ "captions_ocr_brutes": [
+  {
+   "t0": 4.3,
+   "t1": 6.1,
+   "text": "T3 Code",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#161512"
+  },
+  {
+   "t0": 4.4,
+   "t1": 6.1,
+   "text": "T3",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#f8fbfa"
+  },
+  {
+   "t0": 6.1,
+   "t1": 11.1,
+   "text": "AAA",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#3f404a"
+  },
+  {
+   "t0": 11.6,
+   "t1": 15.0,
+   "text": "Tes abonnements",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#f6f8f5"
+  },
+  {
+   "t0": 15.0,
+   "t1": 15.2,
+   "text": "Ry",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#97877a"
+  },
+  {
+   "t0": 18.0,
+   "t1": 19.6,
+   "text": "AAA",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#a09a94"
+  },
+  {
+   "t0": 18.5,
+   "t1": 21.7,
+   "text": "Open a surface",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#020202"
+  },
+  {
+   "t0": 18.5,
+   "t1": 18.6,
+   "text": "2",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#d1d2d4"
+  },
+  {
+   "t0": 20.2,
+   "t1": 22.1,
+   "text": "APAA",
+   "band": "middle",
+   "anim_in": "pop",
+   "fill": "#a09a94"
+  },
+  {
+   "t0": 21.8,
+   "t1": 22.1,
+   "text": "Files",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#020202"
+  },
+  {
+   "t0": 22.5,
+   "t1": 23.6,
+   "text": "MAA",
+   "band": "middle",
+   "anim_in": "pop",
+   "fill": "#a09a94"
+  },
+  {
+   "t0": 25.5,
+   "t1": 25.6,
+   "text": "AAA",
+   "band": "middle",
+   "anim_in": null,
+   "fill": "#a09a94"
+  },
+  {
+   "t0": 26.0,
+   "t1": 26.1,
+   "text": "Changes",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#909295"
+  },
+  {
+   "t0": 26.0,
+   "t1": 26.1,
+   "text": "+0-",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#020202"
+  },
+  {
+   "t0": 26.0,
+   "t1": 26.1,
+   "text": "ARAA",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#868382"
+  },
+  {
+   "t0": 28.3,
+   "t1": 28.7,
+   "text": "Reserve t3x on npm for npx alt...",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#f8fbfa"
+  },
+  {
+   "t0": 29.0,
+   "t1": 29.1,
+   "text": "Done",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#000302"
+  },
+  {
+   "t0": 28.0,
+   "t1": 32.5,
+   "text": "AAA",
+   "band": "middle",
+   "anim_in": null,
+   "fill": "#171613"
+  },
+  {
+   "t0": 30.5,
+   "t1": 32.5,
+   "text": "9:41",
+   "band": "top",
+   "anim_in": "fade",
+   "fill": "#d7dae0"
+  },
+  {
+   "t0": 30.5,
+   "t1": 30.6,
+   "text": "12m",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#d1d2d4"
+  },
+  {
+   "t0": 32.5,
+   "t1": 39.1,
+   "text": "AAA",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#928d83"
+  },
+  {
+   "t0": 34.4,
+   "t1": 34.6,
+   "text": "313",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#827065"
+  },
+  {
+   "t0": 38.9,
+   "t1": 39.1,
+   "text": "3A3",
+   "band": "middle",
+   "anim_in": "fade",
+   "fill": "#8c796c"
+  },
+  {
+   "t0": 41.1,
+   "t1": 42.3,
+   "text": "Tunnel",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#f8fbfa"
+  },
+  {
+   "t0": 42.5,
+   "t1": 42.6,
+   "text": "T3 Code",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#c9cacb"
+  },
+  {
+   "t0": 41.5,
+   "t1": 44.6,
+   "text": "AAA",
+   "band": "middle",
+   "anim_in": null,
+   "fill": "#181815"
+  },
+  {
+   "t0": 42.8,
+   "t1": 45.7,
+   "text": "Environments",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#0e0d12"
+  },
+  {
+   "t0": 43.0,
+   "t1": 44.4,
+   "text": "Available",
+   "band": "middle",
+   "anim_in": null,
+   "fill": "#d1d2d4"
+  },
+  {
+   "t0": 44.5,
+   "t1": 45.6,
+   "text": "Connected",
+   "band": "middle",
+   "anim_in": null,
+   "fill": "#d1d2d4"
+  },
+  {
+   "t0": 44.5,
+   "t1": 47.1,
+   "text": "MAA",
+   "band": "middle",
+   "anim_in": null,
+   "fill": "#341512"
+  },
+  {
+   "t0": 46.5,
+   "t1": 47.2,
+   "text": "9:38",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#7b7b7d"
+  },
+  {
+   "t0": 49.7,
+   "t1": 54.0,
+   "text": "T3",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#f8fbfa"
+  },
+  {
+   "t0": 58.6,
+   "t1": 60.6,
+   "text": "T3",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#fdfdfd"
+  },
+  {
+   "t0": 62.0,
+   "t1": 62.6,
+   "text": "AAA",
+   "band": "top",
+   "anim_in": "cut",
+   "fill": "#4e1715"
+  },
+  {
+   "t0": 63.4,
+   "t1": 65.6,
+   "text": "AAAA",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#191612"
+  },
+  {
+   "t0": 64.5,
+   "t1": 66.1,
+   "text": "25s",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#d1d2d4"
+  },
+  {
+   "t0": 65.0,
+   "t1": 66.1,
+   "text": "AAA",
+   "band": "middle",
+   "anim_in": null,
+   "fill": "#6e6b75"
+  },
+  {
+   "t0": 66.5,
+   "t1": 69.1,
+   "text": "AAA",
+   "band": "top",
+   "anim_in": "slide",
+   "fill": "#42444f"
+  },
+  {
+   "t0": 67.9,
+   "t1": 68.2,
+   "text": "035",
+   "band": "bottom",
+   "anim_in": "cut",
+   "fill": "#a09a94"
+  },
+  {
+   "t0": 70.3,
+   "t1": 72.8,
+   "text": "T3 Code",
+   "band": "middle",
+   "anim_in": "cut",
+   "fill": "#131312"
+  },
+  {
+   "t0": 70.3,
+   "t1": 72.8,
+   "text": "AAAA",
+   "band": "middle",
+   "anim_in": "reveal",
+   "fill": "#181513"
+  },
+  {
+   "t0": 73.0,
+   "t1": 74.6,
+   "text": "AAA",
+   "band": "top",
+   "anim_in": "fade",
+   "fill": "#472828"
+  }
+ ]
+}

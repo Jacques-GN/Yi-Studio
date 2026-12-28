@@ -1,0 +1,23 @@
+{
+  "name": "yi-reference-remotion-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kit Remotion reproduisant les styles des 9 vidéos de référence Yi-Studio (720x1280 @ 30 i/s). Exemple complet : Download 4.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:download4": "remotion render src/index.ts Download4 out/download4.mp4",
+    "render:showcase": "remotion render src/index.ts StyleShowcase out/showcase.mp4",
+    "still:download4": "remotion still src/index.ts Download4 out/download4.png --frame=150",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "typescript": "^5.5.4"
+  }
+}

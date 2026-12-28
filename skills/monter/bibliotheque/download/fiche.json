@@ -1,0 +1,111 @@
+{
+ "version": 1,
+ "id": "download",
+ "source": {
+  "fichier": "Download.mp4",
+  "sha256": "34ef32b2be272e89cd156aa985487a60d22eb1cce6671af6ab7ef9250c0b620e",
+  "duree_s": 41.9,
+  "largeur": 720,
+  "hauteur": 1280,
+  "ips": 30.0,
+  "ratio": "9:16"
+ },
+ "verdict": "Mixed production: live action or AI, to confirm 67% + code / template render 33%; overlays: styled text, subtitles (composited in code / an editor); audio: 30 sound effects; packaging: 12 subtitle lines, styled text ×5, text labels ×297, 19 sound effects land on text / sticker pops",
+ "production": [
+  {
+   "type": "ai_video",
+   "secondes": 28.23,
+   "part": 0.6738
+  },
+  {
+   "type": "code_render",
+   "secondes": 13.67,
+   "part": 0.3262
+  }
+ ],
+ "rythme": {
+  "plans": 5,
+  "coupes_par_minute": 5.7,
+  "duree_mediane_s": 7.4,
+  "plus_court_s": 6.267,
+  "plus_long_s": 13.4
+ },
+ "plans": [
+  {
+   "n": 1,
+   "debut_s": 0.0,
+   "fin_s": 13.4,
+   "duree_s": 13.4,
+   "transition": "start"
+  },
+  {
+   "n": 2,
+   "debut_s": 13.4,
+   "fin_s": 19.667,
+   "duree_s": 6.267,
+   "transition": "wipe"
+  },
+  {
+   "n": 3,
+   "debut_s": 19.667,
+   "fin_s": 28.167,
+   "duree_s": 8.5,
+   "transition": "dissolve"
+  },
+  {
+   "n": 4,
+   "debut_s": 28.167,
+   "fin_s": 35.567,
+   "duree_s": 7.4,
+   "transition": "wipe"
+  },
+  {
+   "n": 5,
+   "debut_s": 35.567,
+   "fin_s": 41.9,
+   "duree_s": 6.333,
+   "transition": "wipe"
+  }
+ ],
+ "transitions": {
+  "dissolve": 1,
+  "wipe": 3
+ },
+ "textes": {
+  "lignes_sous_titre": 12,
+  "mots_par_ligne_median": 2,
+  "lignes_d_un_mot": 3,
+  "entrees": {
+   "hard in": 6,
+   "type-on": 3,
+   "scale pop": 2
+  },
+  "couleurs": {
+   "white": 9,
+   "grey": 2,
+   "red": 1
+  }
+ },
+ "son": {
+  "bpm": null,
+  "coupes_sur_beat": null,
+  "effets": 31,
+  "familles": {
+   "pop": 20,
+   "other": 3,
+   "ding": 3,
+   "click": 3,
+   "whoosh": 2
+  },
+  "effets_sur_texte": 20,
+  "effets_sur_coupe": 0
+ },
+ "regles": [
+  "Sous-titres : 12 lignes, médiane 2 mots sur les lignes de 2 mots et plus (3 d'un seul mot), entrée dominante « hard in ».",
+  "20 effets sur 31 tombent sur l'apparition d'un texte.",
+  "Familles d'effets dominantes : pop ×20, other ×3, ding ×3.",
+  "Transitions : dissolve ×1, wipe ×3.",
+  "Rythme : 5 plans, 5.7 coupes/min, plan le plus long 13.4 s.",
+  "Production : ai_video 67 %, code_render 33 %."
+ ]
+}

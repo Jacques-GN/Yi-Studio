@@ -1,0 +1,275 @@
+# Extraction rea-video — download-8
+
+- fichier : Download 8.mp4 — 720x1280, 30.0 fps, 34.3 s, h264, ratio 9:16
+- encoder/container : AVC Coding / mov,mp4,m4a,3gp,3g2,mj2
+- verdict rea : Mixed production: screen recording / screenshot 85% + code / template render 15%; real material used: screen recording (29.1s); audio: voice + 1 sound effects; packaging: 20 subtitle lines
+- confiance : 0.448 ; plan moyen 17.15 s ; 2 plans
+- production : screen_capture 85% (29.13 s) ; code_render 15% (5.17 s)
+- overlays : 
+- transitions : {"start": 1, "wipe": 1}
+
+## Résumé packaging (rea)
+- 20 subtitle lines (bottom/middle/top, up to 2 rows): white text, line height 2.8%; entrance: hard in×13, scale pop×2, type-on×2, fade in×2; keywords change colour as they are spoken
+
+## Plans
+| # | début | fin | durée | transition | type rea | événements motion |
+|---|---|---|---|---|---|---|
+| 1 | 0.0 | 29.133 | 29.133 | start | screen_capture | 20 |
+| 2 | 29.133 | 34.3 | 5.167 | wipe | code_render | 11 |
+
+## Textes OCR par plan (dédupliqués, horodatés)
+- plan 1 (0.0–29.133) : NVIDIA [0.0] | NEMOTRON 3 ULTRA [0.5] | GRA7 [0.5] | GRATUIT [1.0] | NVIDIA vient de [1.0] | tuer [1.5] | Claude Code [1.5] | Anthropic [1.5] | Claude Code et Codex. [2.5] | Codex [2.5] | OpenAI [2.5] | IIs ont [3.5] | nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16 [3.5] | Like [3.5] | Follow [3.5] | Text Generation [3.5] | Transformers [3.5] | 8 Safetensors [3.5] | PyTorch [3.5] | nvidia/nemotron-post-training-v3 [3.5] | nvidia [3.5] | nemotron-3 [3.5] | latent-moe [3.5] | conversationale [3.5] | Eval Results [3.5] | License:openmdw-1.1 [3.5] | Ils ont lance [4.0] | Nemotron [4.0] | nvidia/NVIDIA-Nemotron-3-U1tra-550B-A55B-BF16 [4.0] | Like 385 [4.0] | O PyTorch [4.0] | Envidia/nemotron-post-training-v3 [4.0] | >mtp [4.0] | conversational [4.0] | NEMOTRON 3 UY93Q [4.0] | huggingface.co/nvidiaNvIDIA-Nemotron-3-ULtra model card [4.0]
+- plan 2 (29.133–34.3) : NEMOTRON 3 ULTRA [29.5] | GRATUIT [29.5] | Si tu veux [29.5] | le [29.5] | guide [29.5] | STEP-BY-STEP [29.5] | Free API guide [29.5] | Get your free API key [29.5] | Install OpenCode [29.5] | Connect the provider [29.5] | Pick Nemotron 3 Ultra [29.5] | Prompt your first app [29.5] | e [30.0] | guide complet, [30.0] | Get your free API key. [30.0] | etape par [30.5] | pour [31.0] | pour I'API gratuite, [31.5] | abonne-toi [32.0] | Follow [32.0] | et [32.5] | + Following [32.5] | Add a comment... [32.5] | Post [32.5]
+
+## Pistes de texte (packaging.text_cues) — indices par bande
+- ('label', 'middle', 3) : 23 cues ; 1.3–32.1 ; ex. « NVIDIA » (fill #a479c8, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 10) : 21 cues ; 3.5–34.3 ; ex. « Like 385 » (fill #65685f, anim_in reveal, anim_out None, reveal True)
+- ('label', 'top', 0) : 19 cues ; 6.5–33.5 ; ex. « 100 %/gratuite. » (fill #f5eef8, anim_in cut, anim_out pop_out, reveal True)
+- ('label', 'middle', 9) : 18 cues ; 3.5–34.1 ; ex. « nvidia/NVIDIA-Nemotron-3-U1tra-550B-A55B-BF16 » (fill #dcd8d7, anim_in fade, anim_out cut_out, reveal False)
+- ('label', 'middle', 4) : 15 cues ; 1.3–34.2 ; ex. « Claude Code/Anthropic » (fill #f4eff6, anim_in reveal, anim_out cut_out, reveal True)
+- ('label', 'middle', 12) : 13 cues ; 3.5–29.1 ; ex. « Text Generation/nvidia » (fill #9d9791, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 21) : 13 cues ; 4.8–32.1 ; ex. « Attention » (fill #f9f6fb, anim_in reveal, anim_out cut_out, reveal False)
+- ('scene', 'middle', 11) : 12 cues ; 3.5–34.2 ; ex. « Follow » (fill #dfd9e5, anim_in slide, anim_out fade_out, reveal False)
+- ('label', 'middle', 0) : 10 cues ; 2.5–30.1 ; ex. « Claude Code et Codex. » (fill #f6f3f8, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 8) : 8 cues ; 2.4–29.1 ; ex. « Codex » (fill #f9f4fc, anim_in pop, anim_out cut_out, reveal False)
+- ('scene', 'middle', 15) : 7 cues ; 3.5–24.8 ; ex. « nvidia » (fill #4d4b41, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 17) : 7 cues ; 3.6–32.0 ; ex. « NEMOTRON 3 ULTRA » (fill #fbf9f9, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 5) : 7 cues ; 8.0–29.1 ; ex. « def » (fill #493d47, anim_in cut, anim_out cut_out, reveal False)
+- ('subtitle', 'top', 6) : 7 cues ; 1.5–25.0 ; ex. « tuer » (fill #faf5f6, anim_in pop, anim_out cut_out, reveal False)
+- ('scene', 'middle', 16) : 6 cues ; 3.5–19.6 ; ex. « License:openmdw-1.1 » (fill #535047, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 7) : 6 cues ; 8.0–29.1 ; ex. « Loop » (fill #413841, anim_in reveal, anim_out cut_out, reveal False)
+- ('scene', 'middle', 28) : 5 cues ; 8.0–19.2 ; ex. « -pLan » (fill #453b44, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'middle', 29) : 5 cues ; 8.0–34.2 ; ex. « .Loop/fix » (fill #463b44, anim_in reveal, anim_out cut_out, reveal True)
+- ('scene', 'middle', 9) : 5 cues ; 4.5–34.1 ; ex. « 8Safetensors/conversational » (fill #aca89f, anim_in fade, anim_out cut_out, reveal False)
+- ('subtitle', 'bottom', 18) : 5 cues ; 3.6–24.8 ; ex. « huggingface.co/nvidiaNvIDIA-Nemotron-3-ULtra model card » (fill #8c818b, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 20) : 4 cues ; 4.5–8.1 ; ex. « m » (fill #a396a1, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 22) : 4 cues ; 4.8–27.1 ; ex. « Long-range recal » (fill #a59aa4, anim_in reveal, anim_out cut_out, reveal False)
+- ('label', 'middle', 23) : 4 cues ; 4.8–27.6 ; ex. « LatentMoE/55B activ » (fill #ebbff6, anim_in fade, anim_out cut_out, reveal False)
+- ('label', 'middle', 27) : 4 cues ; 8.0–8.6 ; ex. « hero/fetch » (fill #a196a0, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 46) : 4 cues ; 8.4–26.4 ; ex. « de » (fill #908991, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 47) : 4 cues ; 8.5–9.3 ; ex. « three/Loop/Loop/Scene/hero/fetch » (fill #b29db4, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 10) : 4 cues ; 8.0–26.1 ; ex. « -button » (fill #443942, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 3) : 4 cues ; 8.0–9.6 ; ex. « from/-build » (fill #4d424b, anim_in fade, anim_out fade_out, reveal False)
+- ('scene', 'top', 0) : 4 cues ; 0.0–28.2 ; ex. « NVIDIA vient de/Claude Code et Codex. » (fill #f8f2f4, anim_in None, anim_out pop_out, reveal True)
+- ('counter', 'middle', 50) : 3 cues ; 9.5–10.6 ; ex. « 80,495 » (fill #fbf4fc, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 26) : 3 cues ; 7.0–12.9 ; ex. « 165,423 » (fill #efe4ed, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'top', 46) : 3 cues ; 26.9–34.3 ; ex. « Nemotron » (fill #f8f2fb, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 13) : 3 cues ; 3.5–9.1 ; ex. « nvidia/nemotron-post-training-v3/Licenseopenmdw-1.1 » (fill #9b988d, anim_in reveal, anim_out slide_out, reveal True)
+- ('scene', 'middle', 36) : 3 cues ; 8.0–8.6 ; ex. « step » (fill #4c404a, anim_in cut, anim_out None, reveal False)
+- ('scene', 'middle', 4) : 3 cues ; 7.8–9.6 ; ex. « return » (fill #49384d, anim_in cut, anim_out cut_out, reveal False)
+- ('subtitle', 'middle', 24) : 3 cues ; 5.5–21.6 ; ex. « 7% » (fill #faf5fd, anim_in cut, anim_out cut_out, reveal False)
+- ('subtitle', 'middle', 52) : 3 cues ; 11.0–26.1 ; ex. « 0.9x » (fill #3d0e47, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 14) : 2 cues ; 3.5–8.6 ; ex. « O PyTorch » (fill #918f84, anim_in slide, anim_out None, reveal False)
+- ('label', 'middle', 25) : 2 cues ; 6.5–13.1 ; ex. « $0 » (fill #f3adfa, anim_in None, anim_out cut_out, reveal False)
+- ('label', 'middle', 36) : 2 cues ; 8.0–29.1 ; ex. « eturn » (fill #433a42, anim_in fade, anim_out None, reveal False)
+- ('label', 'middle', 53) : 2 cues ; 14.3–26.0 ; ex. « Build me a stunning 3D landing pa » (fill #fcf8fd, anim_in None, anim_out cut_out, reveal False)
+- ('label', 'middle', 54) : 2 cues ; 16.0–29.1 ; ex. « PLANNING » (fill #b8a6b8, anim_in pop, anim_out cut_out, reveal False)
+- ('label', 'middle', 56) : 2 cues ; 18.0–34.3 ; ex. « at orbit speed » (fill #f9f4fc, anim_in fade, anim_out fade_out, reveal False)
+- ('scene', 'bottom', 5) : 2 cues ; 1.3–19.8 ; ex. « Anthropic » (fill #a295a2, anim_in cut, anim_out fade_out, reveal False)
+- ('scene', 'middle', 12) : 2 cues ; 8.0–9.6 ; ex. « import » (fill #493d47, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'middle', 27) : 2 cues ; 8.0–9.6 ; ex. « -nav » (fill #433843, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'middle', 33) : 2 cues ; 8.0–9.6 ; ex. « cam » (fill #403740, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'top', 6) : 2 cues ; 3.5–17.8 ; ex. « Ils ont lance » (fill #8d8a8f, anim_in fade, anim_out cut_out, reveal False)
+- ('subtitle', 'middle', 58) : 2 cues ; 29.5–30.4 ; ex. « le » (fill #f9f0fa, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 19) : 1 cues ; 4.5–4.7 ; ex. « E » (fill #f5f1f6, anim_in cut, anim_out None, reveal False)
+- ('label', 'middle', 30) : 1 cues ; 11.5–13.0 ; ex. « VS GLM-5.1 » (fill #92858f, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 34) : 1 cues ; 8.0–8.1 ; ex. « .new » (fill #433843, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 42) : 1 cues ; 28.0–28.6 ; ex. « NVIDIA » (fill #b095c5, anim_in fade, anim_out cut_out, reveal False)
+- ('label', 'middle', 48) : 1 cues ; 8.5–8.6 ; ex. « renden » (fill #413841, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 49) : 1 cues ; 8.5–8.6 ; ex. « 6nq » (fill #453a43, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 51) : 1 cues ; 9.5–10.5 ; ex. « TOKENS » (fill #e4c0f5, anim_in None, anim_out cut_out, reveal False)
+- ('label', 'middle', 57) : 1 cues ; 20.5–29.1 ; ex. « CONNECT » (fill #f8f2f8, anim_in slide, anim_out cut_out, reveal False)
+- ('label', 'middle', 59) : 1 cues ; 28.6–29.1 ; ex. « That's it » (fill #1b041b, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 60) : 1 cues ; 29.3–34.1 ; ex. « Free API guide » (fill #f9f6fb, anim_in cut, anim_out fade_out, reveal False)
+- ('label', 'middle', 61) : 1 cues ; 32.0–34.3 ; ex. « + Following  » (fill #faf5fd, anim_in reveal, anim_out None, reveal False)
+- ('label', 'middle', 62) : 1 cues ; 32.5–33.2 ; ex. « et commente » (fill #f6f4fb, anim_in reveal, anim_out slide_out, reveal True)
+- ('label', 'top', 1) : 1 cues ; 0.5–34.3 ; ex. « GRATUIT » (fill #faf6f9, anim_in reveal, anim_out None, reveal True)
+- ('label', 'top', 55) : 1 cues ; 16.8–17.8 ; ex. « debogage » (fill #f8f0fc, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'bottom', 36) : 1 cues ; 8.0–9.6 ; ex. « button » (fill #3d323b, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'bottom', 37) : 1 cues ; 8.0–9.6 ; ex. « hero » (fill #3d323b, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'bottom', 38) : 1 cues ; 8.0–9.6 ; ex. « three » (fill #392e37, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'bottom', 39) : 1 cues ; 8.0–9.6 ; ex. « -build » (fill #392e37, anim_in pop, anim_out pop_out, reveal False)
+- ('scene', 'bottom', 45) : 1 cues ; 8.0–9.6 ; ex. « import » (fill #3a3039, anim_in fade, anim_out pop_out, reveal False)
+- ('scene', 'bottom', 7) : 1 cues ; 2.2–3.1 ; ex. « OpenAI » (fill #a69ba5, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 22) : 1 cues ; 8.0–9.6 ; ex. « fix » (fill #443942, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'middle', 23) : 1 cues ; 7.9–8.6 ; ex. « Loop » (fill #dcb5ee, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 30) : 1 cues ; 8.0–9.6 ; ex. « plan » (fill #453a43, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 31) : 1 cues ; 8.0–9.6 ; ex. « hero » (fill #473d48, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'middle', 32) : 1 cues ; 8.0–9.6 ; ex. « style » (fill #453a43, anim_in None, anim_out pop_out, reveal False)
+- ('scene', 'middle', 34) : 1 cues ; 8.0–9.6 ; ex. « pass/from » (fill #443942, anim_in reveal, anim_out cut_out, reveal True)
+- ('scene', 'middle', 35) : 1 cues ; 8.0–9.6 ; ex. « page » (fill #b091ba, anim_in reveal, anim_out fade_out, reveal True)
+- ('scene', 'middle', 40) : 1 cues ; 8.0–9.1 ; ex. « return/three » (fill #423942, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'middle', 41) : 1 cues ; 8.0–9.6 ; ex. « .hover » (fill #1c111b, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'middle', 42) : 1 cues ; 8.0–9.6 ; ex. « cam » (fill #3c313a, anim_in pop, anim_out fade_out, reveal False)
+- ('scene', 'middle', 43) : 1 cues ; 8.0–9.6 ; ex. « hero » (fill #443942, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'middle', 44) : 1 cues ; 8.0–9.6 ; ex. « -new » (fill #473c45, anim_in slide, anim_out cut_out, reveal False)
+- ('scene', 'middle', 53) : 1 cues ; 13.5–14.1 ; ex. « Build me a stunning » (fill #faf7fc, anim_in reveal, anim_out cut_out, reveal True)
+- ('scene', 'middle', 58) : 1 cues ; 27.3–28.2 ; ex. « dans la liste,. » (fill #8f8a8f, anim_in reveal, anim_out cut_out, reveal True)
+- ('scene', 'middle', 8) : 1 cues ; 8.0–9.6 ; ex. « -hover » (fill #4b404b, anim_in fade, anim_out cut_out, reveal False)
+- ('scene', 'top', 2) : 1 cues ; 0.5–34.3 ; ex. « NEMOTRON 3 ULTRA » (fill #faf9fd, anim_in pop, anim_out None, reveal False)
+
+### Cues « subtitle / scene / huazi » (texte, t0–t1, anim_in, anim_out, style)
+- 0.0–3.1 « NVIDIA vient de/Claude Code et Codex. » [scene/top in:None out:pop_out fill:#f8f2f4]
+- 0.5–34.3 « NEMOTRON 3 ULTRA » [scene/top in:pop out:None fill:#faf9fd]
+- 1.5–3.1 « tuer » [subtitle/top in:pop out:cut_out fill:#faf5f6]
+- 1.3–3.1 « Anthropic » [scene/bottom in:cut out:fade_out fill:#a295a2]
+- 2.2–3.1 « OpenAI » [scene/bottom in:cut out:cut_out fill:#a69ba5]
+- 3.5–5.1 « Follow » [scene/middle in:slide out:fade_out fill:#dfd9e5]
+- 3.5–4.6 « nvidia/nemotron-post-training-v3/Licenseopenmdw-1.1 » [scene/middle in:reveal out:slide_out fill:#9b988d]
+- 3.5–3.6 « nvidia » [scene/middle in:cut out:cut_out fill:#4d4b41]
+- 3.5–4.1 « conversational » [scene/middle in:cut out:cut_out fill:#9c978d]
+- 3.5–5.1 « Eval Results » [scene/middle in:cut out:None fill:#cdc8bf]
+- 3.5–3.6 « License:openmdw-1.1 » [scene/middle in:cut out:cut_out fill:#535047]
+- 3.5–5.2 « Ils ont lance » [scene/top in:fade out:cut_out fill:#8d8a8f]
+- 3.5–5.1 « latent-moe » [scene/middle in:cut out:fade_out fill:#939186]
+- 3.6–5.3 « NEMOTRON 3 ULTRA » [scene/middle in:cut out:cut_out fill:#fbf9f9]
+- 3.6–6.7 « huggingface.co/nvidiaNvIDIA-Nemotron-3-ULtra model card » [subtitle/bottom in:cut out:cut_out fill:#8c818b]
+- 4.5–5.1 « 8Safetensors/conversational » [scene/middle in:fade out:cut_out fill:#aca89f]
+- 4.8–5.5 « Attention » [scene/middle in:reveal out:cut_out fill:#f9f6fb]
+- 5.5–6.1 « une IA100 % » [subtitle/top in:cut out:cut_out fill:#f8f0fc]
+- 5.5–5.6 « 7% » [subtitle/middle in:cut out:cut_out fill:#faf5fd]
+- 6.0–6.6 « une IA » [subtitle/top in:cut out:cut_out fill:#908b92]
+- 5.6–6.4 « 99% » [subtitle/middle in:None out:None fill:#faf5fd]
+- 7.0–7.6 « une IA/open source et » [scene/top in:pop out:cut_out fill:#f7f0fa]
+- 7.0–7.6 « Downloads Last month, read 3 Dec 2026Hugging Face » [subtitle/bottom in:cut out:cut_out fill:#8d828c]
+- 8.0–9.1 « Scene » [scene/middle in:fade out:fade_out fill:#403740]
+- 8.0–9.1 « -button » [scene/middle in:cut out:cut_out fill:#443942]
+- 8.0–9.1 « Scene » [scene/middle in:fade out:None fill:#443942]
+- 8.0–8.1 « fetch/Scene » [scene/middle in:cut out:cut_out fill:#463b44]
+- 8.0–9.1 « import » [scene/middle in:fade out:cut_out fill:#493d47]
+- 8.0–9.1 « api » [scene/middle in:cut out:cut_out fill:#453a43]
+- 8.0–8.1 « imp » [scene/middle in:cut out:cut_out fill:#483f48]
+- 8.0–9.6 « grid » [scene/middle in:fade out:cut_out fill:#483d46]
+- 8.0–9.6 « pass » [scene/middle in:fade out:cut_out fill:#493d47]
+- 8.0–9.6 « -pLan » [scene/middle in:fade out:cut_out fill:#453b44]
+- 8.0–9.6 « .Loop/fix » [scene/middle in:reveal out:cut_out fill:#463b44]
+- 8.0–9.6 « plan » [scene/middle in:cut out:cut_out fill:#453a43]
+- 8.0–9.6 « hero » [scene/middle in:fade out:cut_out fill:#473d48]
+- 8.0–9.6 « style » [scene/middle in:None out:pop_out fill:#453a43]
+- 8.0–8.6 « cam » [scene/middle in:fade out:cut_out fill:#403740]
+- 8.0–9.6 « from/-build » [scene/middle in:fade out:fade_out fill:#4d424b]
+- 8.0–9.6 « fix » [scene/middle in:fade out:cut_out fill:#443942]
+- 8.0–9.6 « pass/from » [scene/middle in:reveal out:cut_out fill:#443942]
+- 8.0–8.6 « -nav » [scene/middle in:fade out:cut_out fill:#433843]
+- 7.8–8.1 « butt » [scene/middle in:cut out:cut_out fill:#a0959f]
+- 8.0–9.6 « nav » [scene/middle in:fade out:cut_out fill:#a59aa4]
+- 8.0–9.6 « page » [scene/middle in:reveal out:fade_out fill:#b091ba]
+- 7.8–9.1 « CONTEXT/WINDOW » [scene/middle in:cut out:cut_out fill:#dcb1ed]
+- 7.8–9.1 « return » [scene/middle in:cut out:cut_out fill:#49384d]
+- 7.9–8.6 « Loop » [scene/middle in:cut out:cut_out fill:#dcb5ee]
+- 8.0–9.6 « -hover » [scene/middle in:fade out:cut_out fill:#4b404b]
+- 8.0–8.6 « step » [scene/middle in:cut out:None fill:#4c404a]
+- 8.0–9.1 « def » [scene/middle in:cut out:cut_out fill:#493d47]
+- 8.0–8.6 « -hover » [scene/middle in:cut out:None fill:#4b3f49]
+- 7.9–8.1 « -bug » [scene/middle in:cut out:cut_out fill:#4a3e48]
+- 8.0–9.6 « Loop » [scene/middle in:reveal out:cut_out fill:#413841]
+- 8.0–8.6 « ssed. » [scene/middle in:fade out:None fill:#453a43]
+- 8.0–9.6 « button » [scene/bottom in:fade out:cut_out fill:#3d323b]
+- 8.0–9.6 « hero » [scene/bottom in:fade out:cut_out fill:#3d323b]
+- 8.0–9.6 « three » [scene/bottom in:fade out:cut_out fill:#392e37]
+- 8.0–9.6 « -build » [scene/bottom in:pop out:pop_out fill:#392e37]
+- 8.0–10.5 « Context Length: up to 1M tokens NvIDIA model card » [subtitle/bottom in:cut out:cut_out fill:#938892]
+- 8.0–9.1 « V1 » [scene/middle in:cut out:cut_out fill:#382d36]
+- 8.0–9.1 « return/three » [scene/middle in:fade out:cut_out fill:#423942]
+- 8.0–9.6 « three » [scene/middle in:fade out:cut_out fill:#423942]
+- 8.0–9.6 « .hover » [scene/middle in:fade out:cut_out fill:#1c111b]
+- 8.0–9.6 « cam » [scene/middle in:pop out:fade_out fill:#3c313a]
+- 8.0–9.6 « hero » [scene/middle in:fade out:cut_out fill:#443942]
+- 8.0–9.6 « -new » [scene/middle in:slide out:cut_out fill:#473c45]
+- 8.0–9.6 « import » [scene/bottom in:fade out:pop_out fill:#3a3039]
+- 8.5–9.1 « Scene » [scene/middle in:cut out:cut_out fill:#231923]
+- 8.5–9.6 « api » [scene/middle in:fade out:cut_out fill:#413841]
+- 8.5–9.1 « V1 » [scene/middle in:cut out:None fill:#3d323b]
+- 8.5–9.6 « three » [scene/middle in:cut out:cut_out fill:#a499a3]
+- 8.5–9.6 « hero » [scene/middle in:fade out:cut_out fill:#4b3f49]
+- 8.5–9.6 « fetch » [scene/middle in:fade out:None fill:#433a42]
+- 8.5–9.6 « Scene » [scene/middle in:fade out:cut_out fill:#453a43]
+- 8.5–9.6 « new » [scene/middle in:fade out:cut_out fill:#d7aeeb]
+- 9.0–9.6 « build » [scene/middle in:cut out:cut_out fill:#170b14]
+- 9.0–9.1 « api/Loop » [scene/middle in:cut out:cut_out fill:#433842]
+- 9.0–9.6 « cam » [scene/middle in:pop out:cut_out fill:#423942]
+- 9.0–9.6 « Scene » [scene/middle in:cut out:None fill:#493d47]
+- 9.0–9.6 « -new » [scene/middle in:cut out:cut_out fill:#443942]
+- 9.0–9.6 « fetch » [scene/middle in:fade out:fade_out fill:#e4cbf2]
+- 9.0–9.6 « step/def » [scene/middle in:None out:None fill:#4c404a]
+- 9.0–9.1 « three/.bug/import » [scene/middle in:cut out:cut_out fill:#4a3e48]
+- 9.5–9.6 « three/loop/'api » [scene/middle in:cut out:cut_out fill:#3d323b]
+- 10.0–10.5 « CONTEXT WINDOW » [scene/middle in:cut out:cut_out fill:#b28dc8]
+- 11.0–11.1 « et il est cinq » [subtitle/top in:cut out:cut_out fill:#d8cee0]
+- 10.8–13.0 « TOK/S » [scene/middle in:cut out:cut_out fill:#aca1ac]
+- 11.0–12.6 « 1.0x » [scene/middle in:reveal out:pop_out fill:#faf4fa]
+- 10.9–12.9 « Nemotron 3 Ultra » [scene/middle in:fade out:fade_out fill:#f6f0f5]
+- 11.0–11.1 « 0.9x » [subtitle/middle in:cut out:cut_out fill:#3d0e47]
+- 10.9–13.0 « Relative output throughput, 8k in / 64k out, NVFP4NvIDIA model card » [subtitle/bottom in:cut out:cut_out fill:#90858f]
+- 11.1–11.8 « cinq » [subtitle/top in:cut out:cut_out fill:#fbf2fd]
+- 11.5–13.0 « 5.9x » [scene/middle in:cut out:cut_out fill:#23042f]
+- 13.5–14.1 « Build me a stunning » [scene/middle in:reveal out:cut_out fill:#faf7fc]
+- 13.4–14.8 « Nemotron 3 Ultra » [scene/middle in:cut out:cut_out fill:#b3a9b1]
+- 14.8–16.0 « il gere le code, » [subtitle/top in:reveal out:cut_out fill:#f6eefa]
+- 15.0–17.6 « <>CODING » [scene/middle in:cut out:cut_out fill:#b4a5b3]
+- 15.0–17.0 « AGENT » [scene/middle in:cut out:None fill:#a297a1]
+- 15.5–17.6 « Hero with 3D object/ Nav + call to action » [scene/middle in:reveal out:cut_out fill:#e6dce4]
+- 15.5–17.6 «  Responsive layout/Ship it » [scene/middle in:None out:cut_out fill:#e7dde5]
+- 16.0–17.1 «  Nav + call to action » [scene/middle in:cut out:None fill:#e2d8e1]
+- 15.8–16.3 « 3 renderer.setAnimationLoop(tick) » [scene/middle in:reveal out:cut_out fill:#e2d8e1]
+- 16.0–17.6 « export default Landing » [scene/middle in:cut out:cut_out fill:#dad1db]
+- 16.5–16.6 « 2 const hero =new Mesh(knot) » [scene/middle in:cut out:cut_out fill:#9c919c]
+- 16.5–17.0 «  Ship it » [scene/middle in:cut out:cut_out fill:#dfd3de]
+- 16.5–16.6 « Itcn Landng ton » [scene/middle in:cut out:cut_out fill:#766973]
+- 16.5–17.8 « les tests et le » [scene/top in:None out:cut_out fill:#928a95]
+- 17.0–17.6 « AUTONOMOUS » [scene/middle in:cut out:cut_out fill:#c6a6de]
+- 16.7–17.6 « DEBUGGING/ TypeError: hero is undefined/patch Landing.tsx:42 » [scene/middle in:cut out:cut_out fill:#ac9eb3]
+- 18.0–19.6 « localhost:3000 » [scene/middle in:cut out:fade_out fill:#9a8e97]
+- 18.0–19.3 « Docs » [scene/middle in:cut out:None fill:#99969a]
+- 18.0–19.6 « Product » [scene/middle in:cut out:None fill:#a69da7]
+- 18.0–19.2 « Pricing » [scene/middle in:cut out:None fill:#a69fa6]
+- 18.0–19.6 « +orbit » [scene/middle in:cut out:pop_out fill:#f4f2f4]
+- 18.0–19.8 « Ship ideas/at orbit speed » [subtitle/middle in:reveal out:cut_out fill:#f9f4fc]
+- 18.2–19.8 « Start free- » [scene/bottom in:cut out:cut_out fill:#ddbbf6]
+- 19.5–19.6 « Haing+CTA » [scene/middle in:cut out:cut_out fill:#f7f4f9]
+- 20.0–21.6 « 3 steps » [subtitle/middle in:fade out:cut_out fill:#faf7fe]
+- 21.8–24.8 « Official install commandopencode.ai » [subtitle/bottom in:cut out:cut_out fill:#8e858d]
+- 23.0–23.9 « ~$ curL -fsSL https://opencod » [scene/middle in:reveal out:fade_out fill:#f7f2f9]
+- 23.5–25.0 « OpenCode avec cette » [scene/top in:reveal out:cut_out fill:#908b92]
+- 24.0–25.0 « seule » [subtitle/top in:fade out:cut_out fill:#faf5fd]
+- 24.0–24.8 « bash » [scene/middle in:reveal out:cut_out fill:#eac7f9]
+- 24.0–24.8 « curL -fssL https://opencode.ai/install » [scene/middle in:cut out:cut_out fill:#e9d0f9]
+- 23.9–24.8 « Installing opencode... » [scene/middle in:fade out:cut_out fill:#ada6b0]
+- 24.8–26.1 « OpenCode Zen » [scene/middle in:slide out:slide_out fill:#ede8ec]
+- 24.9–26.1 «  trailer-page » [subtitle/middle in:pop out:cut_out fill:#353535]
+- 24.8–26.1 « Claude Opus 5.5 » [scene/middle in:cut out:cut_out fill:#444547]
+- 24.8–26.0 « /connect » [scene/middle in:None out:cut_out fill:#a49e9d]
+- 25.0–26.0 « connected .free tier » [scene/middle in:reveal out:cut_out fill:#dcbdf4]
+- 26.2–29.1 « Select model » [scene/middle in:cut out:cut_out fill:#9a9395]
+- 26.2–28.6 « Kimi K2.6 Moonshot Al » [scene/middle in:reveal out:None fill:#b0acae]
+- 26.5–29.1 « Qwen3.5 Alibaba » [scene/middle in:None out:cut_out fill:#b0aaad]
+- 26.9–28.2 « choisis » [scene/top in:cut out:cut_out fill:#938a98]
+- 27.3–28.2 « dans la liste,. » [scene/middle in:reveal out:cut_out fill:#8f8a8f]
+- 27.9–29.1 « BuildNemotron 3 Ultra » [scene/middle in:fade out:fade_out fill:#8d8682]
+- 29.0–29.1 « Kimi K2.6 » [scene/middle in:cut out:cut_out fill:#2e232f]
+- 29.5–29.6 « le » [subtitle/middle in:cut out:cut_out fill:#f9f0fa]
+- 29.3–34.1 « STEP-BY-STEP » [scene/middle in:pop out:pop_out fill:#cdaee0]
+- 29.4–30.1 « Get your free API key./Install OpenCode/Connect the provider/Pick Nemotron 3 Ultra/Prompt your first app » [scene/middle in:cut out:fade_out fill:#6e646d]
+- 29.6–30.4 « e » [subtitle/middle in:cut out:cut_out fill:#918e92]
+- 30.5–32.1 « Pick Nemotron 3 Ultra » [scene/middle in:None out:cut_out fill:#f8f5fa]
+- 30.0–32.0 « Get your free API key. » [scene/middle in:None out:cut_out fill:#f8f5fa]
+- 32.3–34.2 « Get your free API key/Install OpenCode/Connect the provider » [scene/middle in:reveal out:fade_out fill:#f4eff6]
+- 32.3–34.2 « Prompt your first app » [scene/middle in:cut out:fade_out fill:#f5f0f7]
+
+## Audio
+- rms -17.1 dBFS ; peak -1.4 dBFS ; silence 0.06 ; tempo None ; cut_sur_beat None (hasard None) ; beat_synced_edit False
+- voix : present True ; part 0.494 ; f0 145.1 Hz ; genre suggéré male ; style speech ; sung False ; détecté par None
+- musique : present False ; part 0.058 ; BPM None (alt. None) ; tonalité None ; beat_strength None ; segments None–None ; section_changes None
+- SFX : 1 événements ; types {'pop': 1} ; groupes 1
+  - t=14.18 type=pop dur=0.19 niveau=-24.9 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+- alignement SFX : {"sfx_on": {}, "sfx_on_possible": {}, "events_with_sfx": {"subtitle_in": {"with_sfx": 0, "total": 20}}}
+- sfx_anchored (extrait) : [{"t": 3.622, "type": "whoosh", "dur": 1.289, "centroid_hz": 5890, "hf_ratio": 0.834, "strength": 2.0, "source": "deterministic_anchored", "confidence": "medium", "anchor": "text label \"nvidia/NVIDIA-Ne\" appears"}, {"t": 3.855, "type": "ding", "dur": 0.197, "centroid_hz": 1746, "hf_ratio": 0.136, "strength": 3.2, "source": "deterministic_anchored", "confidence": "medium", "anchor": "text label \"Nemotron\" appears"}, {"t": 4.052, "type": "pop", "dur": 0.917, "centroid_hz": 2503, "hf_ratio": 0.226, "strength": 2.3, "source": "deterministic_anchored", "confidence": "medium", "anchor": "text label \">mtp\" appears"}, {"t": 4.516, "type": "pop", "dur": 0.395, "centroid_hz": 1055, "hf_ratio": 0.047, "strength": 2.4, "source": "deterministic_anchored", "confidence": "medium", "anchor": "text label \"3 Ultra,\" appears"}, {"t": 6.827, "type": "whoosh", "dur": 0.557, "centroid_hz": 2654, "hf_ratio": 0.281, "strength": 2.4, "source": "deterministic_anchored", "confidence": "medium", "anchor": "text label \"FREE TO DOWNLOAD\" appears"}, {"t": 6.978, "type": "pop", "dur": 0.395, "centroid_hz": 2709, "hf_ratio": 0.233, "strength": 3.8, "source": "deterministic_anchored", "confidence": "mediu
+- sound_sources : {"format_context": {"format": null, "music_mv": false, "vocal_style": "speech", "music_mv_maybe": false, "ai_picture_share": 0.0, "live_picture_share": 0.0, "video_type": "narrated", "video_type_zh": "voice-over / talking head + music"}, "voice": {"source": "unknown", "source_zh": "to confirm", "leaning": "tts", "probs": {"tts": 0.429, "ai_video_native": 0.143, "human_recording": 0.429}, "evidence": []}, "sfx": {"source": "library_editor", "source_zh": "added in post from an SFX library / editor", "leaning": "library_editor", "probs": {"library_editor": 0.571, "ai_native": 0.286, "live_sync": 0.143}, "evidence": []}, "summary_zh": "Video type: voice-over / talking head + music → voice: TTS voice-over (leaning, to confirm); SFX: added in post from an SFX library / editor (leaning, to confirm)"}
+- speech rea : ok=True engine=sensevoice-small-int8 (sherpa-onnx) lang=zh lignes=1
+
+## Couleurs (palettes par plan, motion.palette / features.palette95)
+- plan 1 : palette={'background': '#140a12', 'colours': [{'hex': '#140a12', 'share': 0.58}, {'hex': '#1a1315', 'share': 0.26}, {'hex': '#34243d', 'share': 0.08}, {'hex': '#594b59', 'share': 0.03}, {'hex': '#e5c0ba', 'share': 0.02}, {'hex': '#9c8891', 'share': 0.01}]} palette95=19
+- plan 2 : palette={'background': '#140a12', 'colours': [{'hex': '#140a12', 'share': 0.62}, {'hex': '#1e131c', 'share': 0.25}, {'hex': '#342734', 'share': 0.05}, {'hex': '#624f62', 'share': 0.03}, {'hex': '#e6c2bb', 'share': 0.02}, {'hex': '#9f8992', 'share': 0.02}]} palette95=13
+
+## Moments / narrative (rea)
+- genre  ; status pending ; hints [{"t": 20.0, "score": 0.48, "why": ["a fast move stops dead"]}, {"t": 29.75, "score": 0.11, "why": ["a fast move stops dead"]}]

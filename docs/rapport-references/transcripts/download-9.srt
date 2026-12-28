@@ -1,0 +1,116 @@
+1
+00:00:00,000 --> 00:00:02,480
+ Voici comment configurer Claude comme un pro en moins d'une heure.
+
+2
+00:00:02,480 --> 00:00:06,000
+ Si tu débutes sur Claude, tes réglages sont mille fois plus importants que les promes
+
+3
+00:00:06,000 --> 00:00:07,000
+ que tu vas coller.
+
+4
+00:00:07,000 --> 00:00:08,000
+ Et oui, on peut mal configurer Claude.
+
+5
+00:00:08,000 --> 00:00:11,640
+ Alors voici cinq étapes, les seules dont tu auras besoin pour avoir un Claude configuré
+
+6
+00:00:11,640 --> 00:00:12,640
+ comme un pro.
+
+7
+00:00:12,640 --> 00:00:15,320
+ Suis bien les étapes une à une parce que une a pas respecté et c'est toute la configuration
+
+8
+00:00:15,320 --> 00:00:16,320
+ qui tombe à l'eau.
+
+9
+00:00:16,320 --> 00:00:18,760
+ Étapes zéro, évidemment tu t'es les charges Claude pour qu'il ait accès à ton ordinateur.
+
+10
+00:00:18,760 --> 00:00:21,560
+ Étapes un, mets le prompt que je te mets juste au dessus, il va te poser des questions
+
+11
+00:00:21,560 --> 00:00:24,520
+ sur toi pour avoir les informations de base à ton sujet et que tu n'es plus jamais
+
+12
+00:00:24,520 --> 00:00:25,520
+ à te répéter.
+
+13
+00:00:25,520 --> 00:00:28,300
+ On va dans les paramètres, instructions et colle le texte final que tu as récupéré
+
+14
+00:00:28,300 --> 00:00:29,300
+ à l'étape une.
+
+15
+00:00:29,300 --> 00:00:30,300
+ Claude va le lire dans chaque instruction.
+
+16
+00:00:30,300 --> 00:00:32,440
+ Il sait qui tu es, ce que tu veux et comment te parler.
+
+17
+00:00:32,440 --> 00:00:34,000
+ Etapes trois, connecte tes outils à Claude.
+
+18
+00:00:34,000 --> 00:00:36,600
+ Attention, à ne pas trop en connecter ça pourrait allourdir le contexte de l'IA et
+
+19
+00:00:36,600 --> 00:00:37,600
+ la rendre complètement débile.
+
+20
+00:00:37,600 --> 00:00:40,640
+ Le but c'est de sélectionner quelques petits outils dont tu as une grande utilité et de
+
+21
+00:00:40,640 --> 00:00:41,640
+ les connecter.
+
+22
+00:00:41,640 --> 00:00:43,800
+ Exemple, moi j'utilise Treg qui est un outil qui nous donne accès à toutes les bases
+
+23
+00:00:43,800 --> 00:00:46,120
+ de données, TikTok, Instagram, YouTube, etc du monde.
+
+24
+00:00:46,120 --> 00:00:48,280
+ Etapes quatre, colle ce deuxième prompt que je te mets juste au dessus.
+
+25
+00:00:48,280 --> 00:01:01,880
+ Etapes cinq, demande à Claude de tout relire, il trouve la tâche qui va te faire gagner
+
+26
+00:01:01,880 --> 00:01:04,880
+ le plus de temps, puis il peut l'automatiser en créant un skill ou une tâche programmée.
+
+27
+00:01:04,880 --> 00:01:07,800
+ J'ai préparé un guide très rapide pour que tu puisses setup ton Claude à la perfection
+
+28
+00:01:07,800 --> 00:01:09,200
+ comme un pro, comme un guide et je te l'envoie.
+
+29
+00:01:09,200 --> 00:01:10,680
+ Pense bien à être abonné sinon je ne pourrai pas te l'envoyer.
+

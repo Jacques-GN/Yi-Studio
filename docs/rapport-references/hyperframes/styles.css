@@ -1,0 +1,269 @@
+/* ==========================================================================
+   Download 4 — famille V2 « papier quadrillé + cartes UI + mascotte »
+   Composition HyperFrames 720x1280 @ 30 i/s. Tokens : ../design-tokens.json
+   ========================================================================== */
+:root {
+  --paper: #ffffff;
+  --grid: #dddddd;
+  --grid-night: #1c1d20;
+  --night: #0e0f12;
+  --ink: #0b0c0e;
+  --ink-soft: #8e9094;
+  --ink-muted: #9a9a9a;
+  --blue: #3283fe;
+  --blue-box: #eef5ff;
+  --blue-soft: #eaf2ff;
+  --blue-fade: #c7dafc;
+  --card-shadow: 0 12px 40px rgba(16, 24, 40, 0.1);
+  --sans: Inter, Manrope, "Segoe UI", Arial, sans-serif;
+  --serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --mono: "JetBrains Mono", "Courier New", monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  width: 720px;
+  height: 1280px;
+  overflow: hidden;
+  background: #000;
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+#stage {
+  position: relative;
+  width: 720px;
+  height: 1280px;
+  overflow: hidden;
+  background: var(--paper);
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  width: 720px;
+  height: 1280px;
+  overflow: hidden;
+}
+
+/* ---------- fonds quadrillés ---------- */
+.paper {
+  position: absolute;
+  inset: 0;
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(to right, var(--grid) 1.5px, transparent 1.5px),
+    linear-gradient(to bottom, var(--grid) 1.5px, transparent 1.5px);
+  background-size: 48px 48px;
+}
+.paper.dark {
+  background-color: var(--night);
+  background-image:
+    linear-gradient(to right, var(--grid-night) 1.5px, transparent var(--grid-night) 1.5px),
+    linear-gradient(to bottom, var(--grid-night) 1.5px, transparent var(--grid-night) 1.5px);
+}
+.paper.fade {
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(to bottom, rgba(255, 255, 255, 0) 520px, rgba(199, 218, 252, 0.96) 100%),
+    linear-gradient(to right, #d5e0f5 1.5px, transparent 1.5px),
+    linear-gradient(to bottom, #d5e0f5 1.5px, transparent 1.5px);
+  background-size: 100% 1280px, 48px 48px, 48px 48px;
+}
+
+/* ---------- cartes ---------- */
+.card {
+  position: absolute;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: var(--card-shadow);
+}
+.card.dark-card { background: #171a21; color: #fff; box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45); }
+.card-pad { padding: 26px 28px; }
+
+/* ---------- textes utilitaires ---------- */
+.muted { color: var(--ink-soft); font-size: 22px; font-weight: 600; }
+.big-num { font-size: 60px; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; line-height: 1.05; }
+.h2 { font-size: 32px; font-weight: 700; letter-spacing: -0.02em; }
+.label { font-size: 24px; font-weight: 700; }
+.serif { font-family: var(--serif); font-style: italic; font-weight: 700; }
+.blue { color: var(--blue); }
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+.pill.dark { background: #111214; }
+.pill.light { background: #fff; color: var(--ink); border: 1.5px solid #e3e6eb; }
+.pill.outline { background: var(--blue-box); color: var(--blue); border: 2px solid var(--blue); }
+.stamp {
+  display: inline-block;
+  padding: 8px 16px;
+  border: 4px solid var(--blue);
+  border-radius: 8px;
+  color: var(--blue);
+  font-weight: 900;
+  font-size: 20px;
+  transform: rotate(-6deg);
+  background: #fff;
+}
+
+/* ---------- logo Vercel / Cloudflare / Claude ---------- */
+.vercel { display: inline-flex; align-items: center; gap: 18px; font-weight: 800; letter-spacing: -0.055em; color: #000; }
+.cursor-arrow { position: absolute; width: 44px; height: 44px; }
+
+/* ---------- mascotte ---------- */
+.mascot {
+  position: absolute;
+  left: 50px;
+  top: 868px;
+  width: 103px;
+  height: 121px;
+  color: var(--ink);
+}
+.mascot.invert { color: #fff; }
+
+/* ---------- captions mot à mot ---------- */
+#captions { position: absolute; inset: 0; pointer-events: none; }
+.cap-clip { position: absolute; inset: 0; }
+.cap {
+  position: absolute;
+  left: 60px;
+  top: 170px;
+  width: 600px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  column-gap: 10px;
+  row-gap: 6px;
+  font-weight: 700;
+  font-size: 44px;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+.cap.dark { color: #fff; }
+.cap .w { display: inline-block; color: #0b0c0e; opacity: 0; }
+.cap.dark .w { color: #fff; }
+.cap .w.box {
+  color: var(--ink);
+  background: var(--blue-box);
+  border: 2px solid var(--blue);
+  border-radius: 10px;
+  padding: 1px 9px 3px;
+}
+.cap.dark .w.box { background: transparent; border-color: var(--blue); color: #fff; }
+.cap .w.serif {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 700;
+  color: var(--blue);
+  font-size: 1.06em;
+}
+.cap .w.box.serif { font-family: var(--sans); font-style: normal; color: var(--ink); }
+
+/* ======================= SCÈNE 1 — HOOK ======================= */
+#s1-logo { position: absolute; left: 0; top: 300px; width: 720px; display: flex; justify-content: center; }
+#s1-invoice { left: 112px; top: 560px; width: 360px; display: flex; align-items: center; gap: 14px; padding: 22px 26px; }
+.inv-icon { width: 54px; height: 54px; border-radius: 14px; background: var(--blue-box); display: flex; align-items: center; justify-content: center; }
+#s1-mascot-big { position: absolute; left: 230px; top: 250px; width: 260px; height: 310px; }
+
+/* ======================= SCÈNE 2 — CARA ======================= */
+#s2-badge { position: absolute; left: 84px; top: 323px; background: var(--blue); color: #fff; font-weight: 700; font-size: 24px; padding: 8px 18px; border-radius: 10px; }
+#s2-cara { left: 84px; top: 375px; width: 516px; height: 226px; display: flex; padding: 26px 28px; color: #fff; background: #171a21; box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45); }
+#s2-cara .big-num { font-size: 60px; margin-top: 10px; }
+#s2-spark { position: absolute; right: 26px; bottom: 30px; }
+#s2-invoice { left: 84px; top: 617px; width: 516px; height: 153px; display: flex; align-items: center; justify-content: space-between; padding: 22px 28px; }
+#s2-invoice .big-num { font-size: 54px; }
+.s2-foot { position: absolute; left: 0; bottom: 66px; width: 720px; text-align: center; font-size: 19px; color: #5f6670; }
+
+/* ======================= SCÈNE 3 — POURQUOI ======================= */
+#s3-why { position: absolute; left: 0; top: 310px; width: 720px; text-align: center; font-family: var(--serif); font-weight: 700; font-size: 110px; }
+#s3-why .q { color: var(--ink); }
+#s3-gratuit, #s3-pro { top: 340px; width: 250px; height: 155px; padding: 20px 22px; }
+#s3-gratuit { left: 84px; }
+#s3-pro { left: 364px; width: 250px; }
+.mini-vercel { width: 54px; height: 54px; border-radius: 14px; background: #f4f6f9; display: flex; align-items: center; justify-content: center; }
+.chip-perso { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; background: #f4f6f9; border-radius: 999px; padding: 5px 12px; font-size: 19px; font-weight: 600; color: #555b63; }
+
+/* ======================= SCÈNE 3 bis — FACTURE ======================= */
+#s3b-bars { left: 84px; top: 535px; width: 532px; height: 277px; padding: 22px 26px; }
+#s3b-bars svg { margin-top: 10px; }
+#s3b-pill { position: absolute; right: 30px; top: 14px; }
+
+/* ======================= SCÈNE 4 — CLOUDFLARE ======================= */
+#s4-head { position: absolute; left: 0; top: 318px; width: 720px; display: flex; flex-direction: column; align-items: center; }
+#s4-logo { display: flex; align-items: center; gap: 22px; font-weight: 700; font-size: 64px; letter-spacing: -0.035em; color: var(--ink); }
+#s4-logo .tile { width: 112px; height: 112px; border-radius: 26px; background: #fff; box-shadow: var(--card-shadow); display: flex; align-items: center; justify-content: center; }
+#s4-pill { margin-top: 26px; padding: 12px 24px; font-size: 24px; }
+#s4-main { left: 90px; top: 485px; width: 540px; height: 150px; padding: 22px 28px; }
+#s4-main .big-num { font-size: 62px; }
+#s4-chips { display: flex; gap: 12px; margin-top: 16px; align-items: center; }
+#s4-invoice { left: 360px; top: 690px; width: 252px; height: 96px; display: flex; align-items: center; justify-content: space-between; padding: 14px 20px; }
+#s4-invoice .big-num { font-size: 40px; color: var(--blue); }
+#s4-badge-inf { background: #fff; border: 1.5px solid #e7eaef; border-radius: 999px; padding: 9px 16px; font-size: 21px; font-weight: 600; }
+#s4-badge-ill { background: var(--blue-box); color: var(--blue); border: 2px solid var(--blue); border-radius: 999px; padding: 7px 14px; font-size: 20px; font-weight: 800; }
+#s4-caret { color: var(--blue); font-weight: 400; }
+
+/* ======================= SCÈNE 5 — UNE SEULE PLATEFORME ======================= */
+#s5-head { position: absolute; left: 90px; top: 110px; display: flex; align-items: center; gap: 12px; font-size: 36px; font-weight: 700; letter-spacing: -0.03em; }
+#s5-chips { position: absolute; left: 90px; top: 380px; display: flex; flex-direction: column; gap: 16px; }
+.chip-row { display: flex; align-items: center; gap: 14px; }
+.chip-ico { width: 58px; height: 58px; border-radius: 16px; background: #fff; box-shadow: 0 8px 24px rgba(16, 24, 40, 0.1); display: flex; align-items: center; justify-content: center; font-weight: 800; color: var(--blue); font-size: 24px; }
+.chip-txt { background: #fff; border-radius: 16px; padding: 14px 24px; box-shadow: 0 8px 24px rgba(16, 24, 40, 0.08); font-size: 32px; font-weight: 700; min-width: 330px; }
+#s5-badge { position: absolute; left: 0; top: 578px; width: 720px; display: flex; justify-content: center; }
+#s5-badge span { border: 3px solid var(--blue); border-radius: 12px; padding: 12px 22px; font-weight: 800; font-size: 30px; color: var(--blue); background: rgba(255, 255, 255, 0.85); }
+#s5-comptes { left: 88px; top: 675px; width: 532px; padding: 18px 24px; height: 125px; }
+.comptes-top { display: flex; justify-content: space-between; align-items: center; }
+.avatars { display: flex; align-items: center; gap: 0; margin-top: 14px; }
+.avatars i { width: 38px; height: 38px; border-radius: 50%; background: #e9ecf1; border: 2px solid #fff; margin-left: -8px; }
+.avatars i:first-child { margin-left: 0; }
+.bar-track { flex: 1; height: 12px; border-radius: 999px; background: #eef1f5; overflow: hidden; margin-left: 16px; }
+.bar-fill { display: block; height: 100%; width: 0; background: var(--ink); border-radius: 999px; }
+
+/* ======================= SCÈNE 6 — CLAUDE ======================= */
+#s6-claude { left: 90px; top: 328px; width: 530px; height: 217px; padding: 26px 28px; }
+#s6-claude-top { display: flex; justify-content: space-between; align-items: center; }
+#s6-claude .claude-word { display: inline-flex; align-items: center; gap: 14px; font-weight: 600; font-size: 46px; letter-spacing: -0.03em; }
+#s6-prompt { margin-top: 16px; font-size: 29px; font-weight: 600; line-height: 1.28; letter-spacing: -0.01em; min-height: 38px; }
+#s6-create { left: 90px; top: 545px; width: 530px; height: 214px; padding: 22px 28px; }
+.check-row { display: flex; align-items: center; gap: 12px; margin-top: 8px; font-size: 25px; font-weight: 600; }
+.check-row svg { width: 28px; height: 28px; }
+#s6-created-bottom { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; }
+#s6-zero { background: var(--blue); color: #fff; font-weight: 800; font-size: 24px; border-radius: 999px; padding: 8px 18px; transform: rotate(-5deg); display: inline-block; }
+
+/* ======================= SCÈNE 7 — COMPARATIF ======================= */
+#s7-vercel { left: 90px; top: 330px; width: 255px; height: 268px; padding: 24px 22px; }
+#s7-cloudflare { left: 364px; top: 330px; width: 255px; height: 268px; padding: 24px 22px; }
+#s7-frame { position: absolute; left: 354px; top: 320px; width: 272px; height: 288px; border-radius: 26px; border: 3px solid var(--blue); }
+#s7-pill { position: absolute; left: 0; top: 660px; width: 720px; display: flex; justify-content: center; }
+#s7-pill .pill { font-size: 26px; padding: 14px 26px; }
+.tile-logo { width: 96px; height: 96px; border-radius: 22px; display: flex; align-items: center; justify-content: center; }
+.card-title { font-size: 34px; font-weight: 700; margin-top: 22px; letter-spacing: -0.03em; }
+.card-sub { font-size: 24px; font-weight: 500; color: var(--ink-soft); margin-top: 4px; }
+#s7-cursor { position: absolute; left: 560px; top: 555px; }
+
+/* ======================= SCÈNE 8 — CTA ======================= */
+#s8-cta { position: absolute; left: 0; top: 300px; width: 720px; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+#s8-comment { font-size: 66px; font-weight: 700; color: var(--ink); letter-spacing: -0.03em; }
+#s8-word { font-size: 76px; font-weight: 700; color: var(--blue); background: var(--blue-soft); border: 3px solid var(--blue); border-radius: 22px; padding: 10px 32px 16px; letter-spacing: -0.02em; }
+#s8-mascot { position: absolute; left: 230px; top: 708px; width: 260px; height: 300px; }
+#s8-prompt { left: 115px; top: 552px; width: 490px; display: flex; align-items: center; gap: 16px; padding: 20px 24px; }
+#s8-prompt .t { font-size: 32px; font-weight: 700; }
+#s8-prompt .s { font-size: 21px; color: var(--ink-soft); margin-top: 2px; }
+#s8-sign { position: absolute; left: 0; top: 178px; width: 720px; text-align: center; font-weight: 600; font-size: 44px; color: var(--ink-muted); }
+#s8-sign .serif { color: var(--blue); }
+
+/* éléments masqués au repos : GSAP gère l'apparition */
+[data-anim] { opacity: 0; }

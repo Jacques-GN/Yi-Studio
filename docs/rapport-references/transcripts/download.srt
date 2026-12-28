@@ -1,0 +1,36 @@
+1
+00:00:00,000 --> 00:00:04,600
+ L'équipe qui a recréé toutes les appliques d'Adob et de Microsoft vient de sortir un truc de fou.
+
+2
+00:00:04,600 --> 00:00:09,840
+ Ils ont créé une applique gratuite qui te permet de faire du reverse engineering et de reconstruire n'importe quoi.
+
+3
+00:00:09,840 --> 00:00:11,480
+ Ça s'appelle "Craft Anything".
+
+4
+00:00:11,480 --> 00:00:14,160
+ Tu la pointes sur n'importe quel site appliqué ou bien jeu.
+
+5
+00:00:14,160 --> 00:00:17,600
+ Tu les dis ce que tu veux, genre recréer ce site et t'appuies sur "Démarrer".
+
+6
+00:00:17,600 --> 00:00:23,080
+ D'abord, elle parcourt tout le site d'origine et note chaque page, chaque couleur, chaque police et chaque espacement.
+
+7
+00:00:23,080 --> 00:00:28,360
+ Ensuite, ton propre cloud code prend le relais et en construit une toute nouvelle version dans le langage que tu veux.
+
+8
+00:00:28,360 --> 00:00:35,320
+ Une fois que c'est construit, "Craft Anything" part ta version à l'original et continue de la corriger jusqu'à ce que les deux soient quasiment identiques.
+
+9
+00:00:35,320 --> 00:00:40,800
+ C'est entièrement gratuit et open source donc si tu veux le tester toi-même, comment te clone et je t'envoie le lien directement.
+

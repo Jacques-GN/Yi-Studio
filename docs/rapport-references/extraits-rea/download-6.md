@@ -1,0 +1,291 @@
+# Extraction rea-video — download-6
+
+- fichier : Download 6.mp4 — 720x1280, 30.0 fps, 55.233 s, h264, ratio 9:16
+- encoder/container : AVC Coding / mov,mp4,m4a,3gp,3g2,mj2
+- verdict rea : code / template render 100%; audio: voice + 32 sound effects; packaging: 78 subtitle lines, 15 sound effects land on text / sticker pops
+- confiance : 0.652 ; plan moyen 27.62 s ; 2 plans
+- production : code_render 100% (55.23 s)
+- overlays : 
+- transitions : {"dissolve": 1, "start": 1}
+
+## Résumé packaging (rea)
+- 78 subtitle lines (bottom/middle, up to 1 rows): grey text, white box, keywords highlighted in red, line height 3.0%; entrance: hard in×72, scale pop×1, slide in×1; keywords change colour as they are spoken
+- SFX hits on: subtitle in ×15
+
+## Plans
+| # | début | fin | durée | transition | type rea | événements motion |
+|---|---|---|---|---|---|---|
+| 1 | 0.0 | 49.867 | 49.867 | start | code_render | 5 |
+| 2 | 49.867 | 55.233 | 5.367 | dissolve | code_render | 5 |
+
+## Textes OCR par plan (dédupliqués, horodatés)
+- plan 1 (0.0–49.867) : VOLEMON EQUIPED' [0.0] | AGENTSIA SEO [0.0] | 02:00 [0.0] | A 2 h du [0.5] | AGENTS IA SEO [1.0] | matin, mon agent. [1.0] | 02:03 [1.5] | Concurrent1 [1.5] | Agent derecherche [1.5] | Scanne mes concurcents [1.5] | 2:00 [1.5] | Concurrent2 [1.5] | Leurs donr [1.5] | aque nuit [1.5] | Sites [1.5] | Avis Google FichesMaps [1.5] | Concurrent3 [1.5] | de recherche scanne [1.5] | 02:06 [2.0] | Scanne mes concurrents [2.0] | Chaque nuit [2.0] | 02:10 [2.5] | Avis Google [2.5] | Fiches Maps [2.5] | tous les concurrents [2.5] | 02:13 [3.0] | 7 concurrents pres de chez moi [3.0] | Agent de recherche [3.0] | 20 [3.0] | Leurs donnees [3.0] | de ma ville. [3.0] | 02:16 [3.5] | 1.Anal [3.5] | ncurrents [3.5] | 7concurrents pres de chez moi [3.5] | II lit leurs sites, [3.5] | 02:19 [4.0]
+- plan 2 (49.867–55.233) : VOLEMONEQUIPED'AGENTSIA SEO [50.0] | 07:07 [50.0] | Tu veux cette automatisation? [50.0] | Ajouter un commentaire.... [50.0] | Publier [50.0] | Tout estfaita.07:00 [50.0] | Si tu veux tester. [50.0] | Ajouter un commentaire... [50.5] | Si tu veux tester [50.5] | cetteautomatisation [51.0] | cette automatisation [51.5] | toi-meme, commente [52.0] | le mot < SEO >> [52.5] | SEO [53.0] | etje t'envoie tout le systeme [53.5] | etje teI'envoie. [53.5] | etjet'envoie tout le systeme [54.0] | etje teI'envoie.. [54.0]
+
+## Pistes de texte (packaging.text_cues) — indices par bande
+- ('subtitle', 'bottom', 3) : 58 cues ; 0.1–55.2333 ; ex. « A 2 h du » (fill #170c11, anim_in cut, anim_out cut_out, reveal False)
+- ('counter', 'middle', 2) : 29 cues ; 0.0–50.1 ; ex. « 02:00 » (fill #fafafa, anim_in None, anim_out None, reveal False)
+- ('label', 'middle', 5) : 20 cues ; 1.5–46.9 ; ex. « Agent derecherche » (fill #651427, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 11) : 17 cues ; 2.9–55.2333 ; ex. « Leurs donnees » (fill #e7ecf9, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 6) : 17 cues ; 1.5–38.1 ; ex. « Sites » (fill #e3e9f4, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 7) : 17 cues ; 1.5–34.1 ; ex. « Agent derecherche » (fill #e9f2f6, anim_in slide, anim_out cut_out, reveal False)
+- ('label', 'middle', 9) : 15 cues ; 2.5–47.6 ; ex. « Avis Google » (fill #9c9da9, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 13) : 11 cues ; 2.9–50.1 ; ex. « Avis Google » (fill #e7ebf6, anim_in cut, anim_out cut_out, reveal False)
+- ('subtitle', 'middle', 4) : 10 cues ; 1.5–47.1 ; ex. « Concurrent1 » (fill #b3b9ca, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 20) : 7 cues ; 4.0–45.2 ; ex. « Scanne mes concurrents » (fill #779090, anim_in cut, anim_out fade_out, reveal False)
+- ('label', 'middle', 15) : 6 cues ; 3.0–35.6 ; ex. « 7concurrents pres de chez moi » (fill #b0b4bd, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 12) : 6 cues ; 2.9–45.2 ; ex. « Concurrent2 » (fill #e2e3f1, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 34) : 6 cues ; 13.0–55.2333 ; ex. « Agent strategie » (fill #f5fafd, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 17) : 5 cues ; 3.0–35.3 ; ex. « Sites » (fill #f3f6fc, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 22) : 5 cues ; 4.0–47.1 ; ex. « Avis Google » (fill #f2f5fb, anim_in cut, anim_out None, reveal False)
+- ('scene', 'middle', 32) : 5 cues ; 9.0–47.1 ; ex. « Comparaison » (fill #f1f7fc, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 16) : 4 cues ; 3.0–18.6 ; ex. « Concurrent1 » (fill #e7ecf5, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 21) : 4 cues ; 4.0–18.6 ; ex. « Cone » (fill #161e31, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 33) : 4 cues ; 9.0–35.6 ; ex. « J'ai une page ? » (fill #f0f0f6, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 8) : 4 cues ; 1.8–35.6 ; ex. « 02:00/Chaque nuit » (fill #f0f4fb, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 14) : 4 cues ; 2.9–47.1 ; ex. « Fiches Maps » (fill #e3eaf7, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 19) : 4 cues ; 4.0–34.1 ; ex. « Agent de recherche » (fill #f2f4f7, anim_in cut, anim_out cut_out, reveal False)
+- ('subtitle', 'middle', 30) : 4 cues ; 9.0–25.3 ; ex. « ontact » (fill #edf2f7, anim_in None, anim_out pop_out, reveal False)
+- ('label', 'bottom', 42) : 3 cues ; 30.3–49.1 ; ex. « a corriger, » (fill #910a25, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 18) : 3 cues ; 3.0–35.3 ; ex. « Concurrent3 » (fill #e2dfee, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 4) : 3 cues ; 9.0–43.9 ; ex. « Services » (fill #f6f8fc, anim_in None, anim_out cut_out, reveal False)
+- ('subtitle', 'middle', 14) : 3 cues ; 23.5–47.6 ; ex. «  Lyon-Villeurbanne  Bron » (fill #7085b4, anim_in None, anim_out None, reveal False)
+- ('subtitle', 'middle', 25) : 3 cues ; 7.4–31.1 ; ex. « Monsite » (fill #dae0eb, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'bottom', 39) : 2 cues ; 19.5–48.2 ; ex. « de » (fill #150f14, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 10) : 2 cues ; 3.0–3.6 ; ex. « 20 » (fill #d6ece3, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 23) : 2 cues ; 4.0–47.1 ; ex. « Fiches Maps » (fill #f7f9fd, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 26) : 2 cues ; 7.5–21.6 ; ex. « Services » (fill #e6e5f0, anim_in fade, anim_out cut_out, reveal False)
+- ('label', 'middle', 27) : 2 cues ; 7.5–21.6 ; ex. « Contact » (fill #e3e9f4, anim_in cut, anim_out None, reveal False)
+- ('label', 'middle', 31) : 2 cues ; 9.0–25.1 ; ex. « Monsite » (fill #f1f6f9, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 35) : 2 cues ; 16.4–23.1 ; ex. « Reseryations » (fill #a1a5ab, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 40) : 2 cues ; 26.0–31.1 ; ex. « Bonnespratiques » (fill #f7f6f4, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 11) : 2 cues ; 33.5–47.1 ; ex. «  Lyon-Villeurbanne-Bron-Venissieux/En combien de tempsintervenez-vous ? » (fill #6a82b6, anim_in reveal, anim_out fade_out, reveal True)
+- ('scene', 'middle', 9) : 2 cues ; 7.5–47.1 ; ex. « reparationurgente » (fill #f4f6fa, anim_in fade, anim_out cut_out, reveal False)
+- ('huazi', 'middle', 41) : 1 cues ; 26.0–29.6 ; ex. « Google » (fill #f8f8f8, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 24) : 1 cues ; 4.0–4.1 ; ex. « Conc » (fill #f7faff, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 28) : 1 cues ; 7.5–8.6 ; ex. « Accuell » (fill #ced5e2, anim_in cut, anim_out fade_out, reveal False)
+- ('label', 'middle', 29) : 1 cues ; 9.0–12.6 ; ex. « Accueil » (fill #ebeff7, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 36) : 1 cues ; 17.5–18.7 ; ex. « Mavolx » (fill #f4ecf2, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 37) : 1 cues ; 17.5–18.8 ; ex. « Mesvilles » (fill #f1eaf2, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 38) : 1 cues ; 19.0–21.6 ; ex. « Agent redacteur » (fill #f5f7fb, anim_in cut, anim_out cut_out, reveal False)
+- ('label', 'middle', 43) : 1 cues ; 49.8–55.2333 ; ex. « Publier » (fill #f9f2f2, anim_in fade, anim_out None, reveal False)
+- ('label', 'middle', 44) : 1 cues ; 49.9–55.2333 ; ex. « Tu veux cette automatisation? » (fill #f7f9fd, anim_in cut, anim_out None, reveal False)
+- ('scene', 'middle', 0) : 1 cues ; 0.0–50.1 ; ex. « VOLEMONEQUIPED'AGENTSIA SEO » (fill #f8fbfa, anim_in None, anim_out cut_out, reveal True)
+- ('scene', 'middle', 29) : 1 cues ; 13.0–16.1 ; ex. « Recherches/mois » (fill #ebedf1, anim_in cut, anim_out cut_out, reveal False)
+- ('scene', 'middle', 38) : 1 cues ; 42.5–45.6 ; ex. « Quelqu'una cote demande » (fill #e8e8e8, anim_in cut, anim_out None, reveal False)
+- ('scene', 'middle', 5) : 1 cues ; 7.0–8.6 ; ex. « Apropos » (fill #e5ebf6, anim_in fade, anim_out cut_out, reveal False)
+- ('title', 'middle', 1) : 1 cues ; 0.0–50.1 ; ex. « AGENTSIA SEO » (fill #fafafa, anim_in None, anim_out fade_out, reveal False)
+
+### Cues « subtitle / scene / huazi » (texte, t0–t1, anim_in, anim_out, style)
+- 0.0–50.1 « VOLEMONEQUIPED'AGENTSIA SEO » [scene/middle in:None out:cut_out fill:#f8fbfa]
+- 0.1–0.6 « A 2 h du » [subtitle/bottom in:cut out:cut_out fill:#170c11]
+- 0.6–1.4 « matin, mon agent. » [subtitle/bottom in:cut out:cut_out fill:#a6a4ab]
+- 1.5–1.6 « Concurrent1 » [subtitle/middle in:cut out:cut_out fill:#b3b9ca]
+- 1.4–2.2 « de recherche scanne » [subtitle/bottom in:cut out:cut_out fill:#a5a5ab]
+- 1.5–2.6 « Agent derecherche » [scene/middle in:slide out:cut_out fill:#e9f2f6]
+- 2.0–2.6 « Scanne mes concurrents » [scene/middle in:pop out:cut_out fill:#89989e]
+- 2.2–2.9 « tous les concurrents » [subtitle/bottom in:cut out:cut_out fill:#910a25]
+- 2.9–3.6 « Agent de recherche » [scene/middle in:cut out:cut_out fill:#f2f5fb]
+- 2.9–3.6 « Concurrent2 » [scene/middle in:cut out:cut_out fill:#e2e3f1]
+- 2.9–3.7 « Avis Google » [scene/middle in:cut out:cut_out fill:#e7ebf6]
+- 2.9–3.7 « Fiches Maps » [scene/middle in:cut out:cut_out fill:#e3eaf7]
+- 3.0–6.6 « Sites » [scene/middle in:cut out:cut_out fill:#f3f6fc]
+- 3.0–3.7 « Concurrent3 » [scene/middle in:cut out:cut_out fill:#e2dfee]
+- 2.9–3.5 « de ma ville. » [subtitle/bottom in:cut out:cut_out fill:#191016]
+- 3.5–4.3 « II lit leurs sites, » [subtitle/bottom in:cut out:cut_out fill:#aca5ad]
+- 4.0–6.2 « Agent de recherche » [scene/middle in:cut out:cut_out fill:#f2f4f7]
+- 4.0–7.1 « Scanne mes concurrents » [scene/middle in:cut out:fade_out fill:#779090]
+- 4.0–6.6 « Avis Google » [scene/middle in:cut out:None fill:#f2f5fb]
+- 4.5–6.1 « et leurs fiches Maps. » [subtitle/bottom in:pop out:cut_out fill:#aaa3ab]
+- 6.5–6.6 « Agent derecherche/Scanne mes concurrents » [scene/middle in:cut out:cut_out fill:#e8ebf0]
+- 6.5–6.6 « Leurs donnees » [scene/middle in:cut out:cut_out fill:#191d2e]
+- 6.5–6.6 « Concurrent2 » [scene/middle in:cut out:cut_out fill:#264838]
+- 6.5–6.6 « Fiches Maps » [scene/middle in:cut out:cut_out fill:#e9edf8]
+- 6.5–6.6 « Concurrent3 » [scene/middle in:cut out:cut_out fill:#bdc5d3]
+- 6.1–7.0 « Ensuite, il les compare » [subtitle/bottom in:cut out:cut_out fill:#a7a7ad]
+- 7.0–7.1 « 2Comparaisonavec monsite » [subtitle/middle in:cut out:cut_out fill:#0b1e45]
+- 7.0–7.1 « 7 concurrents pres de chez moi » [subtitle/middle in:cut out:cut_out fill:#aaaeb8]
+- 7.0–7.1 « ntderecherche » [scene/middle in:cut out:cut_out fill:#5fb37d]
+- 7.0–7.1 « Avis Google » [scene/middle in:cut out:cut_out fill:#e6ecf7]
+- 7.0–7.1 « Fiches Maps » [scene/middle in:cut out:cut_out fill:#7b8b93]
+- 7.0–7.1 « Concurrent3 » [scene/middle in:cut out:cut_out fill:#c0c8d6]
+- 7.0–7.5 « a mon site » [subtitle/bottom in:cut out:cut_out fill:#1b1518]
+- 7.0–8.6 « Apropos » [scene/middle in:fade out:cut_out fill:#e5ebf6]
+- 7.3–8.6 « 2 - Comparaison avec mon site » [subtitle/middle in:cut out:None fill:#7282b5]
+- 7.4–8.6 « Monsite » [subtitle/middle in:cut out:cut_out fill:#dae0eb]
+- 7.4–8.6 « depannagejour meme » [scene/middle in:cut out:cut_out fill:#eff4fd]
+- 7.4–8.6 « Leursdonnees/198 infos collectees » [scene/middle in:cut out:cut_out fill:#d2d1d3]
+- 7.4–8.6 « Comparalson » [scene/middle in:cut out:cut_out fill:#ebe9f6]
+- 7.5–12.6 « reparationurgente » [scene/middle in:fade out:cut_out fill:#f4f6fa]
+- 7.5–12.6 « le mieux note » [scene/middle in:fade out:cut_out fill:#eff2f7]
+- 7.5–8.4 « pagepar page. » [subtitle/bottom in:cut out:cut_out fill:#1a1216]
+- 7.4–8.6 « ouvertle week-end » [scene/middle in:cut out:None fill:#ecf1fa]
+- 8.4–9.5 « II trouve six recherches » [subtitle/bottom in:cut out:cut_out fill:#a5a5ab]
+- 9.0–12.6 « Services » [scene/middle in:None out:cut_out fill:#f6f8fc]
+- 9.0–12.1 « ontact » [subtitle/middle in:None out:pop_out fill:#edf2f7]
+- 9.0–12.6 « devis gratuit » [scene/middle in:cut out:cut_out fill:#f7f9fd]
+- 9.0–12.6 « prix pres de chezmoi » [scene/middle in:cut out:cut_out fill:#f3f6fc]
+- 9.0–12.6 « Comparaison » [scene/middle in:cut out:cut_out fill:#f1f7fc]
+- 9.0–12.6 « #6recherches qui me manquent » [scene/middle in:cut out:cut_out fill:#f5eae4]
+- 9.5–10.7 « sur lesquelles ils apparaissent » [subtitle/bottom in:cut out:cut_out fill:#a8a5ac]
+- 10.7–11.2 « et pour lesquelles » [subtitle/bottom in:cut out:cut_out fill:#840b24]
+- 11.2–12.4 « je n'ai aucune page.. » [subtitle/bottom in:cut out:cut_out fill:#aca4aa]
+- 12.4–13.4 « Mon agent strategie » [subtitle/bottom in:cut out:cut_out fill:#181217]
+- 13.0–16.1 « Reservations » [scene/middle in:cut out:cut_out fill:#f9f9ff]
+- 13.0–16.1 « Concurrence » [scene/middle in:cut out:cut_out fill:#f1f6f9]
+- 13.0–16.1 « Recherches/mois » [scene/middle in:cut out:cut_out fill:#ebedf1]
+- 13.0–16.1 « ratuit » [subtitle/middle in:cut out:cut_out fill:#eaf3f3]
+- 13.0–15.9 « Agent strategie » [scene/middle in:cut out:cut_out fill:#f5fafd]
+- 13.0–16.1 « Choisit la meilleure » [scene/middle in:cut out:None fill:#f0f2f5]
+- 13.4–14.4 « regarde combien de personnes » [subtitle/bottom in:cut out:cut_out fill:#a6a4ab]
+- 14.4–14.9 « font chacune » [subtitle/bottom in:cut out:cut_out fill:#900723]
+- 14.9–15.7 « de ces recherches » [subtitle/bottom in:cut out:cut_out fill:#191316]
+- 16.0–16.1 « Agent strategie » [scene/middle in:cut out:cut_out fill:#fafbfc]
+- 15.7–16.9 « et choisit la meilleure. » [subtitle/bottom in:cut out:cut_out fill:#1d1418]
+- 16.3–17.1 « Recherches/mois » [subtitle/middle in:cut out:cut_out fill:#a8a8b1]
+- 16.3–17.1 « Agent strategie » [scene/middle in:cut out:cut_out fill:#f6f7f9]
+- 16.3–17.1 « res dechezmoi » [scene/middle in:cut out:cut_out fill:#f0f7fa]
+- 16.3–17.1 « mieux note » [scene/middle in:cut out:cut_out fill:#eff3fa]
+- 16.4–17.1 « 480recherches/mois » [scene/middle in:cut out:None fill:#78d097]
+- 16.9–17.7 « Mon agent redacteur » [subtitle/bottom in:cut out:cut_out fill:#8d0a23]
+- 17.5–18.6 « 4.Redaction » [subtitle/middle in:None out:cut_out fill:#8e586c]
+- 17.5–18.6 « Reseryations » [scene/middle in:cut out:cut_out fill:#eaeaf4]
+- 17.5–18.7 « Agent redacteur » [scene/middle in:cut out:cut_out fill:#f5f7fb]
+- 17.5–18.7 « Ecrit la page » [scene/middle in:cut out:cut_out fill:#f6f8fc]
+- 17.7–18.6 « ecrit cette page » [subtitle/bottom in:cut out:cut_out fill:#a9a5ac]
+- 18.2–18.7 « Depannagelejourmem » [scene/middle in:slide out:cut_out fill:#f0f3f8]
+- 19.0–21.6 « Mesinfos » [scene/middle in:pop out:cut_out fill:#f4f7f6]
+- 18.6–19.5 « avec les vraies infos » [subtitle/bottom in:cut out:cut_out fill:#ada5ab]
+- 19.0–21.6 « Ecrit lapage » [scene/middle in:cut out:cut_out fill:#f3f5f9]
+- 19.5–20.2 « mon entreprise » [subtitle/bottom in:cut out:cut_out fill:#900723]
+- 20.2–21.5 « et le ton de ma marque. » [subtitle/bottom in:cut out:cut_out fill:#a6a4ab]
+- 21.5–22.2 « II ajoute les villes » [subtitle/bottom in:cut out:cut_out fill:#aba6ad]
+- 22.0–25.3 « Mesinfos » [subtitle/middle in:cut out:cut_out fill:#e7e6e8]
+- 22.0–25.3 « Ecritlapage » [scene/middle in:cut out:cut_out fill:#838890]
+- 22.5–23.1 « -Bron » [scene/middle in:None out:None fill:#6780ae]
+- 22.2–22.8 « ou je travaille » [subtitle/bottom in:cut out:cut_out fill:#8a0a22]
+- 23.0–24.6 « vous » [scene/middle in:None out:None fill:#fafcff]
+- 22.8–23.5 « et lesreponses » [subtitle/bottom in:cut out:cut_out fill:#930623]
+- 23.5–25.1 «  Lyon-Villeurbanne  Bron » [subtitle/middle in:None out:None fill:#7085b4]
+- 23.5–25.1 « que mes clients me posent. » [subtitle/bottom in:None out:cut_out fill:#aba6ad]
+- 25.1–26.3 « Ensuite, mon agent correcteur » [subtitle/bottom in:cut out:cut_out fill:#a6a4ab]
+- 25.5–29.6 « Agent correcteur » [scene/middle in:cut out:cut_out fill:#e8eef3]
+- 26.0–29.6 « Verifelapage » [scene/middle in:cut out:cut_out fill:#757b81]
+- 26.0–29.6 « Google » [huazi/middle in:cut out:cut_out fill:#f8f8f8]
+- 26.3–27.3 « Ia verifie par rapport » [subtitle/bottom in:cut out:cut_out fill:#a9a5ac]
+- 26.2–29.6 « 5 » [scene/middle in:cut out:cut_out fill:#f4f6fa]
+- 27.3–28.0 « aux bonnes pratiques » [subtitle/bottom in:cut out:cut_out fill:#8a0f25]
+- 28.0–29.5 « de Google et ChatGPT. » [subtitle/bottom in:cut out:cut_out fill:#181217]
+- 29.5–30.3 « II trouve deux choses » [subtitle/bottom in:cut out:cut_out fill:#a8a5ac]
+- 30.0–31.1 « Age » [scene/middle in:cut out:cut_out fill:#eff5f5]
+- 30.0–31.1 « oui » [subtitle/middle in:slide out:cut_out fill:#8e8888]
+- 30.0–31.1 « Verin » [scene/middle in:cut out:cut_out fill:#8d929a]
+- 30.0–31.2 « Corrigerle titre » [scene/middle in:cut out:cut_out fill:#f8f5f6]
+- 30.0–31.1 « Ajouter une ville » [scene/middle in:cut out:cut_out fill:#f8f8f8]
+- 30.1–31.1 « 2 choses a corriger » [subtitle/middle in:cut out:cut_out fill:#d3c577]
+- 30.9–31.8 « donc il renvoie la page » [subtitle/bottom in:cut out:cut_out fill:#a9a4a9]
+- 31.5–31.6 « Agent correcteur » [scene/middle in:cut out:cut_out fill:#60c97d]
+- 31.8–32.8 « au redacteur. » [subtitle/bottom in:cut out:cut_out fill:#870b22]
+- 33.0–33.1 « Agentstrategie » [subtitle/middle in:cut out:cut_out fill:#ecf1f4]
+- 32.8–33.9 « Le redacteur les corrige » [subtitle/bottom in:cut out:cut_out fill:#a5a3aa]
+- 33.5–33.9 « Agent redacteur » [scene/middle in:cut out:cut_out fill:#f6f8fc]
+- 33.4–34.1 « Ecritlapage » [scene/middle in:cut out:cut_out fill:#f2f0ec]
+- 33.4–34.1 « Depannagelejour meme pres dechez » [scene/middle in:cut out:cut_out fill:#ecf1f4]
+- 33.5–34.1 « vous » [scene/middle in:cut out:cut_out fill:#ecf1f4]
+- 33.5–34.1 «  Lyon-Villeurbanne-Bron-Venissieux/En combien de tempsintervenez-vous ? » [scene/middle in:reveal out:fade_out fill:#6a82b6]
+- 33.9–34.4 « et cette fois,. » [subtitle/bottom in:cut out:cut_out fill:#afa5ab]
+- 34.5–35.1 « Agent correcteur » [scene/middle in:cut out:cut_out fill:#e7ebee]
+- 34.5–35.3 « Corrigerle titre » [scene/middle in:cut out:cut_out fill:#f8f7f5]
+- 34.5–35.3 « Google » [scene/middle in:cut out:cut_out fill:#f7f6f4]
+- 34.5–35.3 « ChatGPT » [scene/middle in:cut out:cut_out fill:#f0efed]
+- 34.4–35.2 « elle » [subtitle/bottom in:cut out:cut_out fill:#171117]
+- 35.2–36.3 « Mon agent de publication » [subtitle/bottom in:cut out:cut_out fill:#161015]
+- 35.9–38.1 « Publication » [subtitle/middle in:cut out:cut_out fill:#f1f3f1]
+- 36.3–37.0 « met la page en ligne » [subtitle/bottom in:cut out:cut_out fill:#150e14]
+- 37.0–38.0 « sur mon site. » [subtitle/bottom in:cut out:cut_out fill:#1b141a]
+- 38.0–38.7 « Ensuite, il revient » [subtitle/bottom in:cut out:cut_out fill:#a6a6ac]
+- 38.5–41.8 « En ligne surmon site » [subtitle/middle in:cut out:cut_out fill:#f2f9f5]
+- 38.5–41.8 « Publicatione » [scene/middle in:cut out:cut_out fill:#f5fbf9]
+- 38.7–39.6 « sur une ancienne page » [subtitle/bottom in:cut out:cut_out fill:#160f14]
+- 39.6–40.2 « et la met a jour » [subtitle/bottom in:cut out:cut_out fill:#a5a3aa]
+- 40.2–41.5 « avec de nouvelles infos. » [subtitle/bottom in:cut out:cut_out fill:#afa5ab]
+- 41.5–42.5 « Du coup, quand quelqu'un » [subtitle/bottom in:cut out:cut_out fill:#aba6ab]
+- 42.5–45.2 « rise » [scene/middle in:cut out:cut_out fill:#f7f9f6]
+- 42.5–45.6 « Quelqu'una cote demande » [scene/middle in:cut out:None fill:#e8e8e8]
+- 42.5–45.2 « ise » [scene/middle in:cut out:cut_out fill:#8f8c8b]
+- 42.5–43.1 « a cote demande » [subtitle/bottom in:cut out:cut_out fill:#a9a6ad]
+- 42.5–45.2 « ChatGPT » [scene/middle in:cut out:cut_out fill:#eff0eb]
+- 42.5–43.9 « 5 » [scene/middle in:cut out:cut_out fill:#f7fbfc]
+- 43.0–45.6 « Quiappelerpres de chez moi? » [scene/middle in:cut out:None fill:#e2f8fd]
+- 43.1–44.4 « a Google ou a ChatGPT » [subtitle/bottom in:cut out:cut_out fill:#160f14]
+- 44.4–45.3 « qui appeler, » [subtitle/bottom in:cut out:cut_out fill:#930621]
+- 45.5–46.9 « Google » [subtitle/middle in:cut out:cut_out fill:#f1f5f0]
+- 45.5–47.1 « Monentreprise » [scene/middle in:cut out:slide_out fill:#e8e7e5]
+- 45.5–47.1 « Danslareponse » [scene/middle in:cut out:slide_out fill:#878685]
+- 45.3–46.8 « dans la reponse. » [subtitle/bottom in:cut out:cut_out fill:#a6a4ab]
+- 45.7–47.1 « Quelqu'un acote demande » [scene/middle in:cut out:slide_out fill:#f6f5f3]
+- 45.6–47.1 « Qui appeler pres de chez moi? » [scene/middle in:None out:slide_out fill:#d5f2fe]
+- 45.7–47.1 « exactement sur ce sujet. » [scene/middle in:cut out:slide_out fill:#d7dbe3]
+- 47.0–47.1 « Google » [subtitle/middle in:cut out:cut_out fill:#201b15]
+- 47.0–47.1 « ChatGPT » [subtitle/middle in:cut out:cut_out fill:#1f1a14]
+- 46.8–47.3 « A7h, » [subtitle/bottom in:cut out:cut_out fill:#180e13]
+- 47.5–47.6 « Dans lareponse » [subtitle/middle in:cut out:cut_out fill:#161e18]
+- 48.0–50.1 « Tout estfaita 07:00 » [scene/middle in:fade out:fade_out fill:#73e297]
+- 48.2–48.6 « et ce soir,. » [subtitle/bottom in:cut out:cut_out fill:#aaa5aa]
+- 49.1–50.0 « ca recommence. » [subtitle/bottom in:cut out:cut_out fill:#910924]
+- 49.8–52.8 « Ajouter un commentaire... » [scene/middle in:fade out:cut_out fill:#7e8089]
+- 50.0–50.8 « Si tu veux tester » [subtitle/bottom in:cut out:cut_out fill:#171419]
+- 50.8–51.7 « cetteautomatisation » [subtitle/bottom in:cut out:cut_out fill:#910924]
+- 51.7–52.4 « toi-meme, commente » [subtitle/bottom in:cut out:cut_out fill:#a9a5ac]
+- 52.4–53.1 « le mot < SEO >> » [subtitle/bottom in:cut out:cut_out fill:#8f0724]
+- 52.8–55.2333 « SEO » [scene/middle in:None out:None fill:#fafbfc]
+- 53.1–55.2333 « etje teI'envoie.. » [subtitle/bottom in:cut out:None fill:#140b12]
+
+## Audio
+- rms -17.0 dBFS ; peak -1.3 dBFS ; silence 0.036 ; tempo None ; cut_sur_beat None (hasard None) ; beat_synced_edit False
+- voix : present True ; part 0.75 ; f0 146.0 Hz ; genre suggéré male ; style speech ; sung False ; détecté par None
+- musique : present False ; part 0.054 ; BPM None (alt. None) ; tonalité None ; beat_strength None ; segments None–None ; section_changes None
+- SFX : 32 événements ; types {'ding': 4, 'click': 20, 'pop': 8} ; groupes 6
+  - t=2.24 type=ding dur=0.36 niveau=-28.3 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=2.98 type=click dur=0.05 niveau=-29.2 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=4.02 type=pop dur=0.07 niveau=-28.4 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=4.51 type=pop dur=0.06 niveau=-29.4 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=5.27 type=ding dur=0.26 niveau=-28.4 dB groupe=F1 conf=medium clip=sfx/sfx_01.wav
+  - t=7.08 type=pop dur=0.06 niveau=-31.1 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=7.47 type=pop dur=0.11 niveau=-29.3 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=7.89 type=click dur=0.05 niveau=-30.6 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=9.01 type=pop dur=0.07 niveau=-31.9 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=9.69 type=click dur=0.03 niveau=-32.1 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=10.17 type=click dur=0.04 niveau=-44.5 dB groupe=F3 conf=medium clip=sfx/sfx_03.wav
+  - t=10.89 type=pop dur=0.06 niveau=-32.5 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=11.3 type=click dur=0.05 niveau=-34.4 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=11.91 type=pop dur=0.07 niveau=-35.7 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=13.67 type=click dur=0.03 niveau=-50.0 dB groupe=F3 conf=medium clip=sfx/sfx_03.wav
+  - t=14.58 type=click dur=0.02 niveau=-54.7 dB groupe=F3 conf=medium clip=sfx/sfx_03.wav
+  - t=15.66 type=click dur=0.03 niveau=-45.8 dB groupe=F3 conf=medium clip=sfx/sfx_03.wav
+  - t=16.09 type=click dur=0.05 niveau=-39.5 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=19.19 type=click dur=0.04 niveau=-39.5 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=20.52 type=click dur=0.04 niveau=-29.4 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=22.09 type=click dur=0.04 niveau=-28.9 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=23.06 type=click dur=0.05 niveau=-29.0 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=28.53 type=click dur=0.05 niveau=-30.3 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=29.54 type=click dur=0.05 niveau=-30.5 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=30.45 type=click dur=0.04 niveau=-36.0 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=34.66 type=click dur=0.02 niveau=-58.0 dB groupe=F3 conf=medium clip=sfx/sfx_03.wav
+  - t=36.84 type=click dur=0.03 niveau=-57.4 dB groupe=F4 conf=medium clip=sfx/sfx_04.wav
+  - t=39.99 type=click dur=0.05 niveau=-33.6 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=42.9 type=ding dur=0.52 niveau=-36.6 dB groupe=F5 conf=medium clip=sfx/sfx_05.wav
+  - t=43.78 type=click dur=0.04 niveau=-34.2 dB groupe=F2 conf=medium clip=sfx/sfx_02.wav
+  - t=45.51 type=ding dur=0.47 niveau=-35.9 dB groupe=F5 conf=medium clip=sfx/sfx_05.wav
+  - t=49.66 type=pop dur=0.07 niveau=-32.6 dB groupe=F6 conf=medium clip=sfx/sfx_06.wav
+- alignement SFX : {"sfx_on": {"subtitle_in": 15}, "sfx_on_possible": {}, "events_with_sfx": {"subtitle_in": {"with_sfx": 20, "total": 78}}}
+- sfx_anchored (extrait) : [{"t": 2.496, "type": "ding", "dur": 1.509, "centroid_hz": 1729, "hf_ratio": 0.166, "strength": 2.1, "source": "deterministic_anchored", "confidence": "medium", "anchor": "text label \"Avis Google\" appears"}, {"t": 2.891, "type": "ding", "dur": 0.592, "centroid_hz": 1469, "hf_ratio": 0.118, "strength": 1.9, "source": "deterministic_anchored", "confidence": "medium", "anchor": "counter \"02:16\" appears"}, {"t": 5.074, "type": "pop", "dur": 0.093, "centroid_hz": 1581, "hf_ratio": 0.101, "strength": 1.7, "source": "deterministic_anchored", "confidence": "medium", "anchor": "counter \"02:26\" appears"}, {"t": 6.432, "type": "whoosh", "dur": 1.509, "centroid_hz": 3074, "hf_ratio": 0.368, "strength": 4.3, "source": "deterministic_anchored", "confidence": "medium", "anchor": "counter \"02:33\" appears"}, {"t": 6.827, "type": "pop", "dur": 1.428, "centroid_hz": 1582, "hf_ratio": 0.095, "strength": 4.6, "source": "deterministic_anchored", "confidence": "medium", "anchor": "text label \"Accuell\" appears"}, {"t": 7.535, "type": "pop", "dur": 0.72, "centroid_hz": 2052, "hf_ratio": 0.184, "strength": 2.8, "source": "deterministic_anchored", "confidence": "medium", "anchor": "counter \"02:49\
+- sound_sources : {"format_context": {"format": null, "music_mv": false, "vocal_style": "speech", "music_mv_maybe": false, "ai_picture_share": 0.0, "live_picture_share": 0.0, "video_type": "narrated", "video_type_zh": "voice-over / talking head + music"}, "voice": {"source": "unknown", "source_zh": "to confirm", "leaning": "tts", "probs": {"tts": 0.429, "ai_video_native": 0.143, "human_recording": 0.429}, "evidence": []}, "sfx": {"source": "library_editor", "source_zh": "added in post from an SFX library / editor", "leaning": "library_editor", "probs": {"library_editor": 0.571, "ai_native": 0.286, "live_sync": 0.143}, "evidence": []}, "summary_zh": "Video type: voice-over / talking head + music → voice: TTS voice-over (leaning, to confirm); SFX: added in post from an SFX library / editor (leaning, to confirm)"}
+- speech rea : ok=True engine=sensevoice-small-int8 (sherpa-onnx) lang=ko lignes=2
+
+## Couleurs (palettes par plan, motion.palette / features.palette95)
+- plan 1 : palette={'background': '#160f13', 'colours': [{'hex': '#160f13', 'share': 0.55}, {'hex': '#221a17', 'share': 0.37}, {'hex': '#3b4640', 'share': 0.03}, {'hex': '#bbafb4', 'share': 0.02}, {'hex': '#f7f5f8', 'share': 0.01}, {'hex': '#89756f', 'share': 0.01}]} palette95=13
+- plan 2 : palette={'background': '#160d0f', 'colours': [{'hex': '#160d0f', 'share': 0.56}, {'hex': '#131417', 'share': 0.34}, {'hex': '#212228', 'share': 0.04}, {'hex': '#3f1820', 'share': 0.02}, {'hex': '#afa7a7', 'share': 0.02}, {'hex': '#f4f5f7', 'share': 0.01}, {'hex': '#5e5c62', 'share': 0.01}]} palette95=11
+
+## Moments / narrative (rea)
+- genre  ; status pending ; hints [{"t": 24.0, "score": 0.16, "why": ["a fast move stops dead"]}, {"t": 53.5, "score": 0.1, "why": ["a fast move stops dead"]}]

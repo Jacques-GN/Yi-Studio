@@ -1,0 +1,84 @@
+1
+00:00:00,000 --> 00:00:03,080
+ J'ai arrêté d'utiliser Cloud Code, Codex et Antigravity, chacun dans leur coin.
+
+2
+00:00:03,080 --> 00:00:05,080
+ Maintenant, je les utilise tous depuis la même application.
+
+3
+00:00:05,080 --> 00:00:07,880
+ Ça s'appelle T3 Code, ça a été fait par Theo, un youtubeur américain.
+
+4
+00:00:07,880 --> 00:00:11,600
+ C'est gratuit, open source, il y a beaucoup de contributeurs, ça avance très vite
+
+5
+00:00:11,600 --> 00:00:14,920
+ et ça utilise directement tes abonnements, du coup, il n'y a pas besoin de payer des prix à pays exorbitants.
+
+6
+00:00:14,920 --> 00:00:17,920
+ Ce qui m'a fait vraiment switcher, c'est tout l'écosystème qui a été construit autour du projet.
+
+7
+00:00:17,920 --> 00:00:22,080
+ Dedans, ils ont intégré un navigateur internet, un émulateur de téléphone, ton terminal, un explorateur de fichiers,
+
+8
+00:00:22,080 --> 00:00:25,680
+ toutes les fonctionnalités, guides, que ce soit les issues, les PR, les work trees sont même mis en avant
+
+9
+00:00:25,680 --> 00:00:29,960
+ pour que tu puisses faire bosser des agents en parallèle sans qu'ils se marchent dessus et toutes tes conversations sont engouplées par état.
+
+10
+00:00:29,960 --> 00:00:32,480
+ Donc tu vois directement toutes celles qu'on besoin de toi sans avoir à cliquer partout.
+
+11
+00:00:32,480 --> 00:00:37,080
+ C'est vraiment l'envers de mon travail qui a été pensé pour les développeurs qui utilisent l'IA sans qu'ils se bloquent dans un fournisseur.
+
+12
+00:00:37,080 --> 00:00:40,880
+ Et il y a un truc que j'utilise tous les jours maintenant, c'est l'application est disponible sur ton PC et ton téléphone
+
+13
+00:00:40,880 --> 00:00:42,280
+ et tu peux faire un tunnel entre les deux.
+
+14
+00:00:42,280 --> 00:00:45,640
+ Tu peux aussi connecter des services à 10 pour pouvoir orchestrer des agents entre tes différentes machines.
+
+15
+00:00:45,640 --> 00:00:48,080
+ Et avec l'application de téléphone, tu peux orchestrer depuis n'importe où.
+
+16
+00:00:48,080 --> 00:00:55,360
+ Et dernier point devenue, c'est tes trois codes, ils fait tourner directement en Cloud Code, Antigravity, Codex et toutes tes harnesses, pareil Open Code, peu importe, directement et ils communiquent avec eux.
+
+17
+00:00:55,360 --> 00:00:58,520
+ Du coup, tu as tout ton setup, tes skills, tes MCP, toutes ta config, toutes tes leurs.
+
+18
+00:00:58,520 --> 00:01:01,960
+ Tu peux même emporter les conversations que tu as eu dans toutes tes harnesses directement dans tes trois.
+
+19
+00:01:01,960 --> 00:01:07,200
+ Et du coup, ça va être plaisir parce que je peux faire bosser Cloud Code, Codex et Antigravity sur un même projet ou changer un peu comme je veux.
+
+20
+00:01:07,200 --> 00:01:12,760
+ Si tu utilises déjà Cloud Code, Codex, Antigravity, pareil, peu importe, je t'invite à essayer tes trois codes pour regrouper tout ça en un seul endroit.
+
+21
+00:01:12,760 --> 00:01:15,130
+ En attendant, c'était Nicolas, je fais une vidéo par jour, abonne-toi et à demain.
+
