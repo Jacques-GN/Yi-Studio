@@ -14,6 +14,8 @@ interface CountUpProps {
   decimals?: number;
   prefix?: string;
   suffix?: string;
+  /** Courbe d'accélération : 'out' (défaut, rapide puis ralentit) ou 'inOut'. */
+  ease?: 'out' | 'inOut';
   /** Espace insécable comme séparateur de milliers (format FR). */
   localeSeparator?: string;
   style?: React.CSSProperties;
@@ -26,6 +28,7 @@ export const CountUp: React.FC<CountUpProps> = ({
   start,
   end,
   mid,
+  ease = 'out',
   decimals = 0,
   prefix = '',
   suffix = '',
@@ -44,11 +47,13 @@ export const CountUp: React.FC<CountUpProps> = ({
   if (mid !== undefined) {
     value = linear < 0.55 ? start + (mid - start) * Easing.out(Easing.cubic)(linear / 0.55) : mid + (end - mid) * Easing.out(Easing.cubic)((linear - 0.55) / 0.45);
   } else {
-    value = start + (end - start) * eased;
+    const curve = ease === 'inOut' ? Easing.inOut(Easing.cubic) : Easing.out(Easing.cubic);
+    value = start + (end - start) * curve(linear);
   }
   const fixed = value.toFixed(decimals);
   const [intPart, decPart] = fixed.split('.');
   const grouped = intPart.replace(/\B(?=(\d{3})+(?!\d))/g, localeSeparator);
+  void eased;
   void fps;
   return (
     <span style={{fontVariantNumeric: 'tabular-nums', ...style}}>
