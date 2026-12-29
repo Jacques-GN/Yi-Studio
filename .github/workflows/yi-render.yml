@@ -1,0 +1,36 @@
+name: Yi-Studio Cloud Render
+
+on:
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Installer FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Générer une vidéo test 9:16 (MP4)
+        run: |
+          mkdir -p out
+          ffmpeg -f lavfi -i color=c=#0f172a:s=1080x1920:d=5 \
+            -f lavfi -i anullsrc=r=44100:cl=stereo \
+            -vf "drawtext=text='Yi-Studio Cloud OK':fontcolor=white:fontsize=64:x=(w-text_w)/2:y=(h-text_h)/2" \
+            -c:v libx264 -pix_fmt yuv420p -c:a aac -shortest -y out/test_yi_studio.mp4
+
+      - name: Mettre le MP4 à disposition
+        uses: actions/upload-artifact@v4
+        with:
+          name: yi-studio-test-mp4
+          path: out/test_yi_studio.mp4
+          retention-days: 7
