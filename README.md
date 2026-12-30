@@ -40,6 +40,36 @@ Ce n'est pas encore une plateforme cloud, un éditeur vidéo généraliste ou un
 | Régie locale | Prévisualisation et retours au timecode sur `127.0.0.1`. |
 | Orchestrateur API (facultatif) | Modèles pour certaines tâches d'agent, configurés explicitement par variables d'environnement. |
 
+### Outils utilisés
+
+YI Studio privilégie le traitement local : `whisper.cpp` transcrit les rushes, FFmpeg traite et exporte les médias, et le moteur Motion DOM
+(HTML/CSS/JS avec Playwright et Chromium) compose les éléments visuels. RapidOCR et `rea-video` servent respectivement à l'OCR et à
+l'analyse des vidéos de référence ; l'installateur prépare ces composants.
+
+Motion DOM et FFmpeg sont disponibles et testés. Remotion et HyperFrames ont été rendus sur le poste de développement, mais restent des
+candidats non intégrés et non validés sur d'autres postes. Blender et three.js ne sont requis que lorsqu'une vidéo déclare ces extensions.
+Un outil clé manquant bloque l'étape concernée au lieu de produire un résultat dégradé.
+
+Commandes utiles pour préparer et diagnostiquer le poste :
+
+```powershell
+# Installe les composants gérés par YI Studio
+python bin\yi installer
+
+# Affiche les composants requis qui manquent, sans rien installer
+python bin\yi installer --verifier
+
+# Indique les moteurs de composition détectés sur ce poste
+python bin\yi runtime etat
+
+# Vérifie que le moteur Motion DOM et son navigateur peuvent démarrer
+python bin\yi motion verifier
+```
+
+Les versions, licences, emplacements d'installation et conditions de portabilité sont détaillés dans [`docs/OUTILS.md`](docs/OUTILS.md) ;
+le catalogue complet des commandes est dans [`docs/COMMANDES.md`](docs/COMMANDES.md), et le parcours d'installation pas à pas dans
+[`INSTALLATION.md`](INSTALLATION.md).
+
 ### Flux de production
 
 <p align="center">
@@ -89,24 +119,48 @@ python bin\yi installer
 python bin\yi installer --verifier
 ```
 
-L'installateur prépare les outils gérés par le projet. Certains runtimes ou modèles peuvent demander une installation/configuration supplémentaire ; consulte [`docs/OUTILS.md`](docs/OUTILS.md) et [`INSTALLATION.md`](INSTALLATION.md). Les temps d'installation dépendent du poste et des modèles nécessaires.
+L'installateur prépare les outils gérés par le projet. Le résumé des outils ci-dessus donne leurs rôles et statuts ; pour les versions et
+les étapes d'installation, consulte [`docs/OUTILS.md`](docs/OUTILS.md) et [`INSTALLATION.md`](INSTALLATION.md). Les temps d'installation
+dépendent du poste et des modèles nécessaires.
 
 ## Démarrage rapide
 
 Depuis la racine du dépôt, quelques commandes courantes :
 
 ```powershell
+# Crée un dossier de travail pour une nouvelle vidéo
 python bin\yi creer .\travail\demo --titre "Démo" --chaine "ma-chaine"
+
+# Affiche les étapes et décisions encore ouvertes dans le projet
 python bin\yi etat .\travail\demo
+
+# Transcrit et analyse le rush placé dans le dossier du projet
 python bin\yi derush analyser .\travail\demo rushes/prise.mp4
+
+# Affiche les formats de montage disponibles ; choisis un identifiant affiché
+python bin\yi monter formats
+
+# Prépare un premier plan de montage à partir du dérush
 python bin\yi monter plan .\travail\demo --format <id-format>
+
+# Vérifie le plan avant de lancer le rendu
 python bin\yi monter valider .\travail\demo
+
+# Assemble les scènes et rend un aperçu
 python bin\yi monter assembler .\travail\demo
+
+# Mesure le rendu et vérifie les critères techniques
 python bin\yi monter controler .\travail\demo
+
+# Ouvre la régie locale pour prévisualiser et laisser des retours
 python bin\yi regie .\travail\demo
 ```
 
-Ce parcours illustre l'ordre général, pas une exécution sans intervention : les étapes peuvent demander des fichiers, des réponses aux cartes ou une validation. `<id-format>` désigne un format réellement présent dans le projet ; consulte `python bin\yi monter formats` avant de choisir. `monter controler` vérifie les conditions d'accès à la revue ; `regie` démarre le serveur local et ouvre la page de revue. Les commandes et formats disponibles peuvent évoluer : consulte `python bin\yi --help` et les contrats.
+Ce parcours donne l'ordre général, mais n'est pas entièrement automatique : place d'abord le rush dans `rushes/`, puis réponds aux cartes
+de décision et valide les étapes quand la CLI ou la régie le demande. `<id-format>` doit être un identifiant affiché par `monter formats`.
+`monter controler` vérifie les conditions d'accès à la revue ; `regie` démarre le serveur local et ouvre la page de revue.
+Pour voir toutes les options d'une commande, utilise `python bin\yi <commande> --help`. Les parcours détaillés sont dans
+[`docs/COMMANDES.md`](docs/COMMANDES.md).
 
 Dans la régie, le créateur peut prévisualiser le rendu, naviguer dans le transcript et associer des retours à un timecode. Les retours sont confirmés avant leur envoi. Le serveur est conçu pour rester local ; ne l'expose pas sur un réseau sans avoir vérifié les implications.
 
@@ -115,6 +169,7 @@ Dans la régie, le créateur peut prévisualiser le rendu, naviguer dans le tran
 L'orchestrateur peut être lancé séparément :
 
 ```powershell
+# Lance l'orchestrateur facultatif pour piloter les workflows par API
 python yi_agent.py --travail machaine
 ```
 
@@ -134,16 +189,23 @@ Choisis un seul mode et un seul fournisseur à la fois. Une requête vers un fou
 Les tests disponibles comprennent des tests Python et des parcours de navigateur. Depuis la racine :
 
 ```powershell
+# Exécute les tests unitaires Python
 python -m unittest discover -s tests
+
+# Exécute le parcours de test de la régie dans un navigateur
 node --test tests/test_regie_navigateur.cjs
 ```
 
-Le second parcours nécessite les outils de navigateur et dépendances correspondants. Un test doit être exécuté sur le poste concerné avant d'affirmer qu'il passe : les résultats peuvent varier selon les runtimes installés et la machine.
+Le second parcours nécessite les outils de navigateur et dépendances correspondants. Lance les tests sur le poste concerné avant d'affirmer
+qu'ils passent : les résultats peuvent varier selon les runtimes installés et la machine.
 
 Pour inspecter les runtimes :
 
 ```powershell
+# Affiche les moteurs détectés et leur état sur le poste
 python bin\yi runtime etat
+
+# Demande un moteur adapté aux capacités nécessaires
 python bin\yi runtime choisir --besoins module_dom,sous_titres_mots
 ```
 
@@ -181,12 +243,14 @@ cycle_reel/            Exemple de cycle vidéo versionné
 
 ## Documentation et contribution
 
-- [Vision et principes](docs/VISION.md)
-- [Référence détaillée des commandes CLI (français)](docs/COMMANDES.md)
-- [Architecture du dépôt](docs/ARCHITECTURE.md) · [contrat des dossiers vidéo](docs/CONTRAT.md)
-- [Installation et outils](INSTALLATION.md) · [outils et portabilité](docs/OUTILS.md)
-- [État réel et feuille de route](docs/ETAT_ET_ROADMAP.md) · [registre des capacités](docs/REGISTRE_CAPACITES.md)
-- [Consignes pour les agents et contributeurs](AGENTS.md)
-- [Attribution et licences tierces](THIRD_PARTY.md)
+| Document | Ce qu'on y trouve |
+|---|---|
+| [Vision et principes](docs/VISION.md) | Objectifs du studio, périmètre et principes de production. |
+| [Commandes CLI](docs/COMMANDES.md) | Parcours courants, groupes de commandes et précautions d'usage. |
+| [Architecture](docs/ARCHITECTURE.md) · [contrat vidéo](docs/CONTRAT.md) | Organisation du dépôt, flux de production et structure des dossiers vidéo. |
+| [Installation](INSTALLATION.md) · [outils et portabilité](docs/OUTILS.md) | Mise en route, dépendances, versions, licences et vérification sur un autre poste. |
+| [État et feuille de route](docs/ETAT_ET_ROADMAP.md) · [registre des capacités](docs/REGISTRE_CAPACITES.md) | Capacités vérifiées, limites, candidats et priorités à construire. |
+| [Consignes pour agents et contributeurs](AGENTS.md) | Règles de travail, critères d'intégration et gouvernance du dépôt. |
+| [Attribution et licences tierces](THIRD_PARTY.md) | Provenance, réutilisations et licences des composants tiers. |
 
 Avant de modifier le projet, lis [`AGENTS.md`](AGENTS.md), puis les documents qui correspondent au changement. Garde les capacités réellement vérifiées distinctes des candidats et de la feuille de route ; mets à jour la documentation et les tests associés à toute évolution.
