@@ -31,14 +31,12 @@ Ce n'est pas encore une plateforme cloud, un éditeur vidéo généraliste ou un
 
 ## Ce que le dépôt fournit
 
-| Partie | Rôle | État documenté |
-|---|---|---|
-| Workflows `skills/` et `agents/` | Démarrer un projet, écrire, dérusher, monter, emballer, préparer des miniatures, finir et diffuser | Pack présent ; chaque workflow a son propre périmètre |
-| Commande `yi` | Installer et vérifier les outils, inspecter un projet vidéo, analyser une prise, assembler et contrôler un montage | Implémentée dans `bin/yi` et `yi/` |
-| Contrats de projet | Décrire l'état, les décisions humaines, la transcription, les scènes et les choix de réalisation dans des fichiers versionnables | Documentés dans [`docs/CONTRAT.md`](docs/CONTRAT.md) |
-| Rendu et runtimes | Composer les scènes et produire des fichiers vidéo avec des outils de rendu appropriés | Motion DOM et FFmpeg disponibles/testés ; Remotion et HyperFrames restent candidats |
-| Régie locale | Prévisualiser une version dans un navigateur et envoyer des retours associés à un timecode | Interface locale `yi regie`, servie sur `127.0.0.1` |
-| Orchestrateur API | Utiliser un modèle gratuit ou payant pour certaines tâches d'agent, avec configuration explicite | Optionnel ; configuration via variables d'environnement |
+- **Workflows (`skills/`, `agents/`)** — procédures pour démarrer, écrire, dérusher, monter, emballer, préparer des miniatures, finir et diffuser. Le pack existe ; chaque workflow garde son propre périmètre.
+- **Commande `yi` (`bin/yi`, `yi/`)** — installer et vérifier les outils, suivre un projet vidéo, analyser les rushes, assembler et contrôler un montage.
+- **Contrats de projet** — fichiers versionnables pour l'état, les décisions humaines, les transcriptions, les scènes et les choix de réalisation ; voir [`docs/CONTRAT.md`](docs/CONTRAT.md).
+- **Rendu et runtimes** — composition et export vidéo. Motion DOM et FFmpeg sont disponibles/testés ; Remotion et HyperFrames restent candidats.
+- **Régie locale** — prévisualisation et retours au timecode dans `yi regie`, servi sur `127.0.0.1`.
+- **Orchestrateur API (facultatif)** — modèles gratuits ou payants pour certaines tâches d'agent, configurés explicitement par variables d'environnement.
 
 ### Flux de production
 

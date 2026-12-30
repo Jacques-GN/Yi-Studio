@@ -31,14 +31,12 @@ This is not yet a cloud platform, general-purpose video editor, or automated pub
 
 ## What the repository provides
 
-| Component | Purpose | Documented status |
-|---|---|---|
-| `skills/` and `agents/` workflows | Start a project, write, rough-cut, edit, package, prepare thumbnails, finish, and distribute | Pack is present; each workflow has its own scope |
-| `yi` command | Install and verify tools, inspect a video project, analyze footage, assemble and check an edit | Implemented in `bin/yi` and `yi/` |
-| Project contracts | Store project state, human decisions, transcription, scenes, and edit choices in versionable files | Documented in [`docs/CONTRAT.md`](docs/CONTRAT.md) |
-| Rendering and runtimes | Compose scenes and produce video using suitable rendering tools | Motion DOM and FFmpeg available/tested; Remotion and HyperFrames remain candidates |
-| Local review desk | Preview a version in a browser and submit timecoded feedback | `yi regie`, served on `127.0.0.1` |
-| API orchestrator | Use a free or paid model for selected agent tasks, with explicit configuration | Optional; configured through environment variables |
+- **Workflows (`skills/`, `agents/`)** — procedures for starting, writing, rough-cutting, editing, packaging, preparing thumbnails, finishing, and distributing. The pack is present; each workflow keeps its own scope.
+- **`yi` command (`bin/yi`, `yi/`)** — install and verify tools, track a video project, analyze footage, assemble an edit, and run checks.
+- **Project contracts** — versionable files for project state, human decisions, transcripts, scenes, and creative choices; see [`docs/CONTRAT.md`](docs/CONTRAT.md).
+- **Rendering and runtimes** — scene composition and video export. Motion DOM and FFmpeg are available/tested; Remotion and HyperFrames remain candidates.
+- **Local review desk** — preview and timecoded feedback with `yi regie`, served on `127.0.0.1`.
+- **Optional API orchestrator** — free or paid models for selected agent tasks, configured explicitly through environment variables.
 
 ### Production pipeline
 

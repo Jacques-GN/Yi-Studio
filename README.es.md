@@ -31,14 +31,12 @@ Todavía no es una plataforma en la nube, un editor de vídeo generalista ni un 
 
 ## Qué ofrece el repositorio
 
-| Componente | Función | Estado documentado |
-|---|---|---|
-| Flujos `skills/` y `agents/` | Iniciar un proyecto, escribir, hacer montaje preliminar, editar, empaquetar, preparar miniaturas, finalizar y distribuir | El paquete existe; cada flujo tiene su propio alcance |
-| Comando `yi` | Instalar y verificar herramientas, inspeccionar proyectos de vídeo, analizar material, ensamblar y comprobar un montaje | Implementado en `bin/yi` y `yi/` |
-| Contratos del proyecto | Guardar el estado, las decisiones humanas, la transcripción, las escenas y las elecciones de edición en archivos versionables | Documentados en [`docs/CONTRAT.md`](docs/CONTRAT.md) |
-| Renderizado y runtimes | Componer escenas y generar vídeo con las herramientas de renderizado adecuadas | Motion DOM y FFmpeg disponibles y probados; Remotion y HyperFrames siguen siendo candidatos |
-| Mesa de revisión local | Previsualizar una versión en el navegador y enviar comentarios con código de tiempo | `yi regie`, servido en `127.0.0.1` |
-| Orquestador API | Usar un modelo gratuito o de pago para algunas tareas de agente, con configuración explícita | Opcional; se configura con variables de entorno |
+- **Flujos (`skills/`, `agents/`)** — procedimientos para iniciar, escribir, hacer montaje preliminar, editar, empaquetar, preparar miniaturas, finalizar y distribuir. El paquete existe y cada flujo tiene su propio alcance.
+- **Comando `yi` (`bin/yi`, `yi/`)** — instalar y verificar herramientas, seguir un proyecto, analizar material, ensamblar un montaje y ejecutar controles.
+- **Contratos del proyecto** — archivos versionables para el estado, las decisiones humanas, las transcripciones, las escenas y las elecciones creativas; consulta [`docs/CONTRAT.md`](docs/CONTRAT.md).
+- **Renderizado y runtimes** — composición de escenas y exportación de vídeo. Motion DOM y FFmpeg están disponibles y probados; Remotion y HyperFrames siguen siendo candidatos.
+- **Mesa de revisión local** — previsualización y comentarios con código de tiempo mediante `yi regie`, servido en `127.0.0.1`.
+- **Orquestador API opcional** — modelos gratuitos o de pago para algunas tareas de agente, configurados explícitamente mediante variables de entorno.
 
 ### Flujo de producción
 
