@@ -44,11 +44,9 @@ Ce n'est pas encore une plateforme cloud, un éditeur vidéo généraliste ou un
 
 ```mermaid
 flowchart TB
-    A["Rushes"] --> B["Transcription<br/>et dérush"]
-    B --> C["Scènes<br/>et décisions"]
-    C --> D["Montage<br/>et rendu"]
-    D --> E["Contrôles<br/>et revue"]
-    E --> F["Export validé<br/>9:16 / 16:9"]
+    A["Rushes"] --> B["Transcription, scènes<br/>et décisions"]
+    B --> C["Assemblage, rendu<br/>et contrôles"]
+    C --> D["Revue humaine<br/>et export validé"]
 ```
 
 1. **Préparer le projet.** `yi` lit et met à jour l'état du dossier vidéo.
