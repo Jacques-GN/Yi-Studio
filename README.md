@@ -1,65 +1,79 @@
 # YI Studio
 
-Studio local de production vidéo pour **Windows 11**. Le créateur importe une prise brute ; le studio prépare le dérush,
-le montage, les textes et les rendus, puis demande une validation avant les décisions importantes et toute publication.
+**Un studio local de production vidéo, conçu pour transformer des rushes en vidéos montées, contrôlées et validées par un humain.**
 
-> **Statut : développement actif, projet privé.** Priorité V1 : Shorts 9:16 commercialisables (cible « Download 3 », face caméra +
-> animation). Le cycle sur la vraie prise est rendu en **9:16 et 16:9** ; la revue locale est complète ; le sélecteur de runtime est
-> implémenté. Whisper transcrit la prise de 97 s en environ 34 s sur la machine de développement (04/12/2026). Le motion design avancé
-> reste à démontrer dans un cycle réel (v4 ne contient que des sous-titres `texte`).
+[Français](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md)
 
-## Ce qui existe réellement
+> **État du projet : développement actif.** YI Studio est un outil de production local pour Windows 11, pas un service SaaS. La priorité est le montage de Shorts verticaux 9:16 ; le 16:9 est également pris en charge. Certaines briques sont opérationnelles, d'autres restent candidates ou à construire : les statuts ci-dessous distinguent ces cas.
 
-- Le pack `yi` à la racine : `skills/`, `agents/`, `bin/yi` et les modules Python de `yi/`.
-- Le contrat de dossier vidéo : `projet.json`, `etat.json`, cartes de décision, `scenes.json`, timeline et portes mesurées.
-- Les commandes de transcription, dérush, montage et export du pack.
-- `yi_agent.py`, orchestrateur sans dépendance Python externe : modes `gratuit` ou `payant`, mémoire de session,
-  compactage du contexte et outils bornés.
-- Le pont vers le moteur Shorts de référence, avec les outils dédiés `short` et `page` (`short.mjs` et `vision-web.mjs`).
-- Le moteur de motion DOM et les contrôles ffmpeg/ffprobe.
-- **La régie de revue** (`yi regie <dossier>`, depuis le 03/12/2026) : serveur local sur `127.0.0.1` et page
-  Tailwind servie hors ligne (Tailwind et les polices sont dans `yi/regie_statique/tiers/`, pas de CDN). Mise en page
-  du wireframe du créateur : colonne des versions, lecteur au ratio du montage (9:16 ou 16:9), timeline zoomable
-  (MOTION pour le motion design et les images, SUBS pour les sous-titres), transcript cliquable, panneau Feedback.
-  Sous-titres corrigeables, dessin réel sur l'image (souris/tactile), Options (image, animation, effet, voix, audio,
-  style), dépôt d'images PNG/JPEG/WebP, forme d'onde mesurée sur le mix et synchronisation SSE sont branchés. Le front
-  est découpé en modules ES (`yi/regie_statique/js/`), avec chargement, erreur et lecture seule après réponse. La page
-  est responsive : les zones s'empilent sur mobile et tablette, les trois colonnes reviennent sur grand écran. Les
-  retours portent un timecode et une portée « Cette vidéo » / « Le style », avec Valider/Retoucher ; chaque version
-  affiche sa réponse (Validée / À retoucher). L'envoi demande une **deuxième confirmation**, puis les retours sont
-  transmis immédiatement à la session OpenCode avec un accusé de réception dans la page. La réponse passe par le
-  contrat des cartes, donc la version suivante et l'apprentissage du style fonctionnent sans adaptation ;
-  `?version=v1` rouvre une version déjà revue en lecture seule. Les tests Playwright
-  (`tests/test_regie_navigateur.cjs`) couvrent les parcours principaux.
-- Les sous-titres du studio : éléments `texte` calés sur les scènes (`mots: "exacts"`, `sous_titre: true`), mot à mot sur la
-  voix, en police de texte de l'identité, **2 à 3 mots par ligne**, placés plus haut, entrée franche (`hard in`) par défaut
-  d'après les fiches de style `download-2`/`download-5`. Options par élément : `entree` (`monte`, `franche`, `machine`),
-  `mots_par_groupe` (1 à 6), `son_entree: true` (souffle court à chaque ligne). Le 9:16 se règle par `largeur`/`hauteur`
-  du document `scenes.json` (voir `docs/CONTRAT.md`, §6.2).
-- **Le sélecteur de runtime** (`yi/runtimes.py`, `python bin\yi runtime etat|choisir`) : registre unique motion DOM (studio), Remotion,
-  HyperFrames et FFmpeg ; choix déterministe et traçable par scène, repli explicite seulement si un autre moteur couvre tous les
-  besoins, sinon blocage (code 5) avec le conseil d'installation. Motion DOM et FFmpeg sont disponibles et testés ; Remotion et
-  HyperFrames sont candidats : leurs kits de démonstration (Download 4) ont été installés et rendus sur le poste de développement le
-  29/12/2026, mais les moteurs ne sont pas branchés dans le sélecteur ni testés sur un autre poste.
+## Présentation
 
-Le dossier `references/kit-short-viral/` est une **référence locale ignorée par git**, pas une copie intégrée au pack.
-L'écran de revue web existe (voir `yi regie` ci-dessus) ; les adaptateurs d'images et la veille restent à construire.
+YI Studio aide un créateur à passer d'une prise vidéo brute à un montage révisable : transcription et dérush, plan de montage, sous-titres et éléments visuels, rendu, contrôles qualité, puis revue humaine. Le créateur garde les décisions éditoriales et créatives. L'export final et toute publication nécessitent sa validation.
 
-## Documentation de référence
+Le dépôt réunit deux parties complémentaires :
 
-- `AGENTS.md` : consignes universelles pour tout agent IA (OpenCode, Codex, Antigravity, Claude Code), registre des capacités,
-  rôles génériques et workflow de délégation entre PCs.
-- `docs/VISION.md` : vision, priorité V1 Shorts, local d'abord, hybride en cible.
-- `docs/ETAT_ET_ROADMAP.md` : état réel, limites, priorités P0–P3.
-- `docs/REGISTRE_CAPACITES.md` : capacités, candidats (REA-Video, Remotion, HyperFrames, OpenMontage…), statuts et protocole de comparaison.
-- `docs/POSTE_DE_TRAVAIL.md` : diagnostic d'un poste et rapport normalisé.
-- `docs/ARCHITECTURE_CIBLE_V1.md` et `docs/PLAN_ADOPTION_OPENMONTAGE.md` : architecture cible et idées retenues d'OpenMontage.
-- `docs/DELEGATION.md` : tâches déléguées à un autre PC, dont l'analyse REA-Video de **Download 3** (D1).
-- `docs/CONTRAT.md`, `docs/ARCHITECTURE.md`, `docs/OUTILS.md`, `docs/REFERENCES.md` : contrats, carte du dépôt, outils, références.
+- **Le pack de workflows** (`skills/`, `agents/`) : procédures et rôles pour les étapes de production.
+- **Le studio `yi`** (`bin/yi`, `yi/`) : commandes locales, contrats de données, montage, rendu, revue et contrôles.
 
-## Installation (Windows 11, PowerShell)
+Ce n'est pas encore une plateforme cloud, un éditeur vidéo généraliste ou un système de publication automatisée. La cible immédiate est un workflow local, reproductible et vérifiable pour des vidéos courtes.
 
-Prérequis : Python 3.11 ou plus (testé avec 3.14), Node.js, Git, ffmpeg et ffprobe dans le PATH.
+## Ce que le dépôt fournit
+
+| Partie | Rôle | État documenté |
+|---|---|---|
+| Workflows `skills/` et `agents/` | Démarrer un projet, écrire, dérusher, monter, emballer, préparer des miniatures, finir et diffuser | Pack présent ; chaque workflow a son propre périmètre |
+| Commande `yi` | Installer et vérifier les outils, inspecter un projet vidéo, analyser une prise, assembler et contrôler un montage | Implémentée dans `bin/yi` et `yi/` |
+| Contrats de projet | Décrire l'état, les décisions humaines, la transcription, les scènes et les choix de réalisation dans des fichiers versionnables | Documentés dans [`docs/CONTRAT.md`](docs/CONTRAT.md) |
+| Rendu et runtimes | Composer les scènes et produire des fichiers vidéo avec des outils de rendu appropriés | Motion DOM et FFmpeg disponibles/testés ; Remotion et HyperFrames restent candidats |
+| Régie locale | Prévisualiser une version dans un navigateur et envoyer des retours associés à un timecode | Interface locale `yi regie`, servie sur `127.0.0.1` |
+| Orchestrateur API | Utiliser un modèle gratuit ou payant pour certaines tâches d'agent, avec configuration explicite | Optionnel ; configuration via variables d'environnement |
+
+### Flux de production
+
+```text
+rushes
+  → transcription et dérush
+  → scènes et décisions éditoriales
+  → assemblage du montage
+  → composition/rendu
+  → contrôles techniques et revue humaine
+  → export 9:16 ou 16:9 après validation
+```
+
+1. **Préparer le projet.** `yi` lit et met à jour l'état du dossier vidéo.
+2. **Analyser la prise.** La transcription locale avec whisper.cpp et les outils de dérush aident à repérer les mots et les passages à revoir. Les décisions éditoriales restent vérifiables.
+3. **Décrire le montage.** `scenes.json` porte les scènes et éléments ; les cartes dans `etat.json` et `reponses/` consignent les décisions humaines.
+4. **Assembler et rendre.** L'assembleur prépare les pistes et éléments. Le sélecteur de runtime tient compte des besoins de la scène et des moteurs réellement disponibles/testés ; il ne doit pas masquer un moteur manquant par un repli dégradé.
+5. **Contrôler et revoir.** Les contrôles techniques mesurent le rendu ; la régie permet une revue au timecode. Un contrôle automatique ne remplace pas l'approbation créative.
+6. **Exporter.** Le workflow peut produire des formats 9:16 et 16:9. L'approbation humaine reste le passage obligé avant livraison ou publication.
+
+### Contrats et organisation des projets vidéo
+
+Un dossier de travail suit un contrat versionné, pas une suite de fichiers improvisés :
+
+- `projet.json` décrit le projet.
+- `etat.json` et `reponses/` suivent les étapes et les décisions/cartes.
+- `mots.json` peut contenir la transcription mot par mot.
+- `scenes.json` décrit le plan de montage, les temps, les formats, les sons et les éléments.
+- `realisation.json` peut contenir des choix de réalisation associés.
+- Les étapes et versions conservent leurs sorties afin de faciliter la reprise et la revue.
+
+Les structures détaillées et leurs règles sont dans [`docs/CONTRAT.md`](docs/CONTRAT.md).
+
+## Contrôles qualité et revue humaine
+
+Le projet sépare la validation mesurable de la décision créative :
+
+- **Technique :** présence et propriétés du fichier, format, codec, dimensions, fréquence d'images, durée et pistes.
+- **Audio :** synchronisation, sonie, crêtes, écrêtage et coupures.
+- **Visuel :** noirs, gels, flashs, débordements, lisibilité et zones de sécurité.
+- **Créatif :** rythme, cohérence, fidélité à la référence et pertinence des choix ; ces points nécessitent une revue humaine.
+
+La régie locale réunit le lecteur, le transcript et les retours au timecode. Le créateur peut valider une version ou la retourner pour retouche, distinguer un retour sur cette vidéo d'un retour sur le style, puis confirmer l'envoi. La revue est ainsi une étape de décision du workflow, pas seulement un lecteur vidéo. Un contrôle automatique réussi ne signifie pas que le montage est approuvé.
+
+## Installation
+
+**Plateforme documentée :** Windows 11 avec PowerShell. Prérequis : Python 3.11 ou plus, Node.js, Git, `ffmpeg` et `ffprobe` accessibles depuis le `PATH`.
 
 ```powershell
 cd C:\TD\Python\Yi-studio
@@ -67,147 +81,103 @@ python bin\yi installer
 python bin\yi installer --verifier
 ```
 
-L'installateur prépare le runtime Python, Playwright/Chromium, rea-video (analyse des vidéos de référence) et les
-modèles nécessaires. Il peut être long au premier lancement sur une machine peu puissante.
+L'installateur prépare les outils gérés par le projet. Certains runtimes ou modèles peuvent demander une installation/configuration supplémentaire ; consulte [`docs/OUTILS.md`](docs/OUTILS.md) et [`INSTALLATION.md`](INSTALLATION.md). Les temps d'installation dépendent du poste et des modèles nécessaires.
 
-### Transcription whisper.cpp
+## Démarrage rapide
 
-Le binaire local `references/whisper/Release/whisper-cli.exe` et le modèle `references/whisper/models/ggml-small.bin`
-sont détectés automatiquement (le runtime du kit Shorts et `%LOCALAPPDATA%/whisper-cpp/` restent acceptés). Le modèle
-`small` est le défaut : sur le PC de développement, la prise de 97 s est transcrite en **33,6 s** avec 16 threads.
-`large-v3-turbo-q5_0` reste utilisable pour une passe plus précise, mais plus lente. Un appel est arrêté proprement
-après 15 minutes.
-
-Pour changer de binaire, de modèle ou de nombre de threads :
+Depuis la racine du dépôt, quelques commandes courantes :
 
 ```powershell
-$env:WHISPER_CLI = "C:\chemin\vers\whisper-cli.exe"
-$env:WHISPER_MODEL = "C:\chemin\vers\ggml-large-v3-turbo-q5_0.bin"
-$env:WHISPER_THREADS = "16"
+python bin\yi creer .\travail\demo --titre "Démo" --chaine "ma-chaine"
+python bin\yi etat .\travail\demo
+python bin\yi derush analyser .\travail\demo rushes/prise.mp4
+python bin\yi monter plan .\travail\demo --format <id-format>
+python bin\yi monter valider .\travail\demo
+python bin\yi monter assembler .\travail\demo
+python bin\yi monter controler .\travail\demo
+python bin\yi regie .\travail\demo
 ```
 
-Une clé ElevenLabs peut également être utilisée par le pack pour la transcription payante. Elle ne doit jamais être écrite
-dans le dépôt.
+Ce parcours illustre l'ordre général, pas une exécution sans intervention : les étapes peuvent demander des fichiers, des réponses aux cartes ou une validation. `<id-format>` désigne un format réellement présent dans le projet ; consulte `python bin\yi monter formats` avant de choisir. `monter controler` vérifie les conditions d'accès à la revue ; `regie` démarre le serveur local et ouvre la page de revue. Les commandes et formats disponibles peuvent évoluer : consulte `python bin\yi --help` et les contrats.
 
-## Utilisation
+Dans la régie, le créateur peut prévisualiser le rendu, naviguer dans le transcript et associer des retours à un timecode. Les retours sont confirmés avant leur envoi. Le serveur est conçu pour rester local ; ne l'expose pas sur un réseau sans avoir vérifié les implications.
 
-### Commande `yi`
+### Orchestrateur API (facultatif)
 
-```powershell
-python bin\yi etat <dossier-video>
-python bin\yi derush analyser <dossier-video> rushes/prise.mp4
-python bin\yi monter formats
-python bin\yi installer --verifier
-python bin\yi runtime etat
-python bin\yi runtime choisir --besoins module_dom,sous_titres_mots
-```
-
-Le dérush produit un transcript et des repères. Les retraits éditoriaux sont relus par le créateur avant application ;
-le montage produit un aperçu et des contrôles mesurés.
-
-### Revue dans le navigateur
-
-```powershell
-python bin\yi monter controler <dossier-video>   # ouvre la porte : sans elle, pas de revue
-python bin\yi regie <dossier-video>              # sert la revue et ouvre le navigateur (Ctrl+C pour arrêter)
-```
-
-Dans la page : espace pour lire/pauser, ←/→ pour reculer/avancer de 2 s (Maj : 10 s), **C** pour un retour
-« Cette vidéo », **D** pour un retour « Le style » à l'instant affiché. Clique un mot du transcript pour t'y rendre.
-Les retours restent dans le navigateur tant que tu n'as pas cliqué sur **Valider** ou **Retoucher** ; une carte
-n'accepte qu'une seule réponse. « Retoucher » sans retour ni note est refusé : ce serait une décision vide.
-
-### Orchestrateur API
-
-Crée un fichier `.env` à la racine (ou reprends `.env.example` s'il est présent), puis renseigne un seul mode et un seul fournisseur :
-
-```dotenv
-YI_MODE=gratuit
-GRATUIT_FOURNISSEUR=openrouter
-GRATUIT_MODELE=votre-modele:free
-OPENROUTER_API_KEY=...
-```
-
-Pour le mode payant, utilise les variables `PAYANT_FOURNISSEUR`, `PAYANT_MODELE` et la clé du fournisseur choisi.
-Les noms de modèles et les prix changent : vérifie-les chez le fournisseur avant de les fixer.
+L'orchestrateur peut être lancé séparément :
 
 ```powershell
 python yi_agent.py --travail machaine
 ```
 
-Dans la conversation : `/yi:demarrer`, `/yi:emballer`, `/yi:ecrire`… puis `/quitter`.
-`/memoire`, `/oublier` et `/reprendre` gèrent la mémoire et la reprise de session.
+Il accepte un mode gratuit ou payant configuré avec les variables prévues par le projet. Exemple de configuration fictive dans un `.env` local :
 
-L'orchestrateur écrit seulement dans le dossier de travail. `run` est limité à `yi`, `ffmpeg` et `ffprobe` ; les moteurs
-Node passent exclusivement par les outils `short` et `page`.
+```dotenv
+YI_MODE=gratuit
+GRATUIT_FOURNISSEUR=openrouter
+GRATUIT_MODELE=votre-modele:free
+OPENROUTER_API_KEY=votre-cle
+```
 
-## État des tests et du premier cycle réel
+Choisis un seul mode et un seul fournisseur à la fois. Une requête vers un fournisseur externe peut transmettre le contenu nécessaire à cette requête : n'envoie aucun média, texte ou renseignement sensible sans autorisation explicite. Ne mets jamais de clé réelle dans le dépôt.
+
+## Vérification et tests
+
+Les tests disponibles comprennent des tests Python et des parcours de navigateur. Depuis la racine :
 
 ```powershell
 python -m unittest discover -s tests
+node --test tests/test_regie_navigateur.cjs
 ```
 
-**129 tests Python passent** le 21/12/2026 (contrat, cartes, timeline, transcription, gabarits de texte, régie, références de
-style, sélecteur de runtime, pont orchestrateur et optimisations). Les 11 parcours Playwright de la régie
-(`node --test tests/test_regie_navigateur.cjs`) avaient été vérifiés le 04/12/2026 ; lors de la passe du 21/12/2026 sur le PC de
-développement, ils ont produit des timeouts intermittents (lecture vidéo/attente Chromium), à relancer sur un poste stable.
+Le second parcours nécessite les outils de navigateur et dépendances correspondants. Un test doit être exécuté sur le poste concerné avant d'affirmer qu'il passe : les résultats peuvent varier selon les runtimes installés et la machine.
 
-Une vraie prise de 2 min 02 (360×640) est versionnée dans `cycle_reel/` avec l'accord du créateur. Le cycle a été mené au
-bout et validé le 01/12/2026 :
+Pour inspecter les runtimes :
 
-- **Dérush v3** : 121,94 s → 97,74 s, 47 morceaux, 17 jointures, porte passée avec les compteurs explicitement acceptés.
-- **Montage v1** : aperçu 9:16 validé, puis **v2** avec les 19 sous-titres du studio, validé aussi.
-- Résultat 9:16 : `cycle_reel/etapes/monter/v2/apercu.mp4`, 404×720@30, 97,74 s, −13,9 LUFS.
-- **Montage v3 en 16:9** : `scenes.json` en 1920×1080, caméra `prise-large.mp4` (image verticale entière sur fond flou),
-  aperçu 1280×720 et master 1920×1080@30, 97,744 s. Revue répondue : deux retouches (sous-titres plus courts et plus haut).
-- **Montage v4 en 16:9** : sous-titres **2–3 mots par ligne**, position plus haute, entrée franche, `st-s09` corrigé.
-  Aperçu et master 1920×1080@30 rendus, porte ouverte (97,744 s, synchro 0,01 s, −13,9 LUFS, aucun noir/gel/flash) ;
-  **la revue humaine de v4 reste à faire**.
-- Whisper est transcrit par `ggml-small` à 16 threads : 97,7 s d'audio en 33,6 s sur le PC de développement.
+```powershell
+python bin\yi runtime etat
+python bin\yi runtime choisir --besoins module_dom,sous_titres_mots
+```
 
-Une limite connue, à ne pas présenter comme résolue : la prise d'origine contient déjà des textes incrustés. Le karaoké
-du bas est sorti du cadre par un recadrage de la caméra ; la bulle de l'auteur en haut (0–2,5 s) n'est pas effaçable
-proprement (delogo et resserrement essayés), donc les sous-titres du studio ne commencent qu'à 2,5 s.
+## État, limites et feuille de route
 
-Seuls les livrables et les journaux sont versionnés : les artefacts régénérables (`travail/`, `renders/`, `cache/`,
-`apercu.mp4`, caméra recadrée…) sont ignorés par git, soit environ 450 Mo qui ne doivent pas entrer dans l'historique.
-Seul `.env` contient des secrets et reste hors du dépôt.
+- **Présent dans le dépôt :** pack de workflows, commande Python `yi`, contrat de dossier vidéo, transcription/dérush, assemblage, contrôles et régie locale.
+- **Rendu :** le moteur motion DOM du studio et FFmpeg sont disponibles et testés. Des kits de démonstration Remotion et HyperFrames ont été rendus, mais ces moteurs ne sont pas branchés au sélecteur de runtime et ne sont pas vérifiés sur d'autres postes.
+- **Limite importante :** un cycle réel ne démontre pas encore tout le motion design avancé (interfaces animées, inserts et compositions élaborées). Ne pas confondre sous-titres et preuve de ce niveau de production.
+- **À construire ou à prouver :** plusieurs capacités figurant dans la vision et la roadmap, notamment des adaptateurs d'images/veille et un cycle réel avec motion design avancé.
 
-## Structure du dépôt
+Dans la documentation, **détecté** signifie qu'un outil a été repéré, **disponible** qu'il peut être appelé sur le poste, **testé** qu'un cas concret a été exécuté, et **opérationnel** que sa qualité et sa stabilité conviennent au cas d'usage. La présence d'un outil ne prouve pas les statuts suivants.
+
+L'état détaillé et les priorités évoluent : voir [`docs/ETAT_ET_ROADMAP.md`](docs/ETAT_ET_ROADMAP.md), [`docs/VISION.md`](docs/VISION.md) et [`docs/REGISTRE_CAPACITES.md`](docs/REGISTRE_CAPACITES.md).
+
+## Confidentialité et principes de production
+
+- **Local d'abord :** l'objectif est de traiter les médias sur le poste local. Une intégration ou un appel externe n'est pas automatiquement sans risque.
+- **Consentement avant transfert :** demander une autorisation explicite avant d'envoyer des médias, données personnelles ou contenus de projet à un service externe, et vérifier les coûts et règles du fournisseur.
+- **Secrets :** garder les clés dans un `.env` local ignoré par Git ; utiliser `.env.example` comme modèle sans valeur réelle.
+- **Validation humaine :** les décisions éditoriales, créatives, l'export final et toute publication restent sous le contrôle du créateur.
+- **Sources et licences :** attribuer les ressources utilisées et vérifier les licences des composants tiers dans [`THIRD_PARTY.md`](THIRD_PARTY.md).
+
+## Carte du dépôt
 
 ```text
-Yi-studio/
-├─ AGENTS.md / CLAUDE.md       consignes pour les agents
-├─ README.md / INSTALLATION.md
-├─ docs/                        CONTRAT.md, ARCHITECTURE.md, ARCHITECTURE_CIBLE_V1.md, OUTILS.md, REFERENCES.md,
-│                               VISION.md, ETAT_ET_ROADMAP.md, REGISTRE_CAPACITES.md, POSTE_DE_TRAVAIL.md,
-│                               PLAN_ADOPTION_OPENMONTAGE.md, DELEGATION.md
-├─ THIRD_PARTY.md              origine des briques tierces
-├─ yi_agent.py                 orchestrateur API
-├─ bin/yi                      point d'entrée de la commande yi
-├─ yi/                         noyau Python : média, dérush, montage, rendu…
-├─ yi/regie_statique/          page de la régie, modules JS et tiers servis en local
-├─ skills/ et agents/          skills et agents du pack
-├─ tests/                      tests unitaires et fabriques de médias
-├─ references/                 références locales, ignorées par git
-└─ cycle_reel/                 essai de la vraie prise (vidéo, journaux, transcript)
+bin/yi                 Point d'entrée CLI
+yi/                    Noyau du studio : dérush, montage, rendu, régie, runtimes
+yi_agent.py            Orchestrateur API facultatif
+skills/                Workflows de production et fiches de style
+agents/                Rôles spécialisés du pack
+tests/                 Tests unitaires et tests navigateur
+docs/                  Vision, architecture, contrats, outils, état et références
+cycle_reel/            Exemple de cycle vidéo versionné
 ```
 
-## Prochaine étape (V1 Shorts)
+## Documentation et contribution
 
-1. Faire la revue humaine de v4 (`cycle_reel/etapes/monter/v4/final.mp4`) et appliquer les retours éventuels.
-2. Reprendre la tâche déléguée **D1** (`docs/DELEGATION.md`) : analyser Download 3 avec REA-Video sur un PC plus performant,
-   produire `skills/monter/bibliotheque/download-3/` et mettre à jour `docs/REFERENCES.md` et `docs/ETAT_ET_ROADMAP.md`.
-3. Convertir les observations en éléments structurés, brancher au moins un vrai gabarit motion/UI/insert/son dans `scenes.json`,
-   produire et faire valider un cycle réel avec ces éléments.
-4. Ensuite seulement : adaptateurs d'images et veille YouTube, vidéo longue, voix off, preuves, publication.
+- [Vision et principes](docs/VISION.md)
+- [Architecture du dépôt](docs/ARCHITECTURE.md) · [contrat des dossiers vidéo](docs/CONTRAT.md)
+- [Installation et outils](INSTALLATION.md) · [outils et portabilité](docs/OUTILS.md)
+- [État réel et feuille de route](docs/ETAT_ET_ROADMAP.md) · [registre des capacités](docs/REGISTRE_CAPACITES.md)
+- [Consignes pour les agents et contributeurs](AGENTS.md)
+- [Attribution et licences tierces](THIRD_PARTY.md)
 
-## Garde-fous
-
-- Aucune publication sans validation explicite du créateur.
-- Chaque information publiée doit avoir une source.
-- Pas de visage réel généré ou modifié par IA ; une voix n'est clonée qu'avec autorisation écrite consignée.
-- Les clés restent dans `.env`, ignoré par git ; `.env.example` sert de modèle sans valeur réelle.
-- La prise d'essai de `cycle_reel/` est versionnée avec l'accord du créateur ; les autres médias personnels ne le sont pas.
-
-Voir `THIRD_PARTY.md` pour l'origine des briques tierces.
+Avant de modifier le projet, lis [`AGENTS.md`](AGENTS.md), puis les documents qui correspondent au changement. Garde les capacités réellement vérifiées distinctes des candidats et de la feuille de route ; mets à jour la documentation et les tests associés à toute évolution.
