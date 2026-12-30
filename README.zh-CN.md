@@ -43,7 +43,7 @@ YI Studio 帮助创作者将原始视频素材转化为可审阅的成片：转�
 ### 制作流程
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["视频素材"] --> B["转录<br/>与粗剪"]
     B --> C["场景<br/>与编辑决策"]
     C --> D["剪辑<br/>与渲染"]

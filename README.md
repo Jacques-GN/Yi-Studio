@@ -43,7 +43,7 @@ Ce n'est pas encore une plateforme cloud, un éditeur vidéo généraliste ou un
 ### Flux de production
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["Rushes"] --> B["Transcription<br/>et dérush"]
     B --> C["Scènes<br/>et décisions"]
     C --> D["Montage<br/>et rendu"]

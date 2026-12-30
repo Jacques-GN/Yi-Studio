@@ -43,7 +43,7 @@ This is not yet a cloud platform, general-purpose video editor, or automated pub
 ### Production pipeline
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["Footage"] --> B["Transcription<br/>and rough cut"]
     B --> C["Scenes<br/>and decisions"]
     C --> D["Edit<br/>and render"]

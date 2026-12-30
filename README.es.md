@@ -43,7 +43,7 @@ Todavía no es una plataforma en la nube, un editor de vídeo generalista ni un 
 ### Flujo de producción
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["Material de vídeo"] --> B["Transcripción<br/>y montaje preliminar"]
     B --> C["Escenas<br/>y decisiones"]
     C --> D["Edición<br/>y renderizado"]
