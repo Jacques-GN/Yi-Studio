@@ -28,13 +28,14 @@ export const LineChart: React.FC<{
         strokeDasharray={len}
         strokeDashoffset={len * (1 - clamped)}
       />
+      <circle cx={146} cy={8} r={6 * clamped} fill={color} />
     </svg>
   );
 };
 
 /**
- * Barres verticales « Ta facture » (Download 4) : 9 barres arrondies à contour
- * noir 3 px, hachures diagonales grises, qui montent en cascade (≈ 0,2 s d'écart).
+ * Barres verticales « Ta facture » (Download 4) : 8 barres arrondies à contour
+ * noir 3 px, hachures diagonales grises, qui montent en cascade.
  */
 export const BarChart: React.FC<{
   bars?: number[];
@@ -43,19 +44,10 @@ export const BarChart: React.FC<{
   /** Frame relative de départ de la cascade. */
   startFrame?: number;
   staggerFrames?: number;
-  /** Rayon des coins (px). 10 = petits rectangles arrondis comme la référence. */
-  radius?: number;
-}> = ({
-  bars = [0.164, 0.192, 0.226, 0.288, 0.377, 0.5, 0.658, 0.808, 0.993],
-  width = 492,
-  height = 146,
-  startFrame = 0,
-  staggerFrames = 8,
-  radius = 10,
-}) => {
+}> = ({bars = [0.22, 0.3, 0.26, 0.42, 0.5, 0.64, 0.8, 1], width = 470, height = 190, startFrame = 0, staggerFrames = 2}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const gap = 12;
+  const gap = 14;
   const bw = (width - gap * (bars.length - 1)) / bars.length;
   return (
     <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`}>
@@ -66,15 +58,13 @@ export const BarChart: React.FC<{
       </defs>
       {bars.map((v, i) => {
         const local = frame - startFrame - i * staggerFrames;
-        // Chaque barre monte depuis une petite hauteur (comme la référence) puis atteint sa taille finale.
-        const p = spring({frame: Math.max(0, local), fps, config: {damping: 14, stiffness: 170, mass: 0.6}, durationInFrames: 12});
-        const grow = interpolate(local, [0, 8], [0.45, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-        const h = Math.max(0, (height - 6) * v * p * grow);
+        const p = spring({frame: Math.max(0, local), fps, config: {damping: 12, stiffness: 150, mass: 0.6}, durationInFrames: 16});
+        const h = Math.max(0, (height - 6) * v * p);
         const x = i * (bw + gap);
         const y = height - h;
         return (
           <g key={i} opacity={local < 0 ? 0 : 1}>
-            <rect x={x} y={y} width={bw} height={h} rx={Math.min(radius, h / 2)} fill="url(#hatchD4)" stroke={COLORS.d4.ink} strokeWidth={3} />
+            <rect x={x} y={y} width={bw} height={h} rx={bw / 2} fill="url(#hatchD4)" stroke={COLORS.d4.ink} strokeWidth={3} />
           </g>
         );
       })}

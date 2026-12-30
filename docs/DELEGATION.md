@@ -151,8 +151,7 @@ Le noter honnêtement (outil absent, licence, matériel, vidéo introuvable), in
 - **Fiche** : `skills/monter/bibliotheque/download-4/`. **Données** : `docs/rapport-references/data/download-4.json`.
 - **Résultat** : 44,10 s, 3 plans rea, 6 SFX, musique 129,2 BPM Fa M, verdict « code 100 % » confirmé par la revue visuelle.
 - **Exemple complet livré** (en plus de la fiche) : kit Remotion `docs/rapport-references/remotion/src/scenes/Download4.tsx` et
-  composition HyperFrames `docs/rapport-references/hyperframes/` (non exécutés dans cette mission ; kits exécutés et rendus ensuite le
-  29/12/2026, comparés image par image à la référence — voir rapport §5 et §6).
+  composition HyperFrames `docs/rapport-references/hyperframes/` (non exécutés dans cette mission).
 - **Limites** : whisper a écrit « Versel » (→ Vercel) et « 96 000 » (l'écran affiche 96 280) ; le SRT n'existe qu'en `.srt`.
 - **Détail** : `docs/RAPPORT_RETRO_INGENIERIE_REFERENCES.md` §4.4, §5 et §6.
 

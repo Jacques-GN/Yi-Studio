@@ -29,7 +29,7 @@ Versions constatées le 17/12/2026 sur le PC de développement (Windows 11, Core
 Le socle doit produire une vidéo du genre de `Download 2` (motion code), `Download 3` (face caméra + UI) et `Download 5`
 (habillage texte, sous-titres, son ; le rendu 3D lui-même demande Blender).
 
-## Runtimes de composition (candidats ; kits de démonstration testés le 29/12/2026)
+## Runtimes de composition (candidats, non installés)
 
 Le registre `yi/runtimes.py` (`python bin\yi runtime etat`) déclare les moteurs et leurs capacités. Il ne sonde que ce qui est
 déjà présent, sans rien installer.
@@ -38,8 +38,8 @@ déjà présent, sans rien installer.
 |---|---|---|---|
 | Motion DOM (studio) | disponible, testé | MIT (code du studio) | compositions HTML/CSS/JS, sous-titres, textes, sons calés |
 | FFmpeg | disponible, testé | GPL/LGPL selon le build | traitement média (découpe, transcodage, muxage, audio, sous-titres) |
-| Remotion | candidat : kit de démonstration exécuté le 29/12/2026 (typecheck + rendu Download 4, 4.0.552) ; moteur non branché dans `yi/runtimes.py`, non testé sur un autre poste | licence commerciale Remotion : gratuite pour un individu ou une société de 3 salariés au plus, payante au-delà | compositions React structurées, UI, avatar |
-| HyperFrames | candidat : kit de démonstration exécuté le 29/12/2026 (lint + rendu Download 4, 0.10.80 via `npx`), GSAP par CDN ; moteur non branché dans `yi/runtimes.py`, non testé sur un autre poste | Apache-2.0 (paquet npm `hyperframes`, dépôt `heygen-com/hyperframes`) | HTML/CSS/GSAP, typographie cinétique, motion web |
+| Remotion | absent, non testé | licence commerciale Remotion : gratuite pour un individu ou une société de 3 salariés au plus, payante au-delà | compositions React structurées, UI, avatar |
+| HyperFrames | absent, non testé | Apache-2.0 (paquet npm `hyperframes`, dépôt `heygen-com/hyperframes`) | HTML/CSS/GSAP, typographie cinétique, motion web |
 
 Installer Remotion ou HyperFrames exige l'accord du créateur et un test comparatif sur un même brief avant adoption
 (`docs/REGISTRE_CAPACITES.md` §6). Aucun repli silencieux : `yi runtime choisir --besoins …` bloque (code 5) avec le conseil

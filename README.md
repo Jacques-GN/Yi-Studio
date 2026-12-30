@@ -39,8 +39,7 @@ le montage, les textes et les rendus, puis demande une validation avant les déc
 - **Le sélecteur de runtime** (`yi/runtimes.py`, `python bin\yi runtime etat|choisir`) : registre unique motion DOM (studio), Remotion,
   HyperFrames et FFmpeg ; choix déterministe et traçable par scène, repli explicite seulement si un autre moteur couvre tous les
   besoins, sinon blocage (code 5) avec le conseil d'installation. Motion DOM et FFmpeg sont disponibles et testés ; Remotion et
-  HyperFrames sont candidats : leurs kits de démonstration (Download 4) ont été installés et rendus sur le poste de développement le
-  29/12/2026, mais les moteurs ne sont pas branchés dans le sélecteur ni testés sur un autre poste.
+  HyperFrames sont candidats, non installés ni testés.
 
 Le dossier `references/kit-short-viral/` est une **référence locale ignorée par git**, pas une copie intégrée au pack.
 L'écran de revue web existe (voir `yi regie` ci-dessus) ; les adaptateurs d'images et la veille restent à construire.

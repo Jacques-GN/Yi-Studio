@@ -15,7 +15,7 @@
   --blue-soft: #eaf2ff;
   --blue-fade: #c7dafc;
   --card-shadow: 0 12px 40px rgba(16, 24, 40, 0.1);
-  --sans: Inter, "Segoe UI", Arial, sans-serif;
+  --sans: Inter, Manrope, "Segoe UI", Arial, sans-serif;
   --serif: "Playfair Display", Georgia, "Times New Roman", serif;
   --mono: "JetBrains Mono", "Courier New", monospace;
 }
@@ -46,19 +46,6 @@ html, body {
   height: 1280px;
   overflow: hidden;
 }
-/* Ordre d'empilement : les scènes en fondu passent au-dessus des scènes opaques
-   (Hook sur Cara, Why sur Cara, Platform sur Cloudflare, Compare qui s'efface sur CTA). */
-#scene-hook { z-index: 12; }
-#scene-why { z-index: 10; }
-#scene-platform { z-index: 10; }
-#scene-cta { z-index: 10; }
-#scene-compare { z-index: 11; }
-#s8-grad {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 560px, rgba(199, 218, 252, 0.96) 100%);
-  opacity: 0;
-}
 
 /* ---------- fonds quadrillés ---------- */
 .paper {
@@ -79,7 +66,7 @@ html, body {
 .paper.fade {
   background-color: var(--paper);
   background-image:
-    linear-gradient(to bottom, rgba(255, 255, 255, 0) 560px, rgba(199, 218, 252, 0.96) 100%),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0) 520px, rgba(199, 218, 252, 0.96) 100%),
     linear-gradient(to right, #d5e0f5 1.5px, transparent 1.5px),
     linear-gradient(to bottom, #d5e0f5 1.5px, transparent 1.5px);
   background-size: 100% 1280px, 48px 48px, 48px 48px;
@@ -92,6 +79,7 @@ html, body {
   border-radius: 20px;
   box-shadow: var(--card-shadow);
 }
+.card.dark-card { background: #171a21; color: #fff; box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45); }
 .card-pad { padding: 26px 28px; }
 
 /* ---------- textes utilitaires ---------- */
@@ -101,7 +89,6 @@ html, body {
 .label { font-size: 24px; font-weight: 700; }
 .serif { font-family: var(--serif); font-style: italic; font-weight: 700; }
 .blue { color: var(--blue); }
-.mono { font-family: var(--mono); font-weight: 500; font-size: 18px; }
 
 .pill {
   display: inline-flex;
@@ -116,33 +103,24 @@ html, body {
   line-height: 1;
   white-space: nowrap;
 }
-.pill.dark { background: var(--ink); }
+.pill.dark { background: #111214; }
 .pill.light { background: #fff; color: var(--ink); border: 1.5px solid #e3e6eb; }
 .pill.outline { background: var(--blue-box); color: var(--blue); border: 2px solid var(--blue); }
-
-.soft-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
+.stamp {
+  display: inline-block;
+  padding: 8px 16px;
+  border: 4px solid var(--blue);
+  border-radius: 8px;
+  color: var(--blue);
+  font-weight: 900;
+  font-size: 20px;
+  transform: rotate(-6deg);
   background: #fff;
-  border: 1.5px solid #e7eaef;
-  border-radius: 999px;
-  box-shadow: 0 4px 12px rgba(16, 24, 40, 0.06);
-  font-weight: 600;
-  color: var(--ink);
-  line-height: 1;
-  white-space: nowrap;
 }
-.soft-pill.outline-soft { background: var(--blue-box); color: var(--blue); border-color: var(--blue); }
 
 /* ---------- logo Vercel / Cloudflare / Claude ---------- */
-.vercel { display: inline-flex; align-items: center; gap: 24px; font-weight: 800; letter-spacing: -0.055em; color: #000; line-height: 1; }
-.tile-sm {
-  width: 48px; height: 48px; border-radius: 16px; background: #fff;
-  box-shadow: 0 8px 22px rgba(16, 24, 40, 0.1);
-  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
-}
-.inv-head { display: flex; align-items: center; gap: 12px; }
+.vercel { display: inline-flex; align-items: center; gap: 18px; font-weight: 800; letter-spacing: -0.055em; color: #000; }
+.cursor-arrow { position: absolute; width: 44px; height: 44px; }
 
 /* ---------- mascotte ---------- */
 .mascot {
@@ -156,7 +134,7 @@ html, body {
 .mascot.invert { color: #fff; }
 
 /* ---------- captions mot à mot ---------- */
-#captions { position: absolute; inset: 0; pointer-events: none; z-index: 30; }
+#captions { position: absolute; inset: 0; pointer-events: none; }
 .cap-clip { position: absolute; inset: 0; }
 .cap {
   position: absolute;
@@ -185,7 +163,7 @@ html, body {
   border-radius: 10px;
   padding: 1px 9px 3px;
 }
-.cap.dark .w.box { background: #1a2842; border-color: var(--blue); color: #fff; }
+.cap.dark .w.box { background: transparent; border-color: var(--blue); color: #fff; }
 .cap .w.serif {
   font-family: var(--serif);
   font-style: italic;
@@ -196,106 +174,96 @@ html, body {
 .cap .w.box.serif { font-family: var(--sans); font-style: normal; color: var(--ink); }
 
 /* ======================= SCÈNE 1 — HOOK ======================= */
-#s1-logo { position: absolute; left: 0; top: 395px; width: 720px; display: flex; justify-content: center; }
-#s1-invoice { left: 174px; top: 660px; width: 376px; padding: 24px 26px; }
+#s1-logo { position: absolute; left: 0; top: 300px; width: 720px; display: flex; justify-content: center; }
+#s1-invoice { left: 112px; top: 560px; width: 360px; display: flex; align-items: center; gap: 14px; padding: 22px 26px; }
+.inv-icon { width: 54px; height: 54px; border-radius: 14px; background: var(--blue-box); display: flex; align-items: center; justify-content: center; }
 #s1-mascot-big { position: absolute; left: 230px; top: 250px; width: 260px; height: 310px; }
 
 /* ======================= SCÈNE 2 — CARA ======================= */
-#s2-badge { position: absolute; left: 84px; top: 323px; background: #fff; color: var(--ink); font-weight: 700; font-size: 24px; padding: 8px 18px; border-radius: 999px; line-height: 1.1; }
-#s2-cara { left: 84px; top: 375px; width: 516px; height: 226px; display: flex; padding: 22px 28px; color: var(--ink); background: #fff; }
-#s2-cara .big-num { font-size: 54px; font-weight: 600; letter-spacing: -0.02em; margin-top: 6px; line-height: 1.08; }
-#s2-cara .pill { font-size: 19px; font-weight: 700; padding: 6px 14px; line-height: 1.1; }
-#s2-invoice { left: 84px; top: 617px; width: 516px; height: 153px; padding: 20px 28px; }
-#s2-invoice .big-num { font-size: 56px; letter-spacing: -0.03em; margin-top: 2px; }
+#s2-badge { position: absolute; left: 84px; top: 323px; background: var(--blue); color: #fff; font-weight: 700; font-size: 24px; padding: 8px 18px; border-radius: 10px; }
+#s2-cara { left: 84px; top: 375px; width: 516px; height: 226px; display: flex; padding: 26px 28px; color: #fff; background: #171a21; box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45); }
+#s2-cara .big-num { font-size: 60px; margin-top: 10px; }
+#s2-spark { position: absolute; right: 26px; bottom: 30px; }
+#s2-invoice { left: 84px; top: 617px; width: 516px; height: 153px; display: flex; align-items: center; justify-content: space-between; padding: 22px 28px; }
+#s2-invoice .big-num { font-size: 54px; }
+.s2-foot { position: absolute; left: 0; bottom: 66px; width: 720px; text-align: center; font-size: 19px; color: #5f6670; }
 
 /* ======================= SCÈNE 3 — POURQUOI ======================= */
-#s3-why { position: absolute; left: 0; top: 314px; width: 720px; text-align: center; font-family: var(--serif); font-weight: 700; font-size: 72px; line-height: 1; }
-#s3-why .blue { color: var(--blue); }
+#s3-why { position: absolute; left: 0; top: 310px; width: 720px; text-align: center; font-family: var(--serif); font-weight: 700; font-size: 110px; }
 #s3-why .q { color: var(--ink); }
-.plan { padding: 18px 20px; color: var(--ink); }
-.plan-head { display: flex; align-items: center; gap: 12px; }
-.plan-name { font-size: 28px; font-weight: 700; letter-spacing: -0.02em; }
-.plan-pill { margin-top: 14px; padding: 8px 14px; font-size: 19px; }
-.plan-price { display: flex; align-items: baseline; gap: 6px; margin-top: 14px; }
-.plan-price .amt { font-size: 36px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; }
-.plan-price .per { font-size: 21px; font-weight: 500; color: var(--ink-soft); }
-#s3-gratuit { left: 84px; top: 337px; width: 262px; height: 158px; }
-#s3-pro { left: 362px; top: 337px; width: 258px; height: 158px; }
+#s3-gratuit, #s3-pro { top: 340px; width: 250px; height: 155px; padding: 20px 22px; }
+#s3-gratuit { left: 84px; }
+#s3-pro { left: 364px; width: 250px; }
+.mini-vercel { width: 54px; height: 54px; border-radius: 14px; background: #f4f6f9; display: flex; align-items: center; justify-content: center; }
+.chip-perso { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; background: #f4f6f9; border-radius: 999px; padding: 5px 12px; font-size: 19px; font-weight: 600; color: #555b63; }
 
 /* ======================= SCÈNE 3 bis — FACTURE ======================= */
-#s3b-bars { left: 84px; top: 535px; width: 534px; height: 275px; padding: 22px 26px; }
-#s3b-bars .muted { font-weight: 500; }
-#s3b-pill { position: absolute; right: 22px; top: 14px; }
-#s3b-pill .pill { font-size: 24px; padding: 11px 20px; }
-#s3b-chart { position: absolute; left: 28px; bottom: 16px; }
+#s3b-bars { left: 84px; top: 535px; width: 532px; height: 277px; padding: 22px 26px; }
+#s3b-bars svg { margin-top: 10px; }
+#s3b-pill { position: absolute; right: 30px; top: 14px; }
 
 /* ======================= SCÈNE 4 — CLOUDFLARE ======================= */
-#s4-tile { position: absolute; left: 88px; top: 330px; width: 112px; height: 112px; border-radius: 28px; background: #fff; box-shadow: 0 12px 34px rgba(16, 24, 40, 0.12); display: flex; align-items: center; justify-content: center; }
-#s4-word { position: absolute; left: 220px; top: 360px; font-weight: 700; font-size: 48px; letter-spacing: -0.035em; color: var(--ink); line-height: 1; }
-#s4-pill { position: absolute; left: 220px; top: 410px; transform-origin: left center; }
-#s4-pill .pill { font-size: 19px; font-weight: 600; padding: 11px 16px; }
-#s4-pill .serif { font-size: 22px; }
-#s4-main { left: 88px; top: 484px; width: 530px; height: 134px; padding: 18px 26px; }
-#s4-chips { position: absolute; left: 88px; top: 646px; display: flex; gap: 26px; }
-#s4-chips .soft-pill { font-size: 21px; padding: 11px 18px 11px 14px; }
-#s4-unlim { position: absolute; left: 88px; top: 700px; transform-origin: left center; }
-#s4-unlim .pill { font-size: 22px; font-weight: 800; padding: 11px 20px; gap: 8px; }
-#s4-invoice { left: 300px; top: 705px; width: 318px; height: 148px; padding: 20px 24px; }
-/* Pilule hors carte (frère de #s4-invoice) : mêmes coordonnées que dans la carte
-   (carte left 300 + width 318 - right 20 = 598 -> right 122 ; top 705 + height 148 - bottom 20 = 833 -> bottom 447) */
-#s4-surprise { position: absolute; right: 122px; bottom: 447px; background: var(--ink); color: #fff; font-weight: 700; font-size: 22px; line-height: 1; padding: 12px 17px; border-radius: 999px; white-space: nowrap; transform-origin: 80% 50%; }
+#s4-head { position: absolute; left: 0; top: 318px; width: 720px; display: flex; flex-direction: column; align-items: center; }
+#s4-logo { display: flex; align-items: center; gap: 22px; font-weight: 700; font-size: 64px; letter-spacing: -0.035em; color: var(--ink); }
+#s4-logo .tile { width: 112px; height: 112px; border-radius: 26px; background: #fff; box-shadow: var(--card-shadow); display: flex; align-items: center; justify-content: center; }
+#s4-pill { margin-top: 26px; padding: 12px 24px; font-size: 24px; }
+#s4-main { left: 90px; top: 485px; width: 540px; height: 150px; padding: 22px 28px; }
+#s4-main .big-num { font-size: 62px; }
+#s4-chips { display: flex; gap: 12px; margin-top: 16px; align-items: center; }
+#s4-invoice { left: 360px; top: 690px; width: 252px; height: 96px; display: flex; align-items: center; justify-content: space-between; padding: 14px 20px; }
+#s4-invoice .big-num { font-size: 40px; color: var(--blue); }
+#s4-badge-inf { background: #fff; border: 1.5px solid #e7eaef; border-radius: 999px; padding: 9px 16px; font-size: 21px; font-weight: 600; }
+#s4-badge-ill { background: var(--blue-box); color: var(--blue); border: 2px solid var(--blue); border-radius: 999px; padding: 7px 14px; font-size: 20px; font-weight: 800; }
+#s4-caret { color: var(--blue); font-weight: 400; }
 
 /* ======================= SCÈNE 5 — UNE SEULE PLATEFORME ======================= */
-#s5-card { left: 88px; top: 327px; width: 532px; height: 276px; padding: 26px 28px; }
-.s5-head { display: flex; align-items: center; gap: 12px; font-size: 38px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; color: var(--ink); }
-#s5-chips { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; margin-top: 19px; }
-#s5-chips .chip { font-size: 25px; font-weight: 600; padding: 10px 18px 10px 14px; gap: 8px; }
-#s5-badge { position: absolute; left: 287px; top: 577px; }
-#s5-badge span { display: inline-block; background: #fff; border: 3px solid var(--blue); border-radius: 14px; padding: 8px 16px; font-weight: 800; font-size: 27px; line-height: 1.1; letter-spacing: 0.01em; color: var(--blue); white-space: nowrap; box-shadow: 0 8px 20px rgba(16, 24, 40, 0.08); }
-#s5-comptes { left: 88px; top: 665px; width: 532px; height: 130px; padding: 22px 24px; }
-#s5-comptes .muted { line-height: 1; }
-.comptes-row { position: relative; display: flex; gap: 14px; margin-top: 26px; }
-.comptes-row i { width: 87px; height: 44px; border-radius: 10px; background: #f1f3f6; border: 1.5px solid #e1e5ea; display: flex; align-items: center; justify-content: center; }
-#s5-strike { position: absolute; left: -11px; top: -8px; width: 503px; height: 7px; border-radius: 4px; background: var(--ink); transform: scaleX(0); transform-origin: left center; }
+#s5-head { position: absolute; left: 90px; top: 110px; display: flex; align-items: center; gap: 12px; font-size: 36px; font-weight: 700; letter-spacing: -0.03em; }
+#s5-chips { position: absolute; left: 90px; top: 380px; display: flex; flex-direction: column; gap: 16px; }
+.chip-row { display: flex; align-items: center; gap: 14px; }
+.chip-ico { width: 58px; height: 58px; border-radius: 16px; background: #fff; box-shadow: 0 8px 24px rgba(16, 24, 40, 0.1); display: flex; align-items: center; justify-content: center; font-weight: 800; color: var(--blue); font-size: 24px; }
+.chip-txt { background: #fff; border-radius: 16px; padding: 14px 24px; box-shadow: 0 8px 24px rgba(16, 24, 40, 0.08); font-size: 32px; font-weight: 700; min-width: 330px; }
+#s5-badge { position: absolute; left: 0; top: 578px; width: 720px; display: flex; justify-content: center; }
+#s5-badge span { border: 3px solid var(--blue); border-radius: 12px; padding: 12px 22px; font-weight: 800; font-size: 30px; color: var(--blue); background: rgba(255, 255, 255, 0.85); }
+#s5-comptes { left: 88px; top: 675px; width: 532px; padding: 18px 24px; height: 125px; }
+.comptes-top { display: flex; justify-content: space-between; align-items: center; }
+.avatars { display: flex; align-items: center; gap: 0; margin-top: 14px; }
+.avatars i { width: 38px; height: 38px; border-radius: 50%; background: #e9ecf1; border: 2px solid #fff; margin-left: -8px; }
+.avatars i:first-child { margin-left: 0; }
+.bar-track { flex: 1; height: 12px; border-radius: 999px; background: #eef1f5; overflow: hidden; margin-left: 16px; }
+.bar-fill { display: block; height: 100%; width: 0; background: var(--ink); border-radius: 999px; }
 
 /* ======================= SCÈNE 6 — CLAUDE ======================= */
-#s6-claude { left: 90px; top: 328px; width: 530px; height: 217px; padding: 22px 26px; }
-#s6-claude-top { display: flex; justify-content: space-between; align-items: flex-start; }
-.claude-word { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 34px; letter-spacing: -0.03em; line-height: 1; color: var(--ink); }
-.s6-pills { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; margin-top: 2px; }
-.s6-pills .soft-pill { font-size: 20px; padding: 8px 14px; }
-.s6-pills .outline-soft { padding: 7px 14px; }
-#s6-prompt { margin-top: 16px; font-size: 27px; font-weight: 600; line-height: 1.28; letter-spacing: -0.03em; color: var(--ink); }
-#s6-caret { color: var(--blue); font-weight: 400; }
-#s6-create { left: 90px; top: 575px; width: 530px; height: 215px; padding: 20px 26px; }
-.check-row { display: flex; align-items: center; gap: 12px; height: 38px; font-size: 26px; font-weight: 700; color: var(--ink); }
-.check-row svg { width: 28px; height: 28px; flex-shrink: 0; }
-#s6-link { margin-left: auto; font-size: 18px; padding: 9px 14px; gap: 7px; }
-#s6-zero { position: absolute; right: 26px; bottom: -30px; background: var(--blue); color: #fff; font-weight: 800; font-size: 28px; line-height: 1; border-radius: 999px; padding: 12px 20px; display: inline-block; }
+#s6-claude { left: 90px; top: 328px; width: 530px; height: 217px; padding: 26px 28px; }
+#s6-claude-top { display: flex; justify-content: space-between; align-items: center; }
+#s6-claude .claude-word { display: inline-flex; align-items: center; gap: 14px; font-weight: 600; font-size: 46px; letter-spacing: -0.03em; }
+#s6-prompt { margin-top: 16px; font-size: 29px; font-weight: 600; line-height: 1.28; letter-spacing: -0.01em; min-height: 38px; }
+#s6-create { left: 90px; top: 545px; width: 530px; height: 214px; padding: 22px 28px; }
+.check-row { display: flex; align-items: center; gap: 12px; margin-top: 8px; font-size: 25px; font-weight: 600; }
+.check-row svg { width: 28px; height: 28px; }
+#s6-created-bottom { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; }
+#s6-zero { background: var(--blue); color: #fff; font-weight: 800; font-size: 24px; border-radius: 999px; padding: 8px 18px; transform: rotate(-5deg); display: inline-block; }
 
 /* ======================= SCÈNE 7 — COMPARATIF ======================= */
-.compare-card { display: flex; flex-direction: column; align-items: center; text-align: center; }
-#s7-vercel { left: 90px; top: 372px; width: 256px; height: 262px; padding: 24px 18px; }
-#s7-cloudflare { left: 349px; top: 361px; width: 278px; height: 280px; padding: 26px 18px; }
-#s7-frame { position: absolute; left: 343px; top: 355px; width: 290px; height: 292px; border-radius: 28px; border: 3px solid var(--blue); }
-#s7-pill { position: absolute; left: 370px; top: 668px; }
-#s7-pill .pill { font-size: 23px; font-weight: 700; padding: 12px 21px; }
-.tile-logo { width: 110px; height: 110px; border-radius: 26px; background: #fff; box-shadow: 0 8px 22px rgba(16, 24, 40, 0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-.card-title { font-size: 30px; font-weight: 700; margin-top: 18px; letter-spacing: -0.03em; color: var(--ink); }
-.card-sub { font-size: 23px; font-weight: 500; margin-top: 2px; }
-#s7-vercel .card-title { font-size: 30px; }
-#s7-cloudflare .card-title { font-size: 32px; }
-.muted-soft { color: var(--ink-muted); }
-#s7-cursor { position: absolute; left: 590px; top: 638px; }
+#s7-vercel { left: 90px; top: 330px; width: 255px; height: 268px; padding: 24px 22px; }
+#s7-cloudflare { left: 364px; top: 330px; width: 255px; height: 268px; padding: 24px 22px; }
+#s7-frame { position: absolute; left: 354px; top: 320px; width: 272px; height: 288px; border-radius: 26px; border: 3px solid var(--blue); }
+#s7-pill { position: absolute; left: 0; top: 660px; width: 720px; display: flex; justify-content: center; }
+#s7-pill .pill { font-size: 26px; padding: 14px 26px; }
+.tile-logo { width: 96px; height: 96px; border-radius: 22px; display: flex; align-items: center; justify-content: center; }
+.card-title { font-size: 34px; font-weight: 700; margin-top: 22px; letter-spacing: -0.03em; }
+.card-sub { font-size: 24px; font-weight: 500; color: var(--ink-soft); margin-top: 4px; }
+#s7-cursor { position: absolute; left: 560px; top: 555px; }
 
 /* ======================= SCÈNE 8 — CTA ======================= */
-#s8-cta { position: absolute; left: 0; top: 305px; width: 720px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
-#s8-comment { font-size: 70px; font-weight: 700; color: var(--ink); letter-spacing: -0.03em; line-height: 1.1; }
-#s8-word { font-size: 71px; font-weight: 700; color: var(--blue); background: var(--blue-soft); border: 3px solid var(--blue); border-radius: 22px; padding: 12px 26px 16px; letter-spacing: -0.02em; line-height: 1; }
+#s8-cta { position: absolute; left: 0; top: 300px; width: 720px; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+#s8-comment { font-size: 66px; font-weight: 700; color: var(--ink); letter-spacing: -0.03em; }
+#s8-word { font-size: 76px; font-weight: 700; color: var(--blue); background: var(--blue-soft); border: 3px solid var(--blue); border-radius: 22px; padding: 10px 32px 16px; letter-spacing: -0.02em; }
 #s8-mascot { position: absolute; left: 230px; top: 708px; width: 260px; height: 300px; }
 #s8-prompt { left: 115px; top: 552px; width: 490px; display: flex; align-items: center; gap: 16px; padding: 20px 24px; }
-#s8-prompt .t { font-size: 32px; font-weight: 700; color: var(--ink); }
+#s8-prompt .t { font-size: 32px; font-weight: 700; }
 #s8-prompt .s { font-size: 21px; color: var(--ink-soft); margin-top: 2px; }
+#s8-sign { position: absolute; left: 0; top: 178px; width: 720px; text-align: center; font-weight: 600; font-size: 44px; color: var(--ink-muted); }
+#s8-sign .serif { color: var(--blue); }
 
 /* éléments masqués au repos : GSAP gère l'apparition */
 [data-anim] { opacity: 0; }

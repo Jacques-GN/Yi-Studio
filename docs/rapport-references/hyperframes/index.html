@@ -39,37 +39,6 @@
       <circle cx="12" cy="12" r="11" fill="#3283FE" />
       <path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
     </symbol>
-    <symbol id="i-receipt" viewBox="0 0 24 24">
-      <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M6 3h12v18l-3-2-3 2-3-2-3 2Z" /><path d="M9 8h6M9 12h6" />
-      </g>
-    </symbol>
-    <symbol id="i-person" viewBox="0 0 24 24">
-      <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-        <circle cx="12" cy="8" r="4" /><path d="M4 21c1-5.5 4-7.5 8-7.5s7 2 8 7.5" />
-      </g>
-    </symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24">
-      <g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round">
-        <circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" />
-      </g>
-    </symbol>
-    <symbol id="i-db" viewBox="0 0 24 24">
-      <g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round">
-        <ellipse cx="12" cy="6" rx="7.5" ry="3" />
-        <path d="M4.5 6v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6M4.5 12v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6" />
-      </g>
-    </symbol>
-    <symbol id="i-file" viewBox="0 0 24 24">
-      <g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M6 3h8l4 4v14H6Z" /><path d="M14 3v4h4" />
-      </g>
-    </symbol>
-    <symbol id="i-image" viewBox="0 0 24 24">
-      <g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="3" y="4" width="18" height="16" rx="3" /><circle cx="8.5" cy="9.5" r="1.6" /><path d="M4 17l5-5 4 4 2.5-2.5L20 17" />
-      </g>
-    </symbol>
     <symbol id="mascot" viewBox="0 0 103 121">
       <g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M19 34c-3-9 3-18 12-19 2-6 10-8 15-5 6-4 15-2 18 4 8 0 14 6 15 13 5 3 6 10 3 15" />
@@ -90,72 +59,72 @@
 <!-- ===================== STAGE HYPERFRAMES ===================== -->
 <div id="stage" data-composition-id="download4" data-start="0" data-width="720" data-height="1280">
 
-  <!-- 1. HOOK — 0,00 -> 3,60 s (fondu de sortie croisé 3,25 -> 3,55 s) -->
-  <section class="scene clip" id="scene-hook" data-start="0" data-duration="3.6" data-track-index="2">
+  <!-- 1. HOOK — 0,00 -> 3,30 s -->
+  <section class="scene clip" id="scene-hook" data-start="0" data-duration="3.3" data-track-index="1">
     <div class="paper"></div>
     <div id="s1-logo" data-anim>
-      <span class="vercel" style="font-size:112px; gap:24px">
+      <span class="vercel" style="font-size:116px; gap:22px">
         <svg width="102" height="89" style="color:#000"><use href="#i-vercel" /></svg>
         Vercel
       </span>
     </div>
     <div id="s1-cursors" data-anim></div>
     <div class="card" id="s1-invoice" data-anim>
-      <div class="inv-head">
-        <svg width="32" height="32" style="color:#0b0c0e"><use href="#i-receipt" /></svg>
-        <span style="font-size:26px;font-weight:700">Facture</span>
+      <div class="inv-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3283FE" stroke-width="2.4" stroke-linecap="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2Z" /><path d="M9 8h6M9 12h6" /></svg>
       </div>
-      <div class="big-num" id="s1-count" style="font-size:54px;margin-top:10px;line-height:1.05">439$</div>
+      <div>
+        <div class="muted" style="font-size:24px">Facture</div>
+        <div class="big-num" id="s1-count" style="font-size:44px">439$</div>
+      </div>
     </div>
     <svg id="s1-mascot-big" data-anim style="position:absolute;left:230px;top:250px;width:260px;height:310px;color:#0b0c0e"><use href="#mascot" /></svg>
     <svg class="mascot" id="s1-mascot-small" data-anim><use href="#mascot" /></svg>
   </section>
 
-  <!-- 2. CARA + FACTURE VERCEL — 3,15 -> 8,50 s (fond sombre) -->
-  <section class="scene clip" id="scene-cara" data-start="3.15" data-duration="5.35" data-track-index="1">
+  <!-- 2. CARA + FACTURE VERCEL — 3,15 -> 8,45 s (fond sombre) -->
+  <section class="scene clip" id="scene-cara" data-start="3.15" data-duration="5.3" data-track-index="1">
     <div class="paper dark"></div>
     <div id="s2-badge" data-anim>2024</div>
-    <div class="card" id="s2-cara" data-anim>
+    <div class="card dark-card" id="s2-cara" data-anim>
       <div style="flex:1">
-        <div class="h2">Cara</div>
-        <div class="muted" style="font-size:22px;margin-top:2px">Utilisateurs</div>
-        <div class="big-num" id="s2-count">40 000</div>
-        <div style="margin-top:8px"><span class="pill">En 1 semaine</span></div>
+        <div class="h2" style="color:#fff">Cara</div>
+        <div class="muted" style="font-size:22px;margin-top:4px">Utilisateurs</div>
+        <div class="big-num" id="s2-count" style="color:#fff">40 000</div>
+        <div style="margin-top:10px"><span class="pill" style="font-size:20px">En 1 semaine</span></div>
       </div>
-      <div style="display:flex;align-items:flex-end">
-        <svg id="s2-spark" width="150" height="96" viewBox="0 0 150 96">
-          <path d="M4 86 C 28 84, 40 66, 58 64 S 88 52, 104 38 S 130 12, 146 8" fill="none" stroke="#E6ECF5" stroke-width="5" stroke-linecap="round" />
-          <path id="s2-spark-path" d="M4 86 C 28 84, 40 66, 58 64 S 88 52, 104 38 S 130 12, 146 8" fill="none" stroke="#6EA8FF" stroke-width="5" stroke-linecap="round" stroke-dasharray="230" stroke-dashoffset="230" />
-        </svg>
-      </div>
+      <svg id="s2-spark" width="150" height="96" viewBox="0 0 150 96">
+        <path d="M4 86 C 28 84, 40 66, 58 64 S 88 52, 104 38 S 130 12, 146 8" fill="none" stroke="#2a3445" stroke-width="5" stroke-linecap="round" />
+        <path id="s2-spark-path" d="M4 86 C 28 84, 40 66, 58 64 S 88 52, 104 38 S 130 12, 146 8" fill="none" stroke="#6EA8FF" stroke-width="5" stroke-linecap="round" stroke-dasharray="230" stroke-dashoffset="230" />
+      </svg>
     </div>
     <div class="card" id="s2-invoice" data-anim>
-      <div class="inv-head">
-        <svg width="28" height="28" style="color:#0b0c0e"><use href="#i-receipt" /></svg>
-        <span style="font-size:26px;font-weight:700">Facture Vercel</span>
+      <div>
+        <div style="display:flex;align-items:center;gap:10px">
+          <svg width="24" height="21" style="color:#000"><use href="#i-vercel" /></svg>
+          <span style="font-size:26px;font-weight:700">Facture Vercel</span>
+        </div>
+        <div class="big-num" id="s2-amount">0$</div>
       </div>
-      <div class="big-num" id="s2-amount">0$</div>
+      <span class="stamp">En 1 semaine</span>
     </div>
     <svg class="mascot invert"><use href="#mascot" /></svg>
+    <div class="s2-foot">Facture réelle d'un projet devenu viral en une semaine.</div>
   </section>
 
-  <!-- 3. POURQUOI ? + GRATUIT / PRO — 8,20 -> 13,00 s (fondu d'entrée du papier 8,20 -> 8,44 s) -->
-  <section class="scene clip" id="scene-why" data-start="8.2" data-duration="4.8" data-track-index="2">
+  <!-- 3. POURQUOI ? + GRATUIT / PRO — 8,20 -> 13,00 s -->
+  <section class="scene clip" id="scene-why" data-start="8.2" data-duration="4.8" data-track-index="1">
     <div class="paper"></div>
     <div id="s3-why" data-anim><span class="serif blue">Pourquoi</span><span class="q">?</span></div>
-    <div class="card plan" id="s3-gratuit" data-anim>
-      <div class="plan-head">
-        <span class="tile-sm"><svg width="22" height="19" style="color:#000"><use href="#i-vercel" /></svg></span>
-        <span class="plan-name">Gratuit</span>
-      </div>
-      <span class="soft-pill plan-pill" id="s3-perso" data-anim><svg width="19" height="19" style="color:#0b0c0e"><use href="#i-person" /></svg> Perso</span>
+    <div class="card" id="s3-gratuit" data-anim>
+      <div class="mini-vercel"><svg width="30" height="26" style="color:#000"><use href="#i-vercel" /></svg></div>
+      <div class="h2" style="margin-top:14px">Gratuit</div>
+      <span class="chip-perso" id="s3-perso" data-anim>◎ Perso</span>
     </div>
-    <div class="card plan" id="s3-pro" data-anim>
-      <div class="plan-head">
-        <span class="tile-sm"><svg width="22" height="19" style="color:#000"><use href="#i-vercel" /></svg></span>
-        <span class="plan-name">Pro</span>
-      </div>
-      <div class="plan-price" id="s3-price"><span class="amt">20$</span><span class="per">/ mois</span></div>
+    <div class="card" id="s3-pro" data-anim>
+      <div class="mini-vercel"><svg width="30" height="26" style="color:#000"><use href="#i-vercel" /></svg></div>
+      <div class="h2" style="margin-top:14px">Pro</div>
+      <div style="font-size:22px;font-weight:600;color:#8e9094;margin-top:4px"><span class="big-num" style="font-size:44px;color:#0b0c0e">20$</span> / mois</div>
     </div>
     <svg class="mascot"><use href="#mascot" /></svg>
   </section>
@@ -163,76 +132,71 @@
   <!-- 3 bis. TA FACTURE — 12,95 -> 15,60 s -->
   <section class="scene clip" id="scene-billing" data-start="12.95" data-duration="2.65" data-track-index="1">
     <div class="paper"></div>
-    <div class="card plan" style="left:84px;top:337px;width:262px;height:158px">
-      <div class="plan-head">
-        <span class="tile-sm"><svg width="22" height="19" style="color:#000"><use href="#i-vercel" /></svg></span>
-        <span class="plan-name">Gratuit</span>
-      </div>
-      <span class="soft-pill plan-pill"><svg width="19" height="19" style="color:#0b0c0e"><use href="#i-person" /></svg> Perso</span>
+    <div class="card" style="left:84px;top:340px;width:254px;height:155px;padding:20px 22px">
+      <div class="mini-vercel"><svg width="30" height="26" style="color:#000"><use href="#i-vercel" /></svg></div>
+      <div class="h2" style="margin-top:14px">Gratuit</div>
     </div>
-    <div class="card plan" style="left:362px;top:337px;width:258px;height:158px">
-      <div class="plan-head">
-        <span class="tile-sm"><svg width="22" height="19" style="color:#000"><use href="#i-vercel" /></svg></span>
-        <span class="plan-name">Pro</span>
-      </div>
-      <div class="plan-price"><span class="amt">20$</span><span class="per">/ mois</span></div>
+    <div class="card" style="left:364px;top:340px;width:250px;height:155px;padding:20px 22px">
+      <div class="mini-vercel"><svg width="30" height="26" style="color:#000"><use href="#i-vercel" /></svg></div>
+      <div class="h2" style="margin-top:14px">Pro</div>
+      <div style="font-size:22px;font-weight:600;color:#8e9094;margin-top:4px">20$ / mois</div>
     </div>
     <div class="card" id="s3b-bars" data-anim>
-      <div class="muted" style="font-weight:500">Ta facture</div>
-      <div id="s3b-pill" data-anim><span class="pill dark">ça grimpe</span></div>
-      <svg id="s3b-chart" width="492" height="146" viewBox="0 0 492 146"></svg>
+      <div class="muted">Ta facture</div>
+      <svg id="s3b-chart" width="470" height="176" viewBox="0 0 470 176"></svg>
+      <div id="s3b-pill" data-anim><span class="pill dark" style="font-size:24px;transform:rotate(4deg)">ça grimpe</span></div>
     </div>
     <svg class="mascot"><use href="#mascot" /></svg>
   </section>
 
-  <!-- 4. CLOUDFLARE — 15,60 -> 23,70 s (sortie en fondu 23,33 -> 23,60 s) -->
-  <section class="scene clip" id="scene-cloudflare" data-start="15.6" data-duration="8.1" data-track-index="1">
+  <!-- 4. CLOUDFLARE — 15,40 -> 24,00 s -->
+  <section class="scene clip" id="scene-cloudflare" data-start="15.4" data-duration="8.6" data-track-index="1">
     <div class="paper"></div>
-    <div id="s4-tile" data-anim><svg width="82" height="51"><use href="#i-cloudflare" /></svg></div>
-    <div id="s4-word" data-anim>Cloudflare</div>
-    <div id="s4-pill" data-anim><span class="pill">Gratuit bien plus <span class="serif">longtemps</span></span></div>
+    <div id="s4-head" data-anim>
+      <div id="s4-logo">
+        <span class="tile"><svg width="82" height="51"><use href="#i-cloudflare" /></svg></span>
+        Cloudflare
+      </div>
+      <span class="pill" id="s4-pill" data-anim>Gratuit bien plus <span class="serif" style="font-size:1.08em">longtemps</span></span>
+    </div>
     <div class="card" id="s4-main" data-anim>
-      <div class="big-num" id="s4-count" style="font-size:60px;font-weight:800;line-height:1">0</div>
-      <div class="muted" style="font-size:22px;font-weight:500;margin-top:6px">visites par jour, gratuites</div>
-    </div>
-    <div id="s4-chips">
-      <span class="soft-pill" id="s4-chip1" data-anim><svg width="22" height="22" style="color:#0b0c0e"><use href="#i-image" /></svg> Tes images</span>
-      <span class="soft-pill" id="s4-chip2" data-anim><svg width="22" height="22" style="color:#0b0c0e"><use href="#i-file" /></svg> Tes pages fixes</span>
-    </div>
-    <div id="s4-unlim" data-anim><span class="pill"><span style="font-size:26px;line-height:0.8">∞</span> Illimité</span></div>
-    <div class="card" id="s4-invoice" data-anim>
-      <div class="inv-head">
-        <svg width="30" height="30" style="color:#0b0c0e"><use href="#i-receipt" /></svg>
-        <span style="font-size:26px;font-weight:700">Facture</span>
+      <div style="display:flex;align-items:baseline;gap:12px">
+        <span class="big-num" id="s4-count">0</span>
+        <span class="muted" style="font-size:24px;font-weight:500">visites par jour, gratuites</span>
       </div>
-      <div class="big-num" style="font-size:56px;color:#3283FE;margin-top:6px;line-height:1">0 $</div>
+      <div id="s4-chips">
+        <span id="s4-badge-inf" data-anim>Tes images</span>
+        <span id="s4-badge-ill" data-anim>∞ Illimité</span>
+        <span id="s4-badge-inf2" data-anim>Tes pages fixes</span>
+        <span id="s4-badge-ill2" data-anim>∞ Illimité</span>
+      </div>
     </div>
-    <!-- Pilule « Pas de surprise » : hors carte pour rester nette pendant le fondu de sortie -->
-    <span id="s4-surprise" data-anim>Pas de surprise</span>
+    <div class="card" id="s4-invoice" data-anim>
+      <div><div class="muted" style="font-size:20px;font-weight:500">Facture</div><div class="big-num">0$</div></div>
+      <span class="pill dark" style="font-size:18px;padding:8px 12px">Pas de surprise</span>
+    </div>
     <svg class="mascot"><use href="#mascot" /></svg>
   </section>
 
-  <!-- 5. UNE SEULE PLATEFORME — 23,40 -> 29,00 s -->
-  <section class="scene clip" id="scene-platform" data-start="23.4" data-duration="5.6" data-track-index="2">
+  <!-- 5. UNE SEULE PLATEFORME — 23,70 -> 29,00 s -->
+  <section class="scene clip" id="scene-platform" data-start="23.7" data-duration="5.3" data-track-index="1">
     <div class="paper"></div>
-    <div class="card" id="s5-card" data-anim>
-      <div class="s5-head"><svg width="52" height="33"><use href="#i-cloudflare" /></svg> <span>Cloudflare</span></div>
-      <div id="s5-chips">
-        <span class="soft-pill chip" data-anim><svg width="22" height="22" style="color:#0b0c0e"><use href="#i-globe" /></svg> Ton site</span>
-        <span class="soft-pill chip" data-anim><svg width="22" height="22" style="color:#0b0c0e"><use href="#i-db" /></svg> Ta base de données</span>
-        <span class="soft-pill chip" data-anim><svg width="22" height="22" style="color:#0b0c0e"><use href="#i-file" /></svg> Tes fichiers</span>
-      </div>
+    <div id="s5-head" data-anim><svg width="48" height="30"><use href="#i-cloudflare" /></svg> Cloudflare</div>
+    <div id="s5-chips">
+      <div class="chip-row" data-anim><div class="chip-ico">◎</div><div class="chip-txt">Ton site</div></div>
+      <div class="chip-row" data-anim><div class="chip-ico">▤</div><div class="chip-txt">Ta base de données</div></div>
+      <div class="chip-row" data-anim><div class="chip-ico">▢</div><div class="chip-txt">Tes fichiers</div></div>
     </div>
     <div id="s5-badge" data-anim><span>1 SEULE PLATEFORME</span></div>
     <div class="card" id="s5-comptes" data-anim>
-      <div class="muted" style="font-size:21px;font-weight:500">Ailleurs : 5 comptes</div>
-      <div class="comptes-row">
-        <i><svg width="28" height="28" style="color:#7a828c"><use href="#i-person" /></svg></i>
-        <i><svg width="28" height="28" style="color:#7a828c"><use href="#i-person" /></svg></i>
-        <i><svg width="28" height="28" style="color:#7a828c"><use href="#i-person" /></svg></i>
-        <i><svg width="28" height="28" style="color:#7a828c"><use href="#i-person" /></svg></i>
-        <i><svg width="28" height="28" style="color:#7a828c"><use href="#i-person" /></svg></i>
-        <span id="s5-strike"></span>
+      <div class="comptes-top">
+        <span class="muted" style="font-weight:500">Ailleurs :</span>
+        <span style="font-size:26px;font-weight:800;position:relative" id="s5-five">5 comptes<span id="s5-strike" style="position:absolute;left:0;top:52%;height:3px;width:0;background:#0b0c0e"></span></span>
+        <span style="font-size:26px;font-weight:800;color:#3283FE;opacity:0" id="s5-one">1 compte</span>
+      </div>
+      <div class="avatars">
+        <i></i><i></i><i></i><i></i><i></i>
+        <span class="bar-track"><span class="bar-fill" id="s5-bar"></span></span>
       </div>
     </div>
     <svg class="mascot"><use href="#mascot" /></svg>
@@ -243,51 +207,51 @@
     <div class="paper"></div>
     <div class="card" id="s6-claude" data-anim>
       <div id="s6-claude-top">
-        <span class="claude-word"><svg width="40" height="40" style="color:#D97757"><use href="#i-claude" /></svg> <span>Claude</span></span>
-        <span class="s6-pills">
-          <span class="soft-pill" id="s6-skill"><svg width="26" height="17"><use href="#i-cloudflare" /></svg> Skills Cloudflare</span>
-          <span class="soft-pill outline-soft" id="s6-installed"><svg width="20" height="20"><use href="#i-check" /></svg> Installés</span>
+        <span class="claude-word"><svg width="52" height="52" style="color:#D97757"><use href="#i-claude" /></svg> Claude</span>
+        <span style="display:flex;gap:10px">
+          <span class="pill light" id="s6-skill" data-anim style="font-size:21px"><svg width="26" height="17"><use href="#i-cloudflare" /></svg> Skills Cloudflare</span>
+          <span class="pill outline" id="s6-installed" data-anim style="font-size:21px">✓ Installés</span>
         </span>
       </div>
-      <div id="s6-prompt"><span id="s6-typed"></span><span id="s6-caret">|</span></div>
+      <div id="s6-prompt"><span id="s6-typed"></span><span id="s4-caret">|</span></div>
     </div>
     <div class="card" id="s6-create" data-anim>
-      <div class="muted" style="font-size:22px;font-weight:500;margin-bottom:4px">Claude crée tout</div>
+      <div class="h2" style="font-size:26px;margin-bottom:10px">Claude crée tout</div>
       <div class="check-row" data-check="0"><svg><use href="#i-check" /></svg><span>Ton site</span></div>
       <div class="check-row" data-check="1"><svg><use href="#i-check" /></svg><span>Ta base de données</span></div>
-      <div class="check-row" data-check="2"><svg><use href="#i-check" /></svg><span>En ligne</span>
-        <span class="soft-pill" id="s6-link" data-anim><svg width="20" height="20" style="color:#0b0c0e"><use href="#i-globe" /></svg><span class="mono">ton-site.workers.dev</span></span>
+      <div class="check-row" data-check="2"><svg><use href="#i-check" /></svg><span>En ligne</span></div>
+      <div id="s6-created-bottom">
+        <span class="pill light" style="font-size:20px"><span style="font-family:var(--mono);font-weight:500">ton-site.workers.dev</span></span>
+        <span id="s6-zero" data-anim>0$</span>
       </div>
-      <span id="s6-zero" data-anim>0$</span>
     </div>
     <svg class="mascot"><use href="#mascot" /></svg>
   </section>
 
   <!-- 7. COMPARATIF — 36,60 -> 41,00 s -->
-  <section class="scene clip" id="scene-compare" data-start="36.6" data-duration="4.55" data-track-index="1">
+  <section class="scene clip" id="scene-compare" data-start="36.6" data-duration="4.4" data-track-index="1">
     <div class="paper"></div>
-    <div class="card compare-card" id="s7-vercel" data-anim>
-      <div class="tile-logo"><svg width="54" height="47" style="color:#000"><use href="#i-vercel" /></svg></div>
+    <div class="card" id="s7-vercel" data-anim>
+      <div class="tile-logo" style="background:#f4f6f9"><svg width="54" height="47" style="color:#000"><use href="#i-vercel" /></svg></div>
       <div class="card-title">Vercel</div>
-      <div class="card-sub muted-soft">Très bien fait</div>
+      <div class="card-sub">Très bien fait</div>
     </div>
     <div id="s7-frame" data-anim></div>
-    <div class="card compare-card" id="s7-cloudflare" data-anim>
-      <div class="tile-logo"><svg width="74" height="47"><use href="#i-cloudflare" /></svg></div>
+    <div class="card" id="s7-cloudflare" data-anim>
+      <div class="tile-logo" style="background:#fff6ec"><svg width="70" height="43"><use href="#i-cloudflare" /></svg></div>
       <div class="card-title">Cloudflare</div>
       <div class="card-sub" style="color:#3283FE;font-weight:600">Sans stresser</div>
     </div>
-    <svg id="s7-cursor" data-anim width="42" height="42" viewBox="0 0 44 44"><path d="M8 6 L36 20 L23 24 L30 36 L24 39 L17 27 L8 36 Z" fill="#111" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" /></svg>
-    <div id="s7-pill" data-anim><span class="pill">Prends <span class="serif">Cloudflare</span></span></div>
+    <div id="s7-pill" data-anim><span class="pill">Prends Cloudflare</span></div>
+    <svg id="s7-cursor" data-anim width="46" height="46" viewBox="0 0 44 44"><path d="M8 6 L36 20 L23 24 L30 36 L24 39 L17 27 L8 36 Z" fill="#111" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" /></svg>
     <svg class="mascot"><use href="#mascot" /></svg>
   </section>
 
   <!-- 8. CTA FINAL — 40,20 -> 44,10 s -->
   <section class="scene clip" id="scene-cta" data-start="40.2" data-duration="3.9" data-track-index="1">
-    <div class="paper" id="s8-paper"></div>
-    <div id="s8-grad"></div>
+    <div class="paper fade" id="s8-paper"></div>
     <div id="s8-cta">
-      <div id="s8-comment" data-anim>Commente</div>
+      <div id="s8-comment" data-anim>Comment</div>
       <div id="s8-word" data-anim>CLOUDFLARE</div>
     </div>
     <svg id="s8-mascot" data-anim style="position:absolute;left:230px;top:708px;width:260px;height:300px;color:#0b0c0e"><use href="#mascot" /></svg>
@@ -295,19 +259,19 @@
       <svg width="46" height="46" style="color:#D97757"><use href="#i-claude" /></svg>
       <div><div class="t">Le prompt</div><div class="s">Mettre en ligne ton premier projet</div></div>
     </div>
+    <div id="s8-sign" data-anim>À <span class="serif">bientôt !</span></div>
   </section>
 
   <!-- Captions mot à mot injectées par app.js (track 2) -->
   <div id="captions"></div>
 
   <!-- AUDIO OPTIONNEL : déposer vo.mp3 / music.mp3 dans assets/, puis décommenter
-  <audio data-start="0" data-duration="44.1" data-track-index="4" data-volume="1" src="assets/vo.mp3"></audio>
-  <audio data-start="0" data-duration="44.1" data-track-index="5" data-volume="0.18" src="assets/music.mp3"></audio>
+  <audio data-start="0" data-duration="44.1" data-track-index="3" data-volume="1" src="assets/vo.mp3"></audio>
+  <audio data-start="0" data-duration="44.1" data-track-index="4" data-volume="0.18" src="assets/music.mp3"></audio>
   -->
 </div>
 
-<!-- GSAP : CDN par défaut ; pour un rendu hors-ligne, télécharger gsap.min.js dans vendor/gsap.min.js
-     (https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js) et remplacer le src ci-dessous. -->
+<!-- GSAP : CDN par défaut ; pour un rendu hors-ligne, télécharger gsap.min.js dans vendor/ et remplacer le src -->
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="data.js"></script>
 <script src="app.js"></script>
