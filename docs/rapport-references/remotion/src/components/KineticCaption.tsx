@@ -9,35 +9,17 @@ export interface CaptionWord {
   text: string;
   /** Début de la prononciation, en secondes depuis le début de la vidéo. */
   start: number;
-  /** Fin optionnelle ; sinon le mot reste jusqu'à la fin du groupe / de la séquence. */
+  /** Fin optionnelle ; sinon le mot reste jusqu'à la fin de la séquence. */
   end?: number;
-  /** 'box' = boîte encadrée ; 'serif' = serif italique ; 'highlight' = surlignage couleur. */
+  /** 'box' = boîte bleue encadrée ; 'serif' = serif italique bleu ; 'highlight' = surlignage couleur. */
   style?: CaptionWordStyle;
   /** Couleur personnalisée pour 'highlight' (défaut : bleu). */
   color?: string;
 }
 
-/** Groupe de mots affiché pendant [start, end), en secondes absolues. */
-export interface CaptionGroup {
-  start: number;
-  end: number;
-  words: CaptionWord[];
-  /** Longueur max de morceau propre à ce groupe (0 = ne pas découper). Sinon `chunkChars`. */
-  chunk?: number;
-}
-
 interface Props {
-  /** Mode plat (rétrocompatible) : les mots s'accumulent jusqu'à la fin de la séquence. */
-  words?: CaptionWord[];
-  /** Mode recommandé : un seul groupe est affiché à la fois (pas de pile de texte). */
-  groups?: CaptionGroup[];
-  /**
-   * Mode groupes : longueur max (en caractères) d'un morceau de groupe affiché
-   * d'un bloc. Un groupe plus long est découpé en morceaux successifs qui se
-   * remplacent (une ligne à l'écran, comme dans Download 4). 0 = groupe entier.
-   */
-  chunkChars?: number;
-  /** Décalage de la séquence parente, en secondes (début de la <Sequence>). */
+  words: CaptionWord[];
+  /** Décalage de la séquence parente, en secondes (par défaut : début de la Sequence). */
   sequenceStart?: number;
   /** Position verticale du bloc (px, haut du texte). */
   top?: number;
@@ -45,13 +27,13 @@ interface Props {
   size?: number;
   /** Couleur des mots déjà prononcés. */
   pastColor?: string;
-  /** Couleur des mots à venir (par défaut : invisibles). */
+  /** Couleur des mots à venir (par défaut : transparents). */
   futureColor?: string;
   /** Couleur du mot courant. */
   activeColor?: string;
   /** Couleur d'accent (boîte, serif italique). */
   accent?: string;
-  /** Fond de la boîte. Défaut : #EEF5FF sur fond clair, #1A2842 sur fond sombre. */
+  /** Fond de la boîte. */
   boxBackground?: string;
   /** Variante sombre (pour les plans sur fond #0E0F12). */
   dark?: boolean;
@@ -59,50 +41,27 @@ interface Props {
   maxWidth?: number;
 }
 
-/** Découpe les mots d'un groupe en morceaux tenant sur une ligne (~chunkChars). */
-const chunkWords = (words: CaptionWord[], maxChars: number): CaptionWord[][] => {
-  if (maxChars <= 0) return [words];
-  const chunks: CaptionWord[][] = [];
-  let cur: CaptionWord[] = [];
-  let len = 0;
-  for (const w of words) {
-    const add = (cur.length ? 1 : 0) + w.text.length;
-    if (cur.length && len + add > maxChars) {
-      chunks.push(cur);
-      cur = [];
-      len = 0;
-    }
-    len += (cur.length ? 1 : 0) + w.text.length;
-    cur.push(w);
-  }
-  if (cur.length) chunks.push(cur);
-  return chunks;
-};
-
 /**
  * Sous-titre « mot à mot » de Download 4 :
  * - les mots non encore prononcés sont invisibles ;
  * - le mot courant est noir gras (ou blanc sur fond sombre) ;
  * - les mots déjà prononcés passent en gris ;
- * - un mot `box` est entouré d'une boîte arrondie bleue : fond #EEF5FF + texte encre
- *   sur fond clair, fond #1A2842 + texte blanc sur fond sombre (mesuré sur la référence) ;
- * - un mot `serif` est rendu en serif italique bleu (grisé quand il est déjà prononcé) ;
- * - en mode `groups`, seul le groupe actif est affiché, découpé en morceaux d'une ligne.
+ * - un mot `box` est entouré d'une boîte arrondie bleue (fond #EEF5FF, bord 2 px #3283FE) ;
+ * - un mot `serif` est rendu en serif italique bleu sans boîte (« gaffe. », « simple »…).
  *
  * Le composant se place DANS une <Sequence from={...}> ; il calcule le temps
  * écoulé depuis le début de la séquence et compare aux timestamps absolus.
  */
 export const KineticCaption: React.FC<Props> = ({
   words,
-  groups,
-  chunkChars = 22,
   sequenceStart = 0,
   top = 170,
   size = 44,
   pastColor,
+  futureColor = 'transparent',
   activeColor,
   accent = COLORS.d4.blue,
-  boxBackground,
+  boxBackground = COLORS.d4.blueBox,
   dark = false,
   align = 'center',
   maxWidth = 600,
@@ -113,29 +72,11 @@ export const KineticCaption: React.FC<Props> = ({
 
   const past = pastColor ?? (dark ? '#6F757E' : COLORS.d4.inkMuted);
   const active = activeColor ?? (dark ? '#FFFFFF' : COLORS.d4.ink);
-  const boxBg = boxBackground ?? (dark ? '#1A2842' : COLORS.d4.blueBox);
 
-  // Sélection du morceau visible : groupe actif -> morceau dont le 1er mot est prononcé.
-  let visible: CaptionWord[] = [];
-  if (groups) {
-    const group = groups.find((g) => t >= g.start && t < g.end);
-    if (group) {
-      const chunks = chunkWords(group.words, group.chunk ?? chunkChars);
-      let activeChunk = -1;
-      chunks.forEach((c, i) => {
-        if (c.length && t >= c[0].start) activeChunk = i;
-      });
-      if (activeChunk >= 0) visible = chunks[activeChunk];
-    }
-  } else {
-    visible = words ?? [];
-  }
-
-  const shown = visible.filter((w) => w.start <= t && (w.end === undefined || t < w.end));
-  const newest = shown.reduce<CaptionWord | undefined>(
-    (acc, w) => (!acc || w.start >= acc.start ? w : acc),
-    undefined,
-  );
+  // Léger pop (1,06 -> 1) sur le mot qui vient de changer, 5 frames.
+  const newest = [...words]
+    .filter((w) => w.start <= t)
+    .sort((a, b) => b.start - a.start)[0];
   const newestAge = newest ? (t - newest.start) * fps : 999;
 
   return (
@@ -159,8 +100,10 @@ export const KineticCaption: React.FC<Props> = ({
         textAlign: align,
       }}
     >
-      {shown.map((w, i) => {
-        const isActive = w === newest;
+      {words.map((w, i) => {
+        if (t < w.start) return null;
+        if (w.end !== undefined && t >= w.end) return null;
+        const isActive = newest === w;
         const styleKind = w.style ?? 'normal';
         const color = isActive ? active : past;
         const pop =
@@ -174,8 +117,8 @@ export const KineticCaption: React.FC<Props> = ({
               key={i}
               style={{
                 display: 'inline-block',
-                color: dark ? active : COLORS.d4.ink,
-                background: boxBg,
+                color: active,
+                background: boxBackground,
                 border: `2px solid ${accent}`,
                 borderRadius: 10,
                 padding: '1px 9px 3px',
@@ -188,8 +131,6 @@ export const KineticCaption: React.FC<Props> = ({
           );
         }
         if (styleKind === 'serif') {
-          // En mode groupes, un mot serif déjà prononcé est grisé (comme « virale » ou « Pourquoi ? »).
-          const serifColor = groups && !isActive ? (dark ? '#8291A8' : '#8FA2C0') : accent;
           return (
             <span
               key={i}
@@ -198,7 +139,7 @@ export const KineticCaption: React.FC<Props> = ({
                 fontFamily: FONTS.serif,
                 fontStyle: 'italic',
                 fontWeight: 700,
-                color: serifColor,
+                color: accent,
                 fontSize: '1.06em',
                 transform: `scale(${pop})`,
                 transformOrigin: 'center',
@@ -234,6 +175,7 @@ export const KineticCaption: React.FC<Props> = ({
               color,
               transform: `scale(${pop})`,
               transformOrigin: 'center',
+              opacity: futureColor === 'transparent' ? 1 : 1,
             }}
           >
             {w.text}

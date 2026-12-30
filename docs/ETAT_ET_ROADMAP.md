@@ -4,15 +4,9 @@
 explicitement signalés. Les chiffres de tests doivent être revalidés en lançant la suite sur le poste courant.
 
 **Mise à jour du 28 décembre 2026** : les 9 références sont analysées (rapport `docs/RAPPORT_RETRO_INGENIERIE_REFERENCES.md`, annexes
-`docs/rapport-references/`, fusionné sur `main` par la PR #1, commit `74a0c8a`). 129 tests passent ; le test de la bibliothèque du pack est
-mis à jour (le pack passe de 2 à 9 fiches : médiane 2 mots par ligne, entrée franche).
-
-**Mise à jour du 29 décembre 2026** : les kits Remotion et HyperFrames des annexes ont été **exécutés et rendus** sur le poste de
-développement (Node 24, FFmpeg 9.1) : `npm install`, `npm run typecheck`, `npm run render:download4`, `npx hyperframes lint` (0 erreur,
-10 avertissements) et `npx hyperframes render` sur Download 4. Les rendus ont été comparés image par image à la référence (mesures pixel
-et planches) et corrigés (ordre d'empilement HyperFrames, transitions Hook/Why/Comparatif→CTA, minutages du comparatif, sous-titres
-« Et » / « Et surtout », « surprise. », « Commente Cloudflare » ; 0 erreur et 10 avertissements de lint, rendu HyperFrames ≈ 1 min 20–30 s, ≈ 2,0 Mo). Détail, chiffres réels et limites restantes au §4. Les deux moteurs restent des
-**candidats** : ils ne sont pas branchés dans `yi/runtimes.py` ni adoptés comme runtime du produit, et n'ont pas été testés sur un autre poste.
+`docs/rapport-references/`, branche `feat/rapport-references`). 129 tests passent ; le test de la bibliothèque du pack est mis à jour (le pack
+passe de 2 à 9 fiches : médiane 2 mots par ligne, entrée franche). Les kits Remotion et HyperFrames livrés dans les annexes ne sont pas encore
+exécutés (voir §4).
 
 ## 1. Capacités présentes (à revalider sur chaque poste)
 
@@ -64,23 +58,11 @@ inserts et sound design.
 ## 4. Runtimes de composition
 
 - **Motion DOM (studio)** : disponible et testé sur le cycle réel (sous-titres, textes). Habillages avancés à démontrer.
-- **Remotion** (testé en kit le 29/12/2026, reste candidat) : `npm install` + `npm run typecheck` (OK) + `npm run render:download4`
-  (~1–2 min, 1323 images, 720×1280, 30 i/s, H.264 `yuv420p` grâce aux images intermédiaires PNG, ≈ 1,5 Mo, sans audio) sur le PC de développement avec `remotion` 4.0.552.
-  `npm run render:showcase` et `npm run still:download4` exécutés aussi (voir rapport §6). Licence commerciale Remotion : gratuite pour
-  un individu ou une société de 3 salariés au plus ; au-delà, licence payante. Non branché dans `yi/runtimes.py`, non testé sur un autre
-  poste ; à évaluer sur un brief de référence avant adoption.
-- **HyperFrames** (testé en kit le 29/12/2026, reste candidat) : `npx -y hyperframes@latest` (0.10.80) sous Apache-2.0 (dépôt
-  `heygen-com/hyperframes`) ; `lint` = 0 erreur, 10 avertissements (`composition_file_too_large` + 9 ×
-  `nested_structure_needs_subcomposition`, non bloquants) ; `render` de Download 4 = 44,1 s, 720×1280, ≈ 2,0 Mo, ~1 min 20–30 s,
-  sans audio, après comparaison image par image (capture 65 s, encodage 7–13 s). Le CLI recrée un cache `.hyperframes/` à supprimer avant commit.
-  GSAP est chargé par CDN (jsDelivr 3.12.5) ; le rendu a été fait en ligne. Non branché dans `yi/runtimes.py`, non testé sur un autre
-  poste.
+- **Remotion** : candidat, non installé ni testé. Licence commerciale Remotion : gratuite pour un individu ou une société de 3 salariés au
+  plus ; au-delà, licence payante. À évaluer sur un brief de référence avant adoption.
+- **HyperFrames** : candidat, non installé ni testé. Paquet npm `hyperframes` sous Apache-2.0 (dépôt `heygen-com/hyperframes`, version npm
+  observée 0.10.58 le 21/12/2026). À évaluer sur un brief de référence.
 - **FFmpeg** : disponible et testé ; traitement média, pas composition de scènes.
-- **Limites communes constatées sur les deux kits** : polices Inter / Playfair Display / JetBrains Mono non embarquées → repli système
-  (métriques et largeurs différentes ; « Pourquoi ? » reste à 72 px mais plus large) ; mascotte line-art générique (pas le visage réel
-  du créateur) ; sous-titres mot à mot approximés par groupes et morceaux (≤ 22 caractères), un morceau à la fois, certains timings
-  décalés de quelques dixièmes de seconde ; audio non branché ; dans Remotion, `MascotLineArt` et les maquettes spécifiques restent à
-  remplacer.
 - Aucun des deux candidats n'est requis pour la V1 tant que le motion DOM couvre le besoin ; ne les installer qu'après accord et test
   comparatif sur la même tâche (`docs/REGISTRE_CAPACITES.md` §6).
 
@@ -103,11 +85,7 @@ inserts et sound design.
 
 ### P1 — preuve de production avancée (priorité V1)
 - analyser Download 3 (délégué) → **fait le 28/12/2026**, avec les 8 autres références ;
-- tester les kits Remotion et HyperFrames livrés (installation, types, lint, rendu de Download 4) → **fait le 29/12/2026** : les deux
-  rendus Download 4 sont produits et comparés à la référence ; les corrections portent sur l'empilement des scènes HyperFrames, les
-  transitions Hook→Cara, Why et Comparatif→CTA, les minutages du comparatif et les sous-titres (« Et » / « Et surtout »,
-  « surprise. », « Commente Cloudflare », styles serif/boîte). Reste avant adoption : embarquer les polices, brancher l'audio et une voix réelle, remplacer la
-  mascotte par le SVG du créateur, refaire l'algorithme exact des sous-titres mot à mot, tester sur un autre poste ;
+- tester les kits Remotion et HyperFrames livrés (installation, types, lint, rendu de Download 4) ;
 - concevoir une représentation structurée des éléments UI, titres, graphiques, inserts, transitions et sons (tokens et composants livrés
   dans `docs/rapport-references/`) ;
 - connecter au moins un vrai gabarit au contrat `scenes.json` ;

@@ -1,6 +1,6 @@
 # Rapport de rétro-ingénierie des 9 vidéos de référence Yi-Studio
 
-**Version** : 1.1 — 29 décembre 2026 (version 1.0 du 28 décembre 2026 ; ajout des rendus réels et des correctifs des kits, voir §7.1)
+**Version** : 1.0 — 28 décembre 2026
 **Périmètre** : `references/Reference/Download.mp4`, `Download 2.mp4` … `Download 9.mp4` (9 fichiers, 720×1280, 30 i/s, H.264/AAC).
 **But** : permettre à un collaborateur qui **n'a pas accès à rea-video ni aux fichiers d'origine** de recréer des vidéos au même style (visuel, typographie, motion design, audio, packaging) avec **HyperFrames** ou **Remotion**, à partir des seuls documents de ce dépôt.
 
@@ -41,7 +41,6 @@
 5. [Guide HyperFrames](#5-guide-hyperframes)
 6. [Guide Remotion](#6-guide-remotion)
 7. [HyperFrames ou Remotion : que choisir ?](#7-hyperframes-ou-remotion--que-choisir-)
-   - [7.1 Retour d'expérience des rendus réels (Download 4)](#71-retour-dexpérience-des-rendus-réels-download-4)
 8. [Checklist QA et contrôle final](#8-checklist-qa-et-contrôle-final)
 9. [Limites, incertitudes et erreurs de rea-video corrigées](#9-limites-incertitudes-et-erreurs-de-rea-video-corrigées)
 10. [Annexes : index des fichiers et correspondances](#10-annexes--index-des-fichiers-et-correspondances)
@@ -1019,7 +1018,7 @@ npx hyperframes skills update # installe les skills officiels (/hyperframes, /hy
 
 1. **Stage** : un élément racine avec
    `<div id="stage" data-composition-id="download4" data-start="0" data-width="720" data-height="1280">`.
-2. **Clips** : tout élément visible à une plage de temps donnée porte la classe `clip` et les attributs `data-start`, `data-duration`, `data-track-index` (dans ce kit : tracks 1–2 = scènes, track 3 = captions, tracks 4–5 = audio).
+2. **Clips** : tout élément visible à une plage de temps donnée porte la classe `clip` et les attributs `data-start`, `data-duration`, `data-track-index` (track 1 = scènes, track 2 = captions, tracks 3–4 = audio).
 3. **Animation seekable** : toutes les animations sont dans **une seule timeline GSAP** créée avec `gsap.timeline({paused: true})` et exposée sur `window.__timelines['<data-composition-id>']`. Pas d'animation CSS, pas de `setTimeout`, pas de `requestAnimationFrame`, pas de `Date.now()` : le moteur « seek » la timeline à chaque image, y compris en arrière.
 4. **Durée totale** : la timeline doit couvrir toute la durée (dans `app.js` : `tl.to({}, {duration: 0.001}, DATA.duration - 0.01)`), et chaque scène a un `data-duration` exact.
 
@@ -1027,33 +1026,33 @@ npx hyperframes skills update # installe les skills officiels (/hyperframes, /hy
 
 | Fichier | Rôle |
 |---|---|
-| `index.html` | Définitions SVG partagées (logos Vercel, Cloudflare, Claude, coche, mascotte), stage, 9 sections `.scene.clip` (tracks 1 et 2), `#captions` vide (rempli par `app.js`, track 3), audio commenté (tracks 4 et 5), chargement GSAP CDN + `data.js` + `app.js`. |
-| `styles.css` | Tokens Download 4 en variables CSS (`--paper`, `--grid`, `--blue`, `--blue-box`…), fonds `.paper` / `.paper.dark` / `.paper.fade` (grille 48 px), cartes, pills, tampon, captions `.cap`, styles de chaque scène. `[data-anim]{opacity:0}` masque ce que GSAP révèle. **Ordre d'empilement** : `z-index` explicite par scène (`#scene-hook` 12, `#scene-compare` 11, `#scene-why` / `#scene-platform` / `#scene-cta` 10, `#captions` 30), car l'index de track ne fixe pas l'ordre de peinture (c'est l'ordre DOM qui prime, et les scènes en fondu doivent passer au-dessus des scènes opaques). |
-| `data.js` | `window.DOWNLOAD4_DATA` : `id`, `duration` (44,1), `fps`, et **`captions`** = groupes `{start, end, top, chunk?, dark?, words:[{t, s, c}]}` (`c: 'box' | 'serif'`, `chunk: 0` = pas de découpage). Seule partie à réécrire pour une autre vidéo. |
-| `app.js` | Construit les clips de captions dans `#captions` (track 3, un clip par morceau d'au plus 22 caractères comme côté Remotion), dessine les curseurs et les barres hachurées, puis crée la timeline en pause (`tl.fromTo/to/set`, temps absolus en secondes) et l'enregistre dans `window.__timelines.download4`. |
+| `index.html` | Définitions SVG partagées (logos Vercel, Cloudflare, Claude, coche, mascotte), stage, 9 sections `.scene.clip` (track 1), `#captions` vide (rempli par `app.js`, track 2), audio commenté, chargement GSAP CDN + `data.js` + `app.js`. |
+| `styles.css` | Tokens Download 4 en variables CSS (`--paper`, `--grid`, `--blue`, `--blue-box`…), fonds `.paper` / `.paper.dark` / `.paper.fade` (grille 48 px), cartes, pills, tampon, captions `.cap`, styles de chaque scène. `[data-anim]{opacity:0}` masque ce que GSAP révèle. |
+| `data.js` | `window.DOWNLOAD4_DATA` : `id`, `duration` (44,1), `fps`, et **`captions`** = groupes `{start, end, top, dark?, words:[{t, s, c}]}` (`c: 'box' | 'serif'`). Seule partie à réécrire pour une autre vidéo. |
+| `app.js` | Construit les clips de captions dans `#captions`, dessine les curseurs et les barres hachurées, puis crée la timeline en pause (≈ 40 blocs `tl.fromTo/to/set`) et l'enregistre dans `window.__timelines.download4`. |
 | `README.md` | Mode d'emploi, contrat, audio, réutilisation par famille. |
 
 ## 5.4 Minutage des scènes (Download 4, 44,1 s)
 
-| Scène (`id`) | Track | `data-start` | `data-duration` | Contenu |
-|---|---|---|---|---|
-| `#scene-hook` | 2 | 0,00 | 3,6 | grille claire, mascotte géante → coin, logo Vercel, curseurs en orbite, carte Facture 439 $ → 9 999 $ ; sortie en fondu 3,15 → 3,33 s |
-| `#scene-cara` | 1 | 3,15 | 5,35 | grille sombre, badge 2024, carte Cara (40 000 → 160 000 → 650 000 + sparkline), carte Facture Vercel (0 → 15 435 → 96 280 $), mascotte blanche |
-| `#scene-why` | 2 | 8,20 | 4,8 | « Pourquoi ? », cartes Gratuit (chip Perso) et Pro 20 $/mois ; papier en fondu `power3.out` 8,20 → 8,44 s |
-| `#scene-billing` | 1 | 12,95 | 2,65 | cartes Gratuit/Pro conservées, carte « Ta facture » + 8 barres hachurées + pilule « ça grimpe » |
-| `#scene-cloudflare` | 1 | 15,60 | 8,1 | logo Cloudflare, pilule « Gratuit bien plus longtemps », carte 100 000 visites, chips Illimité, carte Facture 0 $, sortie blur 23,3 → 23,6 s |
-| `#scene-platform` | 2 | 23,40 | 5,6 | 3 chips glissantes, badge « 1 SEULE PLATEFORME », carte « Ailleurs : 5 comptes » → « 1 compte » |
-| `#scene-claude` | 1 | 28,90 | 7,9 | carte Claude + skills, frappe du prompt, carte « Claude crée tout » + coches + 0 $ |
-| `#scene-compare` | 1 | 36,60 | 4,55 | cartes Vercel / Cloudflare, cadre bleu, pilule « Prends Cloudflare », curseur ; sortie croisée 40,84 → 41,04 s |
-| `#scene-cta` | 1 | 40,20 | 3,9 | fond dégradé, mascotte centrée, « Commente CLOUDFLARE », carte « Le prompt » ; les animations démarrent à 40,84 s (le clip est en place dès 40,20 mais reste transparent sous le comparatif) |
+| Scène (`id`) | `data-start` | `data-duration` | Contenu |
+|---|---|---|---|
+| `#scene-hook` | 0,00 | 3,3 | grille claire, mascotte géante → coin, logo Vercel, curseurs en orbite, carte Facture 439 $ → 9 999 $ |
+| `#scene-cara` | 3,15 | 5,3 | grille sombre, badge 2024, carte Cara (40 000 → 160 000 → 650 000 + sparkline), carte Facture Vercel (0 → 15 435 → 96 280 $), mascotte blanche |
+| `#scene-why` | 8,20 | 4,8 | « Pourquoi ? », cartes Gratuit (chip Perso) et Pro 20 $/mois |
+| `#scene-billing` | 12,95 | 2,65 | cartes Gratuit/Pro conservées, carte « Ta facture » + 8 barres hachurées + pilule « ça grimpe » |
+| `#scene-cloudflare` | 15,40 | 8,6 | logo Cloudflare, pilule « Gratuit bien plus longtemps », carte 100 000 visites, chips Illimité, carte Facture 0 $, sortie blur |
+| `#scene-platform` | 23,70 | 5,3 | 3 chips glissantes, badge « 1 SEULE PLATEFORME », carte « Ailleurs : 5 comptes » → « 1 compte » |
+| `#scene-claude` | 28,90 | 7,9 | carte Claude + skills, frappe du prompt, carte « Claude crée tout » + coches + 0 $ |
+| `#scene-compare` | 36,60 | 4,4 | cartes Vercel / Cloudflare, cadre bleu, pilule « Prends Cloudflare », curseur |
+| `#scene-cta` | 40,20 | 3,9 | fond dégradé, mascotte centrée, « Comment CLOUDFLARE », carte « Le prompt », « À bientôt ! » |
 
-Les scènes se chevauchent (0,05–0,15 s pour les coupes franches ; fondus croisés plus longs pour Hook→Cara, Why et Compare→CTA). Le fond opaque de la scène suivante masque la précédente pour les coupes franches ; pour les plans en fondu, c'est le `z-index` explicite de `styles.css` qui met la scène sortante au-dessus. Les captions (track 3) sont des clips générés : un par morceau (≤ 22 caractères), `start`/`end` absolus, `top` (170, 140 ou 160 px), `dark` pour le plan sombre.
+Les scènes se chevauchent de 0,05–0,15 s : le fond opaque de la scène suivante masque la précédente (coupe franche), et les animations de sortie (blur/fondu sur `#s4-*`, `#s6-*`, `#s7-*`) se déclenchent juste avant le `data-start` suivant. Les captions (track 2) sont des clips générés : `start`/`end` absolus, `top` (170, 140 ou 160 px), `dark` pour le plan sombre.
 
 ## 5.5 Ce que fait `app.js`
 
 - **`countTo(el, from, to, at, dur, suffix)`** : anime un objet `{v}` vers la cible (ease `power1.inOut`) et écrit `fmt(v) + suffix` dans `onUpdate` (`fmt` insère des espaces fines `\u202F` comme séparateurs de milliers). Comme `onUpdate` est rejoué au seek, les compteurs restent corrects en avant et en arrière.
 - **`pop(el, at, dur, y, scaleFrom)`** : `fromTo` opacity 0 + y 24 + scale 0,97 → opacity 1 + y 0 + scale 1, ease `power3.out`.
-- **Captions** : chaque groupe est découpé en morceaux d'au plus `CHUNK_CHARS = 22` caractères (`chunkWords` ; `chunk: 0` désactive le découpage pour les groupes courts du comparatif/CTA). Pour chaque morceau, un `.cap-clip.clip` (track 3) est créé avec `data-start` / `data-duration` (du 1er mot du morceau au 1er mot du morceau suivant, ou à la fin du groupe), contenant les `<span class="w">`. Chaque mot : `tl.set(el, {opacity: 1}, w.t)` + micro-pop `scale 1,06 → 1` (0,16 s) ; le mot précédent non stylé passe en gris (`#9A9A9A`, ou `#6F757E` en sombre) au moment où le suivant arrive (`duration: 0.08`). C'est une **approximation acceptée** du mot-à-mot de la référence (l'algorithme exact de la référence n'est pas répliqué) : un seul morceau est visible à la fois et certains timings peuvent être décalés de quelques dixièmes de seconde.
+- **Captions** : pour chaque groupe, un `.cap-clip.clip` (track 2) est créé avec `data-start` / `data-duration`, contenant les `<span class="w">`. Chaque mot : `tl.set(el, {opacity: 1}, w.t)` + micro-pop `scale 1,06 → 1` (0,16 s) ; le mot précédent non stylé passe en gris (`#9A9A9A`, ou `#6F757E` en sombre) au moment où le suivant arrive (`duration: 0.08`).
 - **Blocs de scène** : `// 2.` à `// 10.` dans `app.js` — un bloc par scène, dans l'ordre chronologique, avec les temps absolus (facile à relire en regardant `data.js` et la cue sheet de `notes/download-4.md`).
 - **Enregistrement** : `window.__timelines = window.__timelines || {}; window.__timelines[DATA.id] = tl;`.
 
@@ -1066,10 +1065,9 @@ npx hyperframes preview              # ouvre l'aperçu avec scrub de la timeline
 npx hyperframes render --output download4.mp4
 ```
 
-- **GSAP** est chargé depuis `https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js` (version utilisée pour les rendus de contrôle : HyperFrames 0.10.80, Node 24, FFmpeg 9.1). Le fallback local `vendor/gsap.min.js` est **documenté mais non fourni** : pour un rendu **hors-ligne**, exécuter `npm i gsap`, copier `node_modules/gsap/dist/gsap.min.js` dans `vendor/gsap.min.js`, et pointer le `<script>` dessus.
-- **Polices** : Inter, Playfair Display et JetBrains Mono sont appelées dans la pile CSS avec repli système. Pour un rendu identique sur toute machine, installer les polices localement ou ajouter un `<link>` Google Fonts et attendre `document.fonts.ready` (ou embarquer les `.woff2` dans `fonts/` avec `@font-face`). Sans elles, le texte reste lisible et à la bonne taille, mais certaines largeurs changent (ex. « Pourquoi ? » occupe plus de largeur qu'avec Playfair Display).
-- **Audio** : le kit est livré sans audio. Déposer `vo.mp3` et `music.mp3` dans `assets/`, décommenter les deux `<audio class="clip" …>` en bas de `index.html` (`data-start="0" data-duration="44.1" data-track-index="4"` et `"5"`, volumes 1 et 0,18). Le moteur cale l'audio sur la timeline lors du rendu. Les rendus de contrôle ont été faits **sans audio**.
-- **Contrôles réels** : `npx -y hyperframes@latest lint .` passe avec **0 erreur et 10 avertissements** (`composition_file_too_large` et 9 × `nested_structure_needs_subcomposition`, non bloquants) ; `render` produit 44,1 s en 720×1280 en **≈ 1 min 20–30 s** sur le poste de développement (compile 3 s, capture 65 s, encodage 7–13 s, 3 workers), ≈ 2,0 Mo. Le CLI recrée un dossier de cache `.hyperframes/` à chaque exécution : il n'est pas versionné et doit être **supprimé avant tout commit** (pas de `.gitignore` dans ce dossier). Le rendu de sortie a été écrit hors dépôt (`%TEMP%\opencode\hf\`) pendant les contrôles.
+- **GSAP** est chargé depuis `https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js`. Pour un rendu **hors-ligne** : `npm i gsap`, copier `node_modules/gsap/dist/gsap.min.js` dans `vendor/gsap.min.js`, et pointer le `<script>` dessus.
+- **Polices** : Inter, Playfair Display et JetBrains Mono sont appelées dans la pile CSS avec repli système. Pour un rendu identique sur toute machine, installer les polices localement ou ajouter un `<link>` Google Fonts et attendre `document.fonts.ready` (ou embarquer les `.woff2` dans `fonts/` avec `@font-face`). Une variation de font shift de quelques pixels est possible sans cela.
+- **Audio** : le kit est livré sans audio. Déposer `vo.mp3` et `music.mp3` dans `assets/`, décommenter les deux `<audio class="clip" …>` en bas de `index.html` (`data-start="0" data-duration="44.1" data-track-index="3"` et `"4"`, volumes 1 et 0,18). Le moteur cale l'audio sur la timeline lors du rendu.
 
 ## 5.7 Adapter la composition à une autre référence
 
@@ -1085,12 +1083,7 @@ npx hyperframes render --output download4.mp4
 - **Les `data-start`/`data-duration` des clips générés par JS** doivent être posés **avant** que le moteur ne lise le DOM (c'est le cas : `app.js` s'exécute de façon synchrone au chargement, avant l'initialisation du moteur). Ne pas différer la construction des captions dans un `setTimeout` ou `DOMContentLoaded` inutile (le script est en bas de `<body>`).
 - **Pas de `gsap.to` hors timeline** : `gsap.to(el, …)` global créerait une animation non seekable. Toujours `tl.to(...)`.
 - **Fondu/flou de sortie** : ne pas compter sur la disparition du clip à son `data-duration` pour faire un fondu ; animer explicitement `opacity`/`filter` avant.
-- **Empilement des scènes (corrigé le 29/12/2026)** : l'index de track ne fixe pas l'ordre de peinture ; c'est l'ordre du DOM qui prime. Sans `z-index`, le Hook passait sous la grille sombre de Cara pendant le fondu (trou sombre de 3,15 à 3,33 s). `styles.css` pose désormais `#scene-hook` 12, `#scene-compare` 11, `#scene-why` / `#scene-platform` / `#scene-cta` 10 et `#captions` 30, et le CTA reste transparent sous le comparatif jusqu'à 40,82 s.
-- **Fondus croisés (corrigé le 29/12/2026)** : pour Hook→Cara et Compare→CTA, le fond papier de la scène sortante doit s'effacer très vite (0,06–0,12 s) pendant que cartes, cadre, mascotte et curseurs s'effacent et se floutent en 0,18–0,20 s ; sinon le papier voile le titre de la scène entrante (« Commente » dans la référence est net dès 40,93 s). Le fantôme du comparatif reste net environ une image de plus dans les kits que dans la référence.
-- **Sortie de Cloudflare vers Platform** : la scène Platform doit rester transparente (papier compris) pour laisser voir le fantôme flouté de Cloudflare ; en contrepartie, dans Remotion, le sous-titre « Et » est rendu hors du fondu d'entrée (sinon il apparaît 2–3 images trop tard).
-- **Cache `.hyperframes/`** : le CLI (lint, render) recrée ce dossier à chaque exécution ; il n'y a pas de `.gitignore` dans `hyperframes/` et il doit être supprimé avant commit.
 - **HTML très long** : `index.html` fait ~16 Ko et `styles.css` ~14 Ko, c'est normal pour une scène dense ; pour un nouveau projet, mieux vaut un fichier par scène ou garder ce format monolithique (les deux marchent, HyperFrames sert les fichiers statiques du dossier).
-- **Vérifier sur des images pleine résolution indexées** : extraire avec `ffmpeg -i video -vf "select=eq(n\,N)" -vframes 1 img.png` et `t = N/30` (ou décoder en flux brut). Un `-ss` placé avant `-i` renvoie l'image suivante (décalage d'une image) et des vignettes réduites masquent les écarts de fondu ou de typographie.
 
 ---
 
@@ -1101,18 +1094,14 @@ npx hyperframes render --output download4.mp4
 ```
 remotion/
 ├─ package.json          remotion ^4, @remotion/cli ^4, react 18, typescript 5.5
-├─ package-lock.json     versions verrouillées (Remotion 4.0.552 installé le 29/12/2026)
-├─ .gitignore            node_modules/, out/, public/audio/ (jamais versionnés)
-├─ remotion.config.ts    h264, crf 18, yuv420p, images PNG sans perte, concurrency 4, ANGLE
+├─ remotion.config.ts    h264, crf 18, yuv420p, jpeg q95, concurrency 4, ANGLE
 ├─ tsconfig.json         strict, jsx react-jsx, moduleResolution Bundler, noEmit
-├─ README.md             mode d'emploi, limites
+├─ README.md             mode d'emploi
 └─ src/
    ├─ index.ts           registerRoot(RemotionRoot)
    ├─ Root.tsx           <Composition id="Download4" …1323 frames> + <Composition id="StyleShowcase" …270 frames>
    ├─ theme.ts           FPS=30, WIDTH=720, HEIGHT=1280, COLORS (d1..d9, d4 détaillé), FONTS, MOTION, s(sec)
    ├─ components/        8 fichiers (19 briques, voir §6.3)
-   ├─ data/
-   │  └─ download4Captions.ts  groupes de sous-titres de Download 4 (temps absolus) + captionGroupsFor(from, to)
    └─ scenes/
       ├─ Download4.tsx   exemple complet 44,1 s (9 scènes + BillingScene)
       └─ StyleShowcase.tsx  planche 9 s (V2, V3, V4, V5/V7)
@@ -1137,10 +1126,9 @@ npx remotion render src/index.ts Download4 out/download4.mp4
 npx remotion render src/index.ts StyleShowcase out/showcase.mp4
 ```
 
-- **Exécuté et rendu le 29/12/2026** sur le poste de développement (Windows, Node 24.17, npm 11.13, FFmpeg 9.1) : `npm install` (Remotion 4.0.552, React 18.3.1, TypeScript 5.5), `npm run typecheck` OK, `npm run render:download4` → 1323 images, 720×1280, 30 i/s, 44,1 s, H.264 `yuv420p`, ≈ 1,5 Mo, en 1 à 2 min, **sans audio** ; `npm run render:showcase` et `npm run still:download4` OK. Voir le bilan des comparaisons à la référence au §7.1.
+- Node ≥ 18 (testé avec Node 24 en environnement, mais le kit **n'a pas été installé/compilé dans cette mission** : lancer `npm install` puis `npm run typecheck` à la première utilisation).
 - Le premier rendu télécharge Chrome Headless Shell (`npx remotion browser ensure` si besoin).
-- `remotion.config.ts` fixe H.264, CRF 18, `yuv420p`, des images intermédiaires **PNG** (sans perte) et la concurrence 4. Le format d'image JPEG (pourtant demandé avec `yuv420p`) faisait sortir l'encodeur en `yuvj420p` (plage complète) ; le PNG garantit le `yuv420p` attendu par la checklist QA. Pour l'audio, Remotion encode l'AAC dès qu'une `<Audio>` est présente.
-- `node_modules/`, `out/` et `public/audio/` sont ignorés par `remotion/.gitignore` ; `package-lock.json` est versionné pour retrouver les versions testées.
+- `remotion.config.ts` fixe déjà H.264, CRF 18, `yuv420p`, JPEG qualité 95. Pour l'audio, Remotion encode l'AAC dès qu'une `<Audio>` est présente.
 
 ## 6.3 API des composants
 
@@ -1169,26 +1157,24 @@ Tous les composants se placent dans une `<Sequence from={frameDebut} durationInF
 
 ## 6.4 Lire et modifier `Download4.tsx`
 
-Le fichier est découpé en scènes autonomes (`t = frame / fps` local, temps absolus pour les sous-titres), assemblées par `<Sequence>` à la fin :
+Le fichier est découpé en scènes autonomes, assemblées par `<Sequence>` à la fin :
 
 ```tsx
-<Seq from={3.15} to={8.6}><CaraScene /></Seq>
-<Seq from={0} to={3.6}><HookScene /></Seq>            {/* dessiné après Cara pour passer au-dessus pendant le fondu */}
+<Seq from={0} to={3.3}><HookScene /></Seq>
+<Seq from={3.15} to={8.45}><CaraScene /></Seq>
 <Seq from={8.2} to={13.0}><WhyScene /></Seq>
 <Seq from={12.95} to={15.6}><BillingScene /></Seq>
-<Seq from={15.6} to={23.6}><CloudflareScene /></Seq>
-<Seq from={23.4} to={29.0}><PlatformScene /></Seq>
-<Seq from={23.4} to={23.9}><KineticCaption groups={GROUPS.et} sequenceStart={23.4} … /></Seq>
+<Seq from={15.4} to={24.0}><CloudflareScene /></Seq>
+<Seq from={23.7} to={29.0}><PlatformScene /></Seq>
 <Seq from={28.9} to={36.8}><ClaudeScene /></Seq>
-<Seq from={40.82} to={44.1}><CtaScene /></Seq>
-<Seq from={36.6} to={41.08}><CompareScene /></Seq>    {/* dessiné après CTA : le comparatif reste au-dessus pendant sa sortie */}
+<Seq from={36.6} to={41.0}><CompareScene /></Seq>
+<Seq from={40.2} to={44.1}><CtaScene /></Seq>
 ```
 
 `export const DOWNLOAD4_DURATION_IN_FRAMES = 1323;` (44,1 s × 30).
 
-- Les groupes de sous-titres vivent dans `src/data/download4Captions.ts` (`DOWNLOAD4_CAPTIONS`, temps **absolus** ; `captionGroupsFor(from, to)` les filtre par scène). Les scènes reçoivent `sequenceStart` (début absolu de la `<Sequence>`) pour comparer aux timestamps absolus ; `GROUPS` en tête de `Download4.tsx` associe un groupe à chaque scène (`et` = « Et » / « Et surtout » 23,36–23,90, rendu hors du fondu d'entrée de Platform pour être net dès 23,40 ; `cta` à partir de 40,20 s).
+- Dans chaque scène, `t = frame / fps` est le temps **local** à la séquence ; les tableaux `words` utilisent les temps **absolus** (0,02 s … 41,34 s) et `<KineticCaption sequenceStart={…}>` reçoit le début absolu de la séquence pour comparer.
 - Les cartes utilisent `<Card enterAt={s(x)}>`, `CountUp` et `LineChart`/`BarChart` reçoivent des temps en images relatives (`s(x)`).
-- Les durées et styles clés mesurés sur la référence (images indexées à 30 i/s) : sortie du Hook 3,15→3,33 (paliers 1 / 0,9 / 0,7 / 0,2 / 0) ; fondu papier de Why 8,20→8,45 (`cubic-out`) ; sortie Cloudflare 23,30→23,53 (décor) et 23,36→23,58 (facture) ; comparatif : Vercel s'estompe 39,27→39,47 jusqu'à opacité 0,60, cadre + curseur 39,27→39,50, pilule « Prends Cloudflare » 39,38→39,47 ; sortie croisée Compare→CTA : papier jusqu'à 40,84 puis contenu 40,84→41,02/41,06, CTA papier 40,82→40,94, dégradé 40,92→41,18, mascotte 40,95→41,17, titre « Commente » 40,82→40,92, boîte CLOUDFLARE 41,10→41,17, carte prompt 42,22→42,44.
 - `SceneAudio` (en tête du fichier) est prêt à recevoir l'audio :
 
 ```tsx
@@ -1239,11 +1225,8 @@ loadPlayfair('italic', {weights: ['600', '700', '800'], subsets: ['latin']});
 
 ## 6.6 Limites du kit Remotion
 
-- **Exécuté et rendu** le 29/12/2026 (voir §6.2 et le bilan comparatif du §7.1) : `npm install`, `npm run typecheck`, `npm run render:download4`, `npm run render:showcase` et `npm run still:download4` passent sur le poste de développement. Il reste un kit de démonstration : non branché dans `yi/runtimes.py`, non testé sur un autre poste.
-- **Polices non embarquées** : Inter, Playfair Display et JetBrains Mono ne sont pas fournies ; sans elles, le rendu utilise les polices système (largeurs et métriques différentes : « Pourquoi ? » reste à 72 px mais s'étale davantage, la boîte CTA « CLOUDFLARE » est plus étroite que dans la référence).
-- **Mascotte** : `MascotLineArt` est une approximation vectorielle (trait plus fin, pas le visage réel) ; remplacer par le SVG original du créateur pour la fidélité au pixel (les 9 vidéos utilisent des mascottes différentes : cartoon D1/D8, line-art D4, mascotte Claude orange D5).
-- **Sous-titres mot à mot approximés** : `KineticCaption` affiche des groupes découpés en morceaux d'au plus 22 caractères, un seul morceau à la fois, sans flou d'apparition/sortie ; l'algorithme exact de la référence (boîtes, largeur de ligne, fondu des mots) n'est pas répliqué. Conséquences mesurées : la ligne « pas de facture surprise. » est coupée en « facture surprise. » ; « Fais-moi confiance. » disparaît à 40,83 sans fondu (la référence l'efface jusqu'à 40,87) ; le mot « Et » isole est arrivé 2–3 images trop tard avant le correctif du 29/12 (désormais rendu hors du fondu de `PlatformScene`, net dès 23,40 comme la référence).
-- **Audio non branché** : `SceneAudio` renvoie `null` ; les rendus de contrôle sont muets.
+- **Non exécuté** dans cette mission (pas de `npm install`, pas de rendu) : la syntaxe et les types ont été relus, pas compilés. Signaler toute erreur `tsc` au premier lancement.
+- **Mascotte** : `MascotLineArt` est une approximation vectorielle ; remplacer par le SVG original du créateur pour la fidélité au pixel (les 9 vidéos utilisent des mascottes différentes : cartoon D1/D8, line-art D4, mascotte Claude orange D5).
 - **Maquettes non implémentées** : le kit fournit les briques génériques (cartes, captions, compteurs, data-viz, logos). Les maquettes propres à chaque vidéo (site « Know Your Honey », fenêtres Craft Anything, Claude Desktop, canvas n8n, timeline 6 pistes, livre 3D, appli Blink…) sont décrites dans `notes/<id>.md` et à reconstruire en JSX/CSS/SVG.
 - **`StyleShowcase`** est une planche de démonstration (textes d'exemple) et non une reproduction d'une référence ; elle sert à vérifier visuellement les briques de 4 familles.
 
@@ -1263,46 +1246,6 @@ loadPlayfair('italic', {weights: ['600', '700', '800'], subsets: ['latin']});
 | Idéal pour | V6 canvas n8n (SVG), V5 éditorial (mise en page HTML), V2/V3 rapides à styliser en CSS | V1/V7 (PiP vidéo + couches React), V4 (cartes data), tout ce qui réutilise des composants et des données |
 
 **Recommandation pratique** : pour une nouvelle vidéo, choisir le moteur selon l'équipe — si le monteur écrit HTML/CSS/GSAP, prendre **HyperFrames** (partir de `hyperframes/`) ; si le monteur écrit React/TS, prendre **Remotion** (partir de `remotion/`). Pour les vidéos **V1/V7 avec PiP vidéo du créateur**, Remotion est plus direct (`<OffthreadVideo>` + séquences). Pour **V6 (canvas n8n)** et **V5 (spot 16:9)**, HyperFrames est plus léger. Les deux kits partagent exactement les mêmes tokens (`design-tokens.json`) et la même structure narrative, donc une vidéo peut être portée de l'un à l'autre.
-
-## 7.1 Retour d'expérience des rendus réels (Download 4)
-
-Les deux kits ont été installés, lancés et rendus le **29 décembre 2026** sur le poste de développement (Windows, Node 24.17, npm 11.13, FFmpeg 9.1), puis comparés à la référence locale `references/Reference/Download 4.mp4` **image par image** (images pleine résolution indexées `n`, `t = n/30` ; mesures de pixels et planches côte à côte, pas de vignettes). Les vidéos de référence ne sont ni copiées ni versionnées ; les rendus de contrôle restent hors dépôt (`out/` pour Remotion, `%TEMP%` pour HyperFrames).
-
-### Ce qui a été exécuté
-
-| Contrôle | Remotion | HyperFrames |
-|---|---|---|
-| Version | `remotion` 4.0.552 (npm, `package-lock.json` versionné) | `npx -y hyperframes@latest` 0.10.80 (Apache-2.0) |
-| Installation | `npm install` (node_modules local ignoré) | aucune (CLI via `npx`) |
-| Vérification | `npm run typecheck` OK | `lint` : **0 erreur, 10 avertissements** (composition longue, sous-compositions suggérées) |
-| Rendu Download 4 | `npm run render:download4` : 1323 images, 720×1280, 30 i/s, 44,1 s, H.264 `yuv420p`, ≈ 1,5 Mo, 1–2 min, sans audio | `render .` : 1323 images, 720×1280, 30 i/s, 44,1 s, H.264 `yuv420p`, ≈ 2,0 Mo, ≈ 1 min 20–30 s (3 workers), sans audio |
-| Autres sorties | `render:showcase` (planche 9 s) et `still:download4` (PNG image 150) OK | — |
-
-### Correctifs apportés après comparaison
-
-- **Empilement HyperFrames** : `z-index` par scène (`hook` 12, `compare` 11, `why`/`platform`/`cta` 10, `captions` 30) ; le Hook n'est plus recouvert par la grille sombre de Cara pendant le fondu 3,15→3,33 s.
-- **Hook → Cara** : sortie du Hook en paliers (3,15→3,33), fond clair → sombre mesuré quasi identique à la référence (moyenne d'image 237 / 221 / 185 / 124 / 76 / 46 / 31 contre 237 / 221 / 184 / 117 / 50 / 16 / 16).
-- **Pourquoi ?** : fondu du papier `8,20→8,44` (`power3.out` HF, `cubic-out` Remotion), mesures alignées à ±1 image (médiane 82/150/207/237/255 dans la référence, 98/160/203/231/253 en Remotion, 123/189/227/245/255 en HyperFrames).
-- **Cloudflare → Platform** : sortie floutée de Cloudflare (décor 23,33→23,58, facture 23,36→23,58, « Pas de surprise » 23,52→23,63) et papier Platform en fondu 23,40→23,55 ; le fantôme reste visible jusqu'à ~23,50 comme dans la référence.
-- **Sous-titres** : ajout de « Et » (23,37→23,73) et « Et surtout » (23,73→23,90), remplacement de « facture surprise. » par « pas de facture surprise. » jusqu'à 23,33, correction de « stresser » (38,77), ajout du groupe « Commente / Cloudflare » (40,87 / 41,13) ; « bien » et « stresser » en serif (grisés une fois dits), « surprise. » en serif bleu ; dans Remotion, « Et » est rendu hors du fondu de `PlatformScene` (net dès 23,40 au lieu de 23,50).
-- **Comparatif** : Vercel s'estompe 39,27→39,47 jusqu'à opacité 0,60 (rapport d'encre 0,60 dans la référence, 0,60 en Remotion, 0,64 en HyperFrames), cadre + curseur 39,27→39,50, pilule « Prends Cloudflare » 39,38→39,47, sous-titre « Pour lancer ton projet » 38,68–38,88, « Fais-moi confiance. » jusqu'à 40,83.
-- **Compare → CTA** : papier du comparatif effacé très vite (40,82→40,88 HF, 40,84 Remotion) pour ne pas voiler le titre ; contenu effacé/flouté 40,84→41,02 ; CTA papier 40,82→40,94, dégradé 40,92→41,18 (HF 40,96→41,26), mascotte 40,95→41,18 (Remotion) et 40,96→41,18 (HF, `power2.out`), titre « Commente » 40,82→40,92, boîte CLOUDFLARE 41,10→41,18, carte prompt 42,22→42,44. Sur le rendu final, l'encre du titre CTA suit la référence à ~1 image près (référence 537k/1051k/1558k/1620k aux images 1226–1229 ; Remotion 588k/1038k/1577k/1692k ; HyperFrames 465k/1473k/1742k/1793k) et la mascotte apparaît à ±1 image (progression 3/21/49/70/80/90/95 % dans la référence, 15/27/40/55/69/85/96 % en Remotion, 3/32/51/66/77/84/89 % en HyperFrames aux images 1229–1235).
-- **Format de sortie Remotion** : en format d'image JPEG, l'encodeur H.264 sortait du `yuvj420p` malgré `yuv420p` demandé ; `remotion.config.ts` produit maintenant ses images intermédiaires en PNG, et le MP4 de contrôle est bien en H.264 `yuv420p` (comme HyperFrames).
-
-### Écarts résiduels mesurés (assumés)
-
-- **Polices** : sans Inter / Playfair Display / JetBrains Mono, les largeurs diffèrent (titre et boîte « CLOUDFLARE » du CTA plus étroits, texte des cartes et sous-titres plus large) ; les valeurs absolues d'encre ou de pixels bleus ne sont donc pas comparables, seules les chronologies le sont.
-- **Mascotte** : `MascotLineArt` (trait fin) donne ~20–25 % d'encre en moins que la mascotte de la référence ; les chronologies d'apparition restent à ±1 image.
-- **Sous-titres** : groupe « pas de facture surprise. » coupé en « facture surprise. » (découpage à 22 caractères) ; pas de flou d'apparition/sortie (la boîte CLOUDFLARE est nette dès son apparition, la référence l'amène en flou sur ~2 images) ; « Et » et « Et surtout » sont nets chez les kits alors que la référence les amène en flou ; petite image blanche à 23,367 (la référence y montre « Et » flou) ; « Fais-moi confiance. » s'efface à 40,83 au lieu de 40,87 ; les mots serif passés (« bien », « stresser ») restent légèrement bleutés (`#8FA2C0`) au lieu de gris dans la référence.
-- **Chronologies** : les animations de cartes, cadres, pilules et mascottes sont calées à **±1 à 2 images** (33–66 ms) ; la pilule « Prends Cloudflare » d'HyperFrames est ~0,5 image en avance, le cadre bleu du comparatif démarre ~2 images plus tard en Remotion (1181 contre 1178–1179), la sortie de Cloudflare vers Platform est ~2–3 images plus tardive en Remotion et ~1 image en HyperFrames ; le fantôme du comparatif pendant le fondu est un peu plus net dans les kits que dans la référence.
-- **Audio** : absent des deux rendus (vocal, musique et SFX à brancher, voir §5.6 et §6.4).
-
-### Reste à faire avant une adoption
-
-1. Embarquer les polices (`@remotion/google-fonts` ou `.woff2` + `@font-face` dans HyperFrames).
-2. Remplacer la mascotte par le SVG du créateur et brancher la voix, la musique et les SFX (niveaux −16 à −17,5 dBFS RMS, musique 0,15–0,2).
-3. Refaire l'algorithme exact des sous-titres mot à mot (découpage, flous, boîtes) si la fidélité au pixel est exigée.
-4. Tester sur un autre poste, puis seulement envisager l'intégration dans `yi/runtimes.py` (les deux moteurs restent des **candidats**).
 
 ---
 
@@ -1365,16 +1308,15 @@ Autres limites de rea déjà citées : voix/musique parfois non détectées (D1,
 3. **Mascottes** : les illustrations cartoon (D1, D8, mascotte Claude D5) ne sont pas fournies ; le SVG D4 est une approximation. Un illustrateur ou une génération d'image (puis vectorisation) est nécessaire pour une fidélité au pixel.
 4. **Textes de maquettes** : issus de l'OCR et de la revue visuelle ; quelques libellés minuscules (6–12 px) ou mal reconnus sont signalés par « à vérifier » dans les fiches (ex. « Lamba »/« Lambda », « Avisto »/« Avis », « nordved.B100 », « Treq », « Baptiste Simard »).
 5. **Noms propres incertains** : « Barthélemy » (D2), « l'avenir du travail » (D3), « Treq » (D9).
-6. **Kits exécutés et comparés depuis (29/12/2026)** : le projet Remotion et la composition HyperFrames ont été installés, vérifiés (`typecheck`, `lint`) et rendus sur Download 4, puis comparés image par image à la référence ; les écarts résiduels (polices non embarquées, mascotte vectorielle, audio absent, sous-titres approximés, chronologies à ±1–2 images) sont listés au §7.1. Les moteurs ne sont pas branchés dans `yi/runtimes.py` et n'ont pas été testés sur un autre poste.
+6. **Kit non exécuté** : le projet Remotion et la composition HyperFrames n'ont pas été installés/rendus dans cette mission (pas de `npm install`, pas de `hyperframes render`). Les fichiers sont fournis prêts à l'emploi mais nécessitent une première exécution de contrôle (`npm run typecheck`, `npx hyperframes lint`) sur le poste du collaborateur.
 7. **Download 7** : le spot est un 16:9 letterboxé ; les coordonnées internes de la bande utile (y 437–842) sont mesurées, mais les cartes à l'intérieur de la bande sont décrites en proportions, pas au pixel.
 8. **Palettes** : les couleurs « mesurées » viennent d'un échantillonnage PNG ; préférer les valeurs `reco` de `design-tokens.json` pour une charte propre et constante.
 
 ## 9.4 Ce qui n'a pas été fait (et pourquoi)
 
-- **Pas de vidéos de référence versionnées** ni envoyées à un tiers : elles restent dans `references/Reference/` (hors git) ; les rendus de contrôle restent locaux (`out/` ignoré pour Remotion, `%TEMP%` pour HyperFrames).
-- **Pas d'adoption des moteurs** : les kits Remotion et HyperFrames ont été exécutés et rendus (§7.1), mais aucun des deux n'est branché dans `yi/runtimes.py` ni testé sur un autre poste ; ils restent des candidats (`docs/REGISTRE_CAPACITES.md`).
-- **Pas de fidélité au pixel** : polices non embarquées (repli système), mascotte vectorielle approximative, audio absent, sous-titres mot à mot approximés par morceaux (§7.1).
-- **Pas de test sur les 8 autres références** : seul Download 4 est livré comme exemple complet ; les autres familles sont décrites (§4, §5.7, §6.5) et illustrées par `StyleShowcase`.
+- **Pas de commit git** : dépôt laissé propre, aucun commit/push de cette mission (les nouveaux fichiers de `docs/rapport-references/` et le rapport sont non suivis, à committer par le créateur s'il le souhaite).
+- **Pas de vidéos de référence versionnées** ni envoyées à un tiers : elles restent dans `references/Reference/` (hors git).
+- **Pas de test de rendu** : non demandé et coûteux (installation Remotion/Chrome, HyperFrames + FFmpeg) ; à faire au premier usage.
 
 ---
 
@@ -1390,8 +1332,8 @@ Autres limites de rea déjà citées : voix/musique parfois non détectées (D1,
 | `docs/rapport-references/notes/download.md` … `download-9.md` | notes visuelles détaillées par vidéo (source des fiches §4) |
 | `docs/rapport-references/extraits-rea/download.md` … `download-9.md` | extraits lisibles des sorties rea (plans, OCR, audio, narration, palette) |
 | `docs/rapport-references/transcripts/download.srt`/`.txt` … `download-9.srt`/`.txt` | transcripts français (whisper.cpp small ; `download-4` a `.srt` seulement) |
-| `docs/rapport-references/remotion/` | kit Remotion : thème, 8 fichiers de composants (19 briques), `Download4.tsx`, `StyleShowcase.tsx`, `Root.tsx`, `src/data/download4Captions.ts`, config, `package-lock.json`, `.gitignore`, README (testé et rendu le 29/12/2026) |
-| `docs/rapport-references/hyperframes/` | composition HyperFrames Download 4 : `index.html`, `styles.css`, `data.js`, `app.js`, README (lint + rendu le 29/12/2026) |
+| `docs/rapport-references/remotion/` | kit Remotion : thème, 8 fichiers de composants (19 briques), `Download4.tsx`, `StyleShowcase.tsx`, `Root.tsx`, config, README |
+| `docs/rapport-references/hyperframes/` | composition HyperFrames Download 4 : `index.html`, `styles.css`, `data.js`, `app.js`, README |
 | `docs/rapport-references/SKILL_REPRODUIRE_REFERENCES.md` | skill copiable (procédure de production d'une nouvelle vidéo dans un style) |
 | `docs/rapport-references/CHECKLIST_QA.md` | checklist QA de livraison |
 | `docs/REFERENCES.md` | registre des 9 références (mis à jour) |
@@ -1420,7 +1362,7 @@ Les scripts de production sont dans `C:\video_IA\rea-out\scripts\` (hors dépôt
 
 - Pour ajouter une dixième référence : dupliquer le schéma d'analyse (`data/<id>.json`, `notes/<id>.md`, `extraits-rea/<id>.md`, transcript corrigé), ajouter la famille ou la variante au §2.3 et les tokens dans `design-tokens.json`, puis compléter §4 et le tableau §2.1.
 - Les valeurs `mesure` de `design-tokens.json` sont des relevés ; les valeurs `reco` sont les valeurs à utiliser pour produire. En cas d'écart, suivre `reco`.
-- Le rapport est daté du 29 décembre 2026 (version 1.1 ; version 1.0 du 28 décembre 2026) : toute modification des kits (Remotion/HyperFrames) doit être répercutée dans le §5, le §6, le §7.1 et le README du kit concerné.
+- Le rapport est daté du 28 décembre 2026 (version 1.0) : toute modification des kits (Remotion/HyperFrames) doit être répercutée dans le §5, le §6 et le README du kit concerné.
 
 ---
 
