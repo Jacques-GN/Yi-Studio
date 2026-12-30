@@ -42,12 +42,10 @@ This is not yet a cloud platform, general-purpose video editor, or automated pub
 
 ### Production pipeline
 
-```mermaid
-flowchart TB
-    A["Footage"] --> B["Analyze"]
-    B --> C["Edit"]
-    C --> D["Review / approve"]
-```
+<p align="center">
+  <strong>Footage</strong> → <strong>Analyze</strong> → <strong>Edit</strong><br>
+  <strong>Checks</strong> → <strong>Human review</strong> → <strong>Approved export</strong> (9:16 / 16:9)
+</p>
 
 1. **Set up the project.** `yi` reads and updates the video project's state.
 2. **Analyze the footage.** Local whisper.cpp transcription and rough-cut tools help locate words and passages to review. Editorial decisions remain traceable.

@@ -42,12 +42,10 @@ Ce n'est pas encore une plateforme cloud, un éditeur vidéo généraliste ou un
 
 ### Flux de production
 
-```mermaid
-flowchart TB
-    A["Rushes"] --> B["Analyser"]
-    B --> C["Monter"]
-    C --> D["Revoir / valider"]
-```
+<p align="center">
+  <strong>Rushes</strong> → <strong>Analyse</strong> → <strong>Montage</strong><br>
+  <strong>Contrôles</strong> → <strong>Revue humaine</strong> → <strong>Export validé</strong> (9:16 / 16:9)
+</p>
 
 1. **Préparer le projet.** `yi` lit et met à jour l'état du dossier vidéo.
 2. **Analyser la prise.** La transcription locale avec whisper.cpp et les outils de dérush aident à repérer les mots et les passages à revoir. Les décisions éditoriales restent vérifiables.

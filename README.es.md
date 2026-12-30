@@ -42,12 +42,10 @@ Todavía no es una plataforma en la nube, un editor de vídeo generalista ni un 
 
 ### Flujo de producción
 
-```mermaid
-flowchart TB
-    A["Material"] --> B["Analizar"]
-    B --> C["Editar"]
-    C --> D["Revisar / aprobar"]
-```
+<p align="center">
+  <strong>Material</strong> → <strong>Análisis</strong> → <strong>Edición</strong><br>
+  <strong>Controles</strong> → <strong>Revisión humana</strong> → <strong>Exportación aprobada</strong> (9:16 / 16:9)
+</p>
 
 1. **Preparar el proyecto.** `yi` lee y actualiza el estado del proyecto de vídeo.
 2. **Analizar el material.** La transcripción local con whisper.cpp y las herramientas de montaje preliminar ayudan a localizar palabras y fragmentos que deben revisarse. Las decisiones editoriales quedan registradas.

@@ -42,12 +42,10 @@ YI Studio 帮助创作者将原始视频素材转化为可审阅的成片：转�
 
 ### 制作流程
 
-```mermaid
-flowchart TB
-    A["素材"] --> B["分析"]
-    B --> C["剪辑"]
-    C --> D["审阅 / 批准"]
-```
+<p align="center">
+  <strong>素材</strong> → <strong>分析</strong> → <strong>剪辑</strong><br>
+  <strong>检查</strong> → <strong>人工审阅</strong> → <strong>批准后导出</strong>（9:16 / 16:9）
+</p>
 
 1. **准备项目。** `yi` 读取并更新视频项目状态。
 2. **分析素材。** 本地 whisper.cpp 转录和粗剪工具帮助定位词句及待审片段；编辑决策保持可追溯。
