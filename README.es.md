@@ -1,8 +1,20 @@
-# YI Studio
-
-**Un estudio local de producción de vídeo para transformar material sin editar en vídeos editados, revisados y aprobados por una persona.**
-
-[Français](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md)
+<div align="center">
+  <h1>YI Studio</h1>
+  <p><strong>Un estudio local de producción de vídeo para transformar material sin editar en vídeos editados, revisados y aprobados por una persona.</strong></p>
+  <p>
+    <a href="README.md">Français</a> · <a href="README.en.md">English</a> · <a href="README.zh-CN.md">简体中文</a> ·
+    <a href="README.hi.md">हिन्दी</a> · <a href="README.es.md">Español</a> · <a href="README.ar.md">العربية</a>
+  </p>
+  <p>
+    <img alt="Estado: desarrollo activo" src="https://img.shields.io/badge/status-active%20development-f59e0b?style=flat-square">
+    <img alt="Plataforma: Windows 11" src="https://img.shields.io/badge/platform-Windows%2011-0078D4?style=flat-square">
+    <img alt="Documentación en seis idiomas" src="https://img.shields.io/badge/README-6%20languages-2563EB?style=flat-square">
+  </p>
+  <p>
+    <a href="#installation">Empezar</a> · <a href="docs/ARCHITECTURE.md">Arquitectura</a> ·
+    <a href="docs/ETAT_ET_ROADMAP.md">Estado y hoja de ruta</a> · <a href="AGENTS.md">Contribuir</a>
+  </p>
+</div>
 
 > **Estado del proyecto: desarrollo activo.** YI Studio es una herramienta local de producción para Windows 11, no un servicio SaaS. La prioridad actual son los Shorts verticales 9:16; también se admite 16:9. Algunos componentes están operativos y otros siguen siendo candidatos o están pendientes de desarrollo. Este README distingue claramente esos estados.
 
@@ -30,14 +42,13 @@ Todavía no es una plataforma en la nube, un editor de vídeo generalista ni un 
 
 ### Flujo de producción
 
-```text
-material de vídeo
-  → transcripción y montaje preliminar
-  → escenas y decisiones editoriales
-  → ensamblaje del montaje
-  → composición/renderizado
-  → controles técnicos y revisión humana
-  → exportación 9:16 o 16:9 tras la aprobación
+```mermaid
+flowchart LR
+    A["Material de vídeo"] --> B["Transcripción<br/>y montaje preliminar"]
+    B --> C["Escenas<br/>y decisiones"]
+    C --> D["Edición<br/>y renderizado"]
+    D --> E["Controles<br/>y revisión"]
+    E --> F["Exportación aprobada<br/>9:16 / 16:9"]
 ```
 
 1. **Preparar el proyecto.** `yi` lee y actualiza el estado del proyecto de vídeo.
@@ -71,6 +82,7 @@ El proyecto separa las comprobaciones medibles del juicio creativo:
 
 La mesa de revisión local reúne el reproductor, la transcripción y los comentarios con código de tiempo. El creador puede aprobar una versión o pedir cambios, diferenciar los comentarios sobre este vídeo de los comentarios sobre el estilo y confirmar el envío. Por tanto, la revisión es un punto de decisión del flujo, no solo un reproductor de vídeo. Superar un control automático no significa que el montaje esté aprobado.
 
+<a id="installation"></a>
 ## Instalación
 
 **Plataforma documentada:** Windows 11 con PowerShell. Requisitos: Python 3.11 o posterior, Node.js, Git, y `ffmpeg` y `ffprobe` disponibles en `PATH`.

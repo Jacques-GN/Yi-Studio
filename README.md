@@ -1,8 +1,20 @@
-# YI Studio
-
-**Un studio local de production vidéo, conçu pour transformer des rushes en vidéos montées, contrôlées et validées par un humain.**
-
-[Français](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md)
+<div align="center">
+  <h1>YI Studio</h1>
+  <p><strong>Un studio local de production vidéo, conçu pour transformer des rushes en vidéos montées, contrôlées et validées par un humain.</strong></p>
+  <p>
+    <a href="README.md">Français</a> · <a href="README.en.md">English</a> · <a href="README.zh-CN.md">简体中文</a> ·
+    <a href="README.hi.md">हिन्दी</a> · <a href="README.es.md">Español</a> · <a href="README.ar.md">العربية</a>
+  </p>
+  <p>
+    <img alt="Statut : développement actif" src="https://img.shields.io/badge/status-active%20development-f59e0b?style=flat-square">
+    <img alt="Plateforme : Windows 11" src="https://img.shields.io/badge/platform-Windows%2011-0078D4?style=flat-square">
+    <img alt="Documentation en six langues" src="https://img.shields.io/badge/README-6%20languages-2563EB?style=flat-square">
+  </p>
+  <p>
+    <a href="#installation">Démarrer</a> · <a href="docs/ARCHITECTURE.md">Architecture</a> ·
+    <a href="docs/ETAT_ET_ROADMAP.md">État et roadmap</a> · <a href="AGENTS.md">Contribuer</a>
+  </p>
+</div>
 
 > **État du projet : développement actif.** YI Studio est un outil de production local pour Windows 11, pas un service SaaS. La priorité est le montage de Shorts verticaux 9:16 ; le 16:9 est également pris en charge. Certaines briques sont opérationnelles, d'autres restent candidates ou à construire : les statuts ci-dessous distinguent ces cas.
 
@@ -30,14 +42,13 @@ Ce n'est pas encore une plateforme cloud, un éditeur vidéo généraliste ou un
 
 ### Flux de production
 
-```text
-rushes
-  → transcription et dérush
-  → scènes et décisions éditoriales
-  → assemblage du montage
-  → composition/rendu
-  → contrôles techniques et revue humaine
-  → export 9:16 ou 16:9 après validation
+```mermaid
+flowchart LR
+    A["Rushes"] --> B["Transcription<br/>et dérush"]
+    B --> C["Scènes<br/>et décisions"]
+    C --> D["Montage<br/>et rendu"]
+    D --> E["Contrôles<br/>et revue"]
+    E --> F["Export validé<br/>9:16 / 16:9"]
 ```
 
 1. **Préparer le projet.** `yi` lit et met à jour l'état du dossier vidéo.
@@ -71,6 +82,7 @@ Le projet sépare la validation mesurable de la décision créative :
 
 La régie locale réunit le lecteur, le transcript et les retours au timecode. Le créateur peut valider une version ou la retourner pour retouche, distinguer un retour sur cette vidéo d'un retour sur le style, puis confirmer l'envoi. La revue est ainsi une étape de décision du workflow, pas seulement un lecteur vidéo. Un contrôle automatique réussi ne signifie pas que le montage est approuvé.
 
+<a id="installation"></a>
 ## Installation
 
 **Plateforme documentée :** Windows 11 avec PowerShell. Prérequis : Python 3.11 ou plus, Node.js, Git, `ffmpeg` et `ffprobe` accessibles depuis le `PATH`.

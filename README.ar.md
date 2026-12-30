@@ -1,8 +1,20 @@
-# YI Studio
-
-**استوديو محلي لإنتاج الفيديو، يحوّل اللقطات الخام إلى فيديوهات محررة ومفحوصة ومعتمدة بشرياً.**
-
-[Français](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md)
+<div align="center">
+  <h1>YI Studio</h1>
+  <p><strong>استوديو محلي لإنتاج الفيديو، يحوّل اللقطات الخام إلى فيديوهات محررة ومفحوصة ومعتمدة بشرياً.</strong></p>
+  <p>
+    <a href="README.md">Français</a> · <a href="README.en.md">English</a> · <a href="README.zh-CN.md">简体中文</a> ·
+    <a href="README.hi.md">हिन्दी</a> · <a href="README.es.md">Español</a> · <a href="README.ar.md">العربية</a>
+  </p>
+  <p>
+    <img alt="الحالة: تطوير نشط" src="https://img.shields.io/badge/status-active%20development-f59e0b?style=flat-square">
+    <img alt="المنصة: Windows 11" src="https://img.shields.io/badge/platform-Windows%2011-0078D4?style=flat-square">
+    <img alt="التوثيق: ست لغات" src="https://img.shields.io/badge/README-6%20languages-2563EB?style=flat-square">
+  </p>
+  <p>
+    <a href="#installation">ابدأ الاستخدام</a> · <a href="docs/ARCHITECTURE.md">الهندسة</a> ·
+    <a href="docs/ETAT_ET_ROADMAP.md">الحالة وخارطة الطريق</a> · <a href="AGENTS.md">المساهمة</a>
+  </p>
+</div>
 
 > **حالة المشروع: قيد التطوير النشط.** YI Studio أداة إنتاج محلية لنظام Windows 11 وليست خدمة SaaS. الأولوية الحالية هي إنتاج مقاطع Shorts عمودية بنسبة 9:16، مع دعم 16:9 أيضاً. بعض المكونات جاهزة للاستخدام، بينما لا تزال مكونات أخرى مرشحة أو قيد التطوير؛ يميّز هذا الملف بين هذه الحالات.
 
@@ -30,14 +42,13 @@
 
 ### مسار الإنتاج
 
-```text
-اللقطات
-  → التفريغ النصي والقص الأولي
-  → المشاهد والقرارات التحريرية
-  → تجميع النسخة
-  → التركيب والإخراج
-  → الفحوصات التقنية والمراجعة البشرية
-  → تصدير 9:16 أو 16:9 بعد الموافقة
+```mermaid
+flowchart LR
+    A["اللقطات"] --> B["التفريغ والقص<br/>الأولي"]
+    B --> C["المشاهد<br/>والقرارات"]
+    C --> D["التحرير<br/>والإخراج"]
+    D --> E["الفحوصات<br/>والمراجعة"]
+    E --> F["تصدير معتمد<br/>9:16 / 16:9"]
 ```
 
 1. **إعداد المشروع.** يقرأ `yi` حالة مشروع الفيديو ويحدّثها.
@@ -71,6 +82,7 @@
 
 تجمع واجهة المراجعة المحلية المشغّل والتفريغ النصي والملاحظات المرتبطة بالتوقيت. يمكن للمنشئ اعتماد نسخة أو طلب تعديلها، والتمييز بين ملاحظة تخص هذا الفيديو وأخرى تخص الأسلوب، ثم تأكيد الإرسال. لذلك فالمراجعة بوابة قرار ضمن سير العمل وليست مجرد مشغّل فيديو. واجتياز فحص آلي لا يعني اعتماد النسخة.
 
+<a id="installation"></a>
 ## التثبيت
 
 **المنصة الموثقة:** Windows 11 مع PowerShell. المتطلبات: Python 3.11 أو أحدث، وNode.js، وGit، ووجود `ffmpeg` و`ffprobe` في `PATH`.

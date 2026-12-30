@@ -1,8 +1,20 @@
-# YI Studio
-
-**一款本地视频制作工作室，用于将原始素材制作成经过剪辑、检查并由人工审核的视频。**
-
-[Français](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md)
+<div align="center">
+  <h1>YI Studio</h1>
+  <p><strong>本地视频制作工作室：将原始素材制作成经过剪辑、检查并由人工审核的视频。</strong></p>
+  <p>
+    <a href="README.md">Français</a> · <a href="README.en.md">English</a> · <a href="README.zh-CN.md">简体中文</a> ·
+    <a href="README.hi.md">हिन्दी</a> · <a href="README.es.md">Español</a> · <a href="README.ar.md">العربية</a>
+  </p>
+  <p>
+    <img alt="状态：积极开发中" src="https://img.shields.io/badge/status-active%20development-f59e0b?style=flat-square">
+    <img alt="平台：Windows 11" src="https://img.shields.io/badge/platform-Windows%2011-0078D4?style=flat-square">
+    <img alt="文档：六种语言" src="https://img.shields.io/badge/README-6%20languages-2563EB?style=flat-square">
+  </p>
+  <p>
+    <a href="#installation">开始使用</a> · <a href="docs/ARCHITECTURE.md">架构</a> ·
+    <a href="docs/ETAT_ET_ROADMAP.md">状态与路线图</a> · <a href="AGENTS.md">贡献指南</a>
+  </p>
+</div>
 
 > **项目状态：积极开发中。** YI Studio 是面向 Windows 11 的本地制作工具，不是 SaaS 服务。当前优先目标是竖屏 9:16 Shorts，同时支持 16:9。部分组件已可用，其他组件仍处于候选或待开发状态；本文会明确区分这些状态。
 
@@ -30,14 +42,13 @@ YI Studio 帮助创作者将原始视频素材转化为可审阅的成片：转�
 
 ### 制作流程
 
-```text
-视频素材
-  → 转录与粗剪
-  → 场景与编辑决策
-  → 组装剪辑
-  → 合成/渲染
-  → 技术检查与人工审核
-  → 批准后导出 9:16 或 16:9
+```mermaid
+flowchart LR
+    A["视频素材"] --> B["转录<br/>与粗剪"]
+    B --> C["场景<br/>与编辑决策"]
+    C --> D["剪辑<br/>与渲染"]
+    D --> E["检查<br/>与审阅"]
+    E --> F["批准后导出<br/>9:16 / 16:9"]
 ```
 
 1. **准备项目。** `yi` 读取并更新视频项目状态。
@@ -71,6 +82,7 @@ YI Studio 帮助创作者将原始视频素材转化为可审阅的成片：转�
 
 本地审阅界面整合了播放器、转录和带时间码的反馈。创作者可以批准版本或要求修改，区分针对当前视频和针对风格的反馈，并在提交前确认。因此，审阅是工作流中的决策关卡，而不仅是视频播放器。自动检查通过不代表剪辑已获批准。
 
+<a id="installation"></a>
 ## 安装
 
 **文档支持的平台：** Windows 11 和 PowerShell。前置条件：Python 3.11 或更高版本、Node.js、Git，以及可通过 `PATH` 使用的 `ffmpeg` 和 `ffprobe`。

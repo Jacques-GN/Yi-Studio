@@ -1,8 +1,20 @@
-# YI Studio
-
-**A local video-production studio for turning raw footage into edited, checked, human-approved videos.**
-
-[Français](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md)
+<div align="center">
+  <h1>YI Studio</h1>
+  <p><strong>A local video-production studio for turning raw footage into edited, checked, human-approved videos.</strong></p>
+  <p>
+    <a href="README.md">Français</a> · <a href="README.en.md">English</a> · <a href="README.zh-CN.md">简体中文</a> ·
+    <a href="README.hi.md">हिन्दी</a> · <a href="README.es.md">Español</a> · <a href="README.ar.md">العربية</a>
+  </p>
+  <p>
+    <img alt="Status: active development" src="https://img.shields.io/badge/status-active%20development-f59e0b?style=flat-square">
+    <img alt="Platform: Windows 11" src="https://img.shields.io/badge/platform-Windows%2011-0078D4?style=flat-square">
+    <img alt="Documentation in six languages" src="https://img.shields.io/badge/README-6%20languages-2563EB?style=flat-square">
+  </p>
+  <p>
+    <a href="#installation">Get started</a> · <a href="docs/ARCHITECTURE.md">Architecture</a> ·
+    <a href="docs/ETAT_ET_ROADMAP.md">Status and roadmap</a> · <a href="AGENTS.md">Contributing</a>
+  </p>
+</div>
 
 > **Project status: active development.** YI Studio is a local production tool for Windows 11, not a SaaS service. Its immediate priority is vertical 9:16 Shorts; 16:9 is also supported. Some components are operational, while others are candidates or still need to be built. This README distinguishes those states.
 
@@ -30,14 +42,13 @@ This is not yet a cloud platform, general-purpose video editor, or automated pub
 
 ### Production pipeline
 
-```text
-footage
-  → transcription and rough cut
-  → scenes and editorial decisions
-  → edit assembly
-  → composition/rendering
-  → technical checks and human review
-  → 9:16 or 16:9 export after approval
+```mermaid
+flowchart LR
+    A["Footage"] --> B["Transcription<br/>and rough cut"]
+    B --> C["Scenes<br/>and decisions"]
+    C --> D["Edit<br/>and render"]
+    D --> E["Checks<br/>and review"]
+    E --> F["Approved export<br/>9:16 / 16:9"]
 ```
 
 1. **Set up the project.** `yi` reads and updates the video project's state.
@@ -71,6 +82,7 @@ The project separates measurable checks from creative judgment:
 
 The local review desk brings together the player, transcript, and timecoded feedback. The creator can approve a version or request changes, distinguish feedback about this video from feedback about the style, and confirm submission. Review is therefore a workflow decision gate, not just a video player. Passing an automated check does not mean an edit is approved.
 
+<a id="installation"></a>
 ## Installation
 
 **Documented platform:** Windows 11 with PowerShell. Prerequisites: Python 3.11 or later, Node.js, Git, and `ffmpeg` and `ffprobe` available on `PATH`.
