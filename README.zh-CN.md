@@ -31,12 +31,14 @@ YI Studio 帮助创作者将原始视频素材转化为可审阅的成片：转�
 
 ## 仓库提供的功能
 
-- **工作流套件（`skills/`、`agents/`）** — 启动项目、写作、粗剪、剪辑、包装、准备缩略图、收尾和分发的流程。套件已存在，各工作流范围不同。
-- **`yi` 命令（`bin/yi`、`yi/`）** — 安装和验证工具、跟踪视频项目、分析素材、组装剪辑并执行检查。
-- **项目契约** — 用可版本控制的文件记录状态、人工决策、转录、场景和制作选择；见 [`docs/CONTRAT.md`](docs/CONTRAT.md)。
-- **渲染与运行时** — 合成场景并导出视频。Motion DOM 和 FFmpeg 可用且已测试；Remotion 与 HyperFrames 仍是候选。
-- **本地审阅界面** — 使用 `yi regie` 预览并提交带时间码的反馈，服务绑定 `127.0.0.1`。
-- **可选 API 编排器** — 为部分代理任务使用免费或付费模型，通过环境变量明确配置。
+| 组件 | 作用与状态 |
+|---|---|
+| 工作流套件（`skills/`、`agents/`） | 从项目启动到分发的制作流程。 |
+| `yi` 命令行（`bin/yi`、`yi/`） | 本地项目管理、粗剪、剪辑、渲染和检查。 |
+| 视频契约 | 项目状态、人工决策、转录、场景和制作选择；见 [`docs/CONTRAT.md`](docs/CONTRAT.md)。 |
+| 渲染与运行时 | Motion DOM 和 FFmpeg 可用且已测试；Remotion 与 HyperFrames 套件已在开发机渲染，但引擎仍是候选且未集成。 |
+| 本地审阅界面 | 在 `127.0.0.1` 提供预览和带时间码的反馈。 |
+| 可选 API 编排器 | 为部分代理任务使用模型，通过环境变量明确配置。 |
 
 ### 制作流程
 
@@ -180,6 +182,7 @@ cycle_reel/            已版本控制的示例制作流程
 ## 文档与贡献
 
 - [愿景与原则](docs/VISION.md)
+- [CLI 命令详细参考（法语）](docs/COMMANDES.md)
 - [仓库架构](docs/ARCHITECTURE.md) · [视频项目契约](docs/CONTRAT.md)
 - [安装与工具](INSTALLATION.md) · [工具与可移植性](docs/OUTILS.md)
 - [当前状态与路线图](docs/ETAT_ET_ROADMAP.md) · [能力登记表](docs/REGISTRE_CAPACITES.md)

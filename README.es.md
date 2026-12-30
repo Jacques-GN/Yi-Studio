@@ -31,12 +31,14 @@ Todavía no es una plataforma en la nube, un editor de vídeo generalista ni un 
 
 ## Qué ofrece el repositorio
 
-- **Flujos (`skills/`, `agents/`)** — procedimientos para iniciar, escribir, hacer montaje preliminar, editar, empaquetar, preparar miniaturas, finalizar y distribuir. El paquete existe y cada flujo tiene su propio alcance.
-- **Comando `yi` (`bin/yi`, `yi/`)** — instalar y verificar herramientas, seguir un proyecto, analizar material, ensamblar un montaje y ejecutar controles.
-- **Contratos del proyecto** — archivos versionables para el estado, las decisiones humanas, las transcripciones, las escenas y las elecciones creativas; consulta [`docs/CONTRAT.md`](docs/CONTRAT.md).
-- **Renderizado y runtimes** — composición de escenas y exportación de vídeo. Motion DOM y FFmpeg están disponibles y probados; Remotion y HyperFrames siguen siendo candidatos.
-- **Mesa de revisión local** — previsualización y comentarios con código de tiempo mediante `yi regie`, servido en `127.0.0.1`.
-- **Orquestador API opcional** — modelos gratuitos o de pago para algunas tareas de agente, configurados explícitamente mediante variables de entorno.
+| Componente | Función y estado |
+|---|---|
+| Flujos (`skills/`, `agents/`) | Procedimientos de producción, desde el inicio hasta la distribución. |
+| CLI `yi` (`bin/yi`, `yi/`) | Gestión local del proyecto, montaje preliminar, edición, renderizado y controles. |
+| Contratos de vídeo | Estado, decisiones humanas, transcripciones, escenas y realización; consulta [`docs/CONTRAT.md`](docs/CONTRAT.md). |
+| Renderizado y runtimes | Motion DOM y FFmpeg disponibles y probados; los kits de Remotion y HyperFrames se renderizaron en el equipo de desarrollo, pero los motores siguen siendo candidatos y no están integrados. |
+| Mesa de revisión local | Previsualización y comentarios con código de tiempo en `127.0.0.1`. |
+| Orquestador API opcional | Modelos para algunas tareas de agente, configurados explícitamente mediante variables de entorno. |
 
 ### Flujo de producción
 
@@ -180,6 +182,7 @@ cycle_reel/            Ejemplo versionado de un ciclo de producción
 ## Documentación y contribuciones
 
 - [Visión y principios](docs/VISION.md)
+- [Referencia detallada de comandos CLI (francés)](docs/COMMANDES.md)
 - [Arquitectura del repositorio](docs/ARCHITECTURE.md) · [contrato del proyecto de vídeo](docs/CONTRAT.md)
 - [Instalación y herramientas](INSTALLATION.md) · [herramientas y portabilidad](docs/OUTILS.md)
 - [Estado actual y hoja de ruta](docs/ETAT_ET_ROADMAP.md) · [registro de capacidades](docs/REGISTRE_CAPACITES.md)

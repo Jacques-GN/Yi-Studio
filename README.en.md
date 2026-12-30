@@ -31,12 +31,14 @@ This is not yet a cloud platform, general-purpose video editor, or automated pub
 
 ## What the repository provides
 
-- **Workflows (`skills/`, `agents/`)** — procedures for starting, writing, rough-cutting, editing, packaging, preparing thumbnails, finishing, and distributing. The pack is present; each workflow keeps its own scope.
-- **`yi` command (`bin/yi`, `yi/`)** — install and verify tools, track a video project, analyze footage, assemble an edit, and run checks.
-- **Project contracts** — versionable files for project state, human decisions, transcripts, scenes, and creative choices; see [`docs/CONTRAT.md`](docs/CONTRAT.md).
-- **Rendering and runtimes** — scene composition and video export. Motion DOM and FFmpeg are available/tested; Remotion and HyperFrames remain candidates.
-- **Local review desk** — preview and timecoded feedback with `yi regie`, served on `127.0.0.1`.
-- **Optional API orchestrator** — free or paid models for selected agent tasks, configured explicitly through environment variables.
+| Component | Role and status |
+|---|---|
+| Workflows (`skills/`, `agents/`) | Production procedures, from setup through distribution. |
+| `yi` CLI (`bin/yi`, `yi/`) | Local project management, rough-cutting, editing, rendering, and checks. |
+| Video contracts | Project state, human decisions, transcripts, scenes, and direction; see [`docs/CONTRAT.md`](docs/CONTRAT.md). |
+| Rendering and runtimes | Motion DOM and FFmpeg are available/tested; Remotion and HyperFrames kits rendered on the development machine, but the engines remain candidates and are not integrated. |
+| Local review desk | Preview and timecoded feedback served on `127.0.0.1`. |
+| Optional API orchestrator | Models for selected agent tasks, explicitly configured through environment variables. |
 
 ### Production pipeline
 
@@ -180,6 +182,7 @@ cycle_reel/            Versioned sample production cycle
 ## Documentation and contributing
 
 - [Vision and principles](docs/VISION.md)
+- [Detailed CLI command reference (French)](docs/COMMANDES.md)
 - [Repository architecture](docs/ARCHITECTURE.md) · [video-project contract](docs/CONTRAT.md)
 - [Installation and tools](INSTALLATION.md) · [tools and portability](docs/OUTILS.md)
 - [Current status and roadmap](docs/ETAT_ET_ROADMAP.md) · [capability register](docs/REGISTRE_CAPACITES.md)

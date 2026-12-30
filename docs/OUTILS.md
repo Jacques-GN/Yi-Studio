@@ -29,19 +29,20 @@ Versions constatées le 17/12/2026 sur le PC de développement (Windows 11, Core
 Le socle doit produire une vidéo du genre de `Download 2` (motion code), `Download 3` (face caméra + UI) et `Download 5`
 (habillage texte, sous-titres, son ; le rendu 3D lui-même demande Blender).
 
-## Runtimes de composition (candidats, non installés)
+## Runtimes de composition (statut au 29/12/2026)
 
 Le registre `yi/runtimes.py` (`python bin\yi runtime etat`) déclare les moteurs et leurs capacités. Il ne sonde que ce qui est
 déjà présent, sans rien installer.
 
-| Runtime | État au 21/12/2026 | Licence | Rôle |
+| Runtime | État | Licence | Rôle |
 |---|---|---|---|
 | Motion DOM (studio) | disponible, testé | MIT (code du studio) | compositions HTML/CSS/JS, sous-titres, textes, sons calés |
 | FFmpeg | disponible, testé | GPL/LGPL selon le build | traitement média (découpe, transcodage, muxage, audio, sous-titres) |
-| Remotion | absent, non testé | licence commerciale Remotion : gratuite pour un individu ou une société de 3 salariés au plus, payante au-delà | compositions React structurées, UI, avatar |
-| HyperFrames | absent, non testé | Apache-2.0 (paquet npm `hyperframes`, dépôt `heygen-com/hyperframes`) | HTML/CSS/GSAP, typographie cinétique, motion web |
+| Remotion | kit vérifié et rendu sur le poste de développement ; candidat non intégré et non vérifié sur d'autres postes | licence commerciale Remotion : gratuite pour un individu ou une société de 3 salariés au plus, payante au-delà | compositions React structurées, UI, avatar |
+| HyperFrames | kit vérifié et rendu sur le poste de développement ; candidat non intégré et non vérifié sur d'autres postes | Apache-2.0 (paquet npm `hyperframes`, dépôt `heygen-com/hyperframes`) | HTML/CSS/GSAP, typographie cinétique, motion web |
 
-Installer Remotion ou HyperFrames exige l'accord du créateur et un test comparatif sur un même brief avant adoption
+Les kits ont été testés sur le poste de développement le 29/12/2026, mais ne sont pas branchés dans `yi/runtimes.py` et ne constituent
+pas une validation de runtime produit ni de portabilité. Leur adoption exige l'accord du créateur et un test comparatif sur un même brief
 (`docs/REGISTRE_CAPACITES.md` §6). Aucun repli silencieux : `yi runtime choisir --besoins …` bloque (code 5) avec le conseil
 d'installation si aucun moteur disponible ne couvre les besoins.
 

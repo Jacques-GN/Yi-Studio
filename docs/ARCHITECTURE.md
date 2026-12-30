@@ -3,7 +3,8 @@
 Carte courte pour un agent qui reprend le projet sans l'historique. Le contrat des fichiers est dans `docs/CONTRAT.md` ;
 les outils dans `docs/OUTILS.md` ; les références de style dans `docs/REFERENCES.md` ; la vision dans `docs/VISION.md` ;
 l'état et les priorités dans `docs/ETAT_ET_ROADMAP.md` ; les capacités et évaluations dans `docs/REGISTRE_CAPACITES.md` ;
-l'architecture cible V1 dans `docs/ARCHITECTURE_CIBLE_V1.md` ; les tâches déléguées dans `docs/DELEGATION.md`.
+l'architecture cible V1 dans `docs/ARCHITECTURE_CIBLE_V1.md` ; les tâches déléguées dans `docs/DELEGATION.md` ;
+la référence détaillée des commandes dans `docs/COMMANDES.md`.
 
 ## Dossiers
 
@@ -21,7 +22,7 @@ skills/              le pack : demarrer, derush, ecrire, monter, emballer, minia
   monter/bibliotheque/  fiches de style des vidéos de référence (versionnées)
 tests/               tests Python et parcours Playwright
 docs/                CONTRAT.md, ARCHITECTURE.md, ARCHITECTURE_CIBLE_V1.md, OUTILS.md, REFERENCES.md,
-                     VISION.md, ETAT_ET_ROADMAP.md, REGISTRE_CAPACITES.md, POSTE_DE_TRAVAIL.md,
+                     COMMANDES.md, VISION.md, ETAT_ET_ROADMAP.md, REGISTRE_CAPACITES.md, POSTE_DE_TRAVAIL.md,
                      PLAN_ADOPTION_OPENMONTAGE.md, DELEGATION.md
 cycle_reel/          la vraie prise du créateur et ses versions (médias commités)
 references/          dépôts et vidéos de référence, runtime (hors git)
@@ -54,6 +55,8 @@ rush  →  dérush  →  scènes  →  montage  →  runtime  →  motion  →  
 - `skills/monter/bibliotheque/<id>/fiche.json` : la fiche de style d'une référence.
 
 ## Commandes utiles
+
+Le guide [`docs/COMMANDES.md`](COMMANDES.md) documente les groupes, parcours et précautions ; `--help` reste la référence pour les options exactes.
 
 ```powershell
 python bin\yi etat <dossier>                 # où en est la vidéo

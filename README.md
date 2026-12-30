@@ -31,12 +31,14 @@ Ce n'est pas encore une plateforme cloud, un éditeur vidéo généraliste ou un
 
 ## Ce que le dépôt fournit
 
-- **Workflows (`skills/`, `agents/`)** — procédures pour démarrer, écrire, dérusher, monter, emballer, préparer des miniatures, finir et diffuser. Le pack existe ; chaque workflow garde son propre périmètre.
-- **Commande `yi` (`bin/yi`, `yi/`)** — installer et vérifier les outils, suivre un projet vidéo, analyser les rushes, assembler et contrôler un montage.
-- **Contrats de projet** — fichiers versionnables pour l'état, les décisions humaines, les transcriptions, les scènes et les choix de réalisation ; voir [`docs/CONTRAT.md`](docs/CONTRAT.md).
-- **Rendu et runtimes** — composition et export vidéo. Motion DOM et FFmpeg sont disponibles/testés ; Remotion et HyperFrames restent candidats.
-- **Régie locale** — prévisualisation et retours au timecode dans `yi regie`, servi sur `127.0.0.1`.
-- **Orchestrateur API (facultatif)** — modèles gratuits ou payants pour certaines tâches d'agent, configurés explicitement par variables d'environnement.
+| Composant | Rôle et état |
+|---|---|
+| Workflows (`skills/`, `agents/`) | Procédures de production, du démarrage à la diffusion. |
+| CLI `yi` (`bin/yi`, `yi/`) | Gestion de projet, dérush, montage, rendu et contrôles locaux. |
+| Contrats vidéo | État, décisions humaines, transcriptions, scènes et réalisation ; voir [`docs/CONTRAT.md`](docs/CONTRAT.md). |
+| Rendu et runtimes | Motion DOM et FFmpeg disponibles/testés ; kits Remotion et HyperFrames rendus sur le poste de développement, mais moteurs toujours candidats et non intégrés. |
+| Régie locale | Prévisualisation et retours au timecode sur `127.0.0.1`. |
+| Orchestrateur API (facultatif) | Modèles pour certaines tâches d'agent, configurés explicitement par variables d'environnement. |
 
 ### Flux de production
 
@@ -180,6 +182,7 @@ cycle_reel/            Exemple de cycle vidéo versionné
 ## Documentation et contribution
 
 - [Vision et principes](docs/VISION.md)
+- [Référence détaillée des commandes CLI (français)](docs/COMMANDES.md)
 - [Architecture du dépôt](docs/ARCHITECTURE.md) · [contrat des dossiers vidéo](docs/CONTRAT.md)
 - [Installation et outils](INSTALLATION.md) · [outils et portabilité](docs/OUTILS.md)
 - [État réel et feuille de route](docs/ETAT_ET_ROADMAP.md) · [registre des capacités](docs/REGISTRE_CAPACITES.md)

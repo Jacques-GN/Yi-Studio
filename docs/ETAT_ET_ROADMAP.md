@@ -5,8 +5,12 @@ explicitement signalés. Les chiffres de tests doivent être revalidés en lanç
 
 **Mise à jour du 28 décembre 2026** : les 9 références sont analysées (rapport `docs/RAPPORT_RETRO_INGENIERIE_REFERENCES.md`, annexes
 `docs/rapport-references/`, branche `feat/rapport-references`). 129 tests passent ; le test de la bibliothèque du pack est mis à jour (le pack
-passe de 2 à 9 fiches : médiane 2 mots par ligne, entrée franche). Les kits Remotion et HyperFrames livrés dans les annexes ne sont pas encore
-exécutés (voir §4).
+passe de 2 à 9 fiches : médiane 2 mots par ligne, entrée franche).
+
+**Mise à jour du 29 décembre 2026** : les kits Remotion et HyperFrames des annexes ont été installés, vérifiés et rendus sur le poste de
+développement depuis la branche active `test-kits-rendus-download4` (Node 24, FFmpeg 9.1). Les rendus Download 4 ont été comparés à la
+référence et corrigés. Ces essais valident les kits sur ce poste seulement : Remotion et HyperFrames restent candidats, ne sont pas branchés
+dans `yi/runtimes.py` et n'ont pas été vérifiés sur un autre poste (détails et limites au §4).
 
 ## 1. Capacités présentes (à revalider sur chaque poste)
 
@@ -58,10 +62,13 @@ inserts et sound design.
 ## 4. Runtimes de composition
 
 - **Motion DOM (studio)** : disponible et testé sur le cycle réel (sous-titres, textes). Habillages avancés à démontrer.
-- **Remotion** : candidat, non installé ni testé. Licence commerciale Remotion : gratuite pour un individu ou une société de 3 salariés au
-  plus ; au-delà, licence payante. À évaluer sur un brief de référence avant adoption.
-- **HyperFrames** : candidat, non installé ni testé. Paquet npm `hyperframes` sous Apache-2.0 (dépôt `heygen-com/hyperframes`, version npm
-  observée 0.10.58 le 21/12/2026). À évaluer sur un brief de référence.
+- **Remotion** (kit testé le 29/12/2026, toujours candidat) : installation, vérification des types et rendu Download 4 réussis sur le poste
+  de développement ; 1323 images, 720×1280, 30 i/s, H.264 sans audio. Licence commerciale Remotion : gratuite pour un individu ou une
+  société de 3 salariés au plus ; au-delà, licence payante. Non branché dans `yi/runtimes.py`, non testé sur un autre poste.
+- **HyperFrames** (kit testé le 29/12/2026, toujours candidat) : lint (0 erreur, 10 avertissements) et rendu Download 4 réussis sur le
+  poste de développement ; comparaison visuelle et corrections effectuées. Paquet npm `hyperframes` sous Apache-2.0 (dépôt
+  `heygen-com/hyperframes`, version observée 0.10.80). Non branché dans `yi/runtimes.py`, non testé sur un autre poste ; audio non branché
+  dans le kit.
 - **FFmpeg** : disponible et testé ; traitement média, pas composition de scènes.
 - Aucun des deux candidats n'est requis pour la V1 tant que le motion DOM couvre le besoin ; ne les installer qu'après accord et test
   comparatif sur la même tâche (`docs/REGISTRE_CAPACITES.md` §6).
@@ -85,7 +92,7 @@ inserts et sound design.
 
 ### P1 — preuve de production avancée (priorité V1)
 - analyser Download 3 (délégué) → **fait le 28/12/2026**, avec les 8 autres références ;
-- tester les kits Remotion et HyperFrames livrés (installation, types, lint, rendu de Download 4) ;
+- intégrer au sélecteur un moteur après décision, en reliant ses capacités au contrat `scenes.json` et en validant un cycle réel ;
 - concevoir une représentation structurée des éléments UI, titres, graphiques, inserts, transitions et sons (tokens et composants livrés
   dans `docs/rapport-references/`) ;
 - connecter au moins un vrai gabarit au contrat `scenes.json` ;
