@@ -44,9 +44,9 @@ This is not yet a cloud platform, general-purpose video editor, or automated pub
 
 ```mermaid
 flowchart TB
-    A["Footage"] --> B["Transcription, scenes<br/>and decisions"]
-    B --> C["Assembly, rendering<br/>and checks"]
-    C --> D["Human review<br/>and approved export"]
+    A["Footage"] --> B["Analyze"]
+    B --> C["Edit"]
+    C --> D["Review / approve"]
 ```
 
 1. **Set up the project.** `yi` reads and updates the video project's state.

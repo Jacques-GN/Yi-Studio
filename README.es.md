@@ -44,9 +44,9 @@ Todavía no es una plataforma en la nube, un editor de vídeo generalista ni un 
 
 ```mermaid
 flowchart TB
-    A["Material de vídeo"] --> B["Transcripción, escenas<br/>y decisiones"]
-    B --> C["Ensamblaje, renderizado<br/>y controles"]
-    C --> D["Revisión humana<br/>y exportación aprobada"]
+    A["Material"] --> B["Analizar"]
+    B --> C["Editar"]
+    C --> D["Revisar / aprobar"]
 ```
 
 1. **Preparar el proyecto.** `yi` lee y actualiza el estado del proyecto de vídeo.
